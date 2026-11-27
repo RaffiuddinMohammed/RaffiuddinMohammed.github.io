@@ -1047,3 +1047,40 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: .7
   .data-tick-set { flex-wrap: wrap; row-gap: 4px; }
 }
 .tl-note { font-size: .8rem; margin: 10px 0 0; }
+
+/* ---------- State of the internet (world map) ---------- */
+:root { --maint: #4f8fd9; }
+.lvl-maint { --lvl: var(--maint); }
+.netmap-card { padding: 16px 16px 12px; }
+.nm-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 10px; }
+.nm-key { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; margin: 0; padding: 0; font-size: .8rem; color: var(--text-2); }
+.nm-key li { display: inline-flex; align-items: center; gap: 6px; }
+.nm-key i { width: 9px; height: 9px; border-radius: 50%; background: var(--lvl); display: inline-block; }
+.nm-key i.nm-sq { border-radius: 2px; background: transparent; border: 2px solid var(--text-2); width: 9px; height: 9px; box-sizing: border-box; }
+.nm-filter { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; padding: 2px; }
+.nm-filter button { font: inherit; font-size: .8rem; font-weight: 600; border: 0; background: none; color: var(--text-2); padding: 4px 12px; border-radius: 999px; cursor: pointer; }
+.nm-filter button[aria-pressed="true"] { background: var(--c1); color: #fff; }
+.netmap { position: relative; margin: 0; }
+.nm-svg { display: block; width: 100%; height: auto; }
+.nm-land path { fill: color-mix(in srgb, var(--muted) 38%, transparent); }
+.nm-pt { cursor: pointer; outline: none; }
+.nm-pt .nm-dot { fill: var(--lvl); stroke: var(--surface); stroke-width: .8; transition: opacity .2s; }
+.nm-pt.lvl-ok .nm-dot { opacity: .75; }
+.nm-pt.aws .nm-dot { stroke: var(--text); stroke-width: 1.2; }
+.nm-pt.aws.lvl-ok .nm-dot { fill: color-mix(in srgb, var(--ok) 70%, var(--surface)); }
+.nm-pt .nm-halo { fill: var(--lvl); opacity: .25; transform-box: fill-box; transform-origin: center; animation: nm-ping 2.4s ease-out infinite; }
+.nm-pt:hover .nm-dot, .nm-pt:focus-visible .nm-dot { stroke: var(--text); stroke-width: 1.6; opacity: 1; }
+.netmap.only-bad .nm-pt.lvl-ok, .netmap.only-bad .nm-pt.lvl-maint { opacity: .08; pointer-events: none; }
+@keyframes nm-ping { 0% { transform: scale(.6); opacity: .45; } 100% { transform: scale(1.9); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .nm-pt .nm-halo { animation: none; } }
+.nm-tip-name { font-weight: 700; color: var(--text); }
+.nm-tip-st { font-weight: 600; color: var(--lvl); }
+.nm-tip-ev { color: var(--text-2); max-width: 260px; white-space: normal; }
+.stat .value small { font-size: .9rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.stat.lvl-minor { border-left: 4px solid var(--minor); } .stat.lvl-major { border-left: 4px solid var(--major); }
+@media (max-width: 640px) {
+  .netmap { overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+  .nm-svg { width: 760px; max-width: none; }
+}
+.nm-swipe { display: none; margin: 0 0 6px; } @media (max-width: 640px) { .nm-swipe { display: block; } }
+.badge.new { color: #241a00; background: var(--c5); }

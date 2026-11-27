@@ -1,0 +1,88 @@
+---
+layout: base.njk
+title: State of the internet
+permalink: /dashboards/internet-map/
+description: "A live world map of the networks the internet runs on: Cloudflare's 345 data centres, AWS regions and Akamai, checked every 30 minutes, with a history of which cities have the most incidents."
+---
+{% set nm = netmap %}
+{% set cfBad = nm.cloudflare | netCount('bad') %}{% set cfMaint = nm.cloudflare | netCount('maint') %}{% set cfMajor = nm.cloudflare | netCount('major') %}
+{% set awsBad = nm.aws | netCount('bad') %}
+<div class="page-head has-photo" style="--photo: url(/assets/img/outages-hero.webp)">
+  <div class="eyebrow">Dashboard · Networks · Beta</div>
+  <h1>State of the internet</h1>
+  <p class="lede">Where the networks behind most websites are healthy or struggling right now: <b>{{ nm.cloudflare.length }}</b> Cloudflare data centres, <b>{{ nm.aws.length }}</b> AWS regions and Akamai, checked every 30 minutes against each company's own status page.
+    {% if cfMajor or awsBad %}<b>{{ cfMajor + awsBad }}</b> location{{ 's' if (cfMajor + awsBad) != 1 }} reporting a real outage.{% else %}No location is reporting a full outage.{% endif %}</p>
+</div>
+
+<section>
+  <div class="card netmap-card">
+    <div class="nm-head">
+      <ul class="nm-key" aria-label="Map key">
+        <li><i class="lvl-ok"></i>Operational</li>
+        <li><i class="lvl-minor"></i>Degraded or re-routed</li>
+        <li><i class="lvl-major"></i>Outage</li>
+        <li><i class="lvl-maint"></i>Maintenance</li>
+        <li><i class="nm-sq"></i>AWS region</li>
+      </ul>
+      <div class="nm-filter" role="group" aria-label="Show on the map">
+        <button type="button" data-nm-show="all" aria-pressed="true">Everything</button>
+        <button type="button" data-nm-show="bad" aria-pressed="false">Problems only</button>
+      </div>
+    </div>
+    <p class="muted nm-swipe">Swipe the map sideways to see the whole world.</p>
+    <figure class="netmap" data-netmap data-src="netmap-data" data-dots="/assets/globe-dots.json" role="img"
+      aria-label="World map: {{ cfBad }} of {{ nm.cloudflare.length }} Cloudflare data centres degraded or re-routed, {{ cfMaint }} in maintenance, {{ awsBad }} AWS regions with open events. The same data is listed below.">
+    </figure>
+    <p class="muted live"><span class="pulse" aria-hidden="true"></span>Last checked {{ nm.checked | when }}{% if nm.cloudflareStale or nm.awsStale %} · a status page didn't answer, showing its last known state{% endif %} · hover or tap a dot for details</p>
+  </div>
+</section>
+
+<section>
+  <div class="grid three">
+    <div class="card stat">
+      <div class="eyebrow">Cloudflare</div>
+      <div class="value">{{ nm.cloudflare.length - cfBad - cfMaint }} <small>of {{ nm.cloudflare.length }}</small></div>
+      <p class="muted">data centres fully operational. {{ cfBad }} degraded or re-routed, {{ cfMaint }} in planned maintenance.</p>
+    </div>
+    <div class="card stat">
+      <div class="eyebrow">AWS</div>
+      <div class="value">{{ nm.aws.length - awsBad }} <small>of {{ nm.aws.length }}</small></div>
+      <p class="muted">regions with no open events.{% for r in nm.aws %}{% if r.level != 'ok' %} <b>{{ r.name }}</b>: {{ r.word | lower }}.{% endif %}{% endfor %}</p>
+    </div>
+    <div class="card stat lvl-{{ nm.akamai.level }}">
+      <div class="eyebrow">Akamai</div>
+      <div class="value">{% if nm.akamai.level == 'ok' %}OK{% else %}{{ nm.akamai.issues.length }} <small>issue{{ 's' if nm.akamai.issues.length != 1 }}</small>{% endif %}</div>
+      <p class="muted">{% if nm.akamai.issues.length %}{% for i in nm.akamai.issues %}<b>{{ i.name }}</b>: {{ i.word | lower }}{{ ', ' if not loop.last else '.' }}{% endfor %}{% else %}All {{ nm.akamai.total }} products operational.{% endif %} Akamai doesn't publish locations, so it isn't on the map.</p>
+    </div>
+  </div>
+</section>
+
+{% set bars = { label: 'Incidents per location, last 30 days', unit: 'incidents', rows: (nm | netRanking(30)).slice(0, 12) } %}
+{% if bars.rows.length %}
+<section>
+  <div class="card chart-card">
+    <h2>Which locations had the most incidents</h2>
+    <p class="muted">Incidents Cloudflare and AWS tied to a named city or region in the last 30 days. The log started on 27 Nov 2026 with Cloudflare's last 50 incidents, so the ranking grows more useful every week.</p>
+    <div class="chart" data-chart="bar" data-src="net-bars"></div>
+  </div>
+</section>
+<script type="application/json" id="net-bars">{{ bars | json | safe }}</script>
+{% endif %}
+
+<section>
+  <div class="card">
+    <h2>Incident log</h2>
+    <ul class="storylist">
+      {% for i in nm.history %}{% if loop.index <= 40 %}
+      <li><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
+        <b>{{ i.provider }}</b>: <a href="{{ i.url }}" rel="noopener" target="_blank">{{ i.title }}</a>
+        <div class="meta">Started {{ i.start | when }}{% if i.end %} · {% if i.endObserved %}gone by {{ i.end | when }}{% else %}lasted {{ i.start | lasted(i.end) }}{% endif %}{% endif %} · {{ i.impact }} impact</div></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </div>
+  <p class="muted">Sources: <a href="https://www.cloudflarestatus.com" rel="noopener" target="_blank">Cloudflare status</a>, the <a href="https://health.aws.amazon.com/health/status" rel="noopener" target="_blank">AWS Health Dashboard</a> and <a href="https://www.akamaistatus.com" rel="noopener" target="_blank">Akamai status</a>, all public. Data centre locations come from their airport codes (<a href="https://ourairports.com/data/" rel="noopener" target="_blank">OurAirports</a>), so a dot marks the city, not the building.
+    "Re-routed" is Cloudflare's word for a city whose traffic has moved to a nearby one: most visitors notice nothing. Fastly is not included yet because it has no public status API.</p>
+</section>
+
+<script type="application/json" id="netmap-data">{{ { cf: nm.cloudflare, aws: nm.aws } | json | safe }}</script>
+<script src="/assets/netmap.js" defer></script>

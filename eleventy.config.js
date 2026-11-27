@@ -37,6 +37,17 @@ export default function (cfg) {
   cfg.addFilter('outageEvents', (list, n) => (list ?? [])
     .flatMap((i) => [{ ...i, kind: 'start', at: i.start }, ...(i.end ? [{ ...i, kind: 'end', at: i.end }] : [])])
     .sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, n));
+  // State of the internet: incidents per city/region over the last `days`, most first (one incident can hit several cities)
+  cfg.addFilter('netRanking', (nm, days = 30) => {
+    const from = Date.now() - days * 864e5;
+    const names = Object.fromEntries([...(nm?.cloudflare ?? []).map((p) => [p.code, `${p.name.split(',')[0]} · Cloudflare`]),
+      ...(nm?.aws ?? []).map((r) => [r.code, `${r.name} · AWS`])]);
+    const counts = {};
+    for (const h of nm?.history ?? []) if (Date.parse(h.end ?? h.start) > from)
+      for (const c of h.codes) { const k = names[c]; if (k) counts[k] = (counts[k] ?? 0) + 1; } // skips retired codes with no city
+    return Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([label, value]) => ({ label, value }));
+  });
+  cfg.addFilter('netCount', (list, level) => (list ?? []).filter((p) => (level === 'bad' ? p.level === 'minor' || p.level === 'major' : p.level === level)).length);
   cfg.addFilter('lasted', (start, end) => {
     const m = Math.max(1, Math.round((Date.parse(end) - Date.parse(start)) / 6e4));
     return m < 60 ? `${m} min` : m < 2880 ? `${Math.round(m / 6) / 10} h`.replace('.0 h', ' h') : `${Math.round(m / 1440)} days`;

@@ -40,18 +40,22 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/notify-telegram.mjs
-      - name: Save the log (only when something changed, to keep commits down)
-        if: steps.check.outputs.result == 'changed'
+      - name: Check the internet map (Cloudflare data centres, AWS regions, Akamai)
+        id: netmap
+        run: echo "result=$(node scripts/fetch-netmap.mjs | tail -1)" >> "$GITHUB_OUTPUT"
+        continue-on-error: true   # the map is extra: never let it stop Outage watch
+      - name: Save the logs (only when something changed, to keep commits down)
+        if: steps.check.outputs.result == 'changed' || steps.netmap.outputs.result == 'changed'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/_data/outages.json
+          git add src/_data/outages.json src/_data/netmap.json
           git commit -m "Outage watch: status changed"
           for i in 1 2 3; do
             git pull --rebase -X theirs origin main && git push && exit 0
             sleep 5
           done
-          echo "::warning::Could not save outages.json back to the repo; the site still deploys with it"
+          echo "::warning::Could not save outages.json/netmap.json back to the repo; the site still deploys with it"
       # After the save step on purpose: an uncommitted markets.json would make its `git pull --rebase` fail.
       # Not committed here (the daily refresh commits it); this run only builds with fresh headlines.
       - name: Refresh market headlines and yields

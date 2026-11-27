@@ -46,7 +46,7 @@ description: "Self-running data dashboards: markets, outages, BBC headlines on a
 {% set downNow = [] %}{% for o in outages.services %}{% if o.level != 'ok' %}{% set downNow = (downNow.push(o.name), downNow) %}{% endif %}{% endfor %}
 <section id="dashboards">
   <h2>The dashboards</h2>
-  <p class="muted">Five dashboards that collect, check and publish themselves. Get outage alerts as they happen: <a href="/dashboards/outages/feed.xml">subscribe by RSS</a>.</p>
+  <p class="muted">Six dashboards that collect, check and publish themselves. Get outage alerts as they happen: <a href="/dashboards/outages/feed.xml">subscribe by RSS</a>.</p>
   <div class="grid three">
     {% if markets.headlineCount %}
     <a class="card dash tint-5 reveal" href="/dashboards/markets/">
@@ -64,6 +64,14 @@ description: "Self-running data dashboards: markets, outages, BBC headlines on a
       <h3>Outage watch</h3>
       <div class="big" data-count>{{ (outages.services | atLevel('ok')).length }} of {{ outages.services.length }}</div>
       <p class="muted">major online services running normally.{% if downNow.length %} <b>Right now:</b> {{ downNow | join(', ') }} {{ 'is' if downNow.length == 1 else 'are' }} reporting problems.{% endif %} Checked every 30 minutes.</p>
+      <span class="go">Open dashboard →</span>
+    </a>
+    <a class="card dash tint-1 reveal" href="/dashboards/internet-map/">
+      <img class="dash-img" src="/assets/img/internet-card.webp" alt="" width="720" height="300" loading="lazy" decoding="async">
+      <span class="icon" aria-hidden="true">🗺️</span>
+      <h3>State of the internet <span class="badge new">New</span></h3>
+      <div class="big" data-count>{{ (netmap.cloudflare | netCount('ok')) + (netmap.aws | netCount('ok')) }} of {{ netmap.cloudflare.length + netmap.aws.length }}</div>
+      <p class="muted">Cloudflare data centres and AWS regions fully operational, on a live world map. Plus Akamai, and which cities have the most incidents.</p>
       <span class="go">Open dashboard →</span>
     </a>
     <a class="card dash tint-2 reveal" href="/dashboards/headlines/">
