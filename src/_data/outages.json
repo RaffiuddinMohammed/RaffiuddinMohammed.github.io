@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28T18:29:35.972Z",
+  "checked": "2026-11-29T00:02:13.598Z",
   "services": [
     {
       "name": "Microsoft 365",
@@ -87,6 +87,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated error rates on subset of R2 requests",
+      "impact": "minor",
+      "start": "2026-11-28T22:23:57.940Z",
+      "end": "2026-11-28T23:08:07.096Z",
+      "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3"
+    },
     {
       "service": "Cloudflare",
       "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
