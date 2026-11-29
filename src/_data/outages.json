@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29T16:31:09.875Z",
+  "checked": "2026-11-29T22:54:30.973Z",
   "services": [
     {
       "name": "Microsoft 365",
@@ -935,30 +935,6 @@
       "start": "2026-11-02T17:46:23.166Z",
       "end": "2026-11-02T18:24:23.169Z",
       "url": "https://stspg.io/ns6pj9qy9glb"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Dependabot",
-      "impact": "minor",
-      "start": "2026-10-30T20:59:14.225Z",
-      "end": "2026-10-30T23:29:06.291Z",
-      "url": "https://stspg.io/5bh6qnzn76tk"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated errors with search in Dots, ChatGPT Work, and certain ChatGPT thinking experiences",
-      "impact": "minor",
-      "start": "2026-10-30T19:38:47Z",
-      "end": "2026-10-30T21:14:12Z",
-      "url": "https://status.openai.com"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Actions, Pages, and Webhooks",
-      "impact": "major",
-      "start": "2026-10-30T17:50:54.677Z",
-      "end": "2026-10-30T19:23:40.177Z",
-      "url": "https://stspg.io/5cd2m4n59spv"
     }
   ],
   "tracked": [
