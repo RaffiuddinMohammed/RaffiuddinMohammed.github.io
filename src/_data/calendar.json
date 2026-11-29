@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:20:24.552Z",
+  "updated": "2026-11-29T14:24:03.379Z",
   "days": [
     {
       "date": "2026-11-30",
@@ -330,7 +330,7 @@
           "name": "Initial Jobless Claims",
           "time": "13:30",
           "previous": "189K",
-          "consensus": null
+          "consensus": "188K"
         },
         {
           "country": "US",
@@ -355,7 +355,7 @@
           "name": "Nonfarm Payrolls",
           "time": "13:30",
           "previous": "165K",
-          "consensus": "90K"
+          "consensus": "92K"
         },
         {
           "country": "US",
@@ -371,7 +371,35 @@
           "name": "Michigan Consumer Sentiment",
           "time": "15:00",
           "previous": "51.5",
-          "consensus": "51.8"
+          "consensus": "53.1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Mon 7 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [
+        {
+          "symbol": "TOL",
+          "name": "Toll Brothers",
+          "cap": 14236711900,
+          "when": "after",
+          "eps": "$4.89",
+          "big": false,
+          "mag7": false,
+          "capText": "$14B"
+        }
+      ],
+      "events": [
+        {
+          "country": "UK",
+          "what": "Retail sales",
+          "name": "BRC Retail Sales Monitor",
+          "time": "00:01",
+          "previous": "1.1%",
+          "consensus": null
         }
       ]
     }

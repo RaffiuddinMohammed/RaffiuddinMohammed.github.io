@@ -1,87 +1,87 @@
 {
-  "updated": "2026-11-28T14:20:26.943Z",
+  "updated": "2026-11-29T14:24:05.035Z",
   "stories": [
     {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50670757",
-      "points": 597,
-      "comments": 419,
-      "domain": "neuralnetworksanddeeplearning.com"
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "discuss": "https://news.ycombinator.com/item?id=50676723",
+      "points": 1400,
+      "comments": 523,
+      "domain": "consumerrights.wiki"
     },
     {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "discuss": "https://news.ycombinator.com/item?id=50668145",
-      "points": 559,
-      "comments": 309,
-      "domain": "infohawk.com"
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "discuss": "https://news.ycombinator.com/item?id=50678901",
+      "points": 923,
+      "comments": 363,
+      "domain": "twitter.com"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "discuss": "https://news.ycombinator.com/item?id=50672565",
-      "points": 486,
-      "comments": 174,
-      "domain": "research.google"
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "discuss": "https://news.ycombinator.com/item?id=50681509",
+      "points": 501,
+      "comments": 270,
+      "domain": "emailfa.st"
     },
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "discuss": "https://news.ycombinator.com/item?id=50643158",
-      "points": 475,
-      "comments": 303,
-      "domain": "generativehistory.substack.com"
-    },
-    {
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "discuss": "https://news.ycombinator.com/item?id=50657346",
-      "points": 448,
-      "comments": 136,
-      "domain": "localthunk.com"
-    },
-    {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "discuss": "https://news.ycombinator.com/item?id=50674218",
-      "points": 448,
-      "comments": 118,
-      "domain": "unkernel.dev"
-    },
-    {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50667726",
-      "points": 394,
-      "comments": 133,
-      "domain": "bouncemarket.minhanhday.com"
-    },
-    {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "discuss": "https://news.ycombinator.com/item?id=50676672",
-      "points": 393,
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "discuss": "https://news.ycombinator.com/item?id=50681616",
+      "points": 500,
       "comments": 153,
+      "domain": "tinysfo.com"
+    },
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "discuss": "https://news.ycombinator.com/item?id=50682381",
+      "points": 483,
+      "comments": 336,
+      "domain": "blog.jsbarretto.com"
+    },
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "discuss": "https://news.ycombinator.com/item?id=50684400",
+      "points": 376,
+      "comments": 97,
+      "domain": "attentionshoppers.net"
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "discuss": "https://news.ycombinator.com/item?id=50682659",
+      "points": 363,
+      "comments": 174,
       "domain": "github.com"
     },
     {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "discuss": "https://news.ycombinator.com/item?id=50669765",
-      "points": 335,
-      "comments": 113,
-      "domain": "github.com"
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "discuss": "https://news.ycombinator.com/item?id=50686093",
+      "points": 284,
+      "comments": 220,
+      "domain": "science.org"
     },
     {
-      "title": "Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "discuss": "https://news.ycombinator.com/item?id=50674452",
-      "points": 235,
-      "comments": 120,
-      "domain": "www-cs-faculty.stanford.edu"
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "discuss": "https://news.ycombinator.com/item?id=50679708",
+      "points": 252,
+      "comments": 100,
+      "domain": "blog.adafruit.com"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "discuss": "https://news.ycombinator.com/item?id=50686688",
+      "points": 245,
+      "comments": 100,
+      "domain": "github.com"
     }
   ],
-  "totalPoints": 5917,
+  "totalPoints": 6560,
   "storyCount": 30
 }

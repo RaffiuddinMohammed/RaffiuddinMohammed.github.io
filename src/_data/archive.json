@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:24:45.096Z",
+  "updated": "2026-11-29T14:32:32.721Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -9459,6 +9459,528 @@
           "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
           "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
           "points": 486
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "totalStories": 256,
+      "sections": [
+        {
+          "name": "UK",
+          "count": 19
+        },
+        {
+          "name": "World",
+          "count": 18
+        },
+        {
+          "name": "Health",
+          "count": 9
+        },
+        {
+          "name": "Business",
+          "count": 7
+        },
+        {
+          "name": "Science",
+          "count": 6
+        },
+        {
+          "name": "Politics",
+          "count": 3
+        },
+        {
+          "name": "Technology",
+          "count": 1
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 14
+        },
+        {
+          "word": "health",
+          "count": 12
+        },
+        {
+          "word": "tech",
+          "count": 9
+        },
+        {
+          "word": "labour",
+          "count": 7
+        },
+        {
+          "word": "reform",
+          "count": 6
+        },
+        {
+          "word": "thanksgiving",
+          "count": 6
+        },
+        {
+          "word": "science",
+          "count": 6
+        },
+        {
+          "word": "deal",
+          "count": 6
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 25,
+          "bySection": {
+            "UK": 2,
+            "Health": 5,
+            "Politics": 12,
+            "Business": 4,
+            "Technology": 1,
+            "Science": 1
+          },
+          "stories": [
+            {
+              "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+              "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-11-29T13:11:09.000Z"
+            },
+            {
+              "title": "Heal with the Princess of Wales",
+              "link": "https://www.bbc.co.uk/iplayer/episode/m0035ltp?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-29T12:00:00.000Z"
+            },
+            {
+              "title": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
+              "link": "https://www.bbc.co.uk/news/articles/cmp3vqe7w4yeo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-11-28T18:44:05.000Z"
+            },
+            {
+              "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+              "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-28T18:02:35.000Z"
+            },
+            {
+              "title": "Boss who quit £225k role at Wales' worst performing health board drops new job",
+              "link": "https://www.bbc.co.uk/news/articles/c9zr5681k382o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-27T06:59:28.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 10,
+          "bySection": {
+            "Science": 2,
+            "Business": 5,
+            "Technology": 2,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+              "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-28T01:55:33.000Z"
+            },
+            {
+              "title": "Major Thanksgiving storm brings flooding, flight delays across US",
+              "link": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-27T05:15:26.000Z"
+            },
+            {
+              "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
+              "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-26T13:40:46.000Z"
+            },
+            {
+              "title": "US announces new tariffs on host of countries including China",
+              "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-26T04:10:58.000Z"
+            },
+            {
+              "title": "US stocks fall further as fears over AI intensify",
+              "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-25T21:43:18.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 3,
+          "bySection": {
+            "World": 1,
+            "Science": 1,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+              "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T00:50:11.000Z"
+            },
+            {
+              "title": "The rising cost of putting food on the table in India",
+              "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-25T01:02:13.000Z"
+            },
+            {
+              "title": "The Indian workers filming their work to train AI",
+              "link": "https://www.bbc.co.uk/news/articles/ckvgyml6pdm9o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-10-23T08:04:17.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 3,
+          "bySection": {
+            "World": 1,
+            "Business": 2
+          },
+          "stories": [
+            {
+              "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+              "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T02:17:31.000Z"
+            },
+            {
+              "title": "US announces new tariffs on host of countries including China",
+              "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-26T04:10:58.000Z"
+            },
+            {
+              "title": "As Christmas rush looms, how do China-made toys find their way to the US?",
+              "link": "https://www.bbc.co.uk/news/articles/c5djvyde0y1jo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-10-14T23:01:28.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 2,
+          "bySection": {
+            "World": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+              "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T00:01:11.000Z"
+            },
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "lat": 31,
+          "lon": 35,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+              "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T12:51:56.000Z"
+            },
+            {
+              "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T10:34:58.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Australia",
+          "lat": -25,
+          "lon": 134,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+              "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T05:44:25.000Z"
+            },
+            {
+              "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+              "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T07:31:14.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Argentina",
+          "lat": -34,
+          "lon": -64,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Argentina's bid to stop Falklands oil drilling rejected",
+              "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T18:01:05.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "lat": 40,
+          "lon": -4,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Why Spain's election is so important",
+              "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T08:41:47.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Belgium",
+          "lat": 50.5,
+          "lon": 4.5,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Google halts 'illegal construction' of Belgian AI data centre",
+              "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T02:28:05.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Switzerland",
+          "lat": 47,
+          "lon": 8,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+              "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T14:09:46.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Sweden",
+          "lat": 62,
+          "lon": 15,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "New Swedish clinic offers autism and ADHD reassessments",
+              "link": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-28T16:12:29.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Gaza",
+          "lat": 31.4,
+          "lon": 34.4,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T10:34:58.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Kenya",
+          "lat": 0,
+          "lon": 38,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+              "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T00:58:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nigeria",
+          "lat": 9,
+          "lon": 8,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Nigeria's acting legend who was loved across Africa and beyond",
+              "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T01:20:35.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Afghanistan",
+          "lat": 34,
+          "lon": 66,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+              "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T14:10:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Taiwan",
+          "lat": 23.7,
+          "lon": 121,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+              "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T02:17:31.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Myanmar",
+          "lat": 21,
+          "lon": 96,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+              "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-28T16:53:20.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
+          "title": "Downing Street shelves plans to strip Lord Mandelson of his peerage",
+          "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+          "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Man charged with 16-year-old girl's murder",
+          "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+          "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "points": 1400
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "points": 923
+        },
+        {
+          "title": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "points": 501
         }
       ]
     }
