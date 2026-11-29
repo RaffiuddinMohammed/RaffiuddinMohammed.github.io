@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29T00:02:13.598Z",
+  "checked": "2026-11-29T07:23:05.452Z",
   "services": [
     {
       "name": "Microsoft 365",
@@ -87,6 +87,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Incident with Actions",
+      "impact": "minor",
+      "start": "2026-11-29T03:22:08.213Z",
+      "end": "2026-11-29T03:48:17.022Z",
+      "url": "https://stspg.io/16fzv2z31r0q"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Availability issues affecting Workers AI Deepgram models",
+      "impact": "minor",
+      "start": "2026-11-29T02:54:01.998Z",
+      "end": "2026-11-29T03:24:47.547Z",
+      "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb"
+    },
     {
       "service": "Cloudflare",
       "title": "Elevated error rates on subset of R2 requests",
@@ -598,14 +614,6 @@
       "start": "2026-11-17T10:24:59.409Z",
       "end": "2026-11-17T16:37:10.717Z",
       "url": "https://www.cloudflarestatus.com/incidents/5831aw44ia7i"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated number of 52x origin connectivity errors in Seoul",
-      "impact": "minor",
-      "start": "2026-11-17T08:51:03.499Z",
-      "end": "2026-11-17T05:50:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/1nqok7v173qg"
     },
     {
       "service": "GitHub",
