@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:32:32.721Z",
+  "updated": "2026-11-30T17:13:49.637Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -9981,6 +9981,596 @@
           "title": "Gmail \"Send as\" ends January 2027",
           "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
           "points": 501
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "totalStories": 255,
+      "sections": [
+        {
+          "name": "UK",
+          "count": 28
+        },
+        {
+          "name": "World",
+          "count": 23
+        },
+        {
+          "name": "Business",
+          "count": 15
+        },
+        {
+          "name": "Health",
+          "count": 8
+        },
+        {
+          "name": "Politics",
+          "count": 7
+        },
+        {
+          "name": "Science",
+          "count": 7
+        },
+        {
+          "name": "Technology",
+          "count": 2
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 14
+        },
+        {
+          "word": "health",
+          "count": 12
+        },
+        {
+          "word": "tech",
+          "count": 9
+        },
+        {
+          "word": "energy",
+          "count": 7
+        },
+        {
+          "word": "former",
+          "count": 6
+        },
+        {
+          "word": "science",
+          "count": 6
+        },
+        {
+          "word": "labour",
+          "count": 6
+        },
+        {
+          "word": "deal",
+          "count": 6
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 21,
+          "bySection": {
+            "UK": 1,
+            "Health": 4,
+            "Politics": 12,
+            "Business": 3,
+            "Science": 1
+          },
+          "stories": [
+            {
+              "title": "Fijian ex-rugby player who sexually assaulted three women deported from UK",
+              "link": "https://www.bbc.co.uk/news/articles/cjn50ed1e6k3o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-11-30T06:01:04.000Z"
+            },
+            {
+              "title": "Wales' largest health board won't be broken up, minister says",
+              "link": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-29T17:25:43.000Z"
+            },
+            {
+              "title": "Heal with the Princess of Wales",
+              "link": "https://www.bbc.co.uk/iplayer/episode/m0035ltp?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-29T12:00:00.000Z"
+            },
+            {
+              "title": "Reform UK pledges to scrap hospital parking fees in England",
+              "link": "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-11-27T06:00:41.000Z"
+            },
+            {
+              "title": "UK to pay 'participation' fee to deliver EU deals",
+              "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-26T23:17:12.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 8,
+          "bySection": {
+            "Science": 2,
+            "Business": 3,
+            "Technology": 2,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Flights delayed across US on one of busiest travel days of the year",
+              "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-30T01:28:40.000Z"
+            },
+            {
+              "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+              "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-28T01:55:33.000Z"
+            },
+            {
+              "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
+              "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-26T13:40:46.000Z"
+            },
+            {
+              "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+              "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-11-25T10:52:09.000Z"
+            },
+            {
+              "title": "US attorney general dodges questions about Nvidia investigation",
+              "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-11-25T03:44:07.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "lat": 40,
+          "lon": -4,
+          "count": 4,
+          "bySection": {
+            "World": 4
+          },
+          "stories": [
+            {
+              "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+              "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T15:46:43.000Z"
+            },
+            {
+              "title": "Spain's likely new leader looks to his right as coalition looms",
+              "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T15:36:37.000Z"
+            },
+            {
+              "title": "Spain's far right eyeing role in power for first time in 51 years",
+              "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T06:03:19.000Z"
+            },
+            {
+              "title": "Why Spain's election is so important",
+              "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T08:41:47.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 4,
+          "bySection": {
+            "World": 1,
+            "Business": 2,
+            "Science": 1
+          },
+          "stories": [
+            {
+              "title": "Modi revives bill to dramatically redraw India's political map",
+              "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T10:07:27.000Z"
+            },
+            {
+              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-30T00:20:52.000Z"
+            },
+            {
+              "title": "The rising cost of putting food on the table in India",
+              "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-25T01:02:13.000Z"
+            },
+            {
+              "title": "The Indian workers filming their work to train AI",
+              "link": "https://www.bbc.co.uk/news/articles/ckvgyml6pdm9o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-10-23T08:04:17.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 3,
+          "bySection": {
+            "World": 2,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "Kim Jong Un to visit China, says state media",
+              "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T09:53:36.000Z"
+            },
+            {
+              "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+              "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T09:12:54.000Z"
+            },
+            {
+              "title": "As Christmas rush looms, how do China-made toys find their way to the US?",
+              "link": "https://www.bbc.co.uk/news/articles/c5djvyde0y1jo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-10-14T23:01:28.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+              "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T14:28:39.000Z"
+            },
+            {
+              "title": "Russian tourist killed in South Africa hippo attack",
+              "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T12:09:09.000Z"
+            }
+          ]
+        },
+        {
+          "name": "South Africa",
+          "lat": -29,
+          "lon": 24,
+          "count": 2,
+          "bySection": {
+            "UK": 1,
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Former Edinburgh teacher Iain Wares sentenced for sex attack in South Africa",
+              "link": "https://www.bbc.co.uk/news/articles/cr62pew2l18lo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-11-30T16:18:48.000Z"
+            },
+            {
+              "title": "Russian tourist killed in South Africa hippo attack",
+              "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T12:09:09.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Mexico",
+          "lat": 23,
+          "lon": -102,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+              "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T12:15:33.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Brazil",
+          "lat": -10,
+          "lon": -52,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Brazil legend Neymar passes 500 career goals",
+              "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T08:07:46.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Chile",
+          "lat": -33,
+          "lon": -71,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+              "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T06:29:34.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "France",
+          "lat": 46,
+          "lon": 2,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+              "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T06:29:34.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Germany",
+          "lat": 51,
+          "lon": 10,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "Piece of Berlin Wall among ex-PM's items for sale",
+              "link": "https://www.bbc.co.uk/news/articles/cky86v45yqj1o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-11-30T16:38:03.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Italy",
+          "lat": 42,
+          "lon": 12,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Musetti leads Italy to fourth straight Davis Cup",
+              "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T23:53:23.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Sweden",
+          "lat": 62,
+          "lon": 15,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "New Swedish clinic offers autism and ADHD reassessments",
+              "link": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-28T16:12:29.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Greece",
+          "lat": 39,
+          "lon": 22,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+              "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T17:36:28.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+              "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T14:28:39.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Turkey",
+          "lat": 39,
+          "lon": 35,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
+              "link": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-30T00:00:38.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Libya",
+          "lat": 27,
+          "lon": 17,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+              "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T15:42:06.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ghana",
+          "lat": 8,
+          "lon": -1,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+              "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T12:45:13.000Z"
+            }
+          ]
+        },
+        {
+          "name": "North Korea",
+          "lat": 40,
+          "lon": 127,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+              "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-29T23:19:35.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+          "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "'We don't want other families to go through what we did'",
+          "link": "https://www.bbc.co.uk/news/videos/cwly4zm1d133o?at_medium=RSS&at_campaign=rss",
+          "section": "Health"
+        },
+        {
+          "title": "DWP cyber attack likely carried out using AI, says Burnham",
+          "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+          "section": "Technology"
+        },
+        {
+          "title": "Key takeaways from curriculum overhaul - from new GCSE subjects to less exam time",
+          "link": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Piece of Berlin Wall among ex-PM's items for sale",
+          "link": "https://www.bbc.co.uk/news/articles/cky86v45yqj1o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/",
+          "points": 849
+        },
+        {
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+          "points": 739
+        },
+        {
+          "title": "If you want failover to work well, use it often",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "points": 502
         }
       ]
     }

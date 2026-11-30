@@ -1,87 +1,87 @@
 {
-  "updated": "2026-11-29T14:24:05.035Z",
+  "updated": "2026-11-30T17:07:17.911Z",
   "stories": [
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "discuss": "https://news.ycombinator.com/item?id=50676723",
-      "points": 1400,
-      "comments": 523,
-      "domain": "consumerrights.wiki"
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "discuss": "https://news.ycombinator.com/item?id=50693315",
+      "points": 849,
+      "comments": 377,
+      "domain": "bannedfromgoogle.com"
     },
     {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "discuss": "https://news.ycombinator.com/item?id=50678901",
-      "points": 923,
-      "comments": 363,
-      "domain": "twitter.com"
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "discuss": "https://news.ycombinator.com/item?id=50698797",
+      "points": 739,
+      "comments": 233,
+      "domain": "reddit.com"
     },
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "discuss": "https://news.ycombinator.com/item?id=50681509",
-      "points": 501,
-      "comments": 270,
-      "domain": "emailfa.st"
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "discuss": "https://news.ycombinator.com/item?id=50689816",
+      "points": 502,
+      "comments": 134,
+      "domain": "bencane.com"
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50681616",
-      "points": 500,
-      "comments": 153,
-      "domain": "tinysfo.com"
-    },
-    {
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "discuss": "https://news.ycombinator.com/item?id=50682381",
-      "points": 483,
-      "comments": 336,
-      "domain": "blog.jsbarretto.com"
-    },
-    {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "discuss": "https://news.ycombinator.com/item?id=50684400",
-      "points": 376,
-      "comments": 97,
-      "domain": "attentionshoppers.net"
-    },
-    {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "discuss": "https://news.ycombinator.com/item?id=50682659",
-      "points": 363,
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "discuss": "https://news.ycombinator.com/item?id=50693649",
+      "points": 477,
       "comments": 174,
+      "domain": "joshuawolk.com"
+    },
+    {
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "discuss": "https://news.ycombinator.com/item?id=50695539",
+      "points": 390,
+      "comments": 179,
+      "domain": "cyrusjavan.com"
+    },
+    {
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "discuss": "https://news.ycombinator.com/item?id=50693569",
+      "points": 387,
+      "comments": 202,
+      "domain": "radar.cloudflare.com"
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "discuss": "https://news.ycombinator.com/item?id=50698903",
+      "points": 332,
+      "comments": 221,
       "domain": "github.com"
     },
     {
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "discuss": "https://news.ycombinator.com/item?id=50686093",
-      "points": 284,
-      "comments": 220,
-      "domain": "science.org"
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
+      "discuss": "https://news.ycombinator.com/item?id=50699217",
+      "points": 318,
+      "comments": 99,
+      "domain": "weights-as-code.pages.dev"
     },
     {
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "discuss": "https://news.ycombinator.com/item?id=50679708",
-      "points": 252,
-      "comments": 100,
-      "domain": "blog.adafruit.com"
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "discuss": "https://news.ycombinator.com/item?id=50690043",
+      "points": 291,
+      "comments": 157,
+      "domain": "expressvpn.com"
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "discuss": "https://news.ycombinator.com/item?id=50686688",
-      "points": 245,
-      "comments": 100,
-      "domain": "github.com"
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "discuss": "https://news.ycombinator.com/item?id=50693617",
+      "points": 289,
+      "comments": 139,
+      "domain": "kudmitry.com"
     }
   ],
-  "totalPoints": 6560,
+  "totalPoints": 6042,
   "storyCount": 30
 }

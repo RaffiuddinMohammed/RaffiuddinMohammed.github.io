@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T14:23:30.676Z",
-  "headlineCount": 64,
+  "updated": "2026-11-30T17:06:39.271Z",
+  "headlineCount": 67,
   "sources": [
     {
       "name": "CNBC",
@@ -8,7 +8,7 @@
     },
     {
       "name": "Yahoo Finance",
-      "count": 32
+      "count": 35
     },
     {
       "name": "MarketWatch",
@@ -22,38 +22,38 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 8
+      "count": 10
     },
     {
       "name": "Interest rates",
+      "count": 3
+    },
+    {
+      "name": "Inflation",
       "count": 2
     },
     {
       "name": "Earnings",
-      "count": 2
-    },
-    {
-      "name": "Jobs",
-      "count": 2
-    },
-    {
-      "name": "Oil and energy",
       "count": 1
     },
     {
-      "name": "Inflation",
+      "name": "Trade and tariffs",
+      "count": 1
+    },
+    {
+      "name": "Housing",
+      "count": 1
+    },
+    {
+      "name": "Jobs",
       "count": 0
     },
     {
-      "name": "Trade and tariffs",
+      "name": "Oil and energy",
       "count": 0
     },
     {
       "name": "Crypto",
-      "count": 0
-    },
-    {
-      "name": "Housing",
       "count": 0
     }
   ],
@@ -63,12 +63,16 @@
       "count": 7
     },
     {
+      "name": "Microsoft",
+      "count": 2
+    },
+    {
       "name": "Alphabet",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Amazon",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Tesla",
@@ -79,154 +83,150 @@
       "count": 0
     },
     {
-      "name": "Microsoft",
-      "count": 0
-    },
-    {
       "name": "Meta",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Walmart Is a Great Business. Is It a Great Stock for 2027?",
-      "link": "https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/?.tsrc=rss",
-      "date": "2026-11-29T14:07:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Musk Says Google “Has Expressed Interest in Renting More Compute” From SpaceX. That's Good News for SpaceX's Biggest Business",
-      "link": "https://www.tikr.com/blog/musk-says-google-has-expressed-interest-in-renting-more-compute-from-spacex-thats-good-news-for-spacexs-biggest-business?ref=yahoofinance&tlnk=yf-261129-p3f8x9f5&.tsrc=rss",
-      "date": "2026-11-29T14:05:55.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress",
-      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due-after.html?.tsrc=rss",
-      "date": "2026-11-29T14:04:54.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
-      "link": "https://www.thestreet.com/investing/goldman-sachs-most-shorted-sp500-stocks?.tsrc=rss",
-      "date": "2026-11-29T14:03:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
-      "link": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-neoclouds.html?.tsrc=rss",
-      "date": "2026-11-29T14:02:34.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia Stock Fell Below $150 Again, Even With Jensen Huang Back. Is It a Bargain Buy?",
-      "link": "https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/?.tsrc=rss",
-      "date": "2026-11-29T14:02:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Volatile stock market confronts jobs data, rate view as next tests",
-      "link": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
-      "date": "2026-11-29T14:00:18.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "date": "2026-11-29T14:00:00.000Z",
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "date": "2026-11-30T17:00:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Can Nebius Reach $500 per Share by 2030?",
-      "link": "https://www.fool.com/investing/2026/11/29/can-nebius-reach-usd500-per-share-by-2030/?.tsrc=rss",
-      "date": "2026-11-29T13:56:02.000Z",
+      "title": "Stocks climb as tech firms extend recovery",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html?.tsrc=rss",
+      "date": "2026-11-30T16:56:31.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Iran's Khamenei orders intelligence overhaul as Houthi strikes target Saudi  sites",
-      "link": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
-      "date": "2026-11-29T13:50:59.000Z",
+      "title": "What lawmakers say they'll ask Jensen Huang during his appearances this week",
+      "link": "https://finance.yahoo.com/markets/article/what-lawmakers-say-theyll-ask-jensen-huang-during-his-appearances-this-week-165342254.html?.tsrc=rss",
+      "date": "2026-11-30T16:53:42.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432",
+      "date": "2026-11-30T16:49:04.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Barron's Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble",
-      "link": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/?.tsrc=rss",
-      "date": "2026-11-29T13:47:57.000Z",
+      "title": "British Equities Start Week Little Changed; Vistry Plummets",
+      "link": "https://uk.finance.yahoo.com/news/british-equities-start-week-little-164848782.html?.tsrc=rss",
+      "date": "2026-11-30T16:48:48.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia's CUDA Edge.",
-      "link": "https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/?.tsrc=rss",
-      "date": "2026-11-29T13:46:53.000Z",
+      "title": "Stock Market Today: Dow Up, Nvidia Slips Ahead Of Huang Testimony; These Black Friday Sales Pop (Live Coverage)",
+      "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
+      "date": "2026-11-30T16:47:07.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
-      "link": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss",
-      "date": "2026-11-29T13:35:02.000Z",
+      "title": "Anthropic Stock: Is It a Great Buy While It's Under $100?",
+      "link": "https://www.fool.com/investing/2026/11/30/anthropic-stock-is-it-a-great-buy-while-it-s-under-100/?.tsrc=rss",
+      "date": "2026-11-30T16:47:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-      "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-      "date": "2026-11-29T13:34:00.000Z",
+      "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+      "link": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/?.tsrc=rss",
+      "date": "2026-11-30T16:47:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia weighs sweeping board changes amid governance scrutiny, Semafor reports",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-weighs-sweeping-board-changes-164635786.html?.tsrc=rss",
+      "date": "2026-11-30T16:46:35.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia Strengthens Export Controls Before Congressional Grilling",
+      "link": "https://finance.yahoo.com/m/f77f8177-77d3-3b94-a55a-d9f2695e3282/nvidia-strengthens-export.html?.tsrc=rss",
+      "date": "2026-11-30T16:45:56.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Top Midday Stories: Nvidia Expands National Security, Export Control Compliance Programs; Amazon Reportedly to Sell AI Chips to Outside Customers",
+      "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-nvidia-expands-164406441.html?.tsrc=rss",
+      "date": "2026-11-30T16:44:06.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "This is how the AI boom could end badly",
+      "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
+      "date": "2026-11-30T16:44:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "I'm 65, just retired and my portfolio's in the toilet — I'm worried I'll never recover from this. What should I do?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/m-65-just-retired-portfolio-133000018.html?.tsrc=rss",
-      "date": "2026-11-29T13:30:00.000Z",
+      "title": "Software Takes the Stage After Wall Street's Best Week in Over a Year",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/software-takes-stage-wall-streets-164300401.html?.tsrc=rss",
+      "date": "2026-11-30T16:43:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Disney Just Raised Its Dividend 33%. Here's How Many Shares It Now Takes to Cover Your Disney+ Subscription.",
-      "link": "https://www.fool.com/investing/2026/11/29/disney-just-raised-its-dividend-33-here-s-how-many-shares-it-now-takes-to-cover-your-disney-subscription/?.tsrc=rss",
-      "date": "2026-11-29T13:28:02.000Z",
+      "title": "Tesla Rises 2% on SpaceX Deal Report as CLSA Says Pair Is “Speeding Towards a Merger”",
+      "link": "https://www.tikr.com/blog/tesla-rises-2-on-spacex-deal-report-as-clsa-says-pair-is-speeding-towards-a-merger?ref=yahoofinance&tlnk=yf-261130-9w79xmp7&.tsrc=rss",
+      "date": "2026-11-30T16:38:59.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
-      "link": "https://www.fool.com/investing/2026/11/29/prediction-a-year-end-rally-will-be-driven-by-these-3-artificial-intelligence-ai-stocks/?.tsrc=rss",
-      "date": "2026-11-29T13:25:02.000Z",
+      "title": "Stocks set to end rough November on a high note",
+      "link": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790",
+      "date": "2026-11-30T16:37:07.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Targa strikes $13.3 billion deal for Kinetik, boosting Permian gas processing",
+      "link": "https://www.investing.com/news/stock-market-news/targa-to-buy-kinetik-in-133-billion-deal-to-expand-permian-gas-footprint-5055440",
+      "date": "2026-11-30T16:36:52.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Market Chatter: Google DeepMind Credits Recursive Self-Improvement for Recent AI Advances",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-google-deepmind-credits-163627830.html?.tsrc=rss",
+      "date": "2026-11-30T16:36:27.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Why the 60/40 portfolio feels broken in the AI age: Chart of the Day",
-      "link": "https://finance.yahoo.com/markets/article/why-the-6040-portfolio-feels-broken-in-the-ai-age-chart-of-the-day-132431758.html?.tsrc=rss",
-      "date": "2026-11-29T13:24:31.000Z",
+      "title": "Poland stocks higher at close of trade; WIG30 up 0.51%",
+      "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-051-5056425",
+      "date": "2026-11-30T16:35:04.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027",
+      "link": "https://www.fool.com/investing/2026/11/30/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "date": "2026-11-30T16:35:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Democrats target 'GRATs' tax loophole favored by US tech billionaires, FT reports",
-      "link": "https://finance.yahoo.com/economy/policy/articles/democrats-target-grats-tax-loophole-132219624.html?.tsrc=rss",
-      "date": "2026-11-29T13:22:19.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "I Predicted the S&P 500 Correction. Here's What I Think Comes Next.",
-      "link": "https://www.fool.com/investing/2026/11/29/i-predicted-the-sp-500-correction-heres-what-i-think-comes-next/?.tsrc=rss",
-      "date": "2026-11-29T13:11:02.000Z",
+      "title": "Why We Keep Launching So Much Stuff Into Space",
+      "link": "https://thehustle.videonest.co/videos/1786815/why-we-keep-launching-so-much-stuff-into-space-cTpIrtL5YY?.tsrc=rss",
+      "date": "2026-11-30T16:33:44.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Musk Says Google “Has Expressed Interest in Renting More Compute” From SpaceX. That's Good News for SpaceX's Biggest Business",
-      "link": "https://www.tikr.com/blog/musk-says-google-has-expressed-interest-in-renting-more-compute-from-spacex-thats-good-news-for-spacexs-biggest-business?ref=yahoofinance&tlnk=yf-261129-p3f8x9f5&.tsrc=rss",
-      "date": "2026-11-29T14:05:55.000Z",
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "date": "2026-11-30T17:00:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Stocks climb as tech firms extend recovery",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html?.tsrc=rss",
+      "date": "2026-11-30T16:56:31.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Volatile stock market confronts jobs data, rate view as next tests",
-      "link": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
-      "date": "2026-11-29T14:00:18.000Z",
+      "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432",
+      "date": "2026-11-30T16:49:04.000Z",
       "source": "Investing.com"
-    },
-    {
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "date": "2026-11-29T14:00:00.000Z",
-      "source": "MarketWatch"
     }
   ],
   "yields": {
