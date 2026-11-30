@@ -70,8 +70,8 @@ description: "Self-running data dashboards: markets, outages, BBC headlines on a
       <img class="dash-img" src="/assets/img/internet-card.webp" alt="" width="720" height="300" loading="lazy" decoding="async">
       <span class="icon" aria-hidden="true">🗺️</span>
       <h3>State of the internet <span class="badge new">New</span></h3>
-      <div class="big" data-count>{{ (netmap.cloudflare | netCount('ok')) + (netmap.aws | netCount('ok')) }} of {{ netmap.cloudflare.length + netmap.aws.length }}</div>
-      <p class="muted">Cloudflare data centres and AWS regions fully operational, on a live world map. Plus Akamai, and which cities have the most incidents.</p>
+      <div class="big" data-count>{{ (netmap.cloudflare | netCount('ok')) + (netmap.fastly | netCount('ok')) + (netmap.aws | netCount('ok')) }} of {{ netmap.cloudflare.length + netmap.fastly.length + netmap.aws.length }}</div>
+      <p class="muted">Cloudflare and Fastly data centres and AWS regions fully operational, on a live world map. Plus Akamai, and which cities have the most incidents.</p>
       <span class="go">Open dashboard →</span>
     </a>
     <a class="card dash tint-2 reveal" href="/dashboards/headlines/">

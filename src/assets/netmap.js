@@ -1,4 +1,5 @@
-// State of the internet: a flat dotted world map with Cloudflare data centres (circles) and AWS regions (squares)
+// State of the internet: a flat dotted world map with Cloudflare data centres (circles), Fastly data centres (diamonds)
+// and AWS regions (squares)
 // coloured by status. Land dots are the same ones the 3D globe uses (flat [lat, lon, lat, lon, ...]).
 (() => {
   const box = document.querySelector('[data-netmap]');
@@ -24,15 +25,20 @@
   const order = { ok: 0, maint: 1, minor: 2, major: 3 };
   const points = [
     ...data.cf.map((p) => ({ ...p, provider: 'Cloudflare', label: p.name, sub: p.code })),
+    ...(data.fastly ?? []).map((p) => ({ ...p, provider: 'Fastly', label: `Fastly ${p.name}`, sub: p.code })),
     ...data.aws.map((r) => ({ ...r, provider: 'AWS', label: `AWS ${r.name}`, sub: r.code })),
   ].sort((a, b) => order[a.level] - order[b.level]);
 
   for (const p of points) {
     const cx = x(p.lon), cy = y(p.lat), bad = p.level !== 'ok';
-    const g = el('g', { class: `nm-pt lvl-${p.level}${p.provider === 'AWS' ? ' aws' : ''}`, tabindex: '0', role: 'img',
-      'aria-label': `${p.label}, ${p.provider}: ${p.word}` }, layer);
+    const kind = { AWS: ' aws', Fastly: ' fastly' }[p.provider] ?? '';
+    const g = el('g', { class: `nm-pt lvl-${p.level}${kind}${p.notice ? ' has-notice' : ''}`, tabindex: '0', role: 'img',
+      'aria-label': `${p.label}: ${p.word}${p.notice ? ', with a Fastly notice' : ''}` }, layer);
     if (p.level === 'minor' || p.level === 'major') el('circle', { class: 'nm-halo', cx, cy, r: p.level === 'major' ? 9 : 6 }, g);
+    // a notice is information, not a fault: a thin ring, never a red dot
+    if (p.notice) el('circle', { class: 'nm-notice', cx, cy, r: 6 }, g);
     if (p.provider === 'AWS') { const s = bad ? 9 : 7; el('rect', { class: 'nm-dot', x: cx - s / 2, y: cy - s / 2, width: s, height: s, rx: 1.5 }, g); }
+    else if (p.provider === 'Fastly') { const s = bad ? 4.6 : 3.6; el('path', { class: 'nm-dot', d: `M${cx},${cy - s}L${cx + s},${cy}L${cx},${cy + s}L${cx - s},${cy}Z` }, g); }
     else el('circle', { class: 'nm-dot', cx, cy, r: bad ? 3.6 : 2.6 }, g);
     g._p = p;
   }
@@ -49,7 +55,10 @@
     const t = document.createElement('div'); t.className = 't'; t.textContent = `${p.provider} · ${p.sub}`; tip.appendChild(t);
     const name = document.createElement('div'); name.className = 'nm-tip-name'; name.textContent = p.label; tip.appendChild(name);
     const st = document.createElement('div'); st.className = `nm-tip-st lvl-${p.level}`; st.textContent = p.word; tip.appendChild(st);
-    for (const e of (p.events ?? []).slice(0, 2)) { const d = document.createElement('div'); d.className = 'nm-tip-ev'; d.textContent = e; tip.appendChild(d); }
+    const mine = (list) => (p.provider === 'Fastly' ? (list ?? []).filter((n) => n.codes.includes(p.code)) : []);
+    const notes = [...mine(data.notices).map((n) => `${n.kind}: ${n.title}`), ...mine(data.recent).map((n) => `Recent report: ${n.title}`)];
+    if (p.notice && !notes.length) notes.push('Fastly posted a note about this location today');
+    for (const e of [...(p.events ?? []), ...notes].slice(0, 2)) { const d = document.createElement('div'); d.className = 'nm-tip-ev'; d.textContent = e; tip.appendChild(d); }
     tip.classList.add('on');
     // on phones the map scrolls sideways inside the figure, so work in scrolled coordinates
     const px = r.left + r.width / 2 - b.left + box.scrollLeft, py = r.top + r.height / 2 - b.top;

@@ -2,7 +2,7 @@
 layout: base.njk
 title: Outage watch
 permalink: /dashboards/outages/
-description: "Live status of major online services such as GitHub, OpenAI, Cloudflare and Microsoft 365, checked every 30 minutes, with a 30-day incident log and RSS alerts."
+description: "Live status of major online services such as GitHub, OpenAI, Cloudflare, Fastly and Microsoft 365, checked every 30 minutes, with a 30-day incident log and RSS alerts."
 ---
 {% set down = [] %}{% for s in outages.services %}{% if s.level != 'ok' %}{% set down = (down.push(s), down) %}{% endif %}{% endfor %}
 <div class="page-head has-photo" style="--photo: url(/assets/img/outages-hero.webp)">
@@ -44,7 +44,7 @@ description: "Live status of major online services such as GitHub, OpenAI, Cloud
       {% for i in outages.incidents %}{% if loop.index <= 60 %}
       <li><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
         <b>{{ i.service }}</b>: <a href="{{ i.url }}" rel="noopener" target="_blank">{{ i.title }}</a>
-        <div class="meta">{% if i.observed %}First seen by us{% else %}Started{% endif %} {{ i.start | when }}{% if i.end %} · lasted {{ i.start | lasted(i.end) }}{% endif %} · {{ i.impact }} impact</div></li>
+        <div class="meta">{% if i.observed %}First seen by us{% else %}Started{% endif %} {{ i.start | when }}{% if i.end and not i.endUnknown %} · lasted {{ i.start | lasted(i.end) }}{% endif %} · {{ i.impact }} impact</div></li>
       {% endif %}{% endfor %}
     </ul>
   </div>

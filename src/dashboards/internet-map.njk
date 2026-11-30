@@ -2,16 +2,17 @@
 layout: base.njk
 title: State of the internet
 permalink: /dashboards/internet-map/
-description: "A live world map of the networks the internet runs on: Cloudflare's 345 data centres, AWS regions and Akamai, checked every 30 minutes, with a history of which cities have the most incidents."
+description: "A live world map of the networks the internet runs on: Cloudflare's 345 data centres, Fastly's 160, AWS regions and Akamai, checked every 30 minutes, with a history of which cities have the most incidents."
 ---
 {% set nm = netmap %}
 {% set cfBad = nm.cloudflare | netCount('bad') %}{% set cfMaint = nm.cloudflare | netCount('maint') %}{% set cfMajor = nm.cloudflare | netCount('major') %}
 {% set awsBad = nm.aws | netCount('bad') %}
+{% set faBad = nm.fastly | netCount('bad') %}{% set faMaint = nm.fastly | netCount('maint') %}{% set faMajor = nm.fastly | netCount('major') %}
 <div class="page-head has-photo" style="--photo: url(/assets/img/outages-hero.webp)">
   <div class="eyebrow">Dashboard · Networks · Beta</div>
   <h1>State of the internet</h1>
-  <p class="lede">Where the networks behind most websites are healthy or struggling right now: <b>{{ nm.cloudflare.length }}</b> Cloudflare data centres, <b>{{ nm.aws.length }}</b> AWS regions and Akamai, checked every 30 minutes against each company's own status page.
-    {% if cfMajor or awsBad %}<b>{{ cfMajor + awsBad }}</b> location{{ 's' if (cfMajor + awsBad) != 1 }} reporting a real outage.{% else %}No location is reporting a full outage.{% endif %}</p>
+  <p class="lede">Where the networks behind most websites are healthy or struggling right now: <b>{{ nm.cloudflare.length }}</b> Cloudflare data centres, <b>{{ nm.fastly.length }}</b> Fastly data centres, <b>{{ nm.aws.length }}</b> AWS regions and Akamai, checked every 30 minutes against each company's own status page.
+    {% set real = cfMajor + faMajor + awsBad %}{% if real %}<b>{{ real }}</b> location{{ 's' if real != 1 }} reporting a real outage.{% else %}No location is reporting a full outage.{% endif %}</p>
 </div>
 
 <section>
@@ -23,6 +24,8 @@ description: "A live world map of the networks the internet runs on: Cloudflare'
         <li><i class="lvl-major"></i>Outage</li>
         <li><i class="lvl-maint"></i>Maintenance</li>
         <li><i class="nm-sq"></i>AWS region</li>
+        <li><i class="nm-dm"></i>Fastly</li>
+        <li><i class="nm-ring"></i>Notice, nothing broken</li>
       </ul>
       <div class="nm-filter" role="group" aria-label="Show on the map">
         <button type="button" data-nm-show="all" aria-pressed="true">Everything</button>
@@ -31,18 +34,24 @@ description: "A live world map of the networks the internet runs on: Cloudflare'
     </div>
     <p class="muted nm-swipe">Swipe the map sideways to see the whole world.</p>
     <figure class="netmap" data-netmap data-src="netmap-data" data-dots="/assets/globe-dots.json" role="img"
-      aria-label="World map: {{ cfBad }} of {{ nm.cloudflare.length }} Cloudflare data centres degraded or re-routed, {{ cfMaint }} in maintenance, {{ awsBad }} AWS regions with open events. The same data is listed below.">
+      aria-label="World map: {{ cfBad }} of {{ nm.cloudflare.length }} Cloudflare data centres degraded or re-routed, {{ cfMaint }} in maintenance, {{ faBad }} of {{ nm.fastly.length }} Fastly data centres degraded, {{ awsBad }} AWS regions with open events. The same data is listed below.">
     </figure>
-    <p class="muted live"><span class="pulse" aria-hidden="true"></span>Last checked {{ nm.checked | when }}{% if nm.cloudflareStale or nm.awsStale %} · a status page didn't answer, showing its last known state{% endif %} · hover or tap a dot for details</p>
+    <p class="muted live"><span class="pulse" aria-hidden="true"></span>Last checked {{ nm.checked | when }}{% if nm.cloudflareStale or nm.awsStale %} · a status page didn't answer, showing its last known state{% endif %}{% if nm.fastlyStale %} · Fastly data unavailable right now, showing its last known state{% endif %} · hover or tap a dot for details</p>
   </div>
 </section>
 
 <section>
-  <div class="grid three">
+  <div class="grid four">
     <div class="card stat">
       <div class="eyebrow">Cloudflare</div>
       <div class="value">{{ nm.cloudflare.length - cfBad - cfMaint }} <small>of {{ nm.cloudflare.length }}</small></div>
       <p class="muted">data centres fully operational. {{ cfBad }} degraded or re-routed, {{ cfMaint }} in planned maintenance.</p>
+    </div>
+    <div class="card stat">
+      <div class="eyebrow">Fastly</div>
+      {% if nm.fastly.length %}<div class="value">{{ nm.fastly.length - faBad - faMaint }} <small>of {{ nm.fastly.length }}</small></div>
+      <p class="muted">data centres fully operational. {{ faBad }} degraded, {{ faMaint }} in planned maintenance.{% if nm.fastlyStale %} Fastly data unavailable right now; this is the last known state.{% endif %}</p>
+      {% else %}<div class="value">–</div><p class="muted">Fastly data unavailable right now.</p>{% endif %}
     </div>
     <div class="card stat">
       <div class="eyebrow">AWS</div>
@@ -62,11 +71,26 @@ description: "A live world map of the networks the internet runs on: Cloudflare'
 <section>
   <div class="card chart-card">
     <h2>Which locations had the most incidents</h2>
-    <p class="muted">Incidents Cloudflare and AWS tied to a named city or region in the last 30 days. The log started on 27 Nov 2026 with Cloudflare's last 50 incidents, so the ranking grows more useful every week.</p>
+    <p class="muted">Incidents Cloudflare, Fastly and AWS tied to a named city or region in the last 30 days. The log started on 27 Nov 2026 with Cloudflare's last 50 incidents and Fastly's recent ones, so the ranking grows more useful every week.</p>
     <div class="chart" data-chart="bar" data-src="net-bars"></div>
   </div>
 </section>
 <script type="application/json" id="net-bars">{{ bars | json | safe }}</script>
+{% endif %}
+
+{% if nm.fastlyNotices.length %}
+<section>
+  <div class="card">
+    <h2>Fastly notices</h2>
+    <p class="muted">Security advisories, migrations and planned maintenance. None of these means anything is broken, so they're kept off the map's colours and out of the incident log.</p>
+    <ul class="nm-notices">
+      {% for n in nm.fastlyNotices %}
+      <li><span class="tag">{{ n.kind }}{% if n.upcoming %} · upcoming{% endif %}</span> <a href="{{ n.url }}" rel="noopener" target="_blank">{{ n.title }}</a>
+        <div class="meta">{% if n.upcoming %}From{% else %}Posted{% endif %} {{ n.when | when }}</div></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
 {% endif %}
 
 <section>
@@ -76,13 +100,13 @@ description: "A live world map of the networks the internet runs on: Cloudflare'
       {% for i in nm.history %}{% if loop.index <= 40 %}
       <li><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
         <b>{{ i.provider }}</b>: <a href="{{ i.url }}" rel="noopener" target="_blank">{{ i.title }}</a>
-        <div class="meta">Started {{ i.start | when }}{% if i.end %} · {% if i.endObserved %}gone by {{ i.end | when }}{% else %}lasted {{ i.start | lasted(i.end) }}{% endif %}{% endif %} · {{ i.impact }} impact</div></li>
+        <div class="meta">Started {{ i.start | when }}{% if i.end and not i.endUnknown %} · {% if i.endObserved %}gone by {{ i.end | when }}{% else %}lasted {{ i.start | lasted(i.end) }}{% endif %}{% endif %} · {{ i.impact }} impact</div></li>
       {% endif %}{% endfor %}
     </ul>
   </div>
-  <p class="muted">Sources: <a href="https://www.cloudflarestatus.com" rel="noopener" target="_blank">Cloudflare status</a>, the <a href="https://health.aws.amazon.com/health/status" rel="noopener" target="_blank">AWS Health Dashboard</a> and <a href="https://www.akamaistatus.com" rel="noopener" target="_blank">Akamai status</a>, all public. Data centre locations come from their airport codes (<a href="https://ourairports.com/data/" rel="noopener" target="_blank">OurAirports</a>), so a dot marks the city, not the building.
-    "Re-routed" is Cloudflare's word for a city whose traffic has moved to a nearby one: most visitors notice nothing. Fastly is not included yet because it has no public status API.</p>
+  <p class="muted">Sources: <a href="https://www.cloudflarestatus.com" rel="noopener" target="_blank">Cloudflare status</a>, <a href="https://www.fastlystatus.com" rel="noopener" target="_blank">Fastly status</a>, the <a href="https://health.aws.amazon.com/health/status" rel="noopener" target="_blank">AWS Health Dashboard</a> and <a href="https://www.akamaistatus.com" rel="noopener" target="_blank">Akamai status</a>, all public. Data centre locations come from their airport codes (<a href="https://ourairports.com/data/" rel="noopener" target="_blank">OurAirports</a>), so a dot marks the city, not the building.
+    "Re-routed" is Cloudflare's word for a city whose traffic has moved to a nearby one: most visitors notice nothing. Fastly has no status API, so its page is read directly; if Fastly changes that page, the map keeps showing the last good copy and says so.</p>
 </section>
 
-<script type="application/json" id="netmap-data">{{ { cf: nm.cloudflare, aws: nm.aws } | json | safe }}</script>
+<script type="application/json" id="netmap-data">{{ { cf: nm.cloudflare, fastly: nm.fastly, aws: nm.aws, notices: nm.fastlyNotices, recent: nm.history | recentFor('Fastly', 2) } | json | safe }}</script>
 <script src="/assets/netmap.js" defer></script>

@@ -76,6 +76,7 @@ section { padding: 32px 0; }
 
 .grid { display: grid; gap: 16px; }
 .grid.three { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.grid.four { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 .grid.two { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; box-shadow: var(--shadow); min-width: 0; }
 a.card { color: inherit; display: block; transition: border-color .15s; }
@@ -1051,6 +1052,9 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: .7
 /* ---------- State of the internet (world map) ---------- */
 :root { --maint: #4f8fd9; }
 .lvl-maint { --lvl: var(--maint); }
+.nm-notices { list-style: none; margin: 0; padding: 0; }
+.nm-notices li { padding: 8px 0; border-top: 1px solid var(--border); }
+.nm-notices li:first-child { border-top: 0; }
 .netmap-card { padding: 16px 16px 12px; }
 .nm-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 10px; }
 .nm-key { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; margin: 0; padding: 0; font-size: .8rem; color: var(--text-2); }
@@ -1068,6 +1072,12 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: .7
 .nm-pt.lvl-ok .nm-dot { opacity: .75; }
 .nm-pt.aws .nm-dot { stroke: var(--text); stroke-width: 1.2; }
 .nm-pt.aws.lvl-ok .nm-dot { fill: color-mix(in srgb, var(--ok) 70%, var(--surface)); }
+.nm-pt.fastly .nm-dot { stroke: var(--c4); stroke-width: 1; }
+.nm-pt.fastly.lvl-ok .nm-dot { opacity: .85; }
+.nm-pt .nm-notice { fill: none; stroke: var(--c1); stroke-width: 1.1; opacity: .7; }
+.nm-key i.nm-dm { border-radius: 1px; transform: rotate(45deg) scale(.85); background: var(--ok); outline: 1.5px solid var(--c4); }
+.nm-key i.nm-ring { background: transparent; border: 1.5px solid var(--c1); box-sizing: border-box; }
+.netmap.only-bad .nm-pt.has-notice.lvl-ok { opacity: .08; }
 .nm-pt .nm-halo { fill: var(--lvl); opacity: .25; transform-box: fill-box; transform-origin: center; animation: nm-ping 2.4s ease-out infinite; }
 .nm-pt:hover .nm-dot, .nm-pt:focus-visible .nm-dot { stroke: var(--text); stroke-width: 1.6; opacity: 1; }
 .netmap.only-bad .nm-pt.lvl-ok, .netmap.only-bad .nm-pt.lvl-maint { opacity: .08; pointer-events: none; }

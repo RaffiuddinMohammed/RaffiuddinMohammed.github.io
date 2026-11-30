@@ -1,10 +1,12 @@
 // State of the internet: where the big networks are healthy or struggling right now, plotted on a world map.
 // Sources (all public, no account): Cloudflare's status page (~345 data centres by city, plus its incident log
-// for history), the AWS Health Dashboard (open events per region) and Akamai's status page (products, no locations).
+// for history), Fastly's status page (~160 data centres, read as HTML by fastly.mjs), the AWS Health Dashboard
+// (open events per region) and Akamai's status page (products, no locations).
 // Runs with Outage watch in outages.yml. Writes src/_data/netmap.json and prints "changed" or "unchanged".
 import { readFile, writeFile } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { fastly } from './fastly.mjs';
 
 const run = promisify(execFile);
 const FILE = new URL('../src/_data/netmap.json', import.meta.url);
@@ -99,6 +101,29 @@ async function aws() {
   return { regions, history };
 }
 
+// Fastly names some data centres by city or metro code rather than an airport (most of India, plus LON, NYC, PAR...)
+const FASTLY_PLACES = {
+  Chicago: [41.88, -87.63], 'New York': [40.71, -74.01], London: [51.51, -0.13], Paris: [48.86, 2.35], Tokyo: [35.68, 139.69],
+  Agra: [27.18, 78.01], Ahmedabad: [23.02, 72.57], Ambala: [30.38, 76.78], Asansol: [23.68, 86.98], Bangalore: [12.97, 77.59],
+  Berhampur: [19.31, 84.79], Bhopal: [23.26, 77.41], Bhubaneshwar: [20.3, 85.82], Chandigarh: [30.73, 76.78], Chennai: [13.08, 80.27],
+  Delhi: [28.61, 77.21], Dhanbad: [23.8, 86.43], Guwahati: [26.14, 91.74], Howrah: [22.59, 88.31], Hyderabad: [17.39, 78.49],
+  Jaipur: [26.91, 75.79], Kochi: [9.93, 76.27], Kolkata: [22.57, 88.36], Lucknow: [26.85, 80.95], Ludhiana: [30.9, 75.86],
+  Meerut: [28.98, 77.71], Mumbai: [19.08, 72.88], Noida: [28.54, 77.39], Patna: [25.59, 85.14], Sambalpur: [21.47, 83.97],
+  Shimla: [31.1, 77.17], 'Srinagar-Nahota': [34.08, 74.8], Vijaywada: [16.51, 80.65], Warrangal: [17.97, 79.59],
+};
+
+async function fastlyMap() {
+  const f = await fastly();
+  const pops = [], unmapped = [];
+  for (const p of f.pops) {
+    if (p.region === 'Other') continue; // product rows like "Content Delivery (CDN)", not places
+    const geo = FASTLY_PLACES[p.name] ?? IATA[p.code];
+    if (!geo) { unmapped.push(`Fastly ${p.name} (${p.code})`); continue; }
+    pops.push({ ...p, lat: geo[0], lon: geo[1] });
+  }
+  return { pops, unmapped, history: f.incidents, notices: f.notices };
+}
+
 async function akamai() {
   const s = await get('https://www.akamaistatus.com/api/v2/summary.json');
   const LEVEL = { none: 'ok', minor: 'minor', major: 'major', critical: 'major', maintenance: 'ok' };
@@ -112,7 +137,7 @@ async function akamai() {
 let prev = {};
 try { prev = JSON.parse(await readFile(FILE)); } catch {}
 const now = new Date().toISOString();
-const [cf, aw, ak] = await Promise.allSettled([cloudflare(), aws(), akamai()]);
+const [cf, aw, ak, fa] = await Promise.allSettled([cloudflare(), aws(), akamai(), fastlyMap()]);
 const keep = (r, name, fallback) => {
   if (r.status === 'fulfilled') { console.log(`✓ ${name}`); return r.value; }
   console.warn(`✗ ${name}: ${r.reason.message.split('\n')[0]} — keeping previous`);
@@ -121,10 +146,11 @@ const keep = (r, name, fallback) => {
 const cfv = keep(cf, 'Cloudflare', prev.cloudflare && { pops: prev.cloudflare, history: [] });
 const awv = keep(aw, 'AWS', prev.aws && { regions: prev.aws, history: [] });
 const akv = keep(ak, 'Akamai', prev.akamai);
+const fav = keep(fa, 'Fastly', prev.fastly && { pops: prev.fastly, history: [], notices: prev.fastlyNotices ?? [] });
 
 // Merge fresh incidents into the saved log (newer copy wins), drop anything older than KEEP_DAYS.
 // An AWS event that disappears from the open list has ended: close it the first time we notice.
-const fresh = [...(cfv?.history ?? []), ...(awv?.history ?? [])];
+const fresh = [...(cfv?.history ?? []), ...(awv?.history ?? []), ...(fav?.history ?? [])];
 const freshIds = new Set(fresh.map((h) => h.id));
 const awsOk = aw.status === 'fulfilled';
 const history = [...fresh, ...(prev.history ?? []).filter((h) => !freshIds.has(h.id))
@@ -132,12 +158,14 @@ const history = [...fresh, ...(prev.history ?? []).filter((h) => !freshIds.has(h
   .filter((h) => Date.parse(h.end ?? now) > since)
   .sort((a, b) => Date.parse(b.start) - Date.parse(a.start));
 
-const out = { cloudflare: cfv?.pops ?? [], cloudflareStale: !!cfv?.stale, unmapped: cfv?.unmapped ?? prev.unmapped ?? [],
-  aws: awv?.regions ?? [], awsStale: !!awv?.stale, akamai: akv, history };
+const out = { cloudflare: cfv?.pops ?? [], cloudflareStale: !!cfv?.stale,
+  unmapped: [...(cfv?.unmapped ?? []), ...(fav?.unmapped ?? [])],
+  aws: awv?.regions ?? [], awsStale: !!awv?.stale, akamai: akv,
+  fastly: fav?.pops ?? [], fastlyStale: !!fav?.stale, fastlyNotices: fav?.notices ?? [], history };
 const strip = (o) => JSON.stringify({ ...o, checked: undefined });
 const changed = strip(out) !== strip(prev);
 await writeFile(FILE, JSON.stringify({ checked: now, ...out }, null, 1));
 const bad = out.cloudflare.filter((p) => p.level !== 'ok').length;
-console.log(`${out.cloudflare.length} Cloudflare cities (${bad} not OK), ${out.aws.filter((r) => r.level !== 'ok').length} AWS regions with events, ${history.length} incidents in history`);
+console.log(`${out.cloudflare.length} Cloudflare cities (${bad} not OK), ${out.fastly.length} Fastly (${out.fastly.filter((p) => p.level !== 'ok').length} not OK), ${out.aws.filter((r) => r.level !== 'ok').length} AWS regions with events, ${history.length} incidents in history`);
 if (out.unmapped.length) console.warn(`No coordinates for: ${out.unmapped.join('; ')} — add them to the overrides above`);
 console.log(changed ? 'changed' : 'unchanged');
