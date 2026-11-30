@@ -950,6 +950,20 @@ a.project { color: inherit; } a.project:hover { text-decoration: none; }
 .platforms svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .platforms svg.brand-ico { fill: currentColor; stroke: none; }
 .platforms .pf-and svg { width: 22px; height: 22px; }
+/* Home: one quiet line of live status under the hero, linking to Outage watch */
+.live-pill { display: flex; width: fit-content; align-items: center; gap: 10px; margin: 0 0 18px; padding: 7px 14px 7px 12px;
+  border: 1px solid color-mix(in srgb, var(--lvl) 45%, var(--border)); border-radius: 999px; font-size: .88rem; color: var(--text-2);
+  background: color-mix(in srgb, var(--lvl) 8%, var(--surface)); text-decoration: none; max-width: 100%; }
+.live-pill b { color: var(--text); }
+.live-pill .lp-body { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; min-width: 0; }
+@media (max-width: 640px) { .live-pill { border-radius: 14px; padding: 9px 14px 9px 12px; font-size: .85rem; } .live-pill .lp-when { flex-basis: 100%; } }
+.live-pill .lp-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--lvl); flex: none; box-shadow: 0 0 0 0 var(--lvl); animation: lp-pulse 2s infinite; }
+.live-pill .lp-when { color: var(--muted); font-size: .8rem; }
+.live-pill .arr { color: var(--lvl); transition: transform .2s; }
+.live-pill:hover { border-color: var(--lvl); }
+.live-pill:hover .arr { transform: translateX(3px); }
+@keyframes lp-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--lvl) 60%, transparent); } 70%, 100% { box-shadow: 0 0 0 7px transparent; } }
+@media (prefers-reduced-motion: reduce) { .live-pill .lp-dot { animation: none; } .live-pill .arr { transition: none; } }
 .platforms .pf-web { color: var(--ink1); } .platforms .pf-ios { color: var(--ink2); } .platforms .pf-and { color: var(--ink3); }
 @media (max-width: 560px) { .platforms > span { padding: 8px 12px; font-size: .92rem; } .platforms .pf-label { display: none; }
   .platforms > span.pf-web { border-radius: 12.5px 0 0 12.5px; } }
