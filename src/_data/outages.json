@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29T22:54:30.973Z",
+  "checked": "2026-11-30T16:12:58.008Z",
   "services": [
     {
       "name": "Microsoft 365",
@@ -87,6 +87,30 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+      "impact": "minor",
+      "start": "2026-11-30T14:50:30Z",
+      "end": "2026-11-30T14:07:00Z",
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "R2 elevated 500 errors",
+      "impact": "minor",
+      "start": "2026-11-30T14:08:37.086Z",
+      "end": "2026-11-30T12:41:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "R2 elevated 500 errors",
+      "impact": "minor",
+      "start": "2026-11-30T12:30:21.123Z",
+      "end": "2026-11-30T13:22:10.460Z",
+      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
+    },
     {
       "service": "GitHub",
       "title": "Incident with Actions",
@@ -585,27 +609,11 @@
     },
     {
       "service": "Cloudflare",
-      "title": "Elevated number of 5xx and 499 errors",
-      "impact": "minor",
-      "start": "2026-11-17T15:50:54.167Z",
-      "end": "2026-11-17T14:35:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/1ip2m5rvk7vb"
-    },
-    {
-      "service": "Cloudflare",
       "title": "Errors and stalled predictions on some models",
       "impact": "minor",
       "start": "2026-11-17T15:02:47.698Z",
       "end": "2026-11-18T03:23:23.095Z",
       "url": "https://www.cloudflarestatus.com/incidents/sv9tnfpjiojf"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare One Gateway traffic unable to connect to Cloudflare domains that are regionalized",
-      "impact": "minor",
-      "start": "2026-11-17T13:54:19.030Z",
-      "end": "2026-11-17T14:56:52.677Z",
-      "url": "https://www.cloudflarestatus.com/incidents/tawn3zx7wh0z"
     },
     {
       "service": "Cloudflare",
