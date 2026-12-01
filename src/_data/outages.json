@@ -1,11 +1,17 @@
 {
-  "checked": "2026-12-01T07:17:51.241Z",
+  "checked": "2026-12-01T14:29:12.738Z",
   "services": [
     {
       "name": "Microsoft 365",
       "level": "minor",
       "note": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
       "url": "https://status.cloud.microsoft"
+    },
+    {
+      "name": "AWS",
+      "url": "https://health.aws.amazon.com/health/status",
+      "level": "ok",
+      "note": "Operational, apart from long-running disruption in UAE and Bahrain"
     },
     {
       "name": "GitHub",
@@ -74,6 +80,12 @@
       "url": "https://status.digitalocean.com"
     },
     {
+      "name": "Akamai",
+      "level": "minor",
+      "note": "Intermittent edge delivery issues with HTTP/3",
+      "url": "https://www.akamaistatus.com"
+    },
+    {
       "name": "Google Cloud",
       "level": "ok",
       "note": "All services operational",
@@ -87,6 +99,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Analytics API Increased Latency",
+      "impact": "minor",
+      "start": "2026-12-01T13:52:54.777Z",
+      "end": "2026-12-01T14:03:57.096Z",
+      "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Dashboard and API errors",
+      "impact": "minor",
+      "start": "2026-12-01T13:46:37.503Z",
+      "end": "2026-12-01T14:11:55.533Z",
+      "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2"
+    },
     {
       "service": "Microsoft 365",
       "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
@@ -207,6 +235,14 @@
       "start": "2026-11-27T14:49:03.546Z",
       "end": "2026-11-27T15:05:32.622Z",
       "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca"
+    },
+    {
+      "service": "Akamai",
+      "title": "Intermittent edge delivery issues with HTTP/3",
+      "impact": "minor",
+      "start": "2026-11-27T04:26:01.568Z",
+      "end": null,
+      "url": "https://stspg.io/38hb8kv3kqcy"
     },
     {
       "service": "Cloudflare",
@@ -457,6 +493,14 @@
       "url": "https://www.cloudflarestatus.com/incidents/4lv21sf5fzhm"
     },
     {
+      "service": "Akamai",
+      "title": "Reporting Issues",
+      "impact": "minor",
+      "start": "2026-11-20T03:20:17.463Z",
+      "end": "2026-11-23T10:01:37.124Z",
+      "url": "https://stspg.io/h7t3df7yqy78"
+    },
+    {
       "service": "Cloudflare",
       "title": " R2 and Durable Objects availability issues",
       "impact": "minor",
@@ -553,6 +597,14 @@
       "url": "https://www.cloudflarestatus.com/incidents/2wjvsj2kqt07"
     },
     {
+      "service": "Akamai",
+      "title": "Configuration Deployment delays",
+      "impact": "minor",
+      "start": "2026-11-18T13:08:00.277Z",
+      "end": "2026-11-18T22:37:19.094Z",
+      "url": "https://stspg.io/28z0jdht2mtx"
+    },
+    {
       "service": "OpenAI",
       "title": "Elevated conversation errors for Free and Go users",
       "impact": "minor",
@@ -601,22 +653,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/k3r9i5tbre4i"
     },
     {
-      "service": "Cloudflare",
-      "title": "Cloudflare Access Issue",
-      "impact": "minor",
-      "start": "2026-11-18T01:10:14.795Z",
-      "end": "2026-11-18T02:39:55.324Z",
-      "url": "https://www.cloudflarestatus.com/incidents/0jozucwnpzy0"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Issues with Durable Objects and Dependent Services",
-      "impact": "minor",
-      "start": "2026-11-17T21:56:07.722Z",
-      "end": "2026-11-18T00:17:28.046Z",
-      "url": "https://www.cloudflarestatus.com/incidents/ylj5po752g6h"
-    },
-    {
       "service": "Dropbox",
       "title": "Sign in with Apple is not working as expected for some users",
       "impact": "major",
@@ -631,6 +667,14 @@
       "start": "2026-11-17T17:46:15Z",
       "end": "2026-11-18T17:15:46Z",
       "url": "https://status.openai.com"
+    },
+    {
+      "service": "Akamai",
+      "title": "Edge Delivery Issues in Singapore and Japan Regions",
+      "impact": "minor",
+      "start": "2026-11-17T17:40:53.132Z",
+      "end": "2026-11-21T00:04:06.000Z",
+      "url": "https://stspg.io/9bd5p0mp63f7"
     },
     {
       "service": "Cloudflare",
@@ -655,6 +699,14 @@
       "start": "2026-11-16T02:02:29.579-08:00",
       "end": "2026-11-16T13:00:50.072-08:00",
       "url": "https://stspg.io/p1cwzf1yhftr"
+    },
+    {
+      "service": "Akamai",
+      "title": "Application Load Balancer reporting availability issues",
+      "impact": "minor",
+      "start": "2026-11-16T03:49:00.200Z",
+      "end": "2026-11-16T14:36:40.529Z",
+      "url": "https://stspg.io/5lvsz4syndn9"
     },
     {
       "service": "GitHub",
@@ -690,6 +742,14 @@
       "end": "2026-11-15T09:56:37.997Z"
     },
     {
+      "service": "Akamai",
+      "title": "Customer Security Advisory: Remote code execution vulnerability in the Apache HTTP Server's HTTP/2 module",
+      "impact": "minor",
+      "start": "2026-11-13T09:13:17.669Z",
+      "end": "2026-11-28T08:11:26.970Z",
+      "url": "https://stspg.io/922154lrzy5x"
+    },
+    {
       "service": "OpenAI",
       "title": "Sites: Publishing failing",
       "impact": "minor",
@@ -704,6 +764,14 @@
       "start": "2026-11-12T22:20:40.476Z",
       "end": "2026-11-12T22:33:51.692Z",
       "url": "https://stspg.io/hghgm9x3735x"
+    },
+    {
+      "service": "Akamai",
+      "title": "Email Systems Widespread Outage",
+      "impact": "minor",
+      "start": "2026-11-12T20:53:57.000Z",
+      "end": "2026-11-13T19:06:36.043Z",
+      "url": "https://stspg.io/kc1vk6kf3wlj"
     },
     {
       "service": "GitHub",

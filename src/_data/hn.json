@@ -1,87 +1,87 @@
 {
-  "updated": "2026-11-30T17:07:17.911Z",
+  "updated": "2026-12-01T14:21:57.684Z",
   "stories": [
     {
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50693315",
-      "points": 849,
-      "comments": 377,
-      "domain": "bannedfromgoogle.com"
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "discuss": "https://news.ycombinator.com/item?id=50707834",
+      "points": 728,
+      "comments": 374,
+      "domain": "cirg.org"
     },
     {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "discuss": "https://news.ycombinator.com/item?id=50698797",
-      "points": 739,
-      "comments": 233,
-      "domain": "reddit.com"
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "discuss": "https://news.ycombinator.com/item?id=50707866",
+      "points": 532,
+      "comments": 384,
+      "domain": "mediaplaynews.com"
     },
     {
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "discuss": "https://news.ycombinator.com/item?id=50689816",
-      "points": 502,
-      "comments": 134,
-      "domain": "bencane.com"
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "discuss": "https://news.ycombinator.com/item?id=50705136",
+      "points": 529,
+      "comments": 201,
+      "domain": "crowdgpt.net"
     },
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "discuss": "https://news.ycombinator.com/item?id=50693649",
-      "points": 477,
-      "comments": 174,
-      "domain": "joshuawolk.com"
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "discuss": "https://news.ycombinator.com/item?id=50702171",
+      "points": 372,
+      "comments": 62,
+      "domain": "newsletter.maartengrootendorst.com"
     },
     {
-      "title": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "discuss": "https://news.ycombinator.com/item?id=50695539",
-      "points": 390,
-      "comments": 179,
-      "domain": "cyrusjavan.com"
-    },
-    {
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "discuss": "https://news.ycombinator.com/item?id=50693569",
-      "points": 387,
-      "comments": 202,
-      "domain": "radar.cloudflare.com"
-    },
-    {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "discuss": "https://news.ycombinator.com/item?id=50698903",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "discuss": "https://news.ycombinator.com/item?id=50712416",
       "points": 332,
-      "comments": 221,
+      "comments": 118,
+      "domain": "hetzner.com"
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "discuss": "https://news.ycombinator.com/item?id=50706614",
+      "points": 319,
+      "comments": 141,
+      "domain": "usb2shell.com"
+    },
+    {
+      "title": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "discuss": "https://news.ycombinator.com/item?id=50706635",
+      "points": 308,
+      "comments": 246,
+      "domain": "lemire.me"
+    },
+    {
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "discuss": "https://news.ycombinator.com/item?id=50712373",
+      "points": 305,
+      "comments": 159,
+      "domain": "lucumr.pocoo.org"
+    },
+    {
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "discuss": "https://news.ycombinator.com/item?id=50708657",
+      "points": 293,
+      "comments": 68,
+      "domain": "adventofpuzzles.io"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "discuss": "https://news.ycombinator.com/item?id=50707904",
+      "points": 287,
+      "comments": 152,
       "domain": "github.com"
-    },
-    {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "url": "https://weights-as-code.pages.dev/",
-      "discuss": "https://news.ycombinator.com/item?id=50699217",
-      "points": 318,
-      "comments": 99,
-      "domain": "weights-as-code.pages.dev"
-    },
-    {
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "discuss": "https://news.ycombinator.com/item?id=50690043",
-      "points": 291,
-      "comments": 157,
-      "domain": "expressvpn.com"
-    },
-    {
-      "title": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "discuss": "https://news.ycombinator.com/item?id=50693617",
-      "points": 289,
-      "comments": 139,
-      "domain": "kudmitry.com"
     }
   ],
-  "totalPoints": 6042,
+  "totalPoints": 6315,
   "storyCount": 30
 }

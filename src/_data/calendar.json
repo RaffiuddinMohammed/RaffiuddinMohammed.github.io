@@ -1,25 +1,6 @@
 {
-  "updated": "2026-11-30T17:07:16.420Z",
+  "updated": "2026-12-01T14:21:56.253Z",
   "days": [
-    {
-      "date": "2026-11-30",
-      "label": "Mon 30 Nov",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "RBRK",
-          "name": "Rubrik",
-          "cap": 23402598400,
-          "when": "after",
-          "eps": "−$0.38",
-          "big": false,
-          "mag7": false,
-          "capText": "$23B"
-        }
-      ],
-      "events": []
-    },
     {
       "date": "2026-12-01",
       "label": "Tue 1 Dec",
@@ -160,7 +141,7 @@
           "name": "Five Below",
           "cap": 11844325400,
           "when": "after",
-          "eps": "$1.17",
+          "eps": "$1.18",
           "big": false,
           "mag7": false,
           "capText": "$12B"
@@ -315,7 +296,32 @@
           "capText": "$12B"
         }
       ],
-      "events": []
+      "events": [
+        {
+          "country": "UK",
+          "what": "Business activity (PMI)",
+          "name": "S&P Global Composite PMI",
+          "time": "09:30",
+          "previous": "52.3",
+          "consensus": "52.3"
+        },
+        {
+          "country": "US",
+          "what": "Weekly jobless claims",
+          "name": "Initial Jobless Claims",
+          "time": "13:30",
+          "previous": "189K",
+          "consensus": "188K"
+        },
+        {
+          "country": "US",
+          "what": "Business activity (PMI)",
+          "name": "S&P Global Composite PMI",
+          "time": "14:45",
+          "previous": "54.6",
+          "consensus": "54.6"
+        }
+      ]
     },
     {
       "date": "2026-12-04",
@@ -361,7 +367,7 @@
           "name": "Toll Brothers",
           "cap": 14242240500,
           "when": "after",
-          "eps": "$4.89",
+          "eps": "$4.88",
           "big": false,
           "mag7": false,
           "capText": "$14B"
@@ -456,6 +462,44 @@
         }
       ],
       "events": []
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Wed 9 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom",
+          "cap": 1490995510000,
+          "when": "after",
+          "eps": "$3.45",
+          "big": true,
+          "mag7": false,
+          "capText": "$1.49T"
+        },
+        {
+          "symbol": "ADBE",
+          "name": "Adobe",
+          "cap": 91380269000,
+          "when": "after",
+          "eps": "$5.11",
+          "big": false,
+          "mag7": false,
+          "capText": "$91B"
+        }
+      ],
+      "events": [
+        {
+          "country": "US",
+          "what": "Interest rate decision",
+          "name": "Fed Interest Rate Decision",
+          "time": "19:00",
+          "previous": "4.00%",
+          "consensus": null
+        }
+      ]
     }
   ]
 }
