@@ -534,6 +534,9 @@ dialog.mail::backdrop { background: rgba(10, 10, 12, .45); backdrop-filter: blur
   color: var(--text); background: transparent; border: 1px solid var(--grid); }
 .svc-clear:hover { border-color: var(--text-2); }
 .svc-panel p { margin: 6px 0 0; }
+.svc-down { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font-size: .9rem; color: var(--text-2); }
+.svc-down li { padding-left: 16px; position: relative; }
+.svc-down li::before { content: ''; position: absolute; left: 0; top: .5em; width: 8px; height: 8px; border-radius: 50%; background: var(--lvl); }
 .lvl-ok { --lvl: var(--ok); } .lvl-minor { --lvl: var(--minor); } .lvl-major { --lvl: var(--major); } .lvl-done { --lvl: var(--muted); }
 .st-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .st-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--lvl); flex: none; }

@@ -48,10 +48,11 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
         <button type="button" class="svc-clear">Show all services</button></div>
       <p class="svc-note"></p>
       <p class="muted svc-count"></p>
+      <ul class="svc-down" hidden></ul>
     </div>
     <ul class="storylist">
       {% for i in outages.incidents %}
-      <li data-service="{{ i.service }}"{% if i.observed %} data-observed{% endif %}{% if loop.index > 60 %} hidden{% endif %}><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
+      <li data-service="{{ i.service }}"{% if not i.end %} data-ongoing{% endif %}{% if i.observed %} data-observed{% endif %}{% if loop.index > 60 %} hidden{% endif %}><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
         <b>{{ i.service }}</b>: {{ i.title }}
         <div class="meta">{% if i.observed %}First seen by us{% else %}Started{% endif %} {{ i.start | when }}{% if i.end %} · lasted {{ i.start | lasted(i.end) }}{% endif %} · {{ i.impact }} impact</div></li>
       {% endfor %}
@@ -72,7 +73,32 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
   const panel = document.getElementById('svc-panel'), title = document.getElementById('log-title'), empty = log.querySelector('.svc-empty');
   const WORD = { major: 'Major problem', minor: 'Having issues', ok: 'Operational' };
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const down = tiles.filter((t) => t.dataset.level !== 'ok');
+  function now(scroll) { // #now (the red pill in the news bar): only what is broken right now
+    tiles.forEach((t) => { const on = down.includes(t); t.classList.toggle('is-active', on); t.setAttribute('aria-current', on ? 'true' : 'false'); });
+    let n = 0;
+    items.forEach((li) => { const show = li.hasAttribute('data-ongoing') && down.some((t) => t.dataset.service === li.dataset.service); li.hidden = !show; if (show) n++; });
+    panel.hidden = false; empty.hidden = true;
+    panel.className = `svc-panel lvl-${down.some((t) => t.dataset.level === 'major') ? 'major' : down.length ? 'minor' : 'ok'}`;
+    panel.querySelector('.fav').style.display = 'none';
+    title.textContent = 'Problems right now';
+    panel.querySelector('.svc-name').textContent = down.length ? `${down.length} of ${tiles.length} services reporting problems` : `All ${tiles.length} services running normally`;
+    panel.querySelector('.svc-word').textContent = down.length ? 'Live' : 'All clear';
+    panel.querySelector('.svc-note').hidden = true;
+    panel.querySelector('.svc-count').textContent = n ? `${n} ongoing incident${n === 1 ? '' : 's'} below. Click a service to see its full 30-day history.` : '';
+    const ul = panel.querySelector('.svc-down'); ul.hidden = !down.length;
+    ul.replaceChildren(...down.map((t) => {
+      const li = document.createElement('li'), a = document.createElement('a');
+      a.href = `#service=${encodeURIComponent(t.dataset.service)}`;
+      const b = document.createElement('b'); b.textContent = t.dataset.service; a.append(b);
+      li.className = `lvl-${t.dataset.level}`; li.append(a, document.createTextNode(t.dataset.note ? ` · ${t.dataset.note}` : ''));
+      return li;
+    }));
+    if (scroll) log.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+  }
   function apply(scroll) {
+    panel.querySelector('.svc-down').hidden = true; panel.querySelector('.fav').style.display = '';
+    if (location.hash === '#now') return now(scroll);
     const m = location.hash.match(/^#service=(.+)$/);
     const name = m ? decodeURIComponent(m[1]) : null;
     const tile = tiles.find((t) => t.dataset.service === name);
@@ -104,6 +130,10 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
   });
   addEventListener('hashchange', () => apply(true));
   addEventListener('popstate', () => apply(false));
+  // clicking the pill again while already on its view: no hashchange fires, so re-apply and scroll by hand
+  document.querySelectorAll('a.outage-chip').forEach((a) => a.addEventListener('click', (e) => {
+    if (a.pathname === location.pathname && a.hash === location.hash) { e.preventDefault(); apply(true); }
+  }));
   apply(!!location.hash);
 })();
 </script>
