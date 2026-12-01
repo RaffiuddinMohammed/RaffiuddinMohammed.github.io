@@ -18,7 +18,8 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
        data-service="{{ s.name }}" data-level="{{ s.level }}" data-url="{{ s.url }}" data-note="{{ s.note if s.level != 'ok' else '' }}">
       <span class="st-head"><span class="st-dot" aria-hidden="true"></span><img class="fav" src="{{ s.name | serviceDomain(s.url) | favicon }}" alt="" width="16" height="16" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><b>{{ s.name }}</b>
         <span class="st-word">{% if s.level == 'major' %}Major problem{% elif s.level == 'minor' %}Having issues{% else %}Operational{% endif %}</span></span>
-      {% if s.level != 'ok' %}<span class="st-note">{{ s.note }}</span>{% endif %}
+      {% if s.level != 'ok' %}<span class="st-note">{{ s.note }}</span>
+      {% set oi = outages.incidents | ongoingIncident(s.name) %}{% if oi %}<span class="st-time">{% if oi.observed %}First seen by us{% else %}Started{% endif %} {{ oi.start | when }} · <b>ongoing for <span data-since="{{ oi.start }}">{{ oi.start | ongoingFor }}</span></b></span>{% endif %}{% endif %}
       {% if s.stale %}<span class="st-note muted">Status page didn't answer; showing the last known state.</span>{% endif %}
       <span class="st-more">{% if n %}{{ n }} incident{{ 's' if n != 1 }} in 30 days{% else %}No incidents in 30 days{% endif %} <span aria-hidden="true">→</span></span>
     </a>
@@ -54,7 +55,7 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
       {% for i in outages.incidents %}
       <li data-service="{{ i.service }}"{% if not i.end %} data-ongoing{% endif %}{% if i.observed %} data-observed{% endif %}{% if loop.index > 60 %} hidden{% endif %}><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
         <b>{{ i.service }}</b>: {{ i.title }}
-        <div class="meta">{% if i.observed %}First seen by us{% else %}Started{% endif %} {{ i.start | when }}{% if i.end and not i.endUnknown %} · lasted {{ i.start | lasted(i.end) }}{% endif %} · {{ i.impact }} impact</div></li>
+        <div class="meta">{% if i.observed %}First seen by us{% else %}Started{% endif %} {{ i.start | when }}{% if not i.end %} · <b class="ongoing-for">ongoing for <span data-since="{{ i.start }}">{{ i.start | ongoingFor }}</span></b>{% elif i.endUnknown %} · end time not published{% else %} · ended {{ i.end | endedAt(i.start) }} · lasted {{ i.start | lasted(i.end) }}{% endif %} · {{ i.impact }} impact</div></li>
       {% endfor %}
     </ul>
     <p class="muted svc-empty" hidden>No incidents reported in the last 30 days.</p>
@@ -135,5 +136,15 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
     if (a.pathname === location.pathname && a.hash === location.hash) { e.preventDefault(); apply(true); }
   }));
   apply(!!location.hash);
+  // Keep every "ongoing for" clock running while the page is open (same wording as the lasted filter)
+  const span = (ms) => {
+    const m = Math.max(1, Math.round(ms / 6e4));
+    if (m < 60) return `${m} min`;
+    if (m < 2880) return `${Math.floor(m / 60)} h` + (m % 60 ? ` ${m % 60} min` : '');
+    const d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60);
+    return `${d} days` + (h ? ` ${h} h` : '');
+  };
+  const tick = () => document.querySelectorAll('[data-since]').forEach((el) => { el.textContent = span(Date.now() - Date.parse(el.dataset.since)); });
+  tick(); setInterval(tick, 60e3);
 })();
 </script>

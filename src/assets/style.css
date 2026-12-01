@@ -1144,3 +1144,6 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: .7
 .footer-roles a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; }
 .footer-roles a:hover { color: var(--text); text-decoration-color: currentColor; }
 #qa-lead, #agile, #gates { scroll-margin-top: 120px; }
+/* Outage watch: when a problem started and how long it has been going on */
+.st-time { display: block; font-size: .78rem; line-height: 1.45; color: var(--text-2); }
+.st-time b, .ongoing-for { color: var(--major); font-weight: 600; }

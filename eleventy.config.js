@@ -55,9 +55,25 @@ export default function (cfg) {
   cfg.addFilter('recentFor', (history, provider, days) => (history ?? [])
     .filter((h) => h.provider === provider && Date.parse(h.start) > Date.now() - days * 864e5).map(({ title, codes }) => ({ title, codes })));
   cfg.addFilter('netCount', (list, level) => (list ?? []).filter((p) => (level === 'bad' ? p.level === 'minor' || p.level === 'major' : p.level === level)).length);
-  cfg.addFilter('lasted', (start, end) => {
+  // "45 min", "2 h 15 min", "3 days 4 h" (src/dashboards/outages.njk repeats this in JS for the live "ongoing for" clock)
+  const span = (start, end) => {
     const m = Math.max(1, Math.round((Date.parse(end) - Date.parse(start)) / 6e4));
-    return m < 60 ? `${m} min` : m < 2880 ? `${Math.round(m / 6) / 10} h`.replace('.0 h', ' h') : `${Math.round(m / 1440)} days`;
+    if (m < 60) return `${m} min`;
+    if (m < 2880) return `${Math.floor(m / 60)} h` + (m % 60 ? ` ${m % 60} min` : '');
+    const d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60);
+    return `${d} days` + (h ? ` ${h} h` : '');
+  };
+  cfg.addFilter('lasted', span);
+  cfg.addFilter('ongoingFor', (start) => span(start, new Date().toISOString()));
+  // End time: just the clock when it ended on the same UK day it started
+  cfg.addFilter('endedAt', (end, start) => {
+    const day = (iso) => new Date(iso).toLocaleDateString('en-GB', { timeZone: 'Europe/London' });
+    return day(end) === day(start)
+      ? new Date(end).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' }) + ' UK'
+      : new Date(end).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' }) + ' UK';
   });
+  // The ongoing incident behind a tile that isn't OK (oldest first, so "ongoing for" is the full time)
+  cfg.addFilter('ongoingIncident', (incidents, name) => (incidents ?? [])
+    .filter((i) => i.service === name && !i.end).sort((a, b) => Date.parse(a.start) - Date.parse(b.start))[0]);
   return { dir: { input: 'src', output: '_site' }, pathPrefix: process.env.PATH_PREFIX || '/' };
 }
