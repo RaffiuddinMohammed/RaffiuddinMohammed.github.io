@@ -37,6 +37,12 @@ const STATUSPAGE = [
   ['npm', 'status.npmjs.org'],
   ['DigitalOcean', 'status.digitalocean.com'],
   ['Akamai', 'www.akamaistatus.com'],
+  ['Claude', 'status.claude.com'],
+  ['Zoom', 'www.zoomstatus.com'],
+  ['Discord', 'discordstatus.com'],
+  ['Shopify', 'www.shopifystatus.com'],
+  ['Twilio', 'status.twilio.com'],
+  ['Docker', 'www.dockerstatus.com'],
 ];
 
 const LEVEL = { none: 'ok', minor: 'minor', major: 'major', critical: 'major', maintenance: 'ok' };
