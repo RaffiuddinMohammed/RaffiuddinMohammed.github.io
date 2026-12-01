@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-01T22:23:04.997Z",
+  "updated": "2026-12-01T22:32:51.195Z",
   "stories": [
     {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "discuss": "https://news.ycombinator.com/item?id=50718402",
-      "points": 638,
-      "comments": 278,
+      "points": 657,
+      "comments": 289,
       "domain": "aboutamazon.com"
     },
     {
       "title": "Cryptopocalypse",
       "url": "https://www.argmin.net/p/cryptopocalypse",
       "discuss": "https://news.ycombinator.com/item?id=50716305",
-      "points": 394,
-      "comments": 229,
+      "points": 398,
+      "comments": 232,
       "domain": "argmin.net"
     },
     {
       "title": "Goals don't work. Rely on your values",
       "url": "https://adam.ci/train/goals-do-not-work/",
       "discuss": "https://news.ycombinator.com/item?id=50713342",
-      "points": 373,
-      "comments": 147,
+      "points": 375,
+      "comments": 149,
       "domain": "adam.ci"
     },
     {
       "title": "Michael Caine has died",
       "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
       "discuss": "https://news.ycombinator.com/item?id=50717648",
-      "points": 365,
-      "comments": 147,
+      "points": 373,
+      "comments": 149,
       "domain": "deadline.com"
     },
     {
       "title": "Ty 1.0: Fast Python type checker and language server",
       "url": "https://astral.sh/blog/ty-1.0",
       "discuss": "https://news.ycombinator.com/item?id=50717444",
-      "points": 323,
-      "comments": 79,
+      "points": 331,
+      "comments": 84,
       "domain": "astral.sh"
     },
     {
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
       "discuss": "https://news.ycombinator.com/item?id=50717029",
-      "points": 289,
-      "comments": 124,
+      "points": 294,
+      "comments": 125,
       "domain": "requesty.ai"
     },
     {
       "title": "C++ needs to catch up",
       "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
       "discuss": "https://news.ycombinator.com/item?id=50712143",
-      "points": 286,
-      "comments": 303,
+      "points": 289,
+      "comments": 306,
       "domain": "vinniefalco.com"
     },
     {
       "title": "Micromorts – visualizing your chances of dying doing everyday activities",
       "url": "https://hugo0.com/micromorts",
       "discuss": "https://news.ycombinator.com/item?id=50715275",
-      "points": 266,
+      "points": 271,
       "comments": 142,
       "domain": "hugo0.com"
     },
@@ -69,19 +69,19 @@
       "title": "Advent of Code 2026",
       "url": "https://adventofcode.com/",
       "discuss": "https://news.ycombinator.com/item?id=50698717",
-      "points": 243,
-      "comments": 469,
+      "points": 249,
+      "comments": 471,
       "domain": "adventofcode.com"
     },
     {
       "title": "Backblaze sending the names of files on B2 to an ad tracker again",
       "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
       "discuss": "https://news.ycombinator.com/item?id=50717723",
-      "points": 224,
-      "comments": 41,
+      "points": 228,
+      "comments": 43,
       "domain": "bsky.app"
     }
   ],
-  "totalPoints": 4781,
+  "totalPoints": 4891,
   "storyCount": 30
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:30:30.347Z",
+  "updated": "2026-12-01T22:40:02.856Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -10659,7 +10659,7 @@
               "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
               "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
               "section": "UK",
-              "date": "2026-12-01T21:35:22.000Z"
+              "date": "2026-12-01T22:31:28.000Z"
             },
             {
               "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
@@ -11124,6 +11124,11 @@
           "section": "UK"
         },
         {
+          "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+          "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
           "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
           "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
           "section": "World"
@@ -11137,28 +11142,23 @@
           "title": "Tech Life",
           "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
           "section": "Technology"
-        },
-        {
-          "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-          "link": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-          "section": "Science"
         }
       ],
       "hnTop": [
         {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
           "url": "https://www.aboutamazon.com/amazon-ergo",
-          "points": 638
+          "points": 657
         },
         {
           "title": "Cryptopocalypse",
           "url": "https://www.argmin.net/p/cryptopocalypse",
-          "points": 394
+          "points": 398
         },
         {
           "title": "Goals don't work. Rely on your values",
           "url": "https://adam.ci/train/goals-do-not-work/",
-          "points": 373
+          "points": 375
         }
       ]
     }

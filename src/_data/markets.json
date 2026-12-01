@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:23:03.062Z",
+  "updated": "2026-12-01T22:32:49.666Z",
   "headlineCount": 83,
   "sources": [
     {
@@ -25,19 +25,23 @@
       "count": 20
     },
     {
-      "name": "Earnings",
-      "count": 9
+      "name": "Interest rates",
+      "count": 7
     },
     {
-      "name": "Interest rates",
-      "count": 6
+      "name": "Earnings",
+      "count": 7
+    },
+    {
+      "name": "Oil and energy",
+      "count": 4
     },
     {
       "name": "Inflation",
       "count": 2
     },
     {
-      "name": "Oil and energy",
+      "name": "Jobs",
       "count": 2
     },
     {
@@ -68,19 +72,19 @@
     },
     {
       "name": "Amazon",
-      "count": 6
+      "count": 4
+    },
+    {
+      "name": "Alphabet",
+      "count": 2
     },
     {
       "name": "Apple",
       "count": 1
     },
     {
-      "name": "Alphabet",
-      "count": 1
-    },
-    {
       "name": "Microsoft",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Meta",
@@ -92,6 +96,90 @@
     }
   ],
   "latest": [
+    {
+      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+      "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
+      "date": "2026-12-01T22:24:35.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Jensen Huang's Denny's Plaque Still Says $1 Trillion. It's Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
+      "link": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
+      "date": "2026-12-01T22:23:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+      "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+      "date": "2026-12-01T22:22:50.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Collegium Pharmaceutical stock drops on $200M convertible notes plan",
+      "link": "https://www.investing.com/news/stock-market-news/collegium-pharmaceutical-stock-drops-on-200m-convertible-notes-plan-5059889",
+      "date": "2026-12-01T22:22:33.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+      "date": "2026-12-01T22:22:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
+      "link": "https://www.fool.com/investing/2026/12/01/viking-therapeutics-now-has-an-injection-and-a-pill-in-phase-3-is-the-stock-a-buy-near-its-52-week-low/?.tsrc=rss",
+      "date": "2026-12-01T22:20:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "US Supreme Court split over Alaska's seizure of man's plane for smuggled beers",
+      "link": "https://www.investing.com/news/economy-news/excessive-punishment-us-supreme-court-weighs-seizure-of-plane-over-smuggled-beers-5057981",
+      "date": "2026-12-01T22:19:50.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
+      "link": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
+      "date": "2026-12-01T22:19:32.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Amazon settles California hazardous waste claims, to pay $20.6 million",
+      "link": "https://www.investing.com/news/stock-market-news/amazon-settles-california-claims-over-hazardous-waste-disposal-to-pay-more-than-20-million-5059541",
+      "date": "2026-12-01T22:19:18.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Zip Co eyes split of Australia, US businesses; US unit to seek Nasdaq listing",
+      "link": "https://www.investing.com/news/stock-market-news/zip-co-eyes-split-of-australia-us-businesses-us-unit-to-seek-nasdaq-listing-5059871",
+      "date": "2026-12-01T22:18:29.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Guerrilla RF stock falls after announcing 2.5M share offering",
+      "link": "https://www.investing.com/news/stock-market-news/guerrilla-rf-stock-falls-after-announcing-25m-share-offering-5059870",
+      "date": "2026-12-01T22:18:26.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why Infleqtion Stock Soared 10.7% Today",
+      "link": "https://www.fool.com/investing/2026/12/01/why-infleqtion-stock-soared-10-7-today/?.tsrc=rss",
+      "date": "2026-12-01T22:16:52.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/?.tsrc=rss",
+      "date": "2026-12-01T22:15:59.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "LTC Properties stock rises after $180M Prestige loan prepayment",
+      "link": "https://www.investing.com/news/stock-market-news/ltc-properties-stock-rises-after-180m-prestige-loan-prepayment-5059864",
+      "date": "2026-12-01T22:15:56.000Z",
+      "source": "Investing.com"
+    },
     {
       "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
@@ -105,132 +193,48 @@
       "source": "Yahoo Finance"
     },
     {
+      "title": "Trading Day: A story of AI and economic resilience",
+      "link": "https://www.investing.com/news/economy-news/trading-day-a-story-of-ai-and-economic-resilience-5059838",
+      "date": "2026-12-01T22:12:20.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "EastGroup Properties stock falls after naming new CEO",
+      "link": "https://www.investing.com/news/stock-market-news/eastgroup-properties-stock-falls-after-naming-new-ceo-5059852",
+      "date": "2026-12-01T22:12:03.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Top 3 AI Infrastructure Stocks To Watch In December 2026",
+      "link": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-221115081.html?.tsrc=rss",
+      "date": "2026-12-01T22:11:15.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook",
       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-nio-sinks-on-weaker-fourth-quarter-revenue-outlook/?.tsrc=rss",
       "date": "2026-12-01T22:09:54.000Z",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
-      "link": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html?.tsrc=rss",
-      "date": "2026-12-01T22:08:26.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "MongoDB Earnings Beat Estimates But Stock Slides Late",
-      "link": "https://finance.yahoo.com/m/64df7785-ea4a-3a3b-9e35-5853472489c2/mongodb-earnings-beat.html?.tsrc=rss",
-      "date": "2026-12-01T22:07:32.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Investors see geopolitics moving markets in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/investors-see-geopolitics-moving-markets-in-2027-5059814",
-      "date": "2026-12-01T22:06:37.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "date": "2026-12-01T22:03:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/?.tsrc=rss",
-      "date": "2026-12-01T22:01:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era",
-      "link": "https://finance.yahoo.com/technology/ai/articles/weka-nvidia-expand-collaboration-accelerate-220000156.html?.tsrc=rss",
-      "date": "2026-12-01T22:00:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms Race",
-      "link": "https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has-started-a-fraud-arms-race/?.tsrc=rss",
-      "date": "2026-12-01T21:59:42.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "CBRS Pares Some Nvidia Deal Gains After Amazon Unveils Chip System To Go ‘Head-To-Head' With Cerebras",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cbrs-pares-some-nvidia-deal-gains-after-amazon-unveils-chip-system-to-go-head-to-head-with-cerebras/cNP6ofgR9YI?.tsrc=rss",
-      "date": "2026-12-01T21:58:55.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "AI Will “Root Around the App Store,” Predicts Leopold Aschenbrenner. That's a Risk for Apple Near All-Time Highs",
-      "link": "https://www.tikr.com/blog/ai-will-root-around-the-app-store-predicts-leopold-aschenbrenner-thats-a-risk-for-apple-near-all-time-highs?ref=yahoofinance&tlnk=yf-261201-46xw8v87&.tsrc=rss",
-      "date": "2026-12-01T21:58:20.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-      "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-      "date": "2026-12-01T21:58:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Chamath on Anthropic's $104 Billion Loss: “Essentially, Ant Was Profitable.” Here's What That Means for Amazon and Alphabet",
-      "link": "https://www.tikr.com/blog/chamath-on-anthropics-104-billion-loss-essentially-ant-was-profitable-heres-what-that-means-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261201-gq492jfr&.tsrc=rss",
-      "date": "2026-12-01T21:57:46.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today: Dow Up, Nvidia Pops As Jensen Huang Says This; AI Play Offers Entry",
-      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "date": "2026-12-01T21:57:09.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "The Best 3 Tech Stocks to Buy for 2027",
-      "link": "https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/?.tsrc=rss",
-      "date": "2026-12-01T21:57:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Kansas reaches $67M PCB settlement with Bayer's Monsanto",
-      "link": "https://www.investing.com/news/stock-market-news/kansas-reaches-67m-pcb-settlement-with-bayers-monsanto-93CH-5059799",
-      "date": "2026-12-01T21:55:27.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is NetApp stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-netapp-stock-sliding-today-93CH-5059797",
-      "date": "2026-12-01T21:52:46.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-      "link": "https://www.fool.com/investing/2026/12/01/nvidia-stock-is-down-40-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2028/?.tsrc=rss",
-      "date": "2026-12-01T21:51:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why is MongoDB stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-mongodb-stock-sliding-today-93CH-5059793",
-      "date": "2026-12-01T21:50:48.000Z",
-      "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
-      "date": "2026-12-01T22:14:03.000Z",
+      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+      "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
+      "date": "2026-12-01T22:24:35.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Jensen Huang's Denny's Plaque Still Says $1 Trillion. It's Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
+      "link": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
+      "date": "2026-12-01T22:23:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "date": "2026-12-01T22:03:00.000Z",
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+      "date": "2026-12-01T22:22:00.000Z",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Amazon taps AI startup Lila Sciences to find new materials in $100 million deal",
-      "link": "https://www.investing.com/news/stock-market-news/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-100-million-deal-5059757",
-      "date": "2026-12-01T21:49:15.000Z",
-      "source": "Investing.com"
     }
   ],
   "yields": {

@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-01T22:30:48.064Z",
+  "updated": "2026-12-01T22:40:05.723Z",
   "breaking": [
+    {
+      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+      "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o",
+      "date": "2026-12-01T22:35:27.000Z"
+    },
     {
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
       "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
@@ -10,11 +15,6 @@
       "title": "Suspicious package investigated at RAF Molesworth",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo",
       "date": "2026-12-01T22:16:09.000Z"
-    },
-    {
-      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
-      "link": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no",
-      "date": "2026-12-01T21:40:26.000Z"
     }
   ],
   "latest": [
@@ -62,21 +62,21 @@
       "title": "Parents sue Google to bar Gemini AI tools from classrooms",
       "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
       "date": "2026-12-01T22:24:35.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "BBC Business",
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
       "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
       "date": "2026-12-01T22:23:25.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "MarketWatch",
       "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
       "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
       "date": "2026-12-01T22:22:00.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "CNBC",
@@ -90,7 +90,7 @@
       "title": "Collegium Pharmaceutical stock drops on $200M convertible notes plan",
       "link": "https://www.investing.com/news/stock-market-news/collegium-pharmaceutical-stock-drops-on-200m-convertible-notes-plan-5059889",
       "date": "2026-12-01T22:22:33.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "Cointelegraph",
@@ -125,7 +125,7 @@
       "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
       "link": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
       "date": "2026-12-01T22:19:32.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "MarketWatch",
@@ -137,18 +137,11 @@
   ],
   "trending": [
     {
-      "term": "Sharky",
-      "traffic": "5000+",
-      "title": "ITV I'm A Celebrity viewers hail 'comedy gold' moment between AJ Odudu and Sharky",
-      "link": "https://www.manchestereveningnews.co.uk/news/tv/itv-im-celebrity-viewers-hail-34996591",
-      "source": "Manchester Evening News"
-    },
-    {
-      "term": "Sharkey Im A Celeb",
+      "term": "Aj",
       "traffic": "1000+",
-      "title": "I'm a Celeb's Sharky given chance to win phonecall home after making selfless sacrifice for co-stars",
-      "link": "https://www.thesun.co.uk/tv/41222278/im-a-celeb-sharky-wins-phone-call-home/",
-      "source": "The Sun"
+      "title": "Tyson Fury vs. Anthony Joshua: Full 12-fight card & Netflix details",
+      "link": "https://www.sherdog.com/news/news/Tyson-Fury-vs-Anthony-Joshua-Full-12fight-card-Netflix-details-203798",
+      "source": "Sherdog"
     },
     {
       "term": "York City F.C. Vs Shrewsbury Town F.C. Standings",
@@ -165,11 +158,18 @@
       "source": "BBC"
     },
     {
-      "term": "Brittany Snow",
+      "term": "Fin Smith",
       "traffic": "200+",
-      "title": "Brittany Snow Recalls “Challenging” Sex Scene With Actor Who “Didn’t Believe in Deodorant”",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/brittany-snow-sex-scene-actor-deodorant-didnt-believe-1236766194/",
-      "source": "The Hollywood Reporter"
+      "title": "England fly-half Fin Smith stood down with immediate effect",
+      "link": "https://www.ruck.co.uk/england-rugby-news/fin-smith-stood-down-with-immediate-effect",
+      "source": "Ruck.co.uk"
+    },
+    {
+      "term": "Vicky Pattison",
+      "traffic": "200+",
+      "title": "Vicky Pattison reveals why she turned down I'm a Celebrity ... South Africa",
+      "link": "https://uk.news.yahoo.com/vicky-pattison-reveals-why-she-080000606.html",
+      "source": "Yahoo News UK"
     }
   ]
 }
