@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T22:48:12.000Z",
+ "checked": "2026-12-01T23:09:02.822Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2950,8 +2950,8 @@
    "region": "Asia",
    "lat": 27.16,
    "lon": 77.96,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CJB",
@@ -3004,8 +3004,8 @@
    "region": "Asia",
    "lat": 21.91,
    "lon": 84.05,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AVA",
@@ -3040,8 +3040,8 @@
    "region": "Asia",
    "lat": 24.62,
    "lon": 73.9,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AIP",

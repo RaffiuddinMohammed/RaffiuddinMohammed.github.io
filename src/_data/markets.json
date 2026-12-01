@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:42:08.637Z",
+  "updated": "2026-12-01T23:00:50.618Z",
   "headlineCount": 83,
   "sources": [
     {
@@ -22,14 +22,14 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 20
-    },
-    {
-      "name": "Interest rates",
-      "count": 7
+      "count": 15
     },
     {
       "name": "Earnings",
+      "count": 8
+    },
+    {
+      "name": "Interest rates",
       "count": 7
     },
     {
@@ -60,34 +60,94 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 11
+      "count": 9
     },
     {
       "name": "Amazon",
       "count": 4
     },
     {
-      "name": "Alphabet",
-      "count": 2
-    },
-    {
-      "name": "Apple",
-      "count": 1
-    },
-    {
       "name": "Microsoft",
       "count": 1
     },
     {
-      "name": "Meta",
-      "count": 0
+      "name": "Alphabet",
+      "count": 1
     },
     {
       "name": "Tesla",
+      "count": 1
+    },
+    {
+      "name": "Apple",
+      "count": 0
+    },
+    {
+      "name": "Meta",
       "count": 0
     }
   ],
   "latest": [
+    {
+      "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+      "date": "2026-12-01T22:55:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "date": "2026-12-01T22:49:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Today, Dec. 1: Snap Surges as Wells Fargo Raises Price Target on Subscription Revenue Momentum",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-snap-surges-as-wells-fargo-raises-price-target-on-subscription-revenue-momentum/?.tsrc=rss",
+      "date": "2026-12-01T22:47:33.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Rocket Companies Set to Join S&P 500",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-set-join-p-224700941.html?.tsrc=rss",
+      "date": "2026-12-01T22:47:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Morgan Stanley sets a timeline for the next bull run",
+      "link": "https://www.thestreet.com/investing/morgan-stanley-sets-a-timeline-for-the-next-bull-run?.tsrc=rss",
+      "date": "2026-12-01T22:47:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+      "link": "https://www.investing.com/news/stock-market-news/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-100-million-deal-5059757",
+      "date": "2026-12-01T22:36:41.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Rocket Companies shares climb on upcoming S&P 500 inclusion",
+      "link": "https://www.investing.com/news/stock-market-news/rocket-companies-shares-climb-on-upcoming-sp-500-inclusion-5059921",
+      "date": "2026-12-01T22:36:34.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Target and Best Buy offer holiday shoppers a perk Walmart and Amazon don't",
+      "link": "https://www.thestreet.com/retail/target-best-buy-better-holiday-promotions-walmart-amazon?.tsrc=rss",
+      "date": "2026-12-01T22:33:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
+      "link": "https://www.investing.com/news/stock-market-news/bmw-to-pay-237-million-over-us-customs-duties-on-x7-roof-rails-5059893",
+      "date": "2026-12-01T22:30:33.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+      "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
+      "date": "2026-12-01T22:30:20.000Z",
+      "source": "Investing.com"
+    },
     {
       "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
       "link": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
@@ -95,9 +155,15 @@
       "source": "Yahoo Finance"
     },
     {
-      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
-      "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
-      "date": "2026-12-01T22:24:35.000Z",
+      "title": "Midland States Bancorp stock rises on $45M buyback approval",
+      "link": "https://www.investing.com/news/stock-market-news/midland-states-bancorp-stock-rises-on-45m-buyback-approval-5059894",
+      "date": "2026-12-01T22:25:13.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Zip Co eyes split of Australia, US businesses; US unit to seek Nasdaq listing",
+      "link": "https://www.investing.com/news/stock-market-news/zip-co-eyes-split-of-australia-us-businesses-us-unit-to-seek-nasdaq-listing-5059871",
+      "date": "2026-12-01T22:24:21.000Z",
       "source": "Investing.com"
     },
     {
@@ -125,6 +191,12 @@
       "source": "MarketWatch"
     },
     {
+      "title": "Musk Says FSD V15's Leap Is “25 Times,” Not 25%. Tesla's Robotaxi Rivals Should Pay Attention",
+      "link": "https://www.tikr.com/blog/musk-says-fsd-v15s-leap-is-25-times-not-25-teslas-robotaxi-rivals-should-pay-attention?ref=yahoofinance&tlnk=yf-261201-6pfj64r7&.tsrc=rss",
+      "date": "2026-12-01T22:20:30.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
       "link": "https://www.fool.com/investing/2026/12/01/viking-therapeutics-now-has-an-injection-and-a-pill-in-phase-3-is-the-stock-a-buy-near-its-52-week-low/?.tsrc=rss",
       "date": "2026-12-01T22:20:02.000Z",
@@ -135,91 +207,19 @@
       "link": "https://www.investing.com/news/economy-news/excessive-punishment-us-supreme-court-weighs-seizure-of-plane-over-smuggled-beers-5057981",
       "date": "2026-12-01T22:19:50.000Z",
       "source": "Investing.com"
-    },
-    {
-      "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
-      "link": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
-      "date": "2026-12-01T22:19:32.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Amazon settles California hazardous waste claims, to pay $20.6 million",
-      "link": "https://www.investing.com/news/stock-market-news/amazon-settles-california-claims-over-hazardous-waste-disposal-to-pay-more-than-20-million-5059541",
-      "date": "2026-12-01T22:19:18.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Zip Co eyes split of Australia, US businesses; US unit to seek Nasdaq listing",
-      "link": "https://www.investing.com/news/stock-market-news/zip-co-eyes-split-of-australia-us-businesses-us-unit-to-seek-nasdaq-listing-5059871",
-      "date": "2026-12-01T22:18:29.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Guerrilla RF stock falls after announcing 2.5M share offering",
-      "link": "https://www.investing.com/news/stock-market-news/guerrilla-rf-stock-falls-after-announcing-25m-share-offering-5059870",
-      "date": "2026-12-01T22:18:26.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why Infleqtion Stock Soared 10.7% Today",
-      "link": "https://www.fool.com/investing/2026/12/01/why-infleqtion-stock-soared-10-7-today/?.tsrc=rss",
-      "date": "2026-12-01T22:16:52.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/?.tsrc=rss",
-      "date": "2026-12-01T22:15:59.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "LTC Properties stock rises after $180M Prestige loan prepayment",
-      "link": "https://www.investing.com/news/stock-market-news/ltc-properties-stock-rises-after-180m-prestige-loan-prepayment-5059864",
-      "date": "2026-12-01T22:15:56.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
-      "date": "2026-12-01T22:14:03.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "date": "2026-12-01T22:13:12.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Trading Day: A story of AI and economic resilience",
-      "link": "https://www.investing.com/news/economy-news/trading-day-a-story-of-ai-and-economic-resilience-5059838",
-      "date": "2026-12-01T22:12:20.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "EastGroup Properties stock falls after naming new CEO",
-      "link": "https://www.investing.com/news/stock-market-news/eastgroup-properties-stock-falls-after-naming-new-ceo-5059852",
-      "date": "2026-12-01T22:12:03.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Top 3 AI Infrastructure Stocks To Watch In December 2026",
-      "link": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-221115081.html?.tsrc=rss",
-      "date": "2026-12-01T22:11:15.000Z",
-      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
-      "link": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
-      "date": "2026-12-01T22:25:54.000Z",
+      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "date": "2026-12-01T22:49:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
-      "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
-      "date": "2026-12-01T22:24:35.000Z",
+      "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+      "link": "https://www.investing.com/news/stock-market-news/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-100-million-deal-5059757",
+      "date": "2026-12-01T22:36:41.000Z",
       "source": "Investing.com"
     },
     {

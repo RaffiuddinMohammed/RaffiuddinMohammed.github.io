@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T22:48:11.459Z",
+  "checked": "2026-12-01T23:09:02.366Z",
   "services": [
     {
       "name": "Akamai",
@@ -20,6 +20,12 @@
       "note": "Operational, apart from long-running disruption in UAE and Bahrain"
     },
     {
+      "name": "Claude",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://status.claude.com"
+    },
+    {
       "name": "Cloudflare",
       "level": "minor",
       "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -30,6 +36,18 @@
       "level": "ok",
       "note": "All Systems Operational",
       "url": "https://status.digitalocean.com"
+    },
+    {
+      "name": "Discord",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://discordstatus.com"
+    },
+    {
+      "name": "Docker",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.dockerstatus.com"
     },
     {
       "name": "Dropbox",
@@ -86,6 +104,12 @@
       "url": "https://www.redditstatus.com"
     },
     {
+      "name": "Shopify",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.shopifystatus.com"
+    },
+    {
       "name": "Slack",
       "level": "ok",
       "note": "All services operational",
@@ -98,10 +122,22 @@
       "url": "https://www.stripestatus.com"
     },
     {
+      "name": "Twilio",
+      "level": "minor",
+      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
+      "url": "https://status.twilio.com"
+    },
+    {
       "name": "Vercel",
       "level": "ok",
       "note": "All Systems Operational",
       "url": "https://www.vercel-status.com"
+    },
+    {
+      "name": "Zoom",
+      "level": "minor",
+      "note": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+      "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
@@ -120,6 +156,14 @@
       "start": "2026-12-01T20:20:01.712Z",
       "end": "2026-12-01T20:29:18.389Z",
       "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Phone Services in the North America Region",
+      "impact": "minor",
+      "start": "2026-12-01T11:36:36.500-08:00",
+      "end": "2026-12-01T12:09:41.674-08:00",
+      "url": "https://stspg.io/g7qn54jqxkn2"
     },
     {
       "service": "GitHub",
@@ -178,6 +222,22 @@
       "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2"
     },
     {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+      "impact": "minor",
+      "start": "2026-12-01T04:45:29.609-08:00",
+      "end": null,
+      "url": "https://stspg.io/bl75vnhj3bjz"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Meeting AI Summary in EU Region",
+      "impact": "minor",
+      "start": "2026-11-30T23:24:57.380-08:00",
+      "end": "2026-12-01T00:11:19.402-08:00",
+      "url": "https://stspg.io/98hq1m8jvmsy"
+    },
+    {
       "service": "Microsoft 365",
       "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
       "impact": "minor",
@@ -185,6 +245,22 @@
       "observed": true,
       "start": "2026-12-01T07:17:51.241Z",
       "end": null
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Claro Chile",
+      "impact": "minor",
+      "start": "2026-11-30T21:55:20.367-08:00",
+      "end": "2026-12-01T00:52:03.867-08:00",
+      "url": "https://stspg.io/q8hqxwbv81fk"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Marketplace App",
+      "impact": "minor",
+      "start": "2026-11-30T19:37:13.000-08:00",
+      "end": "2026-11-30T20:14:52.796-08:00",
+      "url": "https://stspg.io/zy0rvr9y53bw"
     },
     {
       "service": "Cloudflare",
@@ -203,12 +279,36 @@
       "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1"
     },
     {
+      "service": "Twilio",
+      "title": "Verification Inquiry Creation Failures",
+      "impact": "minor",
+      "start": "2026-11-30T13:08:38.801-08:00",
+      "end": "2026-11-30T14:01:02.754-08:00",
+      "url": "https://stspg.io/t4nrfy1m64ht"
+    },
+    {
       "service": "OpenAI",
       "title": "Elevated errors in ChatGPT",
       "impact": "major",
       "start": "2026-11-30T20:45:58Z",
       "end": "2026-11-30T21:37:34Z",
       "url": "https://status.openai.com"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-30T10:35:37.382-08:00",
+      "end": "2026-12-01T01:07:19.047-08:00",
+      "url": "https://stspg.io/9nd2fns7kj1h"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-30T10:12:01.720-08:00",
+      "end": "2026-11-30T20:28:54.540-08:00",
+      "url": "https://stspg.io/v0xpv34hk838"
     },
     {
       "service": "Fastly",
@@ -228,6 +328,30 @@
       "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz"
     },
     {
+      "service": "Twilio",
+      "title": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-30T09:59:37.246-08:00",
+      "end": "2026-12-01T01:24:33.205-08:00",
+      "url": "https://stspg.io/vdwr1j4yrd4n"
+    },
+    {
+      "service": "Twilio",
+      "title": "Unable to Add Funds via Console",
+      "impact": "minor",
+      "start": "2026-11-30T08:38:02.000-08:00",
+      "end": "2026-12-01T10:06:30.477-08:00",
+      "url": "https://stspg.io/ts4hlyv4yxbl"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to 1&1 Germany",
+      "impact": "minor",
+      "start": "2026-11-30T08:10:43.479-08:00",
+      "end": "2026-11-30T14:31:09.617-08:00",
+      "url": "https://stspg.io/kylzykk72g95"
+    },
+    {
       "service": "OpenAI",
       "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
       "impact": "minor",
@@ -244,12 +368,36 @@
       "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0"
     },
     {
+      "service": "Twilio",
+      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+      "impact": "minor",
+      "start": "2026-11-30T05:45:49.962-08:00",
+      "end": null,
+      "url": "https://stspg.io/mk7xr8wvfwgz"
+    },
+    {
       "service": "Cloudflare",
       "title": "R2 elevated 500 errors",
       "impact": "minor",
       "start": "2026-11-30T12:30:21.123Z",
       "end": "2026-11-30T13:22:10.460Z",
       "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
+    },
+    {
+      "service": "Twilio",
+      "title": "Intermittent Delays Loading Messaging Insights in US1",
+      "impact": "minor",
+      "start": "2026-11-30T00:24:20.922-08:00",
+      "end": "2026-11-30T04:45:29.213-08:00",
+      "url": "https://stspg.io/9cjn5s26dn78"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Orange Israel",
+      "impact": "minor",
+      "start": "2026-11-29T23:58:44.991-08:00",
+      "end": "2026-11-30T09:16:55.321-08:00",
+      "url": "https://stspg.io/5y85d17dy57g"
     },
     {
       "service": "Fastly",
@@ -259,6 +407,14 @@
       "end": "2026-11-30T04:16:00.000Z",
       "endUnknown": true,
       "url": "https://www.fastlystatus.com/incident/379009"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Lycamobile France",
+      "impact": "minor",
+      "start": "2026-11-29T00:15:14.151-08:00",
+      "end": "2026-11-29T02:17:25.593-08:00",
+      "url": "https://stspg.io/mbt8j419mlgl"
     },
     {
       "service": "GitHub",
@@ -285,6 +441,38 @@
       "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3"
     },
     {
+      "service": "Twilio",
+      "title": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-28T09:15:19.000-08:00",
+      "end": "2026-11-28T17:08:08.015-08:00",
+      "url": "https://stspg.io/t7ccw4n8px5w"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
+      "impact": "minor",
+      "start": "2026-11-28T07:30:21.011-08:00",
+      "end": null,
+      "url": "https://stspg.io/8gnhykvbr6sg"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
+      "impact": "minor",
+      "start": "2026-11-28T07:08:32.081-08:00",
+      "end": "2026-11-28T22:05:28.533-08:00",
+      "url": "https://stspg.io/c31gg6w2lqzz"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to MTN Ethiopia",
+      "impact": "minor",
+      "start": "2026-11-28T06:40:46.516-08:00",
+      "end": "2026-11-28T11:49:22.666-08:00",
+      "url": "https://stspg.io/ynhyryz1z671"
+    },
+    {
       "service": "Cloudflare",
       "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
       "impact": "minor",
@@ -309,12 +497,116 @@
       "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb"
     },
     {
+      "service": "Twilio",
+      "title": "Email Delivery Delays to Apple Private Relay Addresses",
+      "impact": "minor",
+      "start": "2026-11-27T20:11:29.257-08:00",
+      "end": "2026-11-28T09:08:29.843-08:00",
+      "url": "https://stspg.io/t6wqb6v4410n"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-27T19:53:11.897-08:00",
+      "end": "2026-11-27T22:39:35.524-08:00",
+      "url": "https://stspg.io/lpls35w8mbw6"
+    },
+    {
+      "service": "Twilio",
+      "title": "MMS Delivery Status From Twilio Long Code to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-27T13:11:02.783-08:00",
+      "end": "2026-11-27T18:07:16.665-08:00",
+      "url": "https://stspg.io/z6kc8xc5l037"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-27T10:30:05.000-08:00",
+      "end": "2026-11-27T20:32:47.255-08:00",
+      "url": "https://stspg.io/3wycnywz5m3h"
+    },
+    {
+      "service": "Twilio",
+      "title": "Issue Affecting Bulk Messaging and Twilio Email",
+      "impact": "minor",
+      "start": "2026-11-27T10:23:24.089-08:00",
+      "end": "2026-11-27T13:14:02.033-08:00",
+      "url": "https://stspg.io/q3vwm7gqy658"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-27T10:05:28.028-08:00",
+      "end": "2026-11-27T20:50:20.894-08:00",
+      "url": "https://stspg.io/vmh0kp4xg1kq"
+    },
+    {
+      "service": "Twilio",
+      "title": "RCS Message Delivery Failures",
+      "impact": "minor",
+      "start": "2026-11-27T09:18:34.621-08:00",
+      "end": "2026-11-27T09:53:47.032-08:00",
+      "url": "https://stspg.io/fqzbq2wdh05w"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-27T09:07:46.858-08:00",
+      "end": "2026-11-27T17:50:17.547-08:00",
+      "url": "https://stspg.io/gyrgw2z3kzpz"
+    },
+    {
+      "service": "Twilio",
+      "title": "MMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-27T08:57:50.744-08:00",
+      "end": "2026-11-27T17:39:50.592-08:00",
+      "url": "https://stspg.io/4ytn0nz8xcgp"
+    },
+    {
+      "service": "Twilio",
+      "title": "MMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "impact": "minor",
+      "start": "2026-11-27T08:53:22.483-08:00",
+      "end": "2026-11-27T16:45:10.000-08:00",
+      "url": "https://stspg.io/jbf2vqmwn628"
+    },
+    {
       "service": "Cloudflare",
       "title": "Cloudflare University website unavailable",
       "impact": "minor",
       "start": "2026-11-27T14:49:03.546Z",
       "end": "2026-11-27T15:05:32.622Z",
       "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Izzi Mexico",
+      "impact": "minor",
+      "start": "2026-11-27T04:10:31.907-08:00",
+      "end": "2026-11-27T11:29:58.494-08:00",
+      "url": "https://stspg.io/xkkw0lh2ttmb"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Vodafone and Tismi United Kingdom",
+      "impact": "minor",
+      "start": "2026-11-27T03:23:46.654-08:00",
+      "end": "2026-11-27T10:45:26.929-08:00",
+      "url": "https://stspg.io/9q03b85kpbc1"
+    },
+    {
+      "service": "Claude",
+      "title": "Degraded performance for Claude Fable 5.2",
+      "impact": "major",
+      "start": "2026-11-27T10:34:01.804Z",
+      "end": "2026-11-27T10:49:33.790Z",
+      "url": "https://stspg.io/n4l14k7m49zw"
     },
     {
       "service": "Akamai",
@@ -325,12 +617,44 @@
       "url": "https://stspg.io/38hb8kv3kqcy"
     },
     {
+      "service": "Twilio",
+      "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States",
+      "impact": "minor",
+      "start": "2026-11-26T18:20:41.299-08:00",
+      "end": "2026-11-27T06:49:01.067-08:00",
+      "url": "https://stspg.io/7hkn8yf0vc8x"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to OneNZ New Zealand",
+      "impact": "minor",
+      "start": "2026-11-26T17:15:26.329-08:00",
+      "end": "2026-11-27T03:23:59.079-08:00",
+      "url": "https://stspg.io/bk5cbp5q1s8j"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
+      "impact": "minor",
+      "start": "2026-11-26T14:16:45.838-08:00",
+      "end": "2026-11-26T19:23:09.624-08:00",
+      "url": "https://stspg.io/x6c34mr50tbd"
+    },
+    {
       "service": "Cloudflare",
       "title": "Cloudflare Dashboard and Cloudflare API service issues",
       "impact": "major",
       "start": "2026-11-26T16:03:50.006Z",
       "end": "2026-11-26T18:17:04.572Z",
       "url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Bahrain",
+      "impact": "minor",
+      "start": "2026-11-26T07:46:20.346-08:00",
+      "end": "2026-11-26T11:31:14.721-08:00",
+      "url": "https://stspg.io/krpzh4mqjsbl"
     },
     {
       "service": "Cloudflare",
@@ -372,6 +696,38 @@
       "start": "2026-11-26T09:26:11.090Z",
       "end": "2026-11-26T10:05:20.593Z",
       "url": "https://www.cloudflarestatus.com/incidents/mkudgr09g9ax"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
+      "impact": "minor",
+      "start": "2026-11-25T23:58:11.604-08:00",
+      "end": "2026-11-27T07:16:14.415-08:00",
+      "url": "https://stspg.io/rwdp0wm7mlfx"
+    },
+    {
+      "service": "Twilio",
+      "title": "Voice Call Post Dial Delay and Failures Between a Subset of Twilio South Africa Phone Numbers and Network Subscribers",
+      "impact": "minor",
+      "start": "2026-11-25T23:41:32.158-08:00",
+      "end": "2026-11-26T10:38:01.586-08:00",
+      "url": "https://stspg.io/0h9sgv6c925j"
+    },
+    {
+      "service": "Twilio",
+      "title": "Delay in Outbound SMS Send",
+      "impact": "minor",
+      "start": "2026-11-25T20:01:45.000-08:00",
+      "end": "2026-11-25T22:17:52.479-08:00",
+      "url": "https://stspg.io/61290pdd6tbv"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Spusu United Kingdom",
+      "impact": "minor",
+      "start": "2026-11-25T16:49:43.425-08:00",
+      "end": "2026-11-25T20:15:08.672-08:00",
+      "url": "https://stspg.io/ymdrx1zttc6m"
     },
     {
       "service": "GitHub",
@@ -422,6 +778,14 @@
       "url": "https://stspg.io/5qj9j0p5g4cr"
     },
     {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Italy",
+      "impact": "minor",
+      "start": "2026-11-25T06:49:12.539-08:00",
+      "end": "2026-11-25T13:34:00.057-08:00",
+      "url": "https://stspg.io/rp96f6745g5j"
+    },
+    {
       "service": "GitHub",
       "title": "MAI Code 2 Degredation",
       "impact": "minor",
@@ -438,12 +802,36 @@
       "url": "https://status.openai.com"
     },
     {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
+      "impact": "minor",
+      "start": "2026-11-25T02:13:57.463-08:00",
+      "end": "2026-11-25T15:00:12.441-08:00",
+      "url": "https://stspg.io/6wckhw8p3c7q"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",
+      "impact": "minor",
+      "start": "2026-11-24T23:31:08.855-08:00",
+      "end": "2026-11-25T00:32:10.385-08:00",
+      "url": "https://stspg.io/0ksyj3jq48yb"
+    },
+    {
       "service": "Cloudflare",
       "title": "Firewall Configuration Delay",
       "impact": "minor",
       "start": "2026-11-25T07:24:35.866Z",
       "end": "2026-11-25T09:11:39.926Z",
       "url": "https://www.cloudflarestatus.com/incidents/xufkpdtfdglk"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Failures from Twilio to Econet Telecom Lesotho",
+      "impact": "minor",
+      "start": "2026-11-24T22:31:58.774-08:00",
+      "end": "2026-11-27T07:26:38.682-08:00",
+      "url": "https://stspg.io/72lmzlvqj3bm"
     },
     {
       "service": "Cloudflare",
@@ -468,6 +856,30 @@
       "start": "2026-11-24T21:54:25.621Z",
       "end": "2026-11-25T00:12:11.962Z",
       "url": "https://www.cloudflarestatus.com/incidents/k8utv1c3ubf2"
+    },
+    {
+      "service": "Twilio",
+      "title": "KYC Onboarding Issues Affecting Voice Call Branding and Spam Labeling",
+      "impact": "minor",
+      "start": "2026-11-24T13:03:06.218-08:00",
+      "end": "2026-11-24T15:48:27.500-08:00",
+      "url": "https://stspg.io/fpn8qm3pmhry"
+    },
+    {
+      "service": "Twilio",
+      "title": "Voice Call Failures from Twilio Phone Numbers to Ireland",
+      "impact": "minor",
+      "start": "2026-11-24T10:41:18.421-08:00",
+      "end": "2026-11-24T20:06:21.937-08:00",
+      "url": "https://stspg.io/pcr7x9y24trq"
+    },
+    {
+      "service": "Claude",
+      "title": "Elevated errors for Claude Haiku 5.5",
+      "impact": "major",
+      "start": "2026-11-24T17:19:31.951Z",
+      "end": "2026-11-24T17:50:42.776Z",
+      "url": "https://stspg.io/n7769lzz1dvy"
     },
     {
       "service": "GitHub",
@@ -502,12 +914,68 @@
       "url": "https://www.cloudflarestatus.com/incidents/no721jcnlrbh"
     },
     {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays and Failures from Twilio to Telekom Germany",
+      "impact": "minor",
+      "start": "2026-11-24T02:24:03.091-08:00",
+      "end": "2026-11-24T07:13:50.400-08:00",
+      "url": "https://stspg.io/038c3lcnyw43"
+    },
+    {
       "service": "Cloudflare",
       "title": "Increased Errors for Durable Objects in Seattle",
       "impact": "minor",
       "start": "2026-11-24T07:25:34.236Z",
       "end": "2026-11-24T08:26:20.047Z",
       "url": "https://www.cloudflarestatus.com/incidents/idlaxmxz4unz"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude for Microsoft 365 add-in missing for some users",
+      "impact": "major",
+      "start": "2026-11-24T00:10:40.018Z",
+      "end": "2026-11-30T20:45:25.173Z",
+      "url": "https://stspg.io/ffdq2qfv8frk"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Receipt Delays from a Subset of Twilio Phone Numbers to Telstra Australia",
+      "impact": "minor",
+      "start": "2026-11-23T15:12:33.757-08:00",
+      "end": "2026-11-23T19:26:34.876-08:00",
+      "url": "https://stspg.io/3b33tn8vdlk0"
+    },
+    {
+      "service": "Twilio",
+      "title": "Intermittent 403 Errors at the Email and Programmable Messaging APIs",
+      "impact": "minor",
+      "start": "2026-11-23T14:17:34.910-08:00",
+      "end": "2026-11-23T16:22:45.635-08:00",
+      "url": "https://stspg.io/zmn4n7p9kjtg"
+    },
+    {
+      "service": "Shopify",
+      "title": "Errors at Online Store Checkout and Point Of Sale Checkout",
+      "impact": "major",
+      "start": "2026-11-23T12:54:00.000-05:00",
+      "end": "2026-11-23T13:47:12.000-05:00",
+      "url": "https://stspg.io/3hqwrkt6w96w"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Vodacom South Africa",
+      "impact": "minor",
+      "start": "2026-11-23T09:37:31.830-08:00",
+      "end": "2026-11-24T06:35:19.076-08:00",
+      "url": "https://stspg.io/91mvmds8qz4y"
+    },
+    {
+      "service": "Twilio",
+      "title": "Emergency Calling Configuration Issues for SIP Domains",
+      "impact": "minor",
+      "start": "2026-11-23T08:28:12.726-08:00",
+      "end": "2026-11-26T12:35:02.321-08:00",
+      "url": "https://stspg.io/cvjkwmkmx7d3"
     },
     {
       "service": "OpenAI",
@@ -526,12 +994,36 @@
       "url": "https://www.cloudflarestatus.com/incidents/00dp7cliyqqt"
     },
     {
+      "service": "Claude",
+      "title": "Elevated errors for multiple models",
+      "impact": "major",
+      "start": "2026-11-23T09:49:22.304Z",
+      "end": "2026-11-23T11:07:41.048Z",
+      "url": "https://stspg.io/q2ptbwdjx31m"
+    },
+    {
       "service": "Cloudflare",
       "title": "Increased HTTP 5xx Errors in Brussels",
       "impact": "minor",
       "start": "2026-11-23T02:34:56.549Z",
       "end": "2026-11-23T02:46:14.797Z",
       "url": "https://www.cloudflarestatus.com/incidents/pnfv9wfy2q4y"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Phone tab on desktop clients",
+      "impact": "minor",
+      "start": "2026-11-22T16:22:55.727-08:00",
+      "end": "2026-11-22T18:56:24.566-08:00",
+      "url": "https://stspg.io/dqmw1j2fr2wy"
+    },
+    {
+      "service": "Twilio",
+      "title": "Gateway API (Lookup API) Failure Increase on Bell Mobility in Canada",
+      "impact": "minor",
+      "start": "2026-11-21T19:50:54.606-08:00",
+      "end": "2026-11-26T19:40:49.602-08:00",
+      "url": "https://stspg.io/tsp4vmj649hp"
     },
     {
       "service": "Cloudflare",
@@ -638,6 +1130,14 @@
       "url": "https://www.cloudflarestatus.com/incidents/5pe5mb9fefi8"
     },
     {
+      "service": "Claude",
+      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "impact": "major",
+      "start": "2026-11-19T09:10:24.815Z",
+      "end": "2026-11-19T09:33:18.884Z",
+      "url": "https://stspg.io/nlb5fptv28h5"
+    },
+    {
       "service": "Cloudflare",
       "title": "Cloudflare Access Issue",
       "impact": "minor",
@@ -676,6 +1176,14 @@
       "start": "2026-11-18T20:35:12.303Z",
       "end": "2026-11-18T23:22:32.893Z",
       "url": "https://www.cloudflarestatus.com/incidents/9zpa7own49hb"
+    },
+    {
+      "service": "Twilio",
+      "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "impact": "minor",
+      "start": "2026-11-18T07:56:21.187-08:00",
+      "end": "2026-11-30T14:35:44.197-08:00",
+      "url": "https://stspg.io/kckjlns5dw48"
     },
     {
       "service": "Cloudflare",
@@ -743,12 +1251,28 @@
       "url": "https://www.fastlystatus.com/incident/378993"
     },
     {
+      "service": "Claude",
+      "title": "Elevated errors affecting the Google Docs connector",
+      "impact": "minor",
+      "start": "2026-11-18T01:13:15.170Z",
+      "end": "2026-11-18T01:44:40.779Z",
+      "url": "https://stspg.io/qz7tfhb7sl68"
+    },
+    {
       "service": "Dropbox",
       "title": "Sign in with Apple is not working as expected for some users",
       "impact": "major",
       "start": "2026-11-17T19:36:39.703Z",
       "end": "2026-11-17T22:16:53.575Z",
       "url": "https://stspg.io/m6867jzjgb18"
+    },
+    {
+      "service": "Claude",
+      "title": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
+      "impact": "major",
+      "start": "2026-11-17T18:55:53.499Z",
+      "end": "2026-11-17T21:51:09.266Z",
+      "url": "https://stspg.io/3tl6h35nnzwm"
     },
     {
       "service": "OpenAI",
@@ -767,6 +1291,46 @@
       "url": "https://stspg.io/9bd5p0mp63f7"
     },
     {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",
+      "impact": "minor",
+      "start": "2026-11-16T23:33:40.121-08:00",
+      "end": "2026-11-17T05:03:50.266-08:00",
+      "url": "https://stspg.io/3hk2mmfjxlp7"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting My Files Functionality in Zoom Hub in US Region",
+      "impact": "minor",
+      "start": "2026-11-16T23:08:43.247-08:00",
+      "end": "2026-11-17T00:41:21.411-08:00",
+      "url": "https://stspg.io/75bkr1786wml"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Outbound SMS due to an underlying carrier issue in the Australia region.",
+      "impact": "minor",
+      "start": "2026-11-16T17:14:19.618-08:00",
+      "end": "2026-11-16T18:36:13.591-08:00",
+      "url": "https://stspg.io/l8xtt0jdrgf0"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service degradation affecting Zoom Calendar service in US and Europe region",
+      "impact": "minor",
+      "start": "2026-11-16T09:17:35.617-08:00",
+      "end": "2026-11-16T09:39:24.125-08:00",
+      "url": "https://stspg.io/p42dltc9b7ny"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Meetings auto-join limited on the Team plan",
+      "impact": "minor",
+      "start": "2026-11-16T15:10:15.167Z",
+      "end": "2026-11-19T02:15:05.834Z",
+      "url": "https://stspg.io/01qq3kzyyqzl"
+    },
+    {
       "service": "GitHub",
       "title": "Incident with Pull Requests",
       "impact": "minor",
@@ -783,12 +1347,52 @@
       "url": "https://stspg.io/p1cwzf1yhftr"
     },
     {
+      "service": "Claude",
+      "title": "Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2",
+      "impact": "major",
+      "start": "2026-11-16T07:49:55.066Z",
+      "end": "2026-11-16T09:04:39.778Z",
+      "url": "https://stspg.io/n18qjkd7dt4q"
+    },
+    {
       "service": "Akamai",
       "title": "Application Load Balancer reporting availability issues",
       "impact": "minor",
       "start": "2026-11-16T03:49:00.200Z",
       "end": "2026-11-16T14:36:40.529Z",
       "url": "https://stspg.io/5lvsz4syndn9"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Events custom domain",
+      "impact": "minor",
+      "start": "2026-11-15T01:34:15.530-08:00",
+      "end": "2026-11-15T01:57:46.006-08:00",
+      "url": "https://stspg.io/47krtvpb5txr"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Workflow Service",
+      "impact": "minor",
+      "start": "2026-11-14T19:36:28.223-08:00",
+      "end": "2026-11-14T22:26:18.879-08:00",
+      "url": "https://stspg.io/ykwyrzn57ydz"
+    },
+    {
+      "service": "Claude",
+      "title": "Some users unable to sign up with Apple on the Claude iOS app",
+      "impact": "major",
+      "start": "2026-11-14T07:11:36.117Z",
+      "end": "2026-11-16T19:52:36.590Z",
+      "url": "https://stspg.io/4858wf40dx89"
+    },
+    {
+      "service": "Claude",
+      "title": "Elevated purchasing errors on claude.ai",
+      "impact": "major",
+      "start": "2026-11-14T02:54:33.309Z",
+      "end": "2026-11-14T04:23:05.193Z",
+      "url": "https://stspg.io/qqf00d9r7pm4"
     },
     {
       "service": "GitHub",
@@ -815,6 +1419,14 @@
       "url": "https://stspg.io/qzj7qjdcr8jc"
     },
     {
+      "service": "Claude",
+      "title": "Elevated errors on claude.ai, the Claude API, and Claude Code",
+      "impact": "major",
+      "start": "2026-11-13T13:09:50.199Z",
+      "end": "2026-11-13T15:38:49.356Z",
+      "url": "https://stspg.io/264r547qtkky"
+    },
+    {
       "service": "Microsoft 365",
       "title": "Users may be unable to access or perform several actions in Microsoft 365 services",
       "impact": "minor",
@@ -822,6 +1434,22 @@
       "observed": true,
       "start": "2026-11-13T10:56:00.670Z",
       "end": "2026-11-15T09:56:37.997Z"
+    },
+    {
+      "service": "Claude",
+      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+      "impact": "major",
+      "start": "2026-11-13T09:58:58.057Z",
+      "end": "2026-11-13T11:58:45.647Z",
+      "url": "https://stspg.io/6kqyd0c5b1gr"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Phone Calls in China Region",
+      "impact": "minor",
+      "start": "2026-11-13T01:45:37.000-08:00",
+      "end": "2026-11-13T08:53:35.722-08:00",
+      "url": "https://stspg.io/7s0ygj0dbwms"
     },
     {
       "service": "Akamai",
@@ -864,6 +1492,14 @@
       "url": "https://stspg.io/lr8v4v8t7gs2"
     },
     {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Microsoft Integrations due to an underlying vendor issue.",
+      "impact": "minor",
+      "start": "2026-11-12T11:24:50.506-08:00",
+      "end": "2026-11-14T01:12:49.327-08:00",
+      "url": "https://stspg.io/jth16cll1kcf"
+    },
+    {
       "service": "GitHub",
       "title": "Incident with Webhooks API",
       "impact": "minor",
@@ -880,12 +1516,28 @@
       "url": "https://status.openai.com"
     },
     {
+      "service": "Claude",
+      "title": "Elevated errors affecting the Microsoft 365 connector",
+      "impact": "major",
+      "start": "2026-11-12T17:52:44.934Z",
+      "end": "2026-11-13T21:49:44.029Z",
+      "url": "https://stspg.io/m0rbx38nmy1c"
+    },
+    {
       "service": "OpenAI",
       "title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
       "impact": "minor",
       "start": "2026-11-12T08:52:35Z",
       "end": "2026-11-12T09:25:12Z",
       "url": "https://status.openai.com"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Outbound SMS Messages for a subset of users in the US region",
+      "impact": "minor",
+      "start": "2026-11-11T18:21:49.265-08:00",
+      "end": "2026-11-11T20:45:37.527-08:00",
+      "url": "https://stspg.io/4p9rlpt9fv4v"
     },
     {
       "service": "OpenAI",
@@ -928,6 +1580,14 @@
       "url": "https://stspg.io/16064cy91gh1"
     },
     {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Conference Room Connector Services Endpoints in the AMS region.",
+      "impact": "minor",
+      "start": "2026-11-10T12:25:54.798-08:00",
+      "end": "2026-11-10T15:00:55.296-08:00",
+      "url": "https://stspg.io/g78vk6sd3w42"
+    },
+    {
       "service": "GitHub",
       "title": "Incident with Git Operations and Pull Requests",
       "impact": "major",
@@ -968,6 +1628,14 @@
       "url": "https://stspg.io/7yw63xl9ztrv"
     },
     {
+      "service": "Discord",
+      "title": "Connectivity Issue w/ Discord's Homepage and Marketing Sites",
+      "impact": "major",
+      "start": "2026-11-09T09:05:03.041-08:00",
+      "end": "2026-11-09T09:05:03.172-08:00",
+      "url": "https://stspg.io/0yjb58zpq48y"
+    },
+    {
       "service": "GitHub",
       "title": "Incident with Webhooks and Actions",
       "impact": "major",
@@ -982,6 +1650,14 @@
       "start": "2026-11-09T05:59:07.851Z",
       "end": "2026-11-09T09:09:56.174Z",
       "url": "https://stspg.io/jztczfplj6yb"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Inbound SMS Service in the AU region",
+      "impact": "minor",
+      "start": "2026-11-08T16:07:48.240-08:00",
+      "end": "2026-11-08T17:08:13.169-08:00",
+      "url": "https://stspg.io/kvsn81c4blyx"
     },
     {
       "service": "OpenAI",
@@ -1000,12 +1676,28 @@
       "url": "https://stspg.io/5yt31mfmyc6p"
     },
     {
+      "service": "Claude",
+      "title": "Degraded performance for Claude Fable 5.1",
+      "impact": "minor",
+      "start": "2026-11-08T08:28:32.818Z",
+      "end": "2026-11-08T08:54:43.667Z",
+      "url": "https://stspg.io/3m3q1nwb142k"
+    },
+    {
       "service": "npm",
       "title": "Minor issues impacting package publish",
       "impact": "minor",
       "start": "2026-11-07T14:28:25.152Z",
       "end": "2026-11-07T15:05:04.230Z",
       "url": "https://stspg.io/tf64mpt4xjfv"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Mail, Calendar and Scheduler.",
+      "impact": "minor",
+      "start": "2026-11-05T19:32:15.277-08:00",
+      "end": "2026-11-05T21:09:23.146-08:00",
+      "url": "https://stspg.io/n6ft1fxrgkw3"
     },
     {
       "service": "GitHub",
@@ -1086,6 +1778,14 @@
       "start": "2026-11-03T20:57:14.438Z",
       "end": "2026-11-03T22:41:03.289Z",
       "url": "https://stspg.io/n478rfsspcmr"
+    },
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Outbound MMS Services in the US region",
+      "impact": "minor",
+      "start": "2026-11-03T09:18:52.073-08:00",
+      "end": "2026-11-03T17:10:18.439-08:00",
+      "url": "https://stspg.io/d46nxybl90r5"
     },
     {
       "service": "GitHub",
