@@ -546,7 +546,14 @@ dialog.mail::backdrop { background: rgba(10, 10, 12, .45); backdrop-filter: blur
 .lvl-ok .st-word { color: var(--muted); }
 .st-note { font-size: .82rem; color: var(--text-2); overflow-wrap: anywhere; }
 .status-tile.lvl-major { background: color-mix(in srgb, var(--major) 8%, var(--surface)); }
-.status-tile.lvl-minor { background: color-mix(in srgb, var(--minor) 7%, var(--surface)); }
+/* Outage watch tiles: any problem is red and flashing, like the outage pill (no amber) */
+.status-tile.lvl-minor, .svc-panel.lvl-minor { --lvl: var(--major); }
+.status-tile.lvl-minor { background: color-mix(in srgb, var(--major) 8%, var(--surface)); }
+.status-tile.lvl-minor, .status-tile.lvl-major { animation: tile-flash 1.4s ease-in-out infinite; }
+@keyframes tile-flash { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--major) 0%, transparent); border-color: var(--major); }
+  50% { box-shadow: 0 0 0 2px color-mix(in srgb, var(--major) 75%, transparent), 0 0 18px color-mix(in srgb, var(--major) 45%, transparent);
+        border-color: color-mix(in srgb, var(--major) 45%, var(--surface)); } }
+@media (prefers-reduced-motion: reduce) { .status-tile.lvl-minor, .status-tile.lvl-major { animation: none; box-shadow: 0 0 0 1px var(--major); } }
 .tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 2px 8px; border-radius: 999px; margin-right: 6px;
   color: var(--lvl); background: color-mix(in srgb, var(--lvl) 14%, transparent); }
 .outage-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 14px; font-size: .85rem; }
