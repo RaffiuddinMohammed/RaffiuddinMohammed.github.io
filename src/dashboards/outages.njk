@@ -94,7 +94,7 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
       li.className = `lvl-${t.dataset.level}`; li.append(a, document.createTextNode(t.dataset.note ? ` · ${t.dataset.note}` : ''));
       return li;
     }));
-    if (scroll) log.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    if (scroll) window.scrollTo({ top: 0, behavior: 'auto' }); // open at the top: the red tiles come first
   }
   function apply(scroll) {
     panel.querySelector('.svc-down').hidden = true; panel.querySelector('.fav').style.display = '';
