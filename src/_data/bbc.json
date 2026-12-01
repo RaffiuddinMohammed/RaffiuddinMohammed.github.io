@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T22:32:50.908Z",
-  "totalStories": 258,
+  "updated": "2026-12-01T22:42:09.333Z",
+  "totalStories": 259,
   "sections": [
     {
       "name": "UK",
@@ -8,7 +8,7 @@
     },
     {
       "name": "World",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Business",
@@ -77,7 +77,7 @@
       "count": 5
     },
     {
-      "word": "rain",
+      "word": "staff",
       "count": 5
     }
   ],
@@ -96,16 +96,16 @@
       },
       "stories": [
         {
+          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+          "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-01T22:35:27.000Z"
+        },
+        {
           "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
           "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
           "section": "UK",
           "date": "2026-12-01T22:31:28.000Z"
-        },
-        {
-          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-          "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-          "section": "UK",
-          "date": "2026-12-01T21:07:00.000Z"
         },
         {
           "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
@@ -595,6 +595,18 @@
   ],
   "latest": [
     {
+      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+      "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T22:35:27.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T22:32:29.000Z",
+      "section": "World"
+    },
+    {
       "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
       "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T22:31:28.000Z",
@@ -611,12 +623,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T21:10:26.000Z",
       "section": "World"
-    },
-    {
-      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-      "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T21:07:00.000Z",
-      "section": "UK"
     },
     {
       "title": "Tech Life",
@@ -659,12 +665,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T18:48:26.000Z",
       "section": "Politics"
-    },
-    {
-      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-      "link": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T18:32:36.000Z",
-      "section": "UK"
     }
   ]
 }

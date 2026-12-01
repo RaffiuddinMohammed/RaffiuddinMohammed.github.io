@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:32:49.666Z",
+  "updated": "2026-12-01T22:42:08.637Z",
   "headlineCount": 83,
   "sources": [
     {
@@ -45,14 +45,6 @@
       "count": 2
     },
     {
-      "name": "Inflation",
-      "count": 2
-    },
-    {
-      "name": "Jobs",
-      "count": 2
-    },
-    {
       "name": "Trade and tariffs",
       "count": 0
     },
@@ -68,7 +60,7 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Amazon",
@@ -96,6 +88,12 @@
     }
   ],
   "latest": [
+    {
+      "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
+      "link": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
+      "date": "2026-12-01T22:25:54.000Z",
+      "source": "Yahoo Finance"
+    },
     {
       "title": "Parents sue Google to bar Gemini AI tools from classrooms",
       "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
@@ -209,26 +207,20 @@
       "link": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-221115081.html?.tsrc=rss",
       "date": "2026-12-01T22:11:15.000Z",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-nio-sinks-on-weaker-fourth-quarter-revenue-outlook/?.tsrc=rss",
-      "date": "2026-12-01T22:09:54.000Z",
-      "source": "Yahoo Finance"
     }
   ],
   "featured": [
+    {
+      "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
+      "link": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
+      "date": "2026-12-01T22:25:54.000Z",
+      "source": "Yahoo Finance"
+    },
     {
       "title": "Parents sue Google to bar Gemini AI tools from classrooms",
       "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
       "date": "2026-12-01T22:24:35.000Z",
       "source": "Investing.com"
-    },
-    {
-      "title": "Jensen Huang's Denny's Plaque Still Says $1 Trillion. It's Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
-      "link": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
-      "date": "2026-12-01T22:23:00.000Z",
-      "source": "Yahoo Finance"
     },
     {
       "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",

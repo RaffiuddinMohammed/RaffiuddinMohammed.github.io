@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:40:02.856Z",
+  "updated": "2026-12-01T22:48:11.411Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -10576,7 +10576,7 @@
     },
     {
       "date": "2026-12-01",
-      "totalStories": 258,
+      "totalStories": 259,
       "sections": [
         {
           "name": "UK",
@@ -10584,7 +10584,7 @@
         },
         {
           "name": "World",
-          "count": 17
+          "count": 18
         },
         {
           "name": "Business",
@@ -10656,16 +10656,16 @@
           },
           "stories": [
             {
+              "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+              "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T22:35:27.000Z"
+            },
+            {
               "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
               "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
               "section": "UK",
               "date": "2026-12-01T22:31:28.000Z"
-            },
-            {
-              "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-              "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-              "section": "UK",
-              "date": "2026-12-01T21:07:00.000Z"
             },
             {
               "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
@@ -11119,6 +11119,16 @@
       ],
       "topHeadlines": [
         {
+          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+          "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+          "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
           "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
           "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
           "section": "UK"
@@ -11132,33 +11142,23 @@
           "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
           "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
           "section": "World"
-        },
-        {
-          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-          "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-          "section": "UK"
-        },
-        {
-          "title": "Tech Life",
-          "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-          "section": "Technology"
         }
       ],
       "hnTop": [
         {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
           "url": "https://www.aboutamazon.com/amazon-ergo",
-          "points": 657
+          "points": 687
         },
         {
           "title": "Cryptopocalypse",
           "url": "https://www.argmin.net/p/cryptopocalypse",
-          "points": 398
+          "points": 405
         },
         {
-          "title": "Goals don't work. Rely on your values",
-          "url": "https://adam.ci/train/goals-do-not-work/",
-          "points": 375
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "points": 382
         }
       ]
     }
