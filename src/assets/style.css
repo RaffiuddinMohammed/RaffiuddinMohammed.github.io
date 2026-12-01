@@ -76,6 +76,7 @@ section { padding: 32px 0; }
 
 .grid { display: grid; gap: 16px; }
 .grid.three { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.grid.four { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 .grid.two { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; box-shadow: var(--shadow); min-width: 0; }
 a.card { color: inherit; display: block; transition: border-color .15s; }
@@ -974,6 +975,20 @@ a.project { color: inherit; } a.project:hover { text-decoration: none; }
 .platforms svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .platforms svg.brand-ico { fill: currentColor; stroke: none; }
 .platforms .pf-and svg { width: 22px; height: 22px; }
+/* Home: one quiet line of live status under the hero, linking to Outage watch */
+.live-pill { display: flex; width: fit-content; align-items: center; gap: 10px; margin: 0 0 18px; padding: 7px 14px 7px 12px;
+  border: 1px solid color-mix(in srgb, var(--lvl) 45%, var(--border)); border-radius: 999px; font-size: .88rem; color: var(--text-2);
+  background: color-mix(in srgb, var(--lvl) 8%, var(--surface)); text-decoration: none; max-width: 100%; }
+.live-pill b { color: var(--text); }
+.live-pill .lp-body { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; min-width: 0; }
+@media (max-width: 640px) { .live-pill { border-radius: 14px; padding: 9px 14px 9px 12px; font-size: .85rem; } .live-pill .lp-when { flex-basis: 100%; } }
+.live-pill .lp-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--lvl); flex: none; box-shadow: 0 0 0 0 var(--lvl); animation: lp-pulse 2s infinite; }
+.live-pill .lp-when { color: var(--muted); font-size: .8rem; }
+.live-pill .arr { color: var(--lvl); transition: transform .2s; }
+.live-pill:hover { border-color: var(--lvl); }
+.live-pill:hover .arr { transform: translateX(3px); }
+@keyframes lp-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--lvl) 60%, transparent); } 70%, 100% { box-shadow: 0 0 0 7px transparent; } }
+@media (prefers-reduced-motion: reduce) { .live-pill .lp-dot { animation: none; } .live-pill .arr { transition: none; } }
 .platforms .pf-web { color: var(--ink1); } .platforms .pf-ios { color: var(--ink2); } .platforms .pf-and { color: var(--ink3); }
 @media (max-width: 560px) { .platforms > span { padding: 8px 12px; font-size: .92rem; } .platforms .pf-label { display: none; }
   .platforms > span.pf-web { border-radius: 12.5px 0 0 12.5px; } }
@@ -1072,3 +1087,49 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: .7
   .data-tick-set { flex-wrap: wrap; row-gap: 4px; }
 }
 .tl-note { font-size: .8rem; margin: 10px 0 0; }
+
+/* ---------- State of the internet (world map) ---------- */
+:root { --maint: #4f8fd9; }
+.lvl-maint { --lvl: var(--maint); }
+.nm-notices { list-style: none; margin: 0; padding: 0; }
+.nm-notices li { padding: 8px 0; border-top: 1px solid var(--border); }
+.nm-notices li:first-child { border-top: 0; }
+.netmap-card { padding: 16px 16px 12px; }
+.nm-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 10px; }
+.nm-key { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; margin: 0; padding: 0; font-size: .8rem; color: var(--text-2); }
+.nm-key li { display: inline-flex; align-items: center; gap: 6px; }
+.nm-key i { width: 9px; height: 9px; border-radius: 50%; background: var(--lvl); display: inline-block; }
+.nm-key i.nm-sq { border-radius: 2px; background: transparent; border: 2px solid var(--text-2); width: 9px; height: 9px; box-sizing: border-box; }
+.nm-filter { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; padding: 2px; }
+.nm-filter button { font: inherit; font-size: .8rem; font-weight: 600; border: 0; background: none; color: var(--text-2); padding: 4px 12px; border-radius: 999px; cursor: pointer; }
+.nm-filter button[aria-pressed="true"] { background: var(--c1); color: #fff; }
+.netmap { position: relative; margin: 0; }
+.nm-svg { display: block; width: 100%; height: auto; }
+.nm-land path { fill: color-mix(in srgb, var(--muted) 38%, transparent); }
+.nm-pt { cursor: pointer; outline: none; }
+.nm-pt .nm-dot { fill: var(--lvl); stroke: var(--surface); stroke-width: .8; transition: opacity .2s; }
+.nm-pt.lvl-ok .nm-dot { opacity: .75; }
+.nm-pt.aws .nm-dot { stroke: var(--text); stroke-width: 1.2; }
+.nm-pt.aws.lvl-ok .nm-dot { fill: color-mix(in srgb, var(--ok) 70%, var(--surface)); }
+.nm-pt.fastly .nm-dot { stroke: var(--c4); stroke-width: 1; }
+.nm-pt.fastly.lvl-ok .nm-dot { opacity: .85; }
+.nm-pt .nm-notice { fill: none; stroke: var(--c1); stroke-width: 1.1; opacity: .7; }
+.nm-key i.nm-dm { border-radius: 1px; transform: rotate(45deg) scale(.85); background: var(--ok); outline: 1.5px solid var(--c4); }
+.nm-key i.nm-ring { background: transparent; border: 1.5px solid var(--c1); box-sizing: border-box; }
+.netmap.only-bad .nm-pt.has-notice.lvl-ok { opacity: .08; }
+.nm-pt .nm-halo { fill: var(--lvl); opacity: .25; transform-box: fill-box; transform-origin: center; animation: nm-ping 2.4s ease-out infinite; }
+.nm-pt:hover .nm-dot, .nm-pt:focus-visible .nm-dot { stroke: var(--text); stroke-width: 1.6; opacity: 1; }
+.netmap.only-bad .nm-pt.lvl-ok, .netmap.only-bad .nm-pt.lvl-maint { opacity: .08; pointer-events: none; }
+@keyframes nm-ping { 0% { transform: scale(.6); opacity: .45; } 100% { transform: scale(1.9); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .nm-pt .nm-halo { animation: none; } }
+.nm-tip-name { font-weight: 700; color: var(--text); }
+.nm-tip-st { font-weight: 600; color: var(--lvl); }
+.nm-tip-ev { color: var(--text-2); max-width: 260px; white-space: normal; }
+.stat .value small { font-size: .9rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.stat.lvl-minor { border-left: 4px solid var(--minor); } .stat.lvl-major { border-left: 4px solid var(--major); }
+@media (max-width: 640px) {
+  .netmap { overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+  .nm-svg { width: 760px; max-width: none; }
+}
+.nm-swipe { display: none; margin: 0 0 6px; } @media (max-width: 640px) { .nm-swipe { display: block; } }
+.badge.new { color: #241a00; background: var(--c5); }

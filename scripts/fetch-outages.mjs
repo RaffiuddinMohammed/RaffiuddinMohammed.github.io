@@ -4,6 +4,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { fastly as fastlyStatus, FASTLY_URL } from './fastly.mjs';
 
 const run = promisify(execFile);
 const FILE = new URL('../src/_data/outages.json', import.meta.url);
@@ -87,6 +88,20 @@ async function slack() {
   };
 }
 
+// Fastly has no API; fastly.mjs reads its status page. Notices (advisories, migrations) never count as problems.
+async function fastly() {
+  const f = await fastlyStatus();
+  const open = f.incidents.filter((i) => !i.end);
+  const bad = f.pops.filter((p) => p.level === 'minor' || p.level === 'major');
+  const level = open.some((i) => i.impact === 'major') || bad.some((p) => p.level === 'major') ? 'major' : open.length || bad.length ? 'minor' : 'ok';
+  return {
+    service: { name: 'Fastly', level, url: FASTLY_URL,
+      note: open[0]?.title ?? (bad.length ? `${bad.length} data centre${bad.length > 1 ? 's' : ''} degraded` : 'All services operational') },
+    incidents: f.incidents.filter((i) => Date.parse(i.start) > since)
+      .map(({ title, impact, start, end, endUnknown, url }) => ({ service: 'Fastly', title, impact, start, end, endUnknown, url })),
+  };
+}
+
 // AWS Health only lists open events (resolved ones drop off), so like M365/Slack its history is our own log.
 // The feed is UTF-16 JSON. status 3 = disruption, lower = degraded/informational. An event with no update
 // for a week is a long-running regional problem (UAE + Bahrain since March 2026), not news: it is named
@@ -114,8 +129,8 @@ let prev = {};
 try { prev = JSON.parse(await readFile(FILE)); } catch {}
 const now = new Date().toISOString();
 
-const jobs = [microsoft(), aws(), ...STATUSPAGE.map(statuspage), google(), slack()];
-const names = ['Microsoft 365', 'AWS', ...STATUSPAGE.map(([n]) => n), 'Google Cloud', 'Slack'];
+const jobs = [microsoft(), aws(), ...STATUSPAGE.map(statuspage), fastly(), google(), slack()];
+const names = ['Microsoft 365', 'AWS', ...STATUSPAGE.map(([n]) => n), 'Fastly', 'Google Cloud', 'Slack'];
 const results = await Promise.allSettled(jobs);
 
 const services = [], incidents = [];

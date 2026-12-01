@@ -19,6 +19,14 @@ description: "Raffiuddin Mohammed, London: delivery lead, project manager, Scrum
         <span class="pf pf-ios"><svg class="brand-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>iOS</span>
         <span class="pf pf-and"><svg class="brand-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084.0332-.1653.0667-.2441.1016L5.3203 5.5745a.6466.6466 0 0 0-.8984-.2383.6455.6455 0 0 0-.2324.8867l1.9941 3.4434C2.7283 11.4805 1.7012 14.3233 1.5 16.7891h21c-.2012-2.4658-1.2283-5.3086-4.6836-7.123l1.9922-3.4434a.6455.6455 0 0 0-.2324-.8867.6466.6466 0 0 0-.8984.2383l-.0383.0039zM6.9805 12.832a.8711.8711 0 0 1 .873.873.8711.8711 0 0 1-.873.8711.8711.8711 0 0 1-.871-.871.8711.8711 0 0 1 .871-.873zm10.039 0a.8711.8711 0 0 1 .871.873.8711.8711 0 0 1-.871.8711.8711.8711 0 0 1-.873-.871.8711.8711 0 0 1 .873-.873z"/></svg>Android</span>
       </div>
+      {% if outages.services %}{% set up = (outages.services | atLevel('ok')).length %}{% set probs = [] %}{% set worst = 'ok' %}
+      {% for o in outages.services %}{% if o.level != 'ok' %}{% set probs = (probs.push(o.name), probs) %}{% if o.level == 'major' or worst == 'ok' %}{% set worst = o.level %}{% endif %}{% endif %}{% endfor %}
+      <a class="live-pill lvl-{{ worst }}" href="/dashboards/outages/">
+        <span class="lp-dot" aria-hidden="true"></span>
+        <span class="lp-body"><span><b>Live:</b> {% if probs.length %}{{ probs | join(', ') }} {{ 'is' if probs.length == 1 else 'are' }} having problems · {% endif %}{{ up }} of {{ outages.services.length }} services up</span>
+          <span class="lp-when">checked <time datetime="{{ outages.checked }}" data-ago>{{ outages.checked | ago }}</time></span></span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>{% endif %}
       <p class="lede">I run releases from ticket to production, and built the test automation that checks every one of them: on a schedule, across staging and production, with results in Slack before anyone asks.</p>
       <div class="actions">
         {% if site.email %}<button type="button" class="btn primary" data-email-open aria-haspopup="dialog">Talk to me <span class="arr" aria-hidden="true">→</span></button>{% endif %}
@@ -110,9 +118,9 @@ description: "Raffiuddin Mohammed, London: delivery lead, project manager, Scrum
     <div class="data-tick" aria-label="Today's numbers from {{ site.dataBrand }}">
       <div class="data-tick-run">
         {% for r in [1, 2] %}<span class="data-tick-set"{% if r == 2 %} aria-hidden="true"{% endif %}>
+          {% if outages.services %}<span><b>Outages</b>{{ okCount }} of {{ outages.services.length }} services up{% if downNow.length %} · {{ downNow | join(', ') }} reporting problems{% endif %}</span>{% endif %}
           {% if markets.yields %}<span><b>Markets</b>US 10-year yield {{ markets.yields.latest.y10.toFixed(2) }}%</span>{% endif %}
           {% if markets.themes and markets.themes[0].count %}<span><b>Theme</b>{{ markets.themes[0].name }}</span>{% endif %}
-          {% if outages.services %}<span><b>Outages</b>{{ okCount }} of {{ outages.services.length }} services up{% if downNow.length %} · {{ downNow | join(', ') }} reporting problems{% endif %}</span>{% endif %}
           {% if bbc.totalStories %}<span><b>Headlines</b>{{ bbc.totalStories | num }} BBC stories today</span>{% endif %}
           {% if insights.leader %}<span><b>World</b>Top news topic: {{ insights.leader.label }}</span>{% endif %}
           {% if hn.stories and hn.stories[0] %}<span><b>Tech</b>Hacker News top story: {{ hn.stories[0].points | num }} points</span>{% endif %}

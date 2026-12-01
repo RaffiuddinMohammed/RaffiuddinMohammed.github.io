@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T15:04:20.089Z",
+  "checked": "2026-12-01T22:00:36.842Z",
   "services": [
     {
       "name": "Akamai",
@@ -38,6 +38,12 @@
       "url": "https://status.dropbox.com"
     },
     {
+      "name": "Fastly",
+      "level": "ok",
+      "url": "https://www.fastlystatus.com",
+      "note": "All services operational"
+    },
+    {
       "name": "Figma",
       "level": "ok",
       "note": "All Systems Operational",
@@ -46,7 +52,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Increased latency for GitHub notifications",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -69,8 +75,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -100,11 +106,59 @@
   ],
   "incidents": [
     {
+      "service": "GitHub",
+      "title": "Increased latency for GitHub notifications",
+      "impact": "major",
+      "start": "2026-12-01T21:27:08.743Z",
+      "end": null,
+      "url": "https://stspg.io/y5qt5d0rtsxh"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Workers API Availabiity",
+      "impact": "minor",
+      "start": "2026-12-01T20:20:01.712Z",
+      "end": "2026-12-01T20:29:18.389Z",
+      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy"
+    },
+    {
+      "service": "GitHub",
+      "title": "Intermittent Issues with Release Downloads",
+      "impact": "minor",
+      "start": "2026-12-01T18:47:18.003Z",
+      "end": "2026-12-01T20:27:42.696Z",
+      "url": "https://stspg.io/f3bpwqxlk6tb"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Degraded performance with Dots and Chat",
+      "impact": "minor",
+      "start": "2026-12-01T18:08:38Z",
+      "end": "2026-12-01T19:03:57Z",
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Eastern North America",
+      "impact": "minor",
+      "start": "2026-12-01T17:03:23.795Z",
+      "end": "2026-12-01T17:56:15.818Z",
+      "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv"
+    },
+    {
+      "service": "GitHub",
+      "title": "Temporary degradation of Copilot Connectors (Preview)",
+      "impact": "minor",
+      "start": "2026-12-01T16:18:02.293Z",
+      "end": "2026-12-01T16:59:04.772Z",
+      "url": "https://stspg.io/g5s9k33j80fq"
+    },
+    {
       "service": "OpenAI",
       "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
       "impact": "minor",
       "start": "2026-12-01T14:43:33Z",
-      "end": null,
+      "end": "2026-12-01T15:18:04Z",
       "url": "https://status.openai.com"
     },
     {
@@ -157,6 +211,15 @@
       "url": "https://status.openai.com"
     },
     {
+      "service": "Fastly",
+      "title": "Impacted Performance in Amsterdam (RTM)",
+      "impact": "minor",
+      "start": "2026-11-30T18:08:00.000Z",
+      "end": "2026-11-30T18:08:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379013"
+    },
+    {
       "service": "Cloudflare",
       "title": "Network Performance Issues in Paris, France",
       "impact": "minor",
@@ -187,6 +250,15 @@
       "start": "2026-11-30T12:30:21.123Z",
       "end": "2026-11-30T13:22:10.460Z",
       "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
+    },
+    {
+      "service": "Fastly",
+      "title": "Performance Impact in Multiple Locations",
+      "impact": "minor",
+      "start": "2026-11-30T04:16:00.000Z",
+      "end": "2026-11-30T04:16:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379009"
     },
     {
       "service": "GitHub",
@@ -275,6 +347,15 @@
       "start": "2026-11-26T14:19:51.141Z",
       "end": "2026-11-26T18:07:04.835Z",
       "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq"
+    },
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Sofia (SOF)",
+      "impact": "minor",
+      "start": "2026-11-26T12:14:00.000Z",
+      "end": "2026-11-26T12:14:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379006"
     },
     {
       "service": "Cloudflare",
@@ -646,19 +727,20 @@
     },
     {
       "service": "Cloudflare",
-      "title": "Elevated 5xx error rates and latency in Mumbai",
-      "impact": "minor",
-      "start": "2026-11-18T04:05:37.087Z",
-      "end": "2026-11-18T03:04:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/pi6wgeh78wsn"
-    },
-    {
-      "service": "Cloudflare",
       "title": "Network Performance Issues in Paris",
       "impact": "minor",
       "start": "2026-11-18T03:39:01.644Z",
       "end": "2026-11-18T04:51:31.574Z",
       "url": "https://www.cloudflarestatus.com/incidents/k3r9i5tbre4i"
+    },
+    {
+      "service": "Fastly",
+      "title": "North America with Possible Impact",
+      "impact": "minor",
+      "start": "2026-11-18T01:50:00.000Z",
+      "end": "2026-11-18T01:50:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/378993"
     },
     {
       "service": "Dropbox",
@@ -683,14 +765,6 @@
       "start": "2026-11-17T17:40:53.132Z",
       "end": "2026-11-21T00:04:06.000Z",
       "url": "https://stspg.io/9bd5p0mp63f7"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Errors and stalled predictions on some models",
-      "impact": "minor",
-      "start": "2026-11-17T15:02:47.698Z",
-      "end": "2026-11-18T03:23:23.095Z",
-      "url": "https://www.cloudflarestatus.com/incidents/sv9tnfpjiojf"
     },
     {
       "service": "GitHub",
@@ -1020,14 +1094,6 @@
       "start": "2026-11-03T13:25:19.620Z",
       "end": "2026-11-03T13:56:18.729Z",
       "url": "https://stspg.io/h1xqhrcn5gqn"
-    },
-    {
-      "service": "OpenAI",
-      "title": "File upload errors in ChatGPT",
-      "impact": "minor",
-      "start": "2026-11-03T00:46:58Z",
-      "end": "2026-11-03T05:39:36Z",
-      "url": "https://status.openai.com"
     },
     {
       "service": "GitHub",

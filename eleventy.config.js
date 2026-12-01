@@ -37,8 +37,24 @@ export default function (cfg) {
   cfg.addFilter('serviceLinks', (rows) => rows.map((r) => ({ ...r, href: `#service=${encodeURIComponent(r.label)}` })));
   // RSS: one entry when an incident starts and another when it is resolved, newest first
   cfg.addFilter('outageEvents', (list, n) => (list ?? [])
-    .flatMap((i) => [{ ...i, kind: 'start', at: i.start }, ...(i.end ? [{ ...i, kind: 'end', at: i.end }] : [])])
+    .flatMap((i) => [{ ...i, kind: 'start', at: i.start }, ...(i.end && !i.endUnknown ? [{ ...i, kind: 'end', at: i.end }] : [])])
     .sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, n));
+  // State of the internet: incidents per city/region over the last `days`, most first (one incident can hit several cities)
+  cfg.addFilter('netRanking', (nm, days = 30) => {
+    const from = Date.now() - days * 864e5;
+    // Cloudflare and Fastly both name sites by airport code, so the key carries the provider too
+    const names = Object.fromEntries([...(nm?.cloudflare ?? []).map((p) => [`Cloudflare:${p.code}`, `${p.name.split(',')[0]} · Cloudflare`]),
+      ...(nm?.fastly ?? []).map((p) => [`Fastly:${p.code}`, `${p.name} · Fastly`]),
+      ...(nm?.aws ?? []).map((r) => [`AWS:${r.code}`, `${r.name} · AWS`])]);
+    const counts = {};
+    for (const h of nm?.history ?? []) if (Date.parse(h.end ?? h.start) > from)
+      // one count per incident per place, even when a city has two sites (Fastly's LAX + BUR are both "Los Angeles")
+      for (const k of new Set(h.codes.map((c) => names[`${h.provider}:${c}`]).filter(Boolean))) counts[k] = (counts[k] ?? 0) + 1; // skips retired codes
+    return Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([label, value]) => ({ label, value }));
+  });
+  cfg.addFilter('recentFor', (history, provider, days) => (history ?? [])
+    .filter((h) => h.provider === provider && Date.parse(h.start) > Date.now() - days * 864e5).map(({ title, codes }) => ({ title, codes })));
+  cfg.addFilter('netCount', (list, level) => (list ?? []).filter((p) => (level === 'bad' ? p.level === 'minor' || p.level === 'major' : p.level === level)).length);
   cfg.addFilter('lasted', (start, end) => {
     const m = Math.max(1, Math.round((Date.parse(end) - Date.parse(start)) / 6e4));
     return m < 60 ? `${m} min` : m < 2880 ? `${Math.round(m / 6) / 10} h`.replace('.0 h', ' h') : `${Math.round(m / 1440)} days`;

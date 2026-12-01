@@ -8,7 +8,7 @@ eleventyExcludeFromCollections: true
   <url>
     <loc>{{ site.url }}{{ p.url }}</loc>
     <lastmod>{{ built }}</lastmod>
-    <changefreq>{{ 'hourly' if p.url == '/dashboards/outages/' else 'daily' }}</changefreq>
+    <changefreq>{{ 'hourly' if p.url == '/dashboards/outages/' or p.url == '/dashboards/internet-map/' else 'daily' }}</changefreq>
     <priority>{{ '1.0' if p.url == '/' else '0.8' }}</priority>
   </url>
 {%- endif %}{% endfor %}

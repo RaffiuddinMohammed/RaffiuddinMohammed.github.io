@@ -1,0 +1,5381 @@
+{
+ "checked": "2026-11-30T10:51:42.812Z",
+ "cloudflare": [
+  {
+   "code": "AMS",
+   "name": "Amsterdam, Netherlands",
+   "region": "Europe",
+   "lat": 52.31,
+   "lon": 4.76,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "AMM",
+   "name": "Amman, Jordan",
+   "region": "Middle East",
+   "lat": 31.72,
+   "lon": 35.99,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ADL",
+   "name": "Adelaide, Australia",
+   "region": "Oceania",
+   "lat": -34.95,
+   "lon": 138.53,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "QWJ",
+   "name": "Americana, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -22.74,
+   "lon": -47.33,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ACC",
+   "name": "Accra, Ghana",
+   "region": "Africa",
+   "lat": 5.61,
+   "lon": -0.17,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "AMD",
+   "name": "Ahmedabad, India",
+   "region": "Asia",
+   "lat": 23.08,
+   "lon": 72.63,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "ABQ",
+   "name": "Albuquerque, United States",
+   "region": "North America",
+   "lat": 35.04,
+   "lon": -106.61,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "AKL",
+   "name": "Auckland, New Zealand",
+   "region": "Oceania",
+   "lat": -37.01,
+   "lon": 174.79,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ATH",
+   "name": "Athens, Greece",
+   "region": "Europe",
+   "lat": 37.94,
+   "lon": 23.94,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ARI",
+   "name": "Arica, Chile",
+   "region": "Latin America & the Caribbean",
+   "lat": -18.35,
+   "lon": -70.34,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "ALG",
+   "name": "Algiers, Algeria",
+   "region": "Africa",
+   "lat": 36.69,
+   "lon": 3.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ALA",
+   "name": "Almaty, Kazakhstan",
+   "region": "Europe",
+   "lat": 43.35,
+   "lon": 77.04,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LLK",
+   "name": "Astara, Azerbaijan",
+   "region": "Middle East",
+   "lat": 38.76,
+   "lon": 48.81,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ANC",
+   "name": "Anchorage, United States",
+   "region": "North America",
+   "lat": 61.18,
+   "lon": -149.99,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "IAD",
+   "name": "Ashburn, United States",
+   "region": "North America",
+   "lat": 38.94,
+   "lon": -77.46,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BNE",
+   "name": "Brisbane, Australia",
+   "region": "Oceania",
+   "lat": -27.38,
+   "lon": 153.12,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BCN",
+   "name": "Barcelona, Spain",
+   "region": "Europe",
+   "lat": 41.3,
+   "lon": 2.08,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BGW",
+   "name": "Baghdad, Iraq",
+   "region": "Middle East",
+   "lat": 33.26,
+   "lon": 44.23,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "ASU",
+   "name": "Asunción, Paraguay",
+   "region": "Latin America & the Caribbean",
+   "lat": -25.24,
+   "lon": -57.52,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "AAE",
+   "name": "Annaba, Algeria",
+   "region": "Africa",
+   "lat": 36.83,
+   "lon": 7.81,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "ATL",
+   "name": "Atlanta, United States",
+   "region": "North America",
+   "lat": 33.64,
+   "lon": -84.43,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BEG",
+   "name": "Belgrade, Serbia",
+   "region": "Europe",
+   "lat": 44.82,
+   "lon": 20.31,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GYD",
+   "name": "Baku, Azerbaijan",
+   "region": "Middle East",
+   "lat": 40.47,
+   "lon": 50.05,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BLR",
+   "name": "Bangalore, India",
+   "region": "Asia",
+   "lat": 13.2,
+   "lon": 77.71,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TNR",
+   "name": "Antananarivo, Madagascar",
+   "region": "Africa",
+   "lat": -18.8,
+   "lon": 47.48,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CBR",
+   "name": "Canberra, Australia",
+   "region": "Oceania",
+   "lat": -35.31,
+   "lon": 149.2,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "BEL",
+   "name": "Belém, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -1.38,
+   "lon": -48.48,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TXL",
+   "name": "Berlin, Germany",
+   "region": "Europe",
+   "lat": 52.52,
+   "lon": 13.4,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BKK",
+   "name": "Bangkok, Thailand",
+   "region": "Asia",
+   "lat": 13.68,
+   "lon": 100.75,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "CPT",
+   "name": "Cape Town, South Africa",
+   "region": "Africa",
+   "lat": -33.97,
+   "lon": 18.6,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CNF",
+   "name": "Belo Horizonte, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -19.64,
+   "lon": -43.97,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "BSR",
+   "name": "Basra, Iraq",
+   "region": "Middle East",
+   "lat": 30.55,
+   "lon": 47.66,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CHC",
+   "name": "Christchurch, New Zealand",
+   "region": "Oceania",
+   "lat": -43.49,
+   "lon": 172.53,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "AUS",
+   "name": "Austin, United States",
+   "region": "North America",
+   "lat": 30.2,
+   "lon": -97.66,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BEY",
+   "name": "Beirut, Lebanon",
+   "region": "Middle East",
+   "lat": 33.82,
+   "lon": 35.49,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BWN",
+   "name": "Bandar Seri Begawan, Brunei",
+   "region": "Asia",
+   "lat": 4.94,
+   "lon": 114.93,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "GUM",
+   "name": "Hagatna, Guam",
+   "region": "Asia",
+   "lat": 13.48,
+   "lon": 144.8,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "BGR",
+   "name": "Bangor, United States",
+   "region": "North America",
+   "lat": 44.81,
+   "lon": -68.83,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BOD",
+   "name": "Bordeaux, France",
+   "region": "Europe",
+   "lat": 44.83,
+   "lon": -0.72,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BOS",
+   "name": "Boston, United States",
+   "region": "North America",
+   "lat": 42.36,
+   "lon": -71.01,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BOG",
+   "name": "Bogotá, Colombia",
+   "region": "Latin America & the Caribbean",
+   "lat": 4.7,
+   "lon": -74.15,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "DKR",
+   "name": "Dakar, Senegal",
+   "region": "Africa",
+   "lat": 14.74,
+   "lon": -17.48,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DMM",
+   "name": "Dammam, Saudi Arabia",
+   "region": "Middle East",
+   "lat": 26.47,
+   "lon": 49.8,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "BTS",
+   "name": "Bratislava, Slovakia",
+   "region": "Europe",
+   "lat": 48.17,
+   "lon": 17.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MEL",
+   "name": "Melbourne, Australia",
+   "region": "Oceania",
+   "lat": -37.67,
+   "lon": 144.84,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DOH",
+   "name": "Doha, Qatar",
+   "region": "Middle East",
+   "lat": 25.27,
+   "lon": 51.61,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BRU",
+   "name": "Brussels, Belgium",
+   "region": "Europe",
+   "lat": 50.9,
+   "lon": 4.48,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DAR",
+   "name": "Dar es Salaam, Tanzania",
+   "region": "Africa",
+   "lat": -6.87,
+   "lon": 39.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BSB",
+   "name": "Brasilia, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -15.87,
+   "lon": -47.92,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "EZE",
+   "name": "Buenos Aires, Argentina",
+   "region": "Latin America & the Caribbean",
+   "lat": -34.82,
+   "lon": -58.54,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "OTP",
+   "name": "Bucharest, Romania",
+   "region": "Europe",
+   "lat": 44.57,
+   "lon": 26.1,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DXB",
+   "name": "Dubai, United Arab Emirates",
+   "region": "Middle East",
+   "lat": 25.25,
+   "lon": 55.37,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JIB",
+   "name": "Djibouti, Djibouti",
+   "region": "Africa",
+   "lat": 11.55,
+   "lon": 43.16,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "YYC",
+   "name": "Calgary, Canada",
+   "region": "North America",
+   "lat": 51.12,
+   "lon": -114.01,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "CEB",
+   "name": "Cebu, Philippines",
+   "region": "Asia",
+   "lat": 10.31,
+   "lon": 123.98,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "NOU",
+   "name": "Noumea, New Caledonia",
+   "region": "Oceania",
+   "lat": -22.01,
+   "lon": 166.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PER",
+   "name": "Perth, Australia",
+   "region": "Oceania",
+   "lat": -31.94,
+   "lon": 115.97,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BUD",
+   "name": "Budapest, Hungary",
+   "region": "Europe",
+   "lat": 47.43,
+   "lon": 19.26,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DUR",
+   "name": "Durban, South Africa",
+   "region": "Africa",
+   "lat": -29.61,
+   "lon": 31.12,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CLT",
+   "name": "Charlotte, United States",
+   "region": "North America",
+   "lat": 35.21,
+   "lon": -80.94,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CFC",
+   "name": "Cacador, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -26.79,
+   "lon": -50.94,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "EBL",
+   "name": "Erbil, Iraq",
+   "region": "Middle East",
+   "lat": 36.24,
+   "lon": 43.95,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "IXC",
+   "name": "Chandigarh, India",
+   "region": "Asia",
+   "lat": 30.67,
+   "lon": 76.79,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ORD",
+   "name": "Chicago, United States",
+   "region": "North America",
+   "lat": 41.98,
+   "lon": -87.9,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SYD",
+   "name": "Sydney, Australia",
+   "region": "Oceania",
+   "lat": -33.95,
+   "lon": 151.18,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "KIV",
+   "name": "Chișinău, Moldova",
+   "region": "Europe",
+   "lat": 47.01,
+   "lon": 28.86,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "VCP",
+   "name": "Campinas, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -23.01,
+   "lon": -47.13,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CGD",
+   "name": "Changde, China",
+   "region": "Asia",
+   "lat": 28.92,
+   "lon": 111.64,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HFA",
+   "name": "Haifa, Israel",
+   "region": "Middle East",
+   "lat": 32.81,
+   "lon": 35.04,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GBE",
+   "name": "Gaborone, Botswana",
+   "region": "Africa",
+   "lat": -24.56,
+   "lon": 25.92,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "CPH",
+   "name": "Copenhagen, Denmark",
+   "region": "Europe",
+   "lat": 55.62,
+   "lon": 12.66,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MAA",
+   "name": "Chennai, India",
+   "region": "Asia",
+   "lat": 12.99,
+   "lon": 80.17,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "HRE",
+   "name": "Harare, Zimbabwe",
+   "region": "Africa",
+   "lat": -17.93,
+   "lon": 31.09,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JED",
+   "name": "Jeddah, Saudi Arabia",
+   "region": "Middle East",
+   "lat": 21.68,
+   "lon": 39.16,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PPT",
+   "name": "Tahiti, French Polynesia",
+   "region": "Oceania",
+   "lat": -17.55,
+   "lon": -149.61,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "CLE",
+   "name": "Cleveland, United States",
+   "region": "North America",
+   "lat": 41.41,
+   "lon": -81.85,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JNB",
+   "name": "Johannesburg, South Africa",
+   "region": "Africa",
+   "lat": -26.14,
+   "lon": 28.25,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KWI",
+   "name": "Kuwait City, Kuwait",
+   "region": "Middle East",
+   "lat": 29.22,
+   "lon": 47.97,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DUB",
+   "name": "Dublin, Ireland",
+   "region": "Europe",
+   "lat": 53.43,
+   "lon": -6.26,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CMH",
+   "name": "Columbus, United States",
+   "region": "North America",
+   "lat": 40,
+   "lon": -82.89,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "COR",
+   "name": "Córdoba, Argentina",
+   "region": "Latin America & the Caribbean",
+   "lat": -31.31,
+   "lon": -64.21,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "SUV",
+   "name": "Suva, Fiji",
+   "region": "Oceania",
+   "lat": -18.04,
+   "lon": 178.56,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DFW",
+   "name": "Dallas, United States",
+   "region": "North America",
+   "lat": 32.9,
+   "lon": -97.04,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DUS",
+   "name": "Düsseldorf, Germany",
+   "region": "Europe",
+   "lat": 51.29,
+   "lon": 6.77,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BAH",
+   "name": "Manama, Bahrain",
+   "region": "Middle East",
+   "lat": 26.27,
+   "lon": 50.64,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KGL",
+   "name": "Kigali, Rwanda",
+   "region": "Africa",
+   "lat": -1.97,
+   "lon": 30.14,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CGP",
+   "name": "Chittagong, Bangladesh",
+   "region": "Asia",
+   "lat": 22.25,
+   "lon": 91.81,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HBA",
+   "name": "Hobart, Australia",
+   "region": "Oceania",
+   "lat": -42.84,
+   "lon": 147.51,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FRA",
+   "name": "Frankfurt, Germany",
+   "region": "Europe",
+   "lat": 50.03,
+   "lon": 8.56,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MCT",
+   "name": "Muscat, Oman",
+   "region": "Middle East",
+   "lat": 23.6,
+   "lon": 58.29,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DEN",
+   "name": "Denver, United States",
+   "region": "North America",
+   "lat": 39.86,
+   "lon": -104.67,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CMB",
+   "name": "Colombo, Sri Lanka",
+   "region": "Asia",
+   "lat": 7.18,
+   "lon": 79.88,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LOS",
+   "name": "Lagos, Nigeria",
+   "region": "Africa",
+   "lat": 6.58,
+   "lon": 3.32,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "CWB",
+   "name": "Curitiba, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -25.53,
+   "lon": -49.18,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "WLG",
+   "name": "Wellington, New Zealand",
+   "region": "Oceania",
+   "lat": -41.33,
+   "lon": 174.81,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LAD",
+   "name": "Luanda, Angola",
+   "region": "Africa",
+   "lat": -8.86,
+   "lon": 13.23,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DTW",
+   "name": "Detroit, United States",
+   "region": "North America",
+   "lat": 42.21,
+   "lon": -83.35,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GVA",
+   "name": "Geneva, Switzerland",
+   "region": "Europe",
+   "lat": 46.24,
+   "lon": 6.11,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DAC",
+   "name": "Dhaka, Bangladesh",
+   "region": "Asia",
+   "lat": 23.84,
+   "lon": 90.4,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "FLN",
+   "name": "Florianopolis, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -27.67,
+   "lon": -48.55,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "NJF",
+   "name": "Najaf, Iraq",
+   "region": "Middle East",
+   "lat": 31.99,
+   "lon": 44.41,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FOR",
+   "name": "Fortaleza, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -3.78,
+   "lon": -38.53,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GOT",
+   "name": "Gothenburg, Sweden",
+   "region": "Europe",
+   "lat": 57.66,
+   "lon": 12.28,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MPM",
+   "name": "Maputo, Mozambique",
+   "region": "Africa",
+   "lat": -25.92,
+   "lon": 32.57,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FUO",
+   "name": "Foshan, China",
+   "region": "Asia",
+   "lat": 23.08,
+   "lon": 113.07,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "XNH",
+   "name": "Nasiriyah, Iraq",
+   "region": "Middle East",
+   "lat": 30.94,
+   "lon": 46.09,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "RDU",
+   "name": "Durham, United States",
+   "region": "North America",
+   "lat": 35.88,
+   "lon": -78.79,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MBA",
+   "name": "Mombasa, Kenya",
+   "region": "Africa",
+   "lat": -4.03,
+   "lon": 39.59,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HAM",
+   "name": "Hamburg, Germany",
+   "region": "Europe",
+   "lat": 53.63,
+   "lon": 9.99,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ZDM",
+   "name": "Ramallah",
+   "region": "Middle East",
+   "lat": 31.91,
+   "lon": 35.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GEO",
+   "name": "Georgetown, Guyana",
+   "region": "Latin America & the Caribbean",
+   "lat": 6.5,
+   "lon": -58.25,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FUK",
+   "name": "Fukuoka, Japan",
+   "region": "Asia",
+   "lat": 33.59,
+   "lon": 130.45,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GDL",
+   "name": "Guadalajara, Mexico",
+   "region": "North America",
+   "lat": 20.52,
+   "lon": -103.31,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HEL",
+   "name": "Helsinki, Finland",
+   "region": "Europe",
+   "lat": 60.32,
+   "lon": 24.96,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "RUH",
+   "name": "Riyadh, Saudi Arabia",
+   "region": "Middle East",
+   "lat": 24.96,
+   "lon": 46.7,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "NBO",
+   "name": "Nairobi, Kenya",
+   "region": "Africa",
+   "lat": -1.32,
+   "lon": 36.93,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GYN",
+   "name": "Goiania, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -16.63,
+   "lon": -49.22,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FOC",
+   "name": "Fuzhou, China",
+   "region": "Asia",
+   "lat": 25.93,
+   "lon": 119.67,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "YHZ",
+   "name": "Halifax, Canada",
+   "region": "North America",
+   "lat": 44.88,
+   "lon": -63.51,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CAN",
+   "name": "Guangzhou, China",
+   "region": "Asia",
+   "lat": 23.39,
+   "lon": 113.3,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "IST",
+   "name": "Istanbul, Turkey",
+   "region": "Europe",
+   "lat": 41.27,
+   "lon": 28.73,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GUA",
+   "name": "Guatemala City, Guatemala",
+   "region": "North America",
+   "lat": 14.58,
+   "lon": -90.53,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "HNL",
+   "name": "Honolulu, United States",
+   "region": "North America",
+   "lat": 21.32,
+   "lon": -157.93,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ISU",
+   "name": "Sulaymaniyah, Iraq",
+   "region": "Middle East",
+   "lat": 35.56,
+   "lon": 45.32,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ORN",
+   "name": "Oran, Algeria",
+   "region": "Africa",
+   "lat": 35.62,
+   "lon": -0.62,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TLV",
+   "name": "Tel Aviv, Israel",
+   "region": "Middle East",
+   "lat": 32.01,
+   "lon": 34.89,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "IAH",
+   "name": "Houston, United States",
+   "region": "North America",
+   "lat": 29.98,
+   "lon": -95.34,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GYE",
+   "name": "Guayaquil, Ecuador",
+   "region": "Latin America & the Caribbean",
+   "lat": -2.16,
+   "lon": -79.88,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HAK",
+   "name": "Chengmai, China",
+   "region": "Asia",
+   "lat": 19.93,
+   "lon": 110.46,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "OUA",
+   "name": "Ouagadougou, Burkina Faso",
+   "region": "Africa",
+   "lat": 12.35,
+   "lon": -1.51,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ADB",
+   "name": "Izmir, Turkey",
+   "region": "Europe",
+   "lat": 38.29,
+   "lon": 27.16,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KBP",
+   "name": "Kyiv, Ukraine",
+   "region": "Europe",
+   "lat": 50.35,
+   "lon": 30.89,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "MRU",
+   "name": "Port Louis, Mauritius",
+   "region": "Africa",
+   "lat": -20.43,
+   "lon": 57.68,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "IND",
+   "name": "Indianapolis, United States",
+   "region": "North America",
+   "lat": 39.72,
+   "lon": -86.29,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HAN",
+   "name": "Hanoi, Vietnam",
+   "region": "Asia",
+   "lat": 21.22,
+   "lon": 105.81,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LIS",
+   "name": "Lisbon, Portugal",
+   "region": "Europe",
+   "lat": 38.78,
+   "lon": -9.14,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JAX",
+   "name": "Jacksonville, United States",
+   "region": "North America",
+   "lat": 30.49,
+   "lon": -81.69,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SJW",
+   "name": "Hengshui, China",
+   "region": "Asia",
+   "lat": 38.28,
+   "lon": 114.7,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JOI",
+   "name": "Joinville, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -26.22,
+   "lon": -48.8,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "LHR",
+   "name": "London, United Kingdom",
+   "region": "Europe",
+   "lat": 51.47,
+   "lon": -0.46,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MCI",
+   "name": "Kansas City, United States",
+   "region": "North America",
+   "lat": 39.3,
+   "lon": -94.71,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SGN",
+   "name": "Ho Chi Minh City, Vietnam",
+   "region": "Asia",
+   "lat": 10.82,
+   "lon": 106.65,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TUN",
+   "name": "Tunis, Tunisia",
+   "region": "Africa",
+   "lat": 36.85,
+   "lon": 10.23,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JDO",
+   "name": "Juazeiro do Norte, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -7.22,
+   "lon": -39.27,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HKG",
+   "name": "Hong Kong",
+   "region": "Asia",
+   "lat": 22.31,
+   "lon": 113.91,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "LIM",
+   "name": "Lima, Peru",
+   "region": "Latin America & the Caribbean",
+   "lat": -12.02,
+   "lon": -77.11,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LUX",
+   "name": "Luxembourg City, Luxembourg",
+   "region": "Europe",
+   "lat": 49.63,
+   "lon": 6.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KIN",
+   "name": "Kingston, Jamaica",
+   "region": "North America",
+   "lat": 17.94,
+   "lon": -76.79,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FIH",
+   "name": "Kinshasa, Congo - Kinshasa",
+   "region": "Africa",
+   "lat": -4.39,
+   "lon": 15.44,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "LAS",
+   "name": "Las Vegas, United States",
+   "region": "North America",
+   "lat": 36.08,
+   "lon": -115.15,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HYD",
+   "name": "Hyderabad, India",
+   "region": "Asia",
+   "lat": 17.23,
+   "lon": 78.43,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "MAO",
+   "name": "Manaus, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -3.04,
+   "lon": -60.05,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LYS",
+   "name": "Lyon, France",
+   "region": "Europe",
+   "lat": 45.73,
+   "lon": 5.09,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CAI",
+   "name": "Cairo, Egypt",
+   "region": "Africa",
+   "lat": 30.11,
+   "lon": 31.4,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LAX",
+   "name": "Los Angeles, United States",
+   "region": "North America",
+   "lat": 33.94,
+   "lon": -118.41,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MAD",
+   "name": "Madrid, Spain",
+   "region": "Europe",
+   "lat": 40.49,
+   "lon": -3.57,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MDE",
+   "name": "Medellín, Colombia",
+   "region": "Latin America & the Caribbean",
+   "lat": 6.16,
+   "lon": -75.42,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ISB",
+   "name": "Islamabad, Pakistan",
+   "region": "Asia",
+   "lat": 33.55,
+   "lon": 72.83,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "WDH",
+   "name": "Windhoek, Namibia",
+   "region": "Africa",
+   "lat": -22.48,
+   "lon": 17.47,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "MAN",
+   "name": "Manchester, United Kingdom",
+   "region": "Europe",
+   "lat": 53.35,
+   "lon": -2.28,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MEM",
+   "name": "Memphis, United States",
+   "region": "North America",
+   "lat": 35.04,
+   "lon": -89.98,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CGK",
+   "name": "Jakarta, Indonesia",
+   "region": "Asia",
+   "lat": -6.13,
+   "lon": 106.66,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "NQN",
+   "name": "Neuquen, Argentina",
+   "region": "Latin America & the Caribbean",
+   "lat": -38.95,
+   "lon": -68.16,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ASK",
+   "name": "Yamoussoukro, Côte d’Ivoire",
+   "region": "Africa",
+   "lat": 6.9,
+   "lon": -5.37,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MRS",
+   "name": "Marseille, France",
+   "region": "Europe",
+   "lat": 43.44,
+   "lon": 5.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PTY",
+   "name": "Panama City, Panama",
+   "region": "Latin America & the Caribbean",
+   "lat": 9.07,
+   "lon": -79.38,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MEX",
+   "name": "Mexico City, Mexico",
+   "region": "North America",
+   "lat": 19.44,
+   "lon": -99.07,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ABJ",
+   "name": "Abidjan, Côte d’Ivoire",
+   "region": "Africa",
+   "lat": 5.26,
+   "lon": -3.93,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MIA",
+   "name": "Miami, United States",
+   "region": "North America",
+   "lat": 25.8,
+   "lon": -80.29,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MXP",
+   "name": "Milan, Italy",
+   "region": "Europe",
+   "lat": 45.63,
+   "lon": 8.73,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TNA",
+   "name": "Jinan, China",
+   "region": "Asia",
+   "lat": 36.86,
+   "lon": 117.22,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "PBM",
+   "name": "Paramaribo, Suriname",
+   "region": "Latin America & the Caribbean",
+   "lat": 5.45,
+   "lon": -55.19,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "EBB",
+   "name": "Kampala, Uganda",
+   "region": "Africa",
+   "lat": 0.04,
+   "lon": 32.44,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MSP",
+   "name": "Minneapolis, United States",
+   "region": "North America",
+   "lat": 44.88,
+   "lon": -93.22,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "POA",
+   "name": "Porto Alegre, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -29.99,
+   "lon": -51.17,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MSQ",
+   "name": "Minsk, Belarus",
+   "region": "Europe",
+   "lat": 53.89,
+   "lon": 28.04,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "YUL",
+   "name": "Montréal, Canada",
+   "region": "North America",
+   "lat": 45.47,
+   "lon": -73.74,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DME",
+   "name": "Moscow, Russia",
+   "region": "Europe",
+   "lat": 55.41,
+   "lon": 37.91,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JHB",
+   "name": "Johor Bahru, Malaysia",
+   "region": "Asia",
+   "lat": 1.64,
+   "lon": 103.67,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "RUN",
+   "name": "Saint-Denis, Réunion",
+   "region": "Africa",
+   "lat": -20.89,
+   "lon": 55.52,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "UIO",
+   "name": "Quito, Ecuador",
+   "region": "Latin America & the Caribbean",
+   "lat": -0.13,
+   "lon": -78.35,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "MUC",
+   "name": "Munich, Germany",
+   "region": "Europe",
+   "lat": 48.35,
+   "lon": 11.79,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KNU",
+   "name": "Kanpur, India",
+   "region": "Asia",
+   "lat": 26.4,
+   "lon": 80.41,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "BNA",
+   "name": "Nashville, United States",
+   "region": "North America",
+   "lat": 36.12,
+   "lon": -86.68,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "EWR",
+   "name": "Newark, United States",
+   "region": "North America",
+   "lat": 40.69,
+   "lon": -74.17,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LCA",
+   "name": "Nicosia, Cyprus",
+   "region": "Europe",
+   "lat": 34.88,
+   "lon": 33.62,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KHH",
+   "name": "Kaohsiung City",
+   "region": "Asia",
+   "lat": 22.58,
+   "lon": 120.35,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "REC",
+   "name": "Recife, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -8.13,
+   "lon": -34.92,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "OSL",
+   "name": "Oslo, Norway",
+   "region": "Europe",
+   "lat": 60.19,
+   "lon": 11.1,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ORF",
+   "name": "Norfolk, United States",
+   "region": "North America",
+   "lat": 36.9,
+   "lon": -76.2,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "KHI",
+   "name": "Karachi, Pakistan",
+   "region": "Asia",
+   "lat": 24.91,
+   "lon": 67.16,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "RAO",
+   "name": "Ribeirao Preto, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -21.13,
+   "lon": -47.77,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GIG",
+   "name": "Rio de Janeiro, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -22.81,
+   "lon": -43.25,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KTM",
+   "name": "Kathmandu, Nepal",
+   "region": "Asia",
+   "lat": 27.7,
+   "lon": 85.36,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PMO",
+   "name": "Palermo, Italy",
+   "region": "Europe",
+   "lat": 38.18,
+   "lon": 13.09,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "OKC",
+   "name": "Oklahoma City, United States",
+   "region": "North America",
+   "lat": 35.39,
+   "lon": -97.6,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CDG",
+   "name": "Paris, France",
+   "region": "Europe",
+   "lat": 49.01,
+   "lon": 2.55,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "OMA",
+   "name": "Omaha, United States",
+   "region": "North America",
+   "lat": 41.3,
+   "lon": -95.89,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PRG",
+   "name": "Prague, Czechia",
+   "region": "Europe",
+   "lat": 50.1,
+   "lon": 14.26,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CCU",
+   "name": "Kolkata, India",
+   "region": "Asia",
+   "lat": 22.65,
+   "lon": 88.45,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "SJO",
+   "name": "San José, Costa Rica",
+   "region": "Latin America & the Caribbean",
+   "lat": 9.99,
+   "lon": -84.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SCL",
+   "name": "Santiago, Chile",
+   "region": "Latin America & the Caribbean",
+   "lat": -33.39,
+   "lon": -70.79,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "KEF",
+   "name": "Reykjavík, Iceland",
+   "region": "Europe",
+   "lat": 63.99,
+   "lon": -22.61,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PHL",
+   "name": "Philadelphia, United States",
+   "region": "North America",
+   "lat": 39.87,
+   "lon": -75.24,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LUN",
+   "name": "Lusaka, Zambia",
+   "region": "Africa",
+   "lat": -15.33,
+   "lon": 28.45,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "KUL",
+   "name": "Kuala Lumpur, Malaysia",
+   "region": "Asia",
+   "lat": 2.75,
+   "lon": 101.71,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "PHX",
+   "name": "Phoenix, United States",
+   "region": "North America",
+   "lat": 33.44,
+   "lon": -112.01,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "RIX",
+   "name": "Riga, Latvia",
+   "region": "Europe",
+   "lat": 56.92,
+   "lon": 23.97,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SDQ",
+   "name": "Santo Domingo, Dominican Republic",
+   "region": "North America",
+   "lat": 18.43,
+   "lon": -69.67,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ADD",
+   "name": "Addis Ababa, Ethiopia",
+   "region": "Africa",
+   "lat": 8.98,
+   "lon": 38.8,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "FCO",
+   "name": "Rome, Italy",
+   "region": "Europe",
+   "lat": 41.8,
+   "lon": 12.25,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PIT",
+   "name": "Pittsburgh, United States",
+   "region": "North America",
+   "lat": 40.49,
+   "lon": -80.23,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SJP",
+   "name": "São José do Rio Preto, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -20.82,
+   "lon": -49.41,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PDX",
+   "name": "Portland, United States",
+   "region": "North America",
+   "lat": 45.59,
+   "lon": -122.6,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LED",
+   "name": "Saint Petersburg, Russia",
+   "region": "Europe",
+   "lat": 59.8,
+   "lon": 30.26,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "PKX",
+   "name": "Beijing, China",
+   "region": "Asia",
+   "lat": 39.5,
+   "lon": 116.41,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SJK",
+   "name": "São José dos Campos, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -23.23,
+   "lon": -45.86,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CZL",
+   "name": "Constantine, Algeria",
+   "region": "Africa",
+   "lat": 36.28,
+   "lon": 6.62,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "GRU",
+   "name": "São Paulo, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -23.43,
+   "lon": -46.47,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "QRO",
+   "name": "Queretaro, Mexico",
+   "region": "North America",
+   "lat": 20.62,
+   "lon": -100.19,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MLA",
+   "name": "Valletta, Malta",
+   "region": "Europe",
+   "lat": 35.85,
+   "lon": 14.49,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DLA",
+   "name": "Douala, Cameroon",
+   "region": "Africa",
+   "lat": 4.01,
+   "lon": 9.72,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "RIC",
+   "name": "Richmond, United States",
+   "region": "North America",
+   "lat": 37.51,
+   "lon": -77.32,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SOD",
+   "name": "Sorocaba, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -23.48,
+   "lon": -47.49,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SKP",
+   "name": "Skopje, Macedonia",
+   "region": "Europe",
+   "lat": 41.96,
+   "lon": 21.62,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LLW",
+   "name": "Lilongwe, Malawi",
+   "region": "Africa",
+   "lat": -13.79,
+   "lon": 33.78,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "SOF",
+   "name": "Sofia, Bulgaria",
+   "region": "Europe",
+   "lat": 42.7,
+   "lon": 23.42,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MFM",
+   "name": "Macau",
+   "region": "Asia",
+   "lat": 22.15,
+   "lon": 113.59,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SMF",
+   "name": "Sacramento, United States",
+   "region": "North America",
+   "lat": 38.7,
+   "lon": -121.59,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ARN",
+   "name": "Stockholm, Sweden",
+   "region": "Europe",
+   "lat": 59.65,
+   "lon": 17.93,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SLC",
+   "name": "Salt Lake City, United States",
+   "region": "North America",
+   "lat": 40.79,
+   "lon": -111.98,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MLE",
+   "name": "Male, Maldives",
+   "region": "Asia",
+   "lat": 4.19,
+   "lon": 73.53,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TGU",
+   "name": "Tegucigalpa, Honduras",
+   "region": "Latin America & the Caribbean",
+   "lat": 14.06,
+   "lon": -87.22,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "NVT",
+   "name": "Timbo, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -26.88,
+   "lon": -48.65,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "STR",
+   "name": "Stuttgart, Germany",
+   "region": "Europe",
+   "lat": 48.69,
+   "lon": 9.22,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SAT",
+   "name": "San Antonio, United States",
+   "region": "North America",
+   "lat": 29.53,
+   "lon": -98.47,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "MNL",
+   "name": "Manila, Philippines",
+   "region": "Asia",
+   "lat": 14.51,
+   "lon": 121.02,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "SAN",
+   "name": "San Diego, United States",
+   "region": "North America",
+   "lat": 32.73,
+   "lon": -117.19,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TLL",
+   "name": "Tallinn, Estonia",
+   "region": "Europe",
+   "lat": 59.41,
+   "lon": 24.83,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "UDI",
+   "name": "Uberlandia, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -18.88,
+   "lon": -48.23,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BOM",
+   "name": "Mumbai, India",
+   "region": "Asia",
+   "lat": 19.09,
+   "lon": 72.87,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "TBS",
+   "name": "Tbilisi, Georgia",
+   "region": "Europe",
+   "lat": 41.67,
+   "lon": 44.95,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "SFO",
+   "name": "San Francisco, United States",
+   "region": "North America",
+   "lat": 37.62,
+   "lon": -122.37,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "VIX",
+   "name": "Vitoria, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -20.26,
+   "lon": -40.28,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SJC",
+   "name": "San Jose, United States",
+   "region": "North America",
+   "lat": 37.36,
+   "lon": -121.93,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SKG",
+   "name": "Thessaloniki, Greece",
+   "region": "Europe",
+   "lat": 40.52,
+   "lon": 22.97,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "NAG",
+   "name": "Nagpur, India",
+   "region": "Asia",
+   "lat": 21.09,
+   "lon": 79.05,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "YXE",
+   "name": "Saskatoon, Canada",
+   "region": "North America",
+   "lat": 52.17,
+   "lon": -106.7,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "OKA",
+   "name": "Naha, Japan",
+   "region": "Asia",
+   "lat": 26.19,
+   "lon": 127.64,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TIA",
+   "name": "Tirana, Albania",
+   "region": "Europe",
+   "lat": 41.41,
+   "lon": 19.72,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "CAW",
+   "name": "Campos dos Goytacazes, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -21.7,
+   "lon": -41.3,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SEA",
+   "name": "Seattle, United States",
+   "region": "North America",
+   "lat": 47.45,
+   "lon": -122.31,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "VIE",
+   "name": "Vienna, Austria",
+   "region": "Europe",
+   "lat": 48.11,
+   "lon": 16.57,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DEL",
+   "name": "New Delhi, India",
+   "region": "Asia",
+   "lat": 28.56,
+   "lon": 77.1,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "XAP",
+   "name": "Chapeco, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -27.13,
+   "lon": -52.66,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KIX",
+   "name": "Osaka, Japan",
+   "region": "Asia",
+   "lat": 34.43,
+   "lon": 135.24,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "VNO",
+   "name": "Vilnius, Lithuania",
+   "region": "Europe",
+   "lat": 54.63,
+   "lon": 25.29,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FSD",
+   "name": "Sioux Falls, United States",
+   "region": "North America",
+   "lat": 43.59,
+   "lon": -96.74,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BGI",
+   "name": "Bridgetown, Barbados",
+   "region": "North America",
+   "lat": 13.07,
+   "lon": -59.49,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "WAW",
+   "name": "Warsaw, Poland",
+   "region": "Europe",
+   "lat": 52.17,
+   "lon": 20.97,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "STL",
+   "name": "St. Louis, United States",
+   "region": "North America",
+   "lat": 38.75,
+   "lon": -90.37,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PAT",
+   "name": "Patna, India",
+   "region": "Asia",
+   "lat": 25.59,
+   "lon": 85.09,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "GND",
+   "name": "St. George's, Grenada",
+   "region": "Latin America & the Caribbean",
+   "lat": 12,
+   "lon": -61.79,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "PNH",
+   "name": "Phnom Penh, Cambodia",
+   "region": "Asia",
+   "lat": 11.55,
+   "lon": 104.84,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "TLH",
+   "name": "Tallahassee, United States",
+   "region": "North America",
+   "lat": 30.4,
+   "lon": -84.35,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "STI",
+   "name": "Santiago de los Caballeros, Dominican Republic",
+   "region": "North America",
+   "lat": 19.4,
+   "lon": -70.6,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "WRO",
+   "name": "Wroclaw, Poland",
+   "region": "Europe",
+   "lat": 51.1,
+   "lon": 16.88,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ZAG",
+   "name": "Zagreb, Croatia",
+   "region": "Europe",
+   "lat": 45.74,
+   "lon": 16.07,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TAO",
+   "name": "Qingdao, China",
+   "region": "Asia",
+   "lat": 36.36,
+   "lon": 120.09,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "TPA",
+   "name": "Tampa, United States",
+   "region": "North America",
+   "lat": 27.98,
+   "lon": -82.53,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LPB",
+   "name": "La Paz, Bolivia",
+   "region": "Latin America & the Caribbean",
+   "lat": -16.51,
+   "lon": -68.19,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "YYZ",
+   "name": "Toronto, Canada",
+   "region": "North America",
+   "lat": 43.68,
+   "lon": -79.63,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ICN",
+   "name": "Seoul, South Korea",
+   "region": "Asia",
+   "lat": 37.47,
+   "lon": 126.45,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ZRH",
+   "name": "Zurich, Switzerland",
+   "region": "Europe",
+   "lat": 47.46,
+   "lon": 8.55,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "YVR",
+   "name": "Vancouver, Canada",
+   "region": "North America",
+   "lat": 49.19,
+   "lon": -123.18,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SHA",
+   "name": "Shanghai, China",
+   "region": "Asia",
+   "lat": 31.2,
+   "lon": 121.33,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SJU",
+   "name": "San Juan, Puerto Rico",
+   "region": "North America",
+   "lat": 18.44,
+   "lon": -66,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SIN",
+   "name": "Singapore, Singapore",
+   "region": "Asia",
+   "lat": 1.35,
+   "lon": 103.99,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "YWG",
+   "name": "Winnipeg, Canada",
+   "region": "North America",
+   "lat": 49.91,
+   "lon": -97.24,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BAQ",
+   "name": "Barranquilla, Colombia",
+   "region": "Latin America & the Caribbean",
+   "lat": 10.89,
+   "lon": -74.78,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "URT",
+   "name": "Surat Thani, Thailand",
+   "region": "Asia",
+   "lat": 9.13,
+   "lon": 99.14,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PMW",
+   "name": "Palmas, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -10.29,
+   "lon": -48.36,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "CVG",
+   "name": "Cincinnati, United States",
+   "region": "North America",
+   "lat": 39.05,
+   "lon": -84.67,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TPE",
+   "name": "Taipei",
+   "region": "Asia",
+   "lat": 25.08,
+   "lon": 121.23,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ARU",
+   "name": "Aracatuba, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -21.14,
+   "lon": -50.42,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "POS",
+   "name": "Port of Spain, Trinidad & Tobago",
+   "region": "Latin America & the Caribbean",
+   "lat": 10.6,
+   "lon": -61.34,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SSA",
+   "name": "Salvador, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -12.91,
+   "lon": -38.32,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "NRT",
+   "name": "Tokyo, Japan",
+   "region": "Asia",
+   "lat": 35.77,
+   "lon": 140.39,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ULN",
+   "name": "Ulaanbaatar, Mongolia",
+   "region": "Asia",
+   "lat": 47.84,
+   "lon": 106.77,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "VTE",
+   "name": "Vientiane, Laos",
+   "region": "Asia",
+   "lat": 17.99,
+   "lon": 102.57,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KHN",
+   "name": "Nanchang, China",
+   "region": "Asia",
+   "lat": 28.86,
+   "lon": 115.9,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "EVN",
+   "name": "Yerevan, Armenia",
+   "region": "Middle East",
+   "lat": 40.15,
+   "lon": 44.4,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JOG",
+   "name": "Yogyakarta, Indonesia",
+   "region": "Asia",
+   "lat": -7.79,
+   "lon": 110.43,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CGY",
+   "name": "Cagayan de Oro, Philippines",
+   "region": "Asia",
+   "lat": 8.61,
+   "lon": 124.46,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LJU",
+   "name": "Ljubljana, Slovenia",
+   "region": "Europe",
+   "lat": 46.22,
+   "lon": 14.46,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PRN",
+   "name": "Prishtine, Kosovo",
+   "region": "Europe",
+   "lat": 42.57,
+   "lon": 21.04,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "COK",
+   "name": "Kochi, India",
+   "region": "Asia",
+   "lat": 10.15,
+   "lon": 76.4,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CGB",
+   "name": "Cuiaba, Brazil",
+   "region": "Latin America & the Caribbean",
+   "lat": -15.65,
+   "lon": -56.12,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DPS",
+   "name": "Denpasar, Indonesia",
+   "region": "Asia",
+   "lat": -8.75,
+   "lon": 115.17,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CNN",
+   "name": "Kannur, India",
+   "region": "Asia",
+   "lat": 11.92,
+   "lon": 75.54,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CLO",
+   "name": "Cali, Colombia",
+   "region": "Latin America & the Caribbean",
+   "lat": 3.54,
+   "lon": -76.38,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SAP",
+   "name": "San Pedro Sula, Honduras",
+   "region": "Latin America & the Caribbean",
+   "lat": 15.45,
+   "lon": -87.92,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "SZX",
+   "name": "Shenzhen, China",
+   "region": "Asia",
+   "lat": 22.64,
+   "lon": 113.8,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "KWE",
+   "name": "Guiyang, China",
+   "region": "Asia",
+   "lat": 26.54,
+   "lon": 106.8,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HGH",
+   "name": "Shaoxing, China",
+   "region": "Asia",
+   "lat": 30.24,
+   "lon": 120.43,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CZX",
+   "name": "Changzhou, China",
+   "region": "Asia",
+   "lat": 31.92,
+   "lon": 119.78,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "KMG",
+   "name": "Kunming, China",
+   "region": "Asia",
+   "lat": 25.11,
+   "lon": 102.94,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CNX",
+   "name": "Chiang Mai, Thailand",
+   "region": "Asia",
+   "lat": 18.77,
+   "lon": 98.96,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CGO",
+   "name": "Zhengzhou, China",
+   "region": "Asia",
+   "lat": 34.53,
+   "lon": 113.85,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TYN",
+   "name": "Yangquan, China",
+   "region": "Asia",
+   "lat": 37.75,
+   "lon": 112.63,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CSX",
+   "name": "Changsha, China",
+   "region": "Asia",
+   "lat": 28.19,
+   "lon": 113.22,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DLC",
+   "name": "Dalian, China",
+   "region": "Asia",
+   "lat": 38.97,
+   "lon": 121.54,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CKG",
+   "name": "Chongqing, China",
+   "region": "Asia",
+   "lat": 29.71,
+   "lon": 106.65,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "XFN",
+   "name": "Xiangyang, China",
+   "region": "Asia",
+   "lat": 32.15,
+   "lon": 112.29,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DAD",
+   "name": "Da Nang, Vietnam",
+   "region": "Asia",
+   "lat": 16.04,
+   "lon": 108.2,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JXG",
+   "name": "Jiaxing, China",
+   "region": "Asia",
+   "lat": 30.75,
+   "lon": 120.76,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CRK",
+   "name": "Tarlac City, Philippines",
+   "region": "Asia",
+   "lat": 15.19,
+   "lon": 120.56,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PBH",
+   "name": "Thimphu, Bhutan",
+   "region": "Asia",
+   "lat": 27.4,
+   "lon": 89.42,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "XIY",
+   "name": "Baoji, China",
+   "region": "Asia",
+   "lat": 34.44,
+   "lon": 108.76,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "KCH",
+   "name": "Kuching, Malaysia",
+   "region": "Asia",
+   "lat": 1.49,
+   "lon": 110.35,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "AKX",
+   "name": "Aktobe, Kazakhstan",
+   "region": "Europe",
+   "lat": 50.25,
+   "lon": 57.2,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TEN",
+   "name": "Tongren, China",
+   "region": "Asia",
+   "lat": 27.88,
+   "lon": 109.31,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "HYN",
+   "name": "Taizhou, China",
+   "region": "Asia",
+   "lat": 28.56,
+   "lon": 121.43,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "FRU",
+   "name": "Bishkek, Kyrgyzstan",
+   "region": "Asia",
+   "lat": 42.87,
+   "lon": 74.59,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "MLG",
+   "name": "Malang, Indonesia",
+   "region": "Asia",
+   "lat": -7.93,
+   "lon": 112.71,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LHE",
+   "name": "Lahore, Pakistan",
+   "region": "Asia",
+   "lat": 31.52,
+   "lon": 74.4,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CTU",
+   "name": "Chengdu, China",
+   "region": "Asia",
+   "lat": 30.56,
+   "lon": 103.95,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "AGR",
+   "name": "Agra, India",
+   "region": "Asia",
+   "lat": 27.16,
+   "lon": 77.96,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "CJB",
+   "name": "Coimbatore, India",
+   "region": "Asia",
+   "lat": 11.03,
+   "lon": 77.04,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "ACX",
+   "name": "Xingyi, China",
+   "region": "Asia",
+   "lat": 25.08,
+   "lon": 104.96,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "BBI",
+   "name": "Bhubaneswar, India",
+   "region": "Asia",
+   "lat": 20.25,
+   "lon": 85.81,
+   "level": "minor",
+   "word": "Re-routed"
+  },
+  {
+   "code": "LYA",
+   "name": "Luoyang, China",
+   "region": "Asia",
+   "lat": 34.74,
+   "lon": 112.39,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "PNQ",
+   "name": "Pune, India",
+   "region": "Asia",
+   "lat": 18.58,
+   "lon": 73.92,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JRG",
+   "name": "Sambalpur, India",
+   "region": "Asia",
+   "lat": 21.91,
+   "lon": 84.05,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "AVA",
+   "name": "Anshun, China",
+   "region": "Asia",
+   "lat": 26.26,
+   "lon": 105.87,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "NQZ",
+   "name": "Astana, Kazakhstan",
+   "region": "Asia",
+   "lat": 51.03,
+   "lon": 71.47,
+   "level": "maint",
+   "word": "Maintenance"
+  },
+  {
+   "code": "BDQ",
+   "name": "Jamnagar, India",
+   "region": "Asia",
+   "lat": 22.34,
+   "lon": 73.23,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "UDR",
+   "name": "Udaipur, India",
+   "region": "Asia",
+   "lat": 24.62,
+   "lon": 73.9,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "AIP",
+   "name": "Jalandhar, India",
+   "region": "Asia",
+   "lat": 31.43,
+   "lon": 75.76,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LHW",
+   "name": "Lanzhou, China",
+   "region": "Asia",
+   "lat": 36.52,
+   "lon": 103.62,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "DYU",
+   "name": "Dushanbe, Tajikistan",
+   "region": "Asia",
+   "lat": 38.54,
+   "lon": 68.82,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "LUH",
+   "name": "Ludhiana, India",
+   "region": "Asia",
+   "lat": 30.85,
+   "lon": 75.95,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "JAI",
+   "name": "Jaipur, India",
+   "region": "Asia",
+   "lat": 26.82,
+   "lon": 75.81,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "WUH",
+   "name": "Wuhan, China",
+   "region": "Asia",
+   "lat": 30.77,
+   "lon": 114.21,
+   "level": "ok",
+   "word": "Operational"
+  },
+  {
+   "code": "TEZ",
+   "name": "Nagaon, India",
+   "region": "Asia",
+   "lat": 26.71,
+   "lon": 92.78,
+   "level": "minor",
+   "word": "Re-routed"
+  }
+ ],
+ "cloudflareStale": false,
+ "unmapped": [],
+ "aws": [
+  {
+   "code": "us-east-1",
+   "name": "N. Virginia",
+   "lat": 38.9,
+   "lon": -77.4,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "us-east-2",
+   "name": "Ohio",
+   "lat": 40,
+   "lon": -83,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "us-west-1",
+   "name": "N. California",
+   "lat": 37.4,
+   "lon": -121.9,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "us-west-2",
+   "name": "Oregon",
+   "lat": 45.8,
+   "lon": -119.7,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ca-central-1",
+   "name": "Montreal",
+   "lat": 45.5,
+   "lon": -73.6,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ca-west-1",
+   "name": "Calgary",
+   "lat": 51,
+   "lon": -114.1,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "mx-central-1",
+   "name": "Mexico",
+   "lat": 20.6,
+   "lon": -100.4,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "sa-east-1",
+   "name": "São Paulo",
+   "lat": -23.5,
+   "lon": -46.6,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-west-1",
+   "name": "Ireland",
+   "lat": 53.3,
+   "lon": -6.3,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-west-2",
+   "name": "London",
+   "lat": 51.5,
+   "lon": -0.1,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-west-3",
+   "name": "Paris",
+   "lat": 48.9,
+   "lon": 2.35,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-central-1",
+   "name": "Frankfurt",
+   "lat": 50.1,
+   "lon": 8.7,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-central-2",
+   "name": "Zurich",
+   "lat": 47.4,
+   "lon": 8.5,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-north-1",
+   "name": "Stockholm",
+   "lat": 59.3,
+   "lon": 18.1,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-south-1",
+   "name": "Milan",
+   "lat": 45.5,
+   "lon": 9.2,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "eu-south-2",
+   "name": "Spain",
+   "lat": 41.6,
+   "lon": -0.9,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "me-south-1",
+   "name": "Bahrain",
+   "lat": 26.1,
+   "lon": 50.6,
+   "level": "major",
+   "word": "Disruption",
+   "events": [
+    "Multiple services: Region Availability (149 services)"
+   ]
+  },
+  {
+   "code": "me-central-1",
+   "name": "UAE",
+   "lat": 24.5,
+   "lon": 54.4,
+   "level": "major",
+   "word": "Disruption",
+   "events": [
+    "Multiple services: Region Availability (140 services)"
+   ]
+  },
+  {
+   "code": "il-central-1",
+   "name": "Tel Aviv",
+   "lat": 32.1,
+   "lon": 34.8,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "af-south-1",
+   "name": "Cape Town",
+   "lat": -33.9,
+   "lon": 18.4,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-east-1",
+   "name": "Hong Kong",
+   "lat": 22.3,
+   "lon": 114.2,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-east-2",
+   "name": "Taipei",
+   "lat": 25,
+   "lon": 121.5,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-south-1",
+   "name": "Mumbai",
+   "lat": 19.1,
+   "lon": 72.9,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-south-2",
+   "name": "Hyderabad",
+   "lat": 17.4,
+   "lon": 78.5,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-southeast-1",
+   "name": "Singapore",
+   "lat": 1.35,
+   "lon": 103.8,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-southeast-2",
+   "name": "Sydney",
+   "lat": -33.9,
+   "lon": 151.2,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-southeast-3",
+   "name": "Jakarta",
+   "lat": -6.2,
+   "lon": 106.8,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-southeast-4",
+   "name": "Melbourne",
+   "lat": -37.8,
+   "lon": 145,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-southeast-5",
+   "name": "Malaysia",
+   "lat": 3.1,
+   "lon": 101.7,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-southeast-6",
+   "name": "New Zealand",
+   "lat": -36.85,
+   "lon": 174.76,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-southeast-7",
+   "name": "Thailand",
+   "lat": 13.75,
+   "lon": 100.5,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-northeast-1",
+   "name": "Tokyo",
+   "lat": 35.7,
+   "lon": 139.7,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-northeast-2",
+   "name": "Seoul",
+   "lat": 37.6,
+   "lon": 127,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  },
+  {
+   "code": "ap-northeast-3",
+   "name": "Osaka",
+   "lat": 34.7,
+   "lon": 135.5,
+   "level": "ok",
+   "word": "Operational",
+   "events": []
+  }
+ ],
+ "awsStale": false,
+ "akamai": {
+  "level": "minor",
+  "note": "Partially Degraded Service",
+  "url": "https://www.akamaistatus.com",
+  "total": 46,
+  "issues": [
+   {
+    "name": "Edge Delivery",
+    "level": "minor",
+    "word": "Degraded"
+   }
+  ]
+ },
+ "fastly": [
+  {
+   "code": "IAD",
+   "name": "Ashburn",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 38.94,
+   "lon": -77.46
+  },
+  {
+   "code": "PDK",
+   "name": "Atlanta",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 33.88,
+   "lon": -84.3
+  },
+  {
+   "code": "BOS",
+   "name": "Boston",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 42.36,
+   "lon": -71.01
+  },
+  {
+   "code": "YYC",
+   "name": "Calgary",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.12,
+   "lon": -114.01
+  },
+  {
+   "code": "CHI",
+   "name": "Chicago",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 41.88,
+   "lon": -87.63
+  },
+  {
+   "code": "ORD",
+   "name": "Chicago",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 41.88,
+   "lon": -87.63
+  },
+  {
+   "code": "CMH",
+   "name": "Columbus",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 40,
+   "lon": -82.89
+  },
+  {
+   "code": "DFW",
+   "name": "Dallas",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 32.9,
+   "lon": -97.04
+  },
+  {
+   "code": "DEN",
+   "name": "Denver",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 39.86,
+   "lon": -104.67
+  },
+  {
+   "code": "DTW",
+   "name": "Detroit",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 42.21,
+   "lon": -83.35
+  },
+  {
+   "code": "HNL",
+   "name": "Honolulu",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 21.32,
+   "lon": -157.93
+  },
+  {
+   "code": "IAH",
+   "name": "Houston",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 29.98,
+   "lon": -95.34
+  },
+  {
+   "code": "JAX",
+   "name": "Jacksonville",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 30.49,
+   "lon": -81.69
+  },
+  {
+   "code": "MCI",
+   "name": "Kansas City",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 39.3,
+   "lon": -94.71
+  },
+  {
+   "code": "HHR",
+   "name": "Los Angeles",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 33.92,
+   "lon": -118.33
+  },
+  {
+   "code": "BUR",
+   "name": "Los Angeles",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 34.2,
+   "lon": -118.36
+  },
+  {
+   "code": "LAX",
+   "name": "Los Angeles",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 33.94,
+   "lon": -118.41
+  },
+  {
+   "code": "MFE",
+   "name": "McAllen",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 26.18,
+   "lon": -98.24
+  },
+  {
+   "code": "MIA",
+   "name": "Miami",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 25.8,
+   "lon": -80.29
+  },
+  {
+   "code": "MSP",
+   "name": "Minneapolis",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 44.88,
+   "lon": -93.22
+  },
+  {
+   "code": "STP",
+   "name": "Minneapolis",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 44.93,
+   "lon": -93.06
+  },
+  {
+   "code": "YUL",
+   "name": "Montreal",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 45.47,
+   "lon": -73.74
+  },
+  {
+   "code": "EWR",
+   "name": "Newark",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 40.69,
+   "lon": -74.17
+  },
+  {
+   "code": "LGA",
+   "name": "New York",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 40.71,
+   "lon": -74.01
+  },
+  {
+   "code": "NYC",
+   "name": "New York",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 40.71,
+   "lon": -74.01
+  },
+  {
+   "code": "TSS",
+   "name": "New York",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 40.71,
+   "lon": -74.01
+  },
+  {
+   "code": "PAO",
+   "name": "Palo Alto",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 37.46,
+   "lon": -122.11
+  },
+  {
+   "code": "PHX",
+   "name": "Phoenix",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 33.44,
+   "lon": -112.01
+  },
+  {
+   "code": "PDX",
+   "name": "Portland",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 45.59,
+   "lon": -122.6
+  },
+  {
+   "code": "SJC",
+   "name": "San Jose",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 37.36,
+   "lon": -121.93
+  },
+  {
+   "code": "BFI",
+   "name": "Seattle",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 47.53,
+   "lon": -122.3
+  },
+  {
+   "code": "STL",
+   "name": "St. Louis",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 38.75,
+   "lon": -90.37
+  },
+  {
+   "code": "YYZ",
+   "name": "Toronto",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 43.68,
+   "lon": -79.63
+  },
+  {
+   "code": "YVR",
+   "name": "Vancouver",
+   "region": "North America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 49.19,
+   "lon": -123.18
+  },
+  {
+   "code": "AMS",
+   "name": "Amsterdam",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 52.31,
+   "lon": 4.76
+  },
+  {
+   "code": "RTM",
+   "name": "Amsterdam",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.96,
+   "lon": 4.44
+  },
+  {
+   "code": "BER",
+   "name": "Berlin",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 52.36,
+   "lon": 13.5
+  },
+  {
+   "code": "BRU",
+   "name": "Brussels",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 50.9,
+   "lon": 4.48
+  },
+  {
+   "code": "CPH",
+   "name": "Copenhagen",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 55.62,
+   "lon": 12.66
+  },
+  {
+   "code": "DUB",
+   "name": "Dublin",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 53.43,
+   "lon": -6.26
+  },
+  {
+   "code": "DUS",
+   "name": "Dusseldorf",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.29,
+   "lon": 6.77
+  },
+  {
+   "code": "FRA",
+   "name": "Frankfurt",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 50.03,
+   "lon": 8.56
+  },
+  {
+   "code": "HEL",
+   "name": "Helsinki",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 60.32,
+   "lon": 24.96
+  },
+  {
+   "code": "BQH",
+   "name": "London",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  {
+   "code": "LCY",
+   "name": "London",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  {
+   "code": "LHR",
+   "name": "London",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  {
+   "code": "LON",
+   "name": "London",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  {
+   "code": "LTN",
+   "name": "London",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  {
+   "code": "QQP",
+   "name": "London",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  {
+   "code": "LIS",
+   "name": "Lisbon",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 38.78,
+   "lon": -9.14
+  },
+  {
+   "code": "MAD",
+   "name": "Madrid",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 40.49,
+   "lon": -3.57
+  },
+  {
+   "code": "TOJ",
+   "name": "Madrid",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 40.49,
+   "lon": -3.46
+  },
+  {
+   "code": "MAN",
+   "name": "Manchester",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 53.35,
+   "lon": -2.28
+  },
+  {
+   "code": "MRS",
+   "name": "Marseille",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 43.44,
+   "lon": 5.21
+  },
+  {
+   "code": "BGY",
+   "name": "Milan",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 45.67,
+   "lon": 9.71
+  },
+  {
+   "code": "LIN",
+   "name": "Milan",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 45.45,
+   "lon": 9.28
+  },
+  {
+   "code": "MXP",
+   "name": "Milan",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 45.63,
+   "lon": 8.73
+  },
+  {
+   "code": "OSL",
+   "name": "Oslo",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 60.19,
+   "lon": 11.1
+  },
+  {
+   "code": "MUC",
+   "name": "Munich",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 48.35,
+   "lon": 11.79
+  },
+  {
+   "code": "PAR",
+   "name": "Paris",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 48.86,
+   "lon": 2.35
+  },
+  {
+   "code": "FCO",
+   "name": "Rome",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 41.8,
+   "lon": 12.25
+  },
+  {
+   "code": "SOF",
+   "name": "Sofia",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 42.7,
+   "lon": 23.42
+  },
+  {
+   "code": "BMA",
+   "name": "Stockholm",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 59.35,
+   "lon": 17.94
+  },
+  {
+   "code": "LGW",
+   "name": "Surrey",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 51.15,
+   "lon": -0.19
+  },
+  {
+   "code": "VIE",
+   "name": "Vienna",
+   "region": "Europe",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 48.11,
+   "lon": 16.57
+  },
+  {
+   "code": "QRO",
+   "name": "Queretaro",
+   "region": "Mexico",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 20.62,
+   "lon": -100.19
+  },
+  {
+   "code": "RUH",
+   "name": "Riyadh",
+   "region": "Saudi Arabia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 24.96,
+   "lon": 46.7
+  },
+  {
+   "code": "QAS",
+   "name": "Agra",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 27.18,
+   "lon": 78.01
+  },
+  {
+   "code": "QAU",
+   "name": "Ahmedabad",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 23.02,
+   "lon": 72.57
+  },
+  {
+   "code": "QAA",
+   "name": "Ambala",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 30.38,
+   "lon": 76.78
+  },
+  {
+   "code": "QAV",
+   "name": "Ambala",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 30.38,
+   "lon": 76.78
+  },
+  {
+   "code": "PUT",
+   "name": "Anantapur",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 14.15,
+   "lon": 77.79
+  },
+  {
+   "code": "QAW",
+   "name": "Asansol",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 23.68,
+   "lon": 86.98
+  },
+  {
+   "code": "QAH",
+   "name": "Bangalore",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 12.97,
+   "lon": 77.59
+  },
+  {
+   "code": "QBK",
+   "name": "Bangalore",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 12.97,
+   "lon": 77.59
+  },
+  {
+   "code": "QAJ",
+   "name": "Berhampur",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 19.31,
+   "lon": 84.79
+  },
+  {
+   "code": "QAF",
+   "name": "Bhopal",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 23.26,
+   "lon": 77.41
+  },
+  {
+   "code": "QBL",
+   "name": "Bhopal",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 23.26,
+   "lon": 77.41
+  },
+  {
+   "code": "QAB",
+   "name": "Bhubaneshwar",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 20.3,
+   "lon": 85.82
+  },
+  {
+   "code": "QBM",
+   "name": "Bhubaneshwar",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 20.3,
+   "lon": 85.82
+  },
+  {
+   "code": "QAL",
+   "name": "Chandigarh",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 30.73,
+   "lon": 76.78
+  },
+  {
+   "code": "MAA",
+   "name": "Chennai",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 13.08,
+   "lon": 80.27
+  },
+  {
+   "code": "QAP",
+   "name": "Chennai",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 13.08,
+   "lon": 80.27
+  },
+  {
+   "code": "QAG",
+   "name": "Delhi",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 28.61,
+   "lon": 77.21
+  },
+  {
+   "code": "HDO",
+   "name": "Delhi-Vikaspuri",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 28.71,
+   "lon": 77.36
+  },
+  {
+   "code": "QAM",
+   "name": "Dhanbad",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 23.8,
+   "lon": 86.43
+  },
+  {
+   "code": "QAX",
+   "name": "Guwahati",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 26.14,
+   "lon": 91.74
+  },
+  {
+   "code": "QAC",
+   "name": "Howrah",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 22.59,
+   "lon": 88.31
+  },
+  {
+   "code": "QAE",
+   "name": "Hyderabad",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 17.39,
+   "lon": 78.49
+  },
+  {
+   "code": "HYD",
+   "name": "Hyderabad",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 17.39,
+   "lon": 78.49
+  },
+  {
+   "code": "QBN",
+   "name": "Hyderabad",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 17.39,
+   "lon": 78.49
+  },
+  {
+   "code": "QAY",
+   "name": "Jaipur",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 26.91,
+   "lon": 75.79
+  },
+  {
+   "code": "JGA",
+   "name": "Jamnagar",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 22.47,
+   "lon": 70.01
+  },
+  {
+   "code": "KNU",
+   "name": "Kanpur",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 26.4,
+   "lon": 80.41
+  },
+  {
+   "code": "QAN",
+   "name": "Kochi",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 9.93,
+   "lon": 76.27
+  },
+  {
+   "code": "QBO",
+   "name": "Kochi",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 9.93,
+   "lon": 76.27
+  },
+  {
+   "code": "QAR",
+   "name": "Kolkata",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 22.57,
+   "lon": 88.36
+  },
+  {
+   "code": "CCU",
+   "name": "Kolkata",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 22.57,
+   "lon": 88.36
+  },
+  {
+   "code": "KTU",
+   "name": "Kota",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 25.16,
+   "lon": 75.85
+  },
+  {
+   "code": "QAZ",
+   "name": "Lucknow",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 26.85,
+   "lon": 80.95
+  },
+  {
+   "code": "QBA",
+   "name": "Ludhiana",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 30.9,
+   "lon": 75.86
+  },
+  {
+   "code": "IXM",
+   "name": "Madurai",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 9.83,
+   "lon": 78.09
+  },
+  {
+   "code": "QAD",
+   "name": "Meerut",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 28.98,
+   "lon": 77.71
+  },
+  {
+   "code": "BOM",
+   "name": "Mumbai",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 19.08,
+   "lon": 72.88
+  },
+  {
+   "code": "NMI",
+   "name": "Mumbai",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 19.08,
+   "lon": 72.88
+  },
+  {
+   "code": "QAI",
+   "name": "Mumbai",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 19.08,
+   "lon": 72.88
+  },
+  {
+   "code": "QAO",
+   "name": "Mumbai",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 19.08,
+   "lon": 72.88
+  },
+  {
+   "code": "DEL",
+   "name": "New Delhi",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 28.56,
+   "lon": 77.1
+  },
+  {
+   "code": "QBD",
+   "name": "Noida",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 28.54,
+   "lon": 77.39
+  },
+  {
+   "code": "QBE",
+   "name": "Patna",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 25.59,
+   "lon": 85.14
+  },
+  {
+   "code": "IXD",
+   "name": "Prayagraj",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 25.44,
+   "lon": 81.73
+  },
+  {
+   "code": "PNQ",
+   "name": "Pune",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 18.58,
+   "lon": 73.92
+  },
+  {
+   "code": "RPR",
+   "name": "Raipur",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 21.18,
+   "lon": 81.74
+  },
+  {
+   "code": "IXR",
+   "name": "Ranchi",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 23.31,
+   "lon": 85.32
+  },
+  {
+   "code": "SXV",
+   "name": "Salem",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 11.78,
+   "lon": 78.07
+  },
+  {
+   "code": "QAK",
+   "name": "Sambalpur",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 21.47,
+   "lon": 83.97
+  },
+  {
+   "code": "SHL",
+   "name": "Shillong",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 25.7,
+   "lon": 91.98
+  },
+  {
+   "code": "QBF",
+   "name": "Shimla",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 31.1,
+   "lon": 77.17
+  },
+  {
+   "code": "IXB",
+   "name": "Siliguri",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 26.68,
+   "lon": 88.33
+  },
+  {
+   "code": "SSE",
+   "name": "Solapur",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 17.63,
+   "lon": 75.93
+  },
+  {
+   "code": "QBG",
+   "name": "Srinagar-Nahota",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 34.08,
+   "lon": 74.8
+  },
+  {
+   "code": "STV",
+   "name": "Surat",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 21.12,
+   "lon": 72.74
+  },
+  {
+   "code": "VNS",
+   "name": "Varanasi",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 25.45,
+   "lon": 82.86
+  },
+  {
+   "code": "QBI",
+   "name": "Vijaywada",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 16.51,
+   "lon": 80.65
+  },
+  {
+   "code": "VTZ",
+   "name": "Visakhapatnam",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 17.97,
+   "lon": 83.5
+  },
+  {
+   "code": "QBJ",
+   "name": "Warrangal",
+   "region": "India",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 17.97,
+   "lon": 79.59
+  },
+  {
+   "code": "BKK",
+   "name": "Bangkok",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 13.68,
+   "lon": 100.75
+  },
+  {
+   "code": "FJR",
+   "name": "Dubai",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 25.11,
+   "lon": 56.33
+  },
+  {
+   "code": "DXB",
+   "name": "Dubai",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 25.25,
+   "lon": 55.37
+  },
+  {
+   "code": "HKG",
+   "name": "Hong Kong",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 22.31,
+   "lon": 113.91
+  },
+  {
+   "code": "KUL",
+   "name": "Kuala Lumpur",
+   "region": "Asia",
+   "level": "maint",
+   "word": "Maintenance",
+   "notice": false,
+   "lat": 2.75,
+   "lon": 101.71
+  },
+  {
+   "code": "MNL",
+   "name": "Manila",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 14.51,
+   "lon": 121.02
+  },
+  {
+   "code": "ITM",
+   "name": "Osaka",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 34.78,
+   "lon": 135.44
+  },
+  {
+   "code": "QPG",
+   "name": "Singapore",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 1.36,
+   "lon": 103.91
+  },
+  {
+   "code": "SIN",
+   "name": "Singapore",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 1.35,
+   "lon": 103.99
+  },
+  {
+   "code": "NRT",
+   "name": "Tokyo",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 35.68,
+   "lon": 139.69
+  },
+  {
+   "code": "TYO",
+   "name": "Tokyo",
+   "region": "Asia",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 35.68,
+   "lon": 139.69
+  },
+  {
+   "code": "ADL",
+   "name": "Adelaide",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -34.95,
+   "lon": 138.53
+  },
+  {
+   "code": "AKL",
+   "name": "Auckland",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -37.01,
+   "lon": 174.79
+  },
+  {
+   "code": "BNE",
+   "name": "Brisbane",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -27.38,
+   "lon": 153.12
+  },
+  {
+   "code": "CHC",
+   "name": "Christchurch",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -43.49,
+   "lon": 172.53
+  },
+  {
+   "code": "MEL",
+   "name": "Melbourne",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -37.67,
+   "lon": 144.84
+  },
+  {
+   "code": "PER",
+   "name": "Perth",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -31.94,
+   "lon": 115.97
+  },
+  {
+   "code": "SYD",
+   "name": "Sydney",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -33.95,
+   "lon": 151.18
+  },
+  {
+   "code": "WSI",
+   "name": "Sydney",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -33.88,
+   "lon": 150.71
+  },
+  {
+   "code": "WLG",
+   "name": "Wellington",
+   "region": "Australia / New Zealand",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -41.33,
+   "lon": 174.81
+  },
+  {
+   "code": "BOG",
+   "name": "Bogota",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": 4.7,
+   "lon": -74.15
+  },
+  {
+   "code": "BSB",
+   "name": "Brasilia",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -15.87,
+   "lon": -47.92
+  },
+  {
+   "code": "EZE",
+   "name": "Buenos Aires",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": -34.82,
+   "lon": -58.54
+  },
+  {
+   "code": "CWB",
+   "name": "Curitiba",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -25.53,
+   "lon": -49.18
+  },
+  {
+   "code": "FOR",
+   "name": "Fortaleza",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -3.78,
+   "lon": -38.53
+  },
+  {
+   "code": "LIM",
+   "name": "Lima",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": -12.02,
+   "lon": -77.11
+  },
+  {
+   "code": "GIG",
+   "name": "Rio de Janeiro",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": -22.81,
+   "lon": -43.25
+  },
+  {
+   "code": "SCL",
+   "name": "Santiago",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": -33.39,
+   "lon": -70.79
+  },
+  {
+   "code": "GRU",
+   "name": "Sao Paulo",
+   "region": "South America",
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
+   "lat": -23.43,
+   "lon": -46.47
+  },
+  {
+   "code": "ICN",
+   "name": "Seoul",
+   "region": "South Korea",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 37.47,
+   "lon": 126.45
+  },
+  {
+   "code": "CPT",
+   "name": "Cape Town",
+   "region": "Africa",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -33.97,
+   "lon": 18.6
+  },
+  {
+   "code": "ACC",
+   "name": "Ghana",
+   "region": "Africa",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": 5.61,
+   "lon": -0.17
+  },
+  {
+   "code": "JNB",
+   "name": "Johannesburg",
+   "region": "Africa",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -26.14,
+   "lon": 28.25
+  },
+  {
+   "code": "NBO",
+   "name": "Nairobi",
+   "region": "Africa",
+   "level": "ok",
+   "word": "Operational",
+   "notice": false,
+   "lat": -1.32,
+   "lon": 36.93
+  }
+ ],
+ "fastlyStale": false,
+ "fastlyNotices": [
+  {
+   "title": "Upcoming change to geolocation metro code values",
+   "kind": "Notice",
+   "when": "2026-12-01T09:00:00.000Z",
+   "upcoming": true,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/378958"
+  },
+  {
+   "title": "Third-Party Vulnerability Disclosure – php2shell (CVE-2026-109618 & CVE-2026-109619)",
+   "kind": "Notice",
+   "when": "2026-10-21T19:26:00.000Z",
+   "upcoming": false,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/378926"
+  },
+  {
+   "title": "[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)",
+   "kind": "Notice",
+   "when": "2026-10-20T01:18:00.000Z",
+   "upcoming": false,
+   "codes": [
+    "BGY",
+    "MXP"
+   ],
+   "url": "https://www.fastlystatus.com/incident/378915"
+  },
+  {
+   "title": "Control Plane - Maintenance with a Downtime Window",
+   "kind": "Maintenance",
+   "when": "2026-12-02T18:00:00.000Z",
+   "upcoming": true,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/379003"
+  },
+  {
+   "title": "Changes to Fastly IP Address Space",
+   "kind": "Maintenance",
+   "when": "2026-09-14T17:56:00.000Z",
+   "upcoming": false,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/378836"
+  }
+ ],
+ "history": [
+  {
+   "id": "fastly-379009",
+   "provider": "Fastly",
+   "codes": [
+    "AMS",
+    "BKK",
+    "BOG",
+    "IAD",
+    "QRO",
+    "EZE",
+    "BER",
+    "LIM",
+    "PDK",
+    "GIG",
+    "BOS",
+    "FRA",
+    "SCL",
+    "CHI",
+    "GRU",
+    "ITM",
+    "LCY",
+    "LHR",
+    "QPG",
+    "CMH",
+    "SIN",
+    "MAD",
+    "DFW",
+    "DEN",
+    "TOJ",
+    "MRS",
+    "NRT",
+    "BGY",
+    "LIN",
+    "MUC",
+    "HHR",
+    "BUR",
+    "LAX",
+    "PAR",
+    "SOF",
+    "BMA",
+    "MIA",
+    "VIE",
+    "EWR",
+    "LGA",
+    "NYC",
+    "SJC",
+    "BFI"
+   ],
+   "title": "Performance Impact in Multiple Locations",
+   "impact": "minor",
+   "start": "2026-11-30T04:16:00.000Z",
+   "end": "2026-11-30T04:16:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379009"
+  },
+  {
+   "id": "j7ihgms4mvhb",
+   "provider": "Cloudflare",
+   "codes": [
+    "ATL",
+    "CMH",
+    "DFW",
+    "GRU"
+   ],
+   "title": "Elevated Errors for Cloudflare Workers Subrequests",
+   "impact": "minor",
+   "start": "2026-11-28T04:45:43.228Z",
+   "end": "2026-11-28T05:38:42.819Z",
+   "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb"
+  },
+  {
+   "id": "fastly-379006",
+   "provider": "Fastly",
+   "codes": [
+    "SOF"
+   ],
+   "title": "Impacted Performance in Sofia (SOF)",
+   "impact": "minor",
+   "start": "2026-11-26T12:14:00.000Z",
+   "end": "2026-11-26T12:14:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379006"
+  },
+  {
+   "id": "lqojvojhdcjv",
+   "provider": "Cloudflare",
+   "codes": [
+    "FRA"
+   ],
+   "title": "Elevated number of 5xx errors in Frankfurt",
+   "impact": "minor",
+   "start": "2026-11-25T02:35:00.000Z",
+   "end": "2026-11-25T02:45:00.000Z",
+   "url": "https://www.cloudflarestatus.com/incidents/lqojvojhdcjv"
+  },
+  {
+   "id": "idlaxmxz4unz",
+   "provider": "Cloudflare",
+   "codes": [
+    "SEA"
+   ],
+   "title": "Increased Errors for Durable Objects in Seattle",
+   "impact": "minor",
+   "start": "2026-11-24T07:25:34.236Z",
+   "end": "2026-11-24T08:26:20.047Z",
+   "url": "https://www.cloudflarestatus.com/incidents/idlaxmxz4unz"
+  },
+  {
+   "id": "pnfv9wfy2q4y",
+   "provider": "Cloudflare",
+   "codes": [
+    "BRU"
+   ],
+   "title": "Increased HTTP 5xx Errors in Brussels",
+   "impact": "minor",
+   "start": "2026-11-23T02:34:56.549Z",
+   "end": "2026-11-23T02:46:14.797Z",
+   "url": "https://www.cloudflarestatus.com/incidents/pnfv9wfy2q4y"
+  },
+  {
+   "id": "d2m4kw94ut4f",
+   "provider": "Cloudflare",
+   "codes": [
+    "ORD"
+   ],
+   "title": "Network Performance Issues in Chicago datacenter (ORD)",
+   "impact": "minor",
+   "start": "2026-11-22T00:32:59.263Z",
+   "end": "2026-11-22T01:11:58.075Z",
+   "url": "https://www.cloudflarestatus.com/incidents/d2m4kw94ut4f"
+  },
+  {
+   "id": "4lv21sf5fzhm",
+   "provider": "Cloudflare",
+   "codes": [
+    "MIA"
+   ],
+   "title": "Network Performance Issues in Miami",
+   "impact": "minor",
+   "start": "2026-11-20T05:00:56.036Z",
+   "end": "2026-11-20T14:28:03.009Z",
+   "url": "https://www.cloudflarestatus.com/incidents/4lv21sf5fzhm"
+  },
+  {
+   "id": "njt9j3k2zdfw",
+   "provider": "Cloudflare",
+   "codes": [
+    "AMD",
+    "HYD",
+    "KNU",
+    "BOM",
+    "NAG",
+    "DEL",
+    "PAT"
+   ],
+   "title": "Network disruption across multiple colocations in India",
+   "impact": "minor",
+   "start": "2026-11-18T08:04:29.058Z",
+   "end": "2026-11-18T08:46:42.445Z",
+   "url": "https://www.cloudflarestatus.com/incidents/njt9j3k2zdfw"
+  },
+  {
+   "id": "k3r9i5tbre4i",
+   "provider": "Cloudflare",
+   "codes": [
+    "CNI",
+    "CDG"
+   ],
+   "title": "Network Performance Issues in Paris",
+   "impact": "minor",
+   "start": "2026-11-18T03:39:01.643Z",
+   "end": "2026-11-18T04:51:31.574Z",
+   "url": "https://www.cloudflarestatus.com/incidents/k3r9i5tbre4i"
+  },
+  {
+   "id": "pi6wgeh78wsn",
+   "provider": "Cloudflare",
+   "codes": [
+    "BOM"
+   ],
+   "title": "Elevated 5xx error rates and latency in Mumbai",
+   "impact": "minor",
+   "start": "2026-11-18T02:31:00.000Z",
+   "end": "2026-11-18T03:04:00.000Z",
+   "url": "https://www.cloudflarestatus.com/incidents/pi6wgeh78wsn"
+  },
+  {
+   "id": "fastly-378993",
+   "provider": "Fastly",
+   "codes": [
+    "IAD",
+    "PDK",
+    "BOS",
+    "YYC",
+    "CHI",
+    "ORD",
+    "CMH",
+    "DFW",
+    "DEN",
+    "DTW",
+    "HNL",
+    "IAH",
+    "JAX",
+    "MCI",
+    "HHR",
+    "BUR",
+    "LAX",
+    "MFE",
+    "MIA",
+    "MSP",
+    "STP",
+    "YUL",
+    "EWR",
+    "LGA",
+    "NYC",
+    "TSS",
+    "PAO",
+    "PHX",
+    "PDX",
+    "SJC",
+    "BFI",
+    "STL",
+    "YYZ",
+    "YVR"
+   ],
+   "title": "North America with Possible Impact",
+   "impact": "minor",
+   "start": "2026-11-18T01:50:00.000Z",
+   "end": "2026-11-18T01:50:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/378993"
+  },
+  {
+   "id": "wscmdyvmpb5d",
+   "provider": "Cloudflare",
+   "codes": [
+    "YUL"
+   ],
+   "title": "Network Performance Issues in Montreal, Canada",
+   "impact": "minor",
+   "start": "2026-11-16T20:10:00.000Z",
+   "end": "2026-11-16T20:40:00.000Z",
+   "url": "https://www.cloudflarestatus.com/incidents/wscmdyvmpb5d"
+  },
+  {
+   "id": "fastly-378986",
+   "provider": "Fastly",
+   "codes": [
+    "DFW"
+   ],
+   "title": "Impacted Performance in Dallas (DFW)",
+   "impact": "minor",
+   "start": "2026-11-15T03:33:00.000Z",
+   "end": "2026-11-15T03:33:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/378986"
+  },
+  {
+   "id": "sozoycnmog2m",
+   "provider": "Cloudflare",
+   "codes": [
+    "BOG"
+   ],
+   "title": "Elevated number of errors in Bogotá",
+   "impact": "minor",
+   "start": "2026-11-15T01:30:00.000Z",
+   "end": "2026-11-15T03:00:00.000Z",
+   "url": "https://www.cloudflarestatus.com/incidents/sozoycnmog2m"
+  },
+  {
+   "id": "arn:aws:health:me-south-1::event/MULTIPLE_SERVICES/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_E6426_01AD72B4E1E",
+   "provider": "AWS",
+   "codes": [
+    "me-south-1"
+   ],
+   "title": "Bahrain: Multiple services: Region Availability (149 services)",
+   "impact": "major",
+   "start": "2026-03-02T05:56:27.000Z",
+   "end": null,
+   "url": "https://health.aws.amazon.com/health/status"
+  },
+  {
+   "id": "arn:aws:health:me-central-1::event/MULTIPLE_SERVICES/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_5E6B8_EF2498889B5",
+   "provider": "AWS",
+   "codes": [
+    "me-central-1"
+   ],
+   "title": "UAE: Multiple services: Region Availability (140 services)",
+   "impact": "major",
+   "start": "2026-03-01T12:51:25.000Z",
+   "end": null,
+   "url": "https://health.aws.amazon.com/health/status"
+  }
+ ]
+}
