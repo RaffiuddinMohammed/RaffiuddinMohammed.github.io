@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T22:14:39.401Z",
-  "headlineCount": 82,
+  "updated": "2026-12-01T22:23:03.062Z",
+  "headlineCount": 83,
   "sources": [
     {
       "name": "CNBC",
@@ -8,7 +8,7 @@
     },
     {
       "name": "Yahoo Finance",
-      "count": 39
+      "count": 40
     },
     {
       "name": "MarketWatch",
@@ -22,23 +22,15 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 15
+      "count": 20
     },
     {
       "name": "Earnings",
-      "count": 7
-    },
-    {
-      "name": "Earnings",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Interest rates",
-      "count": 5
-    },
-    {
-      "name": "Jobs",
-      "count": 3
+      "count": 6
     },
     {
       "name": "Inflation",
@@ -46,6 +38,14 @@
     },
     {
       "name": "Oil and energy",
+      "count": 2
+    },
+    {
+      "name": "Inflation",
+      "count": 2
+    },
+    {
+      "name": "Jobs",
       "count": 2
     },
     {
@@ -64,7 +64,7 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 7
+      "count": 10
     },
     {
       "name": "Amazon",
@@ -75,11 +75,11 @@
       "count": 1
     },
     {
-      "name": "Microsoft",
-      "count": 0
+      "name": "Alphabet",
+      "count": 1
     },
     {
-      "name": "Alphabet",
+      "name": "Microsoft",
       "count": 0
     },
     {
@@ -92,6 +92,36 @@
     }
   ],
   "latest": [
+    {
+      "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
+      "date": "2026-12-01T22:14:03.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "date": "2026-12-01T22:13:12.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-nio-sinks-on-weaker-fourth-quarter-revenue-outlook/?.tsrc=rss",
+      "date": "2026-12-01T22:09:54.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
+      "link": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html?.tsrc=rss",
+      "date": "2026-12-01T22:08:26.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "MongoDB Earnings Beat Estimates But Stock Slides Late",
+      "link": "https://finance.yahoo.com/m/64df7785-ea4a-3a3b-9e35-5853472489c2/mongodb-earnings-beat.html?.tsrc=rss",
+      "date": "2026-12-01T22:07:32.000Z",
+      "source": "Yahoo Finance"
+    },
     {
       "title": "Investors see geopolitics moving markets in 2027",
       "link": "https://www.investing.com/news/stock-market-news/investors-see-geopolitics-moving-markets-in-2027-5059814",
@@ -111,10 +141,52 @@
       "source": "Yahoo Finance"
     },
     {
+      "title": "WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era",
+      "link": "https://finance.yahoo.com/technology/ai/articles/weka-nvidia-expand-collaboration-accelerate-220000156.html?.tsrc=rss",
+      "date": "2026-12-01T22:00:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms Race",
+      "link": "https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has-started-a-fraud-arms-race/?.tsrc=rss",
+      "date": "2026-12-01T21:59:42.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "CBRS Pares Some Nvidia Deal Gains After Amazon Unveils Chip System To Go ‘Head-To-Head' With Cerebras",
+      "link": "https://stocktwits.com/news-articles/markets/equity/cbrs-pares-some-nvidia-deal-gains-after-amazon-unveils-chip-system-to-go-head-to-head-with-cerebras/cNP6ofgR9YI?.tsrc=rss",
+      "date": "2026-12-01T21:58:55.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "AI Will “Root Around the App Store,” Predicts Leopold Aschenbrenner. That's a Risk for Apple Near All-Time Highs",
+      "link": "https://www.tikr.com/blog/ai-will-root-around-the-app-store-predicts-leopold-aschenbrenner-thats-a-risk-for-apple-near-all-time-highs?ref=yahoofinance&tlnk=yf-261201-46xw8v87&.tsrc=rss",
+      "date": "2026-12-01T21:58:20.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
       "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
       "date": "2026-12-01T21:58:00.000Z",
       "source": "MarketWatch"
+    },
+    {
+      "title": "Chamath on Anthropic's $104 Billion Loss: “Essentially, Ant Was Profitable.” Here's What That Means for Amazon and Alphabet",
+      "link": "https://www.tikr.com/blog/chamath-on-anthropics-104-billion-loss-essentially-ant-was-profitable-heres-what-that-means-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261201-gq492jfr&.tsrc=rss",
+      "date": "2026-12-01T21:57:46.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Today: Dow Up, Nvidia Pops As Jensen Huang Says This; AI Play Offers Entry",
+      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
+      "date": "2026-12-01T21:57:09.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "The Best 3 Tech Stocks to Buy for 2027",
+      "link": "https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-01T21:57:01.000Z",
+      "source": "Yahoo Finance"
     },
     {
       "title": "Kansas reaches $67M PCB settlement with Bayer's Monsanto",
@@ -123,108 +195,36 @@
       "source": "Investing.com"
     },
     {
-      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "date": "2026-12-01T21:53:48.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
       "title": "Why is NetApp stock sliding today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-netapp-stock-sliding-today-93CH-5059797",
       "date": "2026-12-01T21:52:46.000Z",
       "source": "Investing.com"
     },
     {
+      "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
+      "link": "https://www.fool.com/investing/2026/12/01/nvidia-stock-is-down-40-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2028/?.tsrc=rss",
+      "date": "2026-12-01T21:51:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "Why is MongoDB stock sliding today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-mongodb-stock-sliding-today-93CH-5059793",
       "date": "2026-12-01T21:50:48.000Z",
       "source": "Investing.com"
-    },
-    {
-      "title": "Vestis Corporation Q4 2026 Earnings Call Summary",
-      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-vestis-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "date": "2026-12-01T21:49:52.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why is Helus Pharma stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-helus-pharma-stock-sliding-today-93CH-5059781",
-      "date": "2026-12-01T21:49:52.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Amber International Holding Ltd Q3 2026 Earnings Call Summary",
-      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-amber-international-holding-ltd-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "date": "2026-12-01T21:49:50.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "US Department of Energy approves additional LNG exports from Cheniere Texas plant",
-      "link": "https://www.investing.com/news/stock-market-news/us-department-of-energy-approves-additional-lng-exports-from-cheniere-texas-plant-5059223",
-      "date": "2026-12-01T21:49:36.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Citi Trends, Inc. Q3 2026 Earnings Call Summary",
-      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-citi-trends-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "date": "2026-12-01T21:49:16.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Amazon taps AI startup Lila Sciences to find new materials in $100 million deal",
-      "link": "https://www.investing.com/news/stock-market-news/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-100-million-deal-5059757",
-      "date": "2026-12-01T21:49:15.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Amazon settles California hazardous waste claims, to pay $20.6 million",
-      "link": "https://www.investing.com/news/stock-market-news/amazon-settles-california-claims-over-hazardous-waste-disposal-to-pay-more-than-20-million-5059541",
-      "date": "2026-12-01T21:48:45.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Veho, Yatsen say AI tech can help strengthen consumers' trust",
-      "link": "https://www.investing.com/news/stock-market-news/veho-yatsen-say-ai-tech-can-help-strengthen-consumers-trust-5059775",
-      "date": "2026-12-01T21:48:30.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
-      "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-      "date": "2026-12-01T21:47:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "How Decagon maintains its competitive edge over larger AI builders",
-      "link": "https://finance.yahoo.com/video/how-decagon-maintains-its-competitive-edge-over-larger-ai-builders-214657124.html?.tsrc=rss",
-      "date": "2026-12-01T21:46:57.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
-      "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html?.tsrc=rss",
-      "date": "2026-12-01T21:46:32.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "AMD's AI Growth Could Outrun Wall Street's Forecasts",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
-      "date": "2026-12-01T21:46:00.000Z",
-      "source": "Yahoo Finance"
     }
   ],
   "featured": [
+    {
+      "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
+      "date": "2026-12-01T22:14:03.000Z",
+      "source": "Yahoo Finance"
+    },
     {
       "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
       "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
       "date": "2026-12-01T22:03:00.000Z",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "date": "2026-12-01T21:53:48.000Z",
-      "source": "Yahoo Finance"
     },
     {
       "title": "Amazon taps AI startup Lila Sciences to find new materials in $100 million deal",

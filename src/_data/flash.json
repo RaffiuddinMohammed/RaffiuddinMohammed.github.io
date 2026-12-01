@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-01T22:20:56.938Z",
+  "updated": "2026-12-01T22:30:48.064Z",
   "breaking": [
+    {
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+      "date": "2026-12-01T22:23:25.000Z"
+    },
     {
       "title": "Suspicious package investigated at RAF Molesworth",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo",
@@ -10,11 +15,6 @@
       "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
       "link": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no",
       "date": "2026-12-01T21:40:26.000Z"
-    },
-    {
-      "title": "Have England made most of lengthy World Cup qualification?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo",
-      "date": "2026-12-01T21:38:17.000Z"
     }
   ],
   "latest": [
@@ -52,31 +52,31 @@
   "business": [
     {
       "source": "Cointelegraph",
-      "title": "Binance admits delay in firing executive over suspicious transfers",
-      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T22:13:01.000Z",
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01T22:25:41.000Z",
       "breaking": true
     },
     {
       "source": "Investing.com",
-      "title": "Investors see geopolitics moving markets in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/investors-see-geopolitics-moving-markets-in-2027-5059814",
-      "date": "2026-12-01T22:06:37.000Z",
+      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+      "link": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872",
+      "date": "2026-12-01T22:24:35.000Z",
       "breaking": true
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "date": "2026-12-01T22:03:00.000Z",
-      "breaking": false
     },
     {
       "source": "BBC Business",
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
       "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
-      "date": "2026-12-01T18:19:26.000Z",
-      "breaking": false
+      "date": "2026-12-01T22:23:25.000Z",
+      "breaking": true
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+      "date": "2026-12-01T22:22:00.000Z",
+      "breaking": true
     },
     {
       "source": "CNBC",
@@ -86,24 +86,24 @@
       "breaking": false
     },
     {
-      "source": "MarketWatch",
-      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-      "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-      "date": "2026-12-01T21:58:00.000Z",
-      "breaking": false
-    },
-    {
       "source": "Investing.com",
-      "title": "Kansas reaches $67M PCB settlement with Bayer’s Monsanto",
-      "link": "https://www.investing.com/news/stock-market-news/kansas-reaches-67m-pcb-settlement-with-bayers-monsanto-93CH-5059799",
-      "date": "2026-12-01T21:55:27.000Z",
-      "breaking": false
+      "title": "Collegium Pharmaceutical stock drops on $200M convertible notes plan",
+      "link": "https://www.investing.com/news/stock-market-news/collegium-pharmaceutical-stock-drops-on-200m-convertible-notes-plan-5059889",
+      "date": "2026-12-01T22:22:33.000Z",
+      "breaking": true
     },
     {
       "source": "Cointelegraph",
-      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T20:23:20.000Z",
+      "title": "Binance admits delay in firing executive over suspicious transfers",
+      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01T22:13:01.000Z",
+      "breaking": false
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+      "date": "2026-12-01T22:03:00.000Z",
       "breaking": false
     },
     {
@@ -122,16 +122,16 @@
     },
     {
       "source": "Investing.com",
-      "title": "Why is NetApp stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-netapp-stock-sliding-today-93CH-5059797",
-      "date": "2026-12-01T21:52:46.000Z",
-      "breaking": false
+      "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
+      "link": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
+      "date": "2026-12-01T22:19:32.000Z",
+      "breaking": true
     },
     {
       "source": "MarketWatch",
-      "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
-      "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-      "date": "2026-12-01T21:47:00.000Z",
+      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+      "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+      "date": "2026-12-01T21:58:00.000Z",
       "breaking": false
     }
   ],
@@ -139,16 +139,16 @@
     {
       "term": "Sharky",
       "traffic": "5000+",
+      "title": "ITV I'm A Celebrity viewers hail 'comedy gold' moment between AJ Odudu and Sharky",
+      "link": "https://www.manchestereveningnews.co.uk/news/tv/itv-im-celebrity-viewers-hail-34996591",
+      "source": "Manchester Evening News"
+    },
+    {
+      "term": "Sharkey Im A Celeb",
+      "traffic": "1000+",
       "title": "I'm a Celeb's Sharky given chance to win phonecall home after making selfless sacrifice for co-stars",
       "link": "https://www.thesun.co.uk/tv/41222278/im-a-celeb-sharky-wins-phone-call-home/",
       "source": "The Sun"
-    },
-    {
-      "term": "Scotland Flooding",
-      "traffic": "2000+",
-      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
-      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o",
-      "source": "BBC"
     },
     {
       "term": "York City F.C. Vs Shrewsbury Town F.C. Standings",
@@ -159,17 +159,17 @@
     },
     {
       "term": "Fire",
-      "traffic": "200+",
+      "traffic": "500+",
       "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
       "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
       "source": "BBC"
     },
     {
-      "term": "Numancia Vs Athletic",
+      "term": "Brittany Snow",
       "traffic": "200+",
-      "title": "Numancia - Athletic, en directo: Copa del Rey, hoy en vivo",
-      "link": "https://as.com/futbol/copa_del_rey/numancia-athletic-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-      "source": "Diario AS"
+      "title": "Brittany Snow Recalls “Challenging” Sex Scene With Actor Who “Didn’t Believe in Deodorant”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/brittany-snow-sex-scene-actor-deodorant-didnt-believe-1236766194/",
+      "source": "The Hollywood Reporter"
     }
   ]
 }
