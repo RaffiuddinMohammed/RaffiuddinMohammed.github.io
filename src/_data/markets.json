@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T14:55:57.121Z",
-  "headlineCount": 79,
+  "updated": "2026-12-01T22:03:33.370Z",
+  "headlineCount": 82,
   "sources": [
     {
       "name": "CNBC",
-      "count": 10
+      "count": 13
     },
     {
       "name": "Yahoo Finance",
@@ -25,61 +25,61 @@
       "count": 12
     },
     {
+      "name": "Earnings",
+      "count": 8
+    },
+    {
       "name": "Interest rates",
       "count": 5
     },
     {
       "name": "Inflation",
-      "count": 2
+      "count": 3
     },
     {
-      "name": "Earnings",
-      "count": 2
+      "name": "Jobs",
+      "count": 3
     },
     {
       "name": "Oil and energy",
-      "count": 2
-    },
-    {
-      "name": "Crypto",
-      "count": 1
-    },
-    {
-      "name": "Housing",
-      "count": 1
+      "count": 3
     },
     {
       "name": "Trade and tariffs",
       "count": 0
     },
     {
-      "name": "Jobs",
+      "name": "Crypto",
+      "count": 0
+    },
+    {
+      "name": "Housing",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 14
-    },
-    {
-      "name": "Microsoft",
-      "count": 1
-    },
-    {
-      "name": "Alphabet",
-      "count": 1
+      "count": 6
     },
     {
       "name": "Amazon",
-      "count": 1
-    },
-    {
-      "name": "Meta",
-      "count": 1
+      "count": 4
     },
     {
       "name": "Apple",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 0
+    },
+    {
+      "name": "Alphabet",
+      "count": 0
+    },
+    {
+      "name": "Meta",
       "count": 0
     },
     {
@@ -89,143 +89,143 @@
   ],
   "latest": [
     {
-      "title": "How I’m saving $1,300 on my health insurance next year",
-      "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:52:00.000Z",
+      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+      "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+      "date": "2026-12-01T21:58:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:49:00.000Z",
+      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "date": "2026-12-01T21:53:48.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Vestis Corporation Q4 2026 Earnings Call Summary",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-vestis-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "date": "2026-12-01T21:49:52.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amber International Holding Ltd Q3 2026 Earnings Call Summary",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-amber-international-holding-ltd-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "date": "2026-12-01T21:49:50.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Citi Trends, Inc. Q3 2026 Earnings Call Summary",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-citi-trends-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "date": "2026-12-01T21:49:16.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+      "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+      "date": "2026-12-01T21:47:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Who is Luiz Carlos Trabuco, the banker Lula tapped to steer Brazil's economy?",
-      "link": "https://www.investing.com/news/economy-news/who-is-luiz-carlos-trabuco-the-banker-lula-tapped-to-steer-brazils-economy-5058988",
-      "date": "2026-12-01T14:43:55.000Z",
+      "title": "How Decagon maintains its competitive edge over larger AI builders",
+      "link": "https://finance.yahoo.com/video/how-decagon-maintains-its-competitive-edge-over-larger-ai-builders-214657124.html?.tsrc=rss",
+      "date": "2026-12-01T21:46:57.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
+      "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html?.tsrc=rss",
+      "date": "2026-12-01T21:46:32.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "AMD's AI Growth Could Outrun Wall Street's Forecasts",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
+      "date": "2026-12-01T21:46:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
+      "link": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/?.tsrc=rss",
+      "date": "2026-12-01T21:45:54.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Is Jensen Huang Nvidia's biggest risk?",
+      "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
+      "date": "2026-12-01T21:44:35.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+      "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+      "date": "2026-12-01T21:44:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "It's Official: The S&P 500 Just Had Its Worst November Since 2008",
+      "link": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/?.tsrc=rss",
+      "date": "2026-12-01T21:42:04.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Exclusive: Itron's CEO Says Margin Work Is Done and Growth Is Next",
+      "link": "https://www.fool.com/investing/2026/12/01/exclusive-itron-s-ceo-says-margin-work-is-done-and-growth-is-next/?.tsrc=rss",
+      "date": "2026-12-01T21:39:38.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amazon and Walmart's theft problem is actually yours",
+      "link": "https://www.thestreet.com/retail/amazon-walmart-and-target-face-a-growing-theft-problem?.tsrc=rss",
+      "date": "2026-12-01T21:37:05.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices",
+      "link": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048",
+      "date": "2026-12-01T21:36:19.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "SocGen announces Americas hires targeting US expansion",
-      "link": "https://www.investing.com/news/stock-market-news/socgen-announces-americas-hires-targeting-usexpansion-5058987",
-      "date": "2026-12-01T14:43:38.000Z",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1 Pick.",
+      "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1-pick/?.tsrc=rss",
+      "date": "2026-12-01T21:35:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
+      "link": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html?.tsrc=rss",
+      "date": "2026-12-01T21:33:46.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Why is Credo Technology stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-sliding-today-93CH-5059719",
+      "date": "2026-12-01T21:31:54.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Central banks concerned about global payments systems attacks, study shows",
-      "link": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
-      "date": "2026-12-01T14:42:32.000Z",
+      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.22%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-022-5059714",
+      "date": "2026-12-01T21:30:59.000Z",
       "source": "Investing.com"
-    },
-    {
-      "title": "Jensen Huang says he didn't share sensitive info with alleged Chinese spy",
-      "link": "https://finance.yahoo.com/video/jensen-huang-says-he-didnt-share-sensitive-info-with-alleged-chinese-spy-144032362.html?.tsrc=rss",
-      "date": "2026-12-01T14:40:32.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Meta upgraded, Zillow downgraded: Wall Street's top analyst calls",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-upgraded-okta-downgraded-134312557.html?.tsrc=rss",
-      "date": "2026-12-01T14:40:22.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
-      "link": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
-      "date": "2026-12-01T14:38:51.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet",
-      "link": "https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html?.tsrc=rss",
-      "date": "2026-12-01T14:37:30.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Spain's likely next PM Feijoo says defending Ceuta, Melilla is his top priority",
-      "link": "https://www.investing.com/news/economy-news/spains-conservative-leader-feijoo-to-speak-in-first-party-meeting-after-election-victory-5057723",
-      "date": "2026-12-01T14:36:57.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "U.S. stocks open higher as Nvidia rises, with all eyes on CEO Huang's testimony",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
-      "date": "2026-12-01T14:36:44.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Credo Is Still Down 15% in 2026: Will Its Dec. 1 Report Mark the Bottom?",
-      "link": "https://www.tikr.com/blog/credo-is-still-down-16-in-2026-will-its-dec-1-report-mark-the-bottom?ref=yahoofinance&tlnk=yf-261201-842v97mf&.tsrc=rss",
-      "date": "2026-12-01T14:36:19.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC",
-      "link": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html?.tsrc=rss",
-      "date": "2026-12-01T14:35:29.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
-      "link": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
-      "date": "2026-12-01T14:35:22.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why is Vaxcyte stock plunging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-vaxcyte-stock-plunging-today-93CH-5058952",
-      "date": "2026-12-01T14:35:14.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
-      "link": "https://www.fool.com/investing/2026/12/01/taiwan-semiconductor-tsmc-over-24-off-high-i-d-buy-the-dip/?.tsrc=rss",
-      "date": "2026-12-01T14:35:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why is Aehr Test Systems stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-aehr-test-systems-stock-surging-today-93CH-5058945",
-      "date": "2026-12-01T14:34:17.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cerebras Soars 18% on Nvidia Inference Deal: CTO Says Each Model Generation “Changes the Shape of Inference”",
-      "link": "https://www.tikr.com/blog/cerebras-soars-18-on-nvidia-inference-deal-cto-says-each-model-generation-changes-the-shape-of-inference?ref=yahoofinance&tlnk=yf-261201-mc5v4f83&.tsrc=rss",
-      "date": "2026-12-01T14:34:10.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Global Robot Simulation Software Market Report 2026 | Capitalize on 16.3% CAGR Through 2030 as NVIDIA, ABB, FANUC and Dassault Systèmes Scale AI, Cloud and VR Simulation",
-      "link": "https://finance.yahoo.com/technology/ai/articles/global-robot-simulation-software-market-143400205.html?.tsrc=rss",
-      "date": "2026-12-01T14:34:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Prediction: Alphabet Stock Could Be One of 2027's Biggest AI Winners",
-      "link": "https://247wallst.com/investing/2026/12/01/prediction-alphabet-stock-could-be-one-of-2027s-biggest-ai-winners/?.tsrc=rss",
-      "date": "2026-12-01T14:33:24.000Z",
-      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:49:00.000Z",
+      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+      "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+      "date": "2026-12-01T21:58:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Jensen Huang says he didn't share sensitive info with alleged Chinese spy",
-      "link": "https://finance.yahoo.com/video/jensen-huang-says-he-didnt-share-sensitive-info-with-alleged-chinese-spy-144032362.html?.tsrc=rss",
-      "date": "2026-12-01T14:40:32.000Z",
+      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "date": "2026-12-01T21:53:48.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "U.S. stocks open higher as Nvidia rises, with all eyes on CEO Huang's testimony",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
-      "date": "2026-12-01T14:36:44.000Z",
+      "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices",
+      "link": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048",
+      "date": "2026-12-01T21:36:19.000Z",
       "source": "Investing.com"
     }
   ],

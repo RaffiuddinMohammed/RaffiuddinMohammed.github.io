@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T10:51:42.812Z",
+ "checked": "2026-12-01T22:12:15.277Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASU",
@@ -322,8 +322,8 @@
    "region": "Asia",
    "lat": 4.94,
    "lon": 114.93,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GUM",
@@ -439,8 +439,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -15.87,
    "lon": -47.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "EZE",
@@ -448,8 +448,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -34.82,
    "lon": -58.54,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OTP",
@@ -592,8 +592,8 @@
    "region": "Europe",
    "lat": 47.01,
    "lon": 28.86,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "VCP",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -934,8 +934,8 @@
    "region": "Africa",
    "lat": -25.92,
    "lon": 32.57,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "FUO",
@@ -1096,8 +1096,8 @@
    "region": "North America",
    "lat": 14.58,
    "lon": -90.53,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HNL",
@@ -1456,8 +1456,8 @@
    "region": "Asia",
    "lat": -6.13,
    "lon": 106.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "NQN",
@@ -1492,8 +1492,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.07,
    "lon": -79.38,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MEX",
@@ -1582,8 +1582,8 @@
    "region": "Europe",
    "lat": 53.89,
    "lon": 28.04,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YUL",
@@ -1735,8 +1735,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -22.81,
    "lon": -43.25,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KTM",
@@ -1843,8 +1843,8 @@
    "region": "Africa",
    "lat": -15.33,
    "lon": 28.45,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KUL",
@@ -1888,8 +1888,8 @@
    "region": "Africa",
    "lat": 8.98,
    "lon": 38.8,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FCO",
@@ -1951,8 +1951,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.23,
    "lon": -45.86,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CZL",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "QRO",
@@ -2158,8 +2158,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -18.88,
    "lon": -48.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BOM",
@@ -2176,8 +2176,8 @@
    "region": "Europe",
    "lat": 41.67,
    "lon": 44.95,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SFO",
@@ -2257,8 +2257,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -21.7,
    "lon": -41.3,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SEA",
@@ -2869,8 +2869,8 @@
    "region": "Asia",
    "lat": 34.44,
    "lon": 108.76,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KCH",
@@ -2932,8 +2932,8 @@
    "region": "Asia",
    "lat": 31.52,
    "lon": 74.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CTU",
@@ -2950,8 +2950,8 @@
    "region": "Asia",
    "lat": 27.16,
    "lon": 77.96,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CJB",
@@ -2968,8 +2968,8 @@
    "region": "Asia",
    "lat": 25.08,
    "lon": 104.96,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BBI",
@@ -2995,8 +2995,8 @@
    "region": "Asia",
    "lat": 18.58,
    "lon": 73.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "JRG",
@@ -3004,8 +3004,8 @@
    "region": "Asia",
    "lat": 21.91,
    "lon": 84.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AVA",
@@ -3040,8 +3040,8 @@
    "region": "Asia",
    "lat": 24.62,
    "lon": 73.9,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AIP",
@@ -3792,7 +3792,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 51.96,
    "lon": 4.44
   },
@@ -4740,8 +4740,8 @@
    "code": "KUL",
    "name": "Kuala Lumpur",
    "region": "Asia",
-   "level": "maint",
-   "word": "Maintenance",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 2.75,
    "lon": 101.71
@@ -5043,7 +5043,7 @@
    "title": "Upcoming change to geolocation metro code values",
    "kind": "Notice",
    "when": "2026-12-01T09:00:00.000Z",
-   "upcoming": true,
+   "upcoming": false,
    "codes": [],
    "url": "https://www.fastlystatus.com/incident/378958"
   },
@@ -5075,6 +5075,16 @@
    "url": "https://www.fastlystatus.com/incident/379003"
   },
   {
+   "title": "Chicago (ORD) Maintenance",
+   "kind": "Maintenance",
+   "when": "2026-12-02T01:00:00.000Z",
+   "upcoming": true,
+   "codes": [
+    "ORD"
+   ],
+   "url": "https://www.fastlystatus.com/incident/379014"
+  },
+  {
    "title": "Changes to Fastly IP Address Space",
    "kind": "Maintenance",
    "when": "2026-09-14T17:56:00.000Z",
@@ -5084,6 +5094,31 @@
   }
  ],
  "history": [
+  {
+   "id": "16xh271yzdvu",
+   "provider": "Cloudflare",
+   "codes": [
+    "ICN"
+   ],
+   "title": "Network Performance Issues in Seoul, South Korea",
+   "impact": "minor",
+   "start": "2026-12-01T00:00:00.000Z",
+   "end": "2026-12-01T02:06:00.000Z",
+   "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu"
+  },
+  {
+   "id": "fastly-379013",
+   "provider": "Fastly",
+   "codes": [
+    "RTM"
+   ],
+   "title": "Impacted Performance in Amsterdam (RTM)",
+   "impact": "minor",
+   "start": "2026-11-30T18:08:00.000Z",
+   "end": "2026-11-30T18:08:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379013"
+  },
   {
    "id": "fastly-379009",
    "provider": "Fastly",

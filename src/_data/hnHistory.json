@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:04:20.038Z",
+  "updated": "2026-12-01T22:12:14.287Z",
   "months": [
     {
       "month": "2026-01",
@@ -324,28 +324,28 @@
       "month": "2026-12",
       "stories": [
         {
+          "title": "Advent of Code 2026",
+          "points": 740,
+          "comments": 3,
+          "date": "2026-12-01",
+          "url": "https://adventofcode.com/2026",
+          "discuss": "https://news.ycombinator.com/item?id=50714945"
+        },
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "points": 618,
+          "comments": 271,
+          "date": "2026-12-01",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "discuss": "https://news.ycombinator.com/item?id=50718402"
+        },
+        {
           "title": "Hetzner Inference API",
-          "points": 359,
-          "comments": 128,
+          "points": 516,
+          "comments": 172,
           "date": "2026-12-01",
           "url": "https://www.hetzner.com/ai/inference-api/",
           "discuss": "https://news.ycombinator.com/item?id=50712416"
-        },
-        {
-          "title": "Bob's Company",
-          "points": 328,
-          "comments": 171,
-          "date": "2026-12-01",
-          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-          "discuss": "https://news.ycombinator.com/item?id=50712373"
-        },
-        {
-          "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-          "points": 302,
-          "comments": 72,
-          "date": "2026-12-01",
-          "url": "https://adventofpuzzles.io/",
-          "discuss": "https://news.ycombinator.com/item?id=50708657"
         }
       ]
     }
