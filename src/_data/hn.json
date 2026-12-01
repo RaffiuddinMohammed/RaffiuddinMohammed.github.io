@@ -1,87 +1,87 @@
 {
-  "updated": "2026-11-29T14:24:05.035Z",
+  "updated": "2026-12-01T14:55:58.604Z",
   "stories": [
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "discuss": "https://news.ycombinator.com/item?id=50676723",
-      "points": 1400,
-      "comments": 523,
-      "domain": "consumerrights.wiki"
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "discuss": "https://news.ycombinator.com/item?id=50707834",
+      "points": 736,
+      "comments": 382,
+      "domain": "cirg.org"
     },
     {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "discuss": "https://news.ycombinator.com/item?id=50678901",
-      "points": 923,
-      "comments": 363,
-      "domain": "twitter.com"
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "discuss": "https://news.ycombinator.com/item?id=50707866",
+      "points": 549,
+      "comments": 397,
+      "domain": "mediaplaynews.com"
     },
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "discuss": "https://news.ycombinator.com/item?id=50681509",
-      "points": 501,
-      "comments": 270,
-      "domain": "emailfa.st"
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "discuss": "https://news.ycombinator.com/item?id=50705136",
+      "points": 537,
+      "comments": 204,
+      "domain": "crowdgpt.net"
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50681616",
-      "points": 500,
-      "comments": 153,
-      "domain": "tinysfo.com"
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "discuss": "https://news.ycombinator.com/item?id=50712416",
+      "points": 350,
+      "comments": 125,
+      "domain": "hetzner.com"
     },
     {
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "discuss": "https://news.ycombinator.com/item?id=50682381",
-      "points": 483,
-      "comments": 336,
-      "domain": "blog.jsbarretto.com"
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "discuss": "https://news.ycombinator.com/item?id=50706614",
+      "points": 326,
+      "comments": 142,
+      "domain": "usb2shell.com"
     },
     {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "discuss": "https://news.ycombinator.com/item?id=50684400",
-      "points": 376,
-      "comments": 97,
-      "domain": "attentionshoppers.net"
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "discuss": "https://news.ycombinator.com/item?id=50712373",
+      "points": 319,
+      "comments": 168,
+      "domain": "lucumr.pocoo.org"
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "discuss": "https://news.ycombinator.com/item?id=50682659",
-      "points": 363,
-      "comments": 174,
+      "title": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "discuss": "https://news.ycombinator.com/item?id=50706635",
+      "points": 315,
+      "comments": 254,
+      "domain": "lemire.me"
+    },
+    {
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "discuss": "https://news.ycombinator.com/item?id=50708657",
+      "points": 302,
+      "comments": 72,
+      "domain": "adventofpuzzles.io"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "discuss": "https://news.ycombinator.com/item?id=50707904",
+      "points": 291,
+      "comments": 154,
       "domain": "github.com"
     },
     {
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "discuss": "https://news.ycombinator.com/item?id=50686093",
-      "points": 284,
-      "comments": 220,
-      "domain": "science.org"
-    },
-    {
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "discuss": "https://news.ycombinator.com/item?id=50679708",
-      "points": 252,
-      "comments": 100,
-      "domain": "blog.adafruit.com"
-    },
-    {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "discuss": "https://news.ycombinator.com/item?id=50686688",
-      "points": 245,
-      "comments": 100,
-      "domain": "github.com"
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "discuss": "https://news.ycombinator.com/item?id=50709211",
+      "points": 250,
+      "comments": 139,
+      "domain": "health.clevelandclinic.org"
     }
   ],
-  "totalPoints": 6560,
+  "totalPoints": 5850,
   "storyCount": 30
 }

@@ -7,7 +7,7 @@ export default function (cfg) {
   // Small site logos (favicons) for services, news sources and story domains
   const SOURCE_DOMAINS = { 'CNBC': 'cnbc.com', 'Yahoo Finance': 'finance.yahoo.com', 'MarketWatch': 'marketwatch.com', 'Investing.com': 'investing.com',
     'BBC Business': 'bbc.co.uk', 'BBC': 'bbc.co.uk', 'Cointelegraph': 'cointelegraph.com', 'Reuters': 'reuters.com', 'Financial Times': 'ft.com' };
-  const SERVICE_DOMAINS = { 'Microsoft 365': 'microsoft.com', 'Google Cloud': 'cloud.google.com', 'npm': 'npmjs.com' };
+  const SERVICE_DOMAINS = { 'Microsoft 365': 'microsoft.com', 'Google Cloud': 'cloud.google.com', 'npm': 'npmjs.com', 'AWS': 'aws.amazon.com' };
   cfg.addFilter('favicon', (domain) => domain ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64` : '');
   cfg.addFilter('sourceDomain', (name) => SOURCE_DOMAINS[name] || '');
   cfg.addFilter('serviceDomain', (name, url) => SERVICE_DOMAINS[name] || String(url || '').replace(/^https?:\/\/(?:www\.|status\.)?/, '').replace(/(?:-?status)?\.(?:com|io|org)$/, '').replace(/^/, '') + '.com');
@@ -29,10 +29,12 @@ export default function (cfg) {
     return h < 1 ? 'just now' : h < 24 ? `${h}h ago` : `${Math.round(h / 24)}d ago`;
   });
   // outage log helpers
+  cfg.addFilter('incidentsFor', (incidents, name) => (incidents ?? []).filter((i) => i.service === name));
   cfg.addFilter('rejectLevel', (services, level) => (services ?? []).filter((s) => s.level !== level));
   cfg.addFilter('atLevel', (services, level) => (services ?? []).filter((s) => s.level === level));
   cfg.addFilter('incidentCounts', (list) => Object.entries((list ?? []).reduce((m, i) => ((m[i.service] = (m[i.service] ?? 0) + 1), m), {}))
     .sort((a, b) => b[1] - a[1]).map(([label, value]) => ({ label, value })));
+  cfg.addFilter('serviceLinks', (rows) => rows.map((r) => ({ ...r, href: `#service=${encodeURIComponent(r.label)}` })));
   // RSS: one entry when an incident starts and another when it is resolved, newest first
   cfg.addFilter('outageEvents', (list, n) => (list ?? [])
     .flatMap((i) => [{ ...i, kind: 'start', at: i.start }, ...(i.end && !i.endUnknown ? [{ ...i, kind: 'end', at: i.end }] : [])])

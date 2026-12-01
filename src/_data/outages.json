@@ -1,29 +1,11 @@
 {
-  "checked": "2026-11-30T10:52:54.130Z",
+  "checked": "2026-12-01T22:00:36.842Z",
   "services": [
     {
-      "name": "Microsoft 365",
-      "level": "ok",
-      "note": "All services operational",
-      "url": "https://status.cloud.microsoft"
-    },
-    {
-      "name": "GitHub",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://www.githubstatus.com"
-    },
-    {
-      "name": "Cloudflare",
+      "name": "Akamai",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
-      "url": "https://www.cloudflarestatus.com"
-    },
-    {
-      "name": "OpenAI",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://status.openai.com"
+      "note": "Intermittent edge delivery issues with HTTP/3",
+      "url": "https://www.akamaistatus.com"
     },
     {
       "name": "Atlassian",
@@ -32,40 +14,16 @@
       "url": "https://status.atlassian.com"
     },
     {
-      "name": "Stripe",
+      "name": "AWS",
+      "url": "https://health.aws.amazon.com/health/status",
       "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://www.stripestatus.com"
+      "note": "Operational, apart from long-running disruption in UAE and Bahrain"
     },
     {
-      "name": "Reddit",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://www.redditstatus.com"
-    },
-    {
-      "name": "Dropbox",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://status.dropbox.com"
-    },
-    {
-      "name": "Figma",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://status.figma.com"
-    },
-    {
-      "name": "Vercel",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://www.vercel-status.com"
-    },
-    {
-      "name": "npm",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://status.npmjs.org"
+      "name": "Cloudflare",
+      "level": "minor",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "url": "https://www.cloudflarestatus.com"
     },
     {
       "name": "DigitalOcean",
@@ -74,10 +32,28 @@
       "url": "https://status.digitalocean.com"
     },
     {
+      "name": "Dropbox",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://status.dropbox.com"
+    },
+    {
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
       "note": "All services operational"
+    },
+    {
+      "name": "Figma",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://status.figma.com"
+    },
+    {
+      "name": "GitHub",
+      "level": "ok",
+      "note": "Increased latency for GitHub notifications",
+      "url": "https://www.githubstatus.com"
     },
     {
       "name": "Google Cloud",
@@ -86,13 +62,195 @@
       "url": "https://status.cloud.google.com"
     },
     {
+      "name": "Microsoft 365",
+      "level": "minor",
+      "note": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "url": "https://status.cloud.microsoft"
+    },
+    {
+      "name": "npm",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://status.npmjs.org"
+    },
+    {
+      "name": "OpenAI",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://status.openai.com"
+    },
+    {
+      "name": "Reddit",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.redditstatus.com"
+    },
+    {
       "name": "Slack",
       "level": "ok",
       "note": "All services operational",
       "url": "https://slack-status.com"
+    },
+    {
+      "name": "Stripe",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.stripestatus.com"
+    },
+    {
+      "name": "Vercel",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.vercel-status.com"
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Increased latency for GitHub notifications",
+      "impact": "major",
+      "start": "2026-12-01T21:27:08.743Z",
+      "end": null,
+      "url": "https://stspg.io/y5qt5d0rtsxh"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Workers API Availabiity",
+      "impact": "minor",
+      "start": "2026-12-01T20:20:01.712Z",
+      "end": "2026-12-01T20:29:18.389Z",
+      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy"
+    },
+    {
+      "service": "GitHub",
+      "title": "Intermittent Issues with Release Downloads",
+      "impact": "minor",
+      "start": "2026-12-01T18:47:18.003Z",
+      "end": "2026-12-01T20:27:42.696Z",
+      "url": "https://stspg.io/f3bpwqxlk6tb"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Degraded performance with Dots and Chat",
+      "impact": "minor",
+      "start": "2026-12-01T18:08:38Z",
+      "end": "2026-12-01T19:03:57Z",
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Eastern North America",
+      "impact": "minor",
+      "start": "2026-12-01T17:03:23.795Z",
+      "end": "2026-12-01T17:56:15.818Z",
+      "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv"
+    },
+    {
+      "service": "GitHub",
+      "title": "Temporary degradation of Copilot Connectors (Preview)",
+      "impact": "minor",
+      "start": "2026-12-01T16:18:02.293Z",
+      "end": "2026-12-01T16:59:04.772Z",
+      "url": "https://stspg.io/g5s9k33j80fq"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+      "impact": "minor",
+      "start": "2026-12-01T14:43:33Z",
+      "end": "2026-12-01T15:18:04Z",
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Analytics API Increased Latency",
+      "impact": "minor",
+      "start": "2026-12-01T13:52:54.777Z",
+      "end": "2026-12-01T14:03:57.096Z",
+      "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Dashboard and API errors",
+      "impact": "minor",
+      "start": "2026-12-01T13:46:37.503Z",
+      "end": "2026-12-01T14:11:55.533Z",
+      "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2"
+    },
+    {
+      "service": "Microsoft 365",
+      "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-01T07:17:51.241Z",
+      "end": null
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Seoul, South Korea",
+      "impact": "minor",
+      "start": "2026-12-01T02:24:51.145Z",
+      "end": "2026-12-01T02:06:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Workers API errors during script uploads",
+      "impact": "minor",
+      "start": "2026-11-30T23:31:16.510Z",
+      "end": "2026-11-30T23:47:49.019Z",
+      "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors in ChatGPT",
+      "impact": "major",
+      "start": "2026-11-30T20:45:58Z",
+      "end": "2026-11-30T21:37:34Z",
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Amsterdam (RTM)",
+      "impact": "minor",
+      "start": "2026-11-30T18:08:00.000Z",
+      "end": "2026-11-30T18:08:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379013"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Paris, France",
+      "impact": "minor",
+      "start": "2026-11-30T18:04:58.354Z",
+      "end": "2026-11-30T10:21:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+      "impact": "minor",
+      "start": "2026-11-30T14:50:30Z",
+      "end": "2026-11-30T14:07:00Z",
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "R2 elevated 500 errors",
+      "impact": "minor",
+      "start": "2026-11-30T14:08:37.086Z",
+      "end": "2026-11-30T12:41:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "R2 elevated 500 errors",
+      "impact": "minor",
+      "start": "2026-11-30T12:30:21.123Z",
+      "end": "2026-11-30T13:22:10.460Z",
+      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
+    },
     {
       "service": "Fastly",
       "title": "Performance Impact in Multiple Locations",
@@ -157,6 +315,14 @@
       "start": "2026-11-27T14:49:03.546Z",
       "end": "2026-11-27T15:05:32.622Z",
       "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca"
+    },
+    {
+      "service": "Akamai",
+      "title": "Intermittent edge delivery issues with HTTP/3",
+      "impact": "minor",
+      "start": "2026-11-27T04:26:01.568Z",
+      "end": null,
+      "url": "https://stspg.io/38hb8kv3kqcy"
     },
     {
       "service": "Cloudflare",
@@ -416,6 +582,14 @@
       "url": "https://www.cloudflarestatus.com/incidents/4lv21sf5fzhm"
     },
     {
+      "service": "Akamai",
+      "title": "Reporting Issues",
+      "impact": "minor",
+      "start": "2026-11-20T03:20:17.463Z",
+      "end": "2026-11-23T10:01:37.124Z",
+      "url": "https://stspg.io/h7t3df7yqy78"
+    },
+    {
       "service": "Cloudflare",
       "title": " R2 and Durable Objects availability issues",
       "impact": "minor",
@@ -512,6 +686,14 @@
       "url": "https://www.cloudflarestatus.com/incidents/2wjvsj2kqt07"
     },
     {
+      "service": "Akamai",
+      "title": "Configuration Deployment delays",
+      "impact": "minor",
+      "start": "2026-11-18T13:08:00.277Z",
+      "end": "2026-11-18T22:37:19.094Z",
+      "url": "https://stspg.io/28z0jdht2mtx"
+    },
+    {
       "service": "OpenAI",
       "title": "Elevated conversation errors for Free and Go users",
       "impact": "minor",
@@ -545,14 +727,6 @@
     },
     {
       "service": "Cloudflare",
-      "title": "Elevated 5xx error rates and latency in Mumbai",
-      "impact": "minor",
-      "start": "2026-11-18T04:05:37.087Z",
-      "end": "2026-11-18T03:04:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/pi6wgeh78wsn"
-    },
-    {
-      "service": "Cloudflare",
       "title": "Network Performance Issues in Paris",
       "impact": "minor",
       "start": "2026-11-18T03:39:01.644Z",
@@ -567,30 +741,6 @@
       "end": "2026-11-18T01:50:00.000Z",
       "endUnknown": true,
       "url": "https://www.fastlystatus.com/incident/378993"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Access Issue",
-      "impact": "minor",
-      "start": "2026-11-18T01:10:14.795Z",
-      "end": "2026-11-18T02:39:55.324Z",
-      "url": "https://www.cloudflarestatus.com/incidents/0jozucwnpzy0"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Issues with Durable Objects and Dependent Services",
-      "impact": "minor",
-      "start": "2026-11-17T21:56:07.722Z",
-      "end": "2026-11-18T00:17:28.046Z",
-      "url": "https://www.cloudflarestatus.com/incidents/ylj5po752g6h"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "R2 elevated errors and timeouts for requests from South America",
-      "impact": "minor",
-      "start": "2026-11-17T20:05:29.550Z",
-      "end": "2026-11-17T22:08:34.050Z",
-      "url": "https://www.cloudflarestatus.com/incidents/gcn9xop0f7zm"
     },
     {
       "service": "Dropbox",
@@ -609,44 +759,12 @@
       "url": "https://status.openai.com"
     },
     {
-      "service": "Cloudflare",
-      "title": "Network performance issues in Los Angeles (LAX) and Frankfurt (FRA) datacenters",
+      "service": "Akamai",
+      "title": "Edge Delivery Issues in Singapore and Japan Regions",
       "impact": "minor",
-      "start": "2026-11-17T17:12:37.707Z",
-      "end": "2026-11-17T18:00:07.525Z",
-      "url": "https://www.cloudflarestatus.com/incidents/du63c25qjgjs"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated number of 5xx and 499 errors",
-      "impact": "minor",
-      "start": "2026-11-17T15:50:54.167Z",
-      "end": "2026-11-17T14:35:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/1ip2m5rvk7vb"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Errors and stalled predictions on some models",
-      "impact": "minor",
-      "start": "2026-11-17T15:02:47.698Z",
-      "end": "2026-11-18T03:23:23.095Z",
-      "url": "https://www.cloudflarestatus.com/incidents/sv9tnfpjiojf"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare One Gateway traffic unable to connect to Cloudflare domains that are regionalized",
-      "impact": "minor",
-      "start": "2026-11-17T13:54:19.030Z",
-      "end": "2026-11-17T14:56:52.677Z",
-      "url": "https://www.cloudflarestatus.com/incidents/tawn3zx7wh0z"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Turnstile verification failures",
-      "impact": "minor",
-      "start": "2026-11-17T10:24:59.409Z",
-      "end": "2026-11-17T16:37:10.717Z",
-      "url": "https://www.cloudflarestatus.com/incidents/5831aw44ia7i"
+      "start": "2026-11-17T17:40:53.132Z",
+      "end": "2026-11-21T00:04:06.000Z",
+      "url": "https://stspg.io/9bd5p0mp63f7"
     },
     {
       "service": "GitHub",
@@ -665,13 +783,12 @@
       "url": "https://stspg.io/p1cwzf1yhftr"
     },
     {
-      "service": "Fastly",
-      "title": "Impacted Performance in Dallas (DFW)",
+      "service": "Akamai",
+      "title": "Application Load Balancer reporting availability issues",
       "impact": "minor",
-      "start": "2026-11-15T03:33:00.000Z",
-      "end": "2026-11-15T03:33:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/378986"
+      "start": "2026-11-16T03:49:00.200Z",
+      "end": "2026-11-16T14:36:40.529Z",
+      "url": "https://stspg.io/5lvsz4syndn9"
     },
     {
       "service": "GitHub",
@@ -707,6 +824,14 @@
       "end": "2026-11-15T09:56:37.997Z"
     },
     {
+      "service": "Akamai",
+      "title": "Customer Security Advisory: Remote code execution vulnerability in the Apache HTTP Server's HTTP/2 module",
+      "impact": "minor",
+      "start": "2026-11-13T09:13:17.669Z",
+      "end": "2026-11-28T08:11:26.970Z",
+      "url": "https://stspg.io/922154lrzy5x"
+    },
+    {
       "service": "OpenAI",
       "title": "Sites: Publishing failing",
       "impact": "minor",
@@ -721,6 +846,14 @@
       "start": "2026-11-12T22:20:40.476Z",
       "end": "2026-11-12T22:33:51.692Z",
       "url": "https://stspg.io/hghgm9x3735x"
+    },
+    {
+      "service": "Akamai",
+      "title": "Email Systems Widespread Outage",
+      "impact": "minor",
+      "start": "2026-11-12T20:53:57.000Z",
+      "end": "2026-11-13T19:06:36.043Z",
+      "url": "https://stspg.io/kc1vk6kf3wlj"
     },
     {
       "service": "GitHub",
@@ -963,14 +1096,6 @@
       "url": "https://stspg.io/h1xqhrcn5gqn"
     },
     {
-      "service": "OpenAI",
-      "title": "File upload errors in ChatGPT",
-      "impact": "minor",
-      "start": "2026-11-03T00:46:58Z",
-      "end": "2026-11-03T05:39:36Z",
-      "url": "https://status.openai.com"
-    },
-    {
       "service": "GitHub",
       "title": "Elevated errors on GPT-5.4 Nano",
       "impact": "minor",
@@ -988,6 +1113,15 @@
       "observed": true,
       "start": "2026-11-13T10:56:00.670Z",
       "end": "2026-11-15T09:56:37.997Z"
+    },
+    {
+      "service": "Microsoft 365",
+      "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-01T07:17:51.241Z",
+      "end": null
     }
   ]
 }
