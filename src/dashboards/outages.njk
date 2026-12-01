@@ -8,7 +8,6 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
 <div class="page-head has-photo" style="--photo: url(/assets/img/outages-hero.webp)">
   <div class="eyebrow">Dashboard · Status pages</div>
   <h1>Outage watch</h1>
-  <p class="lede">{% if down.length %}<b>{{ down.length }} of {{ outages.services.length }}</b> services we watch are reporting problems right now.{% else %}All {{ outages.services.length }} services we watch are running normally right now.{% endif %} Checked every 30 minutes against each company's own status page. <a href="/dashboards/outages/feed.xml">Subscribe by RSS</a> to hear about new problems as they happen.</p>
 </div>
 
 <section>
@@ -26,6 +25,7 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
     {% endfor %}
   </div>
   <p class="muted live"><span class="pulse" aria-hidden="true"></span>Last checked {{ outages.checked | when }}</p>
+  <p class="lede status-summary">{% if down.length %}<b>{{ down.length }} of {{ outages.services.length }}</b> services we watch are reporting problems right now.{% else %}All {{ outages.services.length }} services we watch are running normally right now.{% endif %} Checked every 30 minutes against each company's own status page. <a href="/dashboards/outages/feed.xml">Subscribe by RSS</a> to hear about new problems as they happen.</p>
 </section>
 
 {% set bars = { label: 'Incidents per service, last 30 days', unit: 'incidents', rows: outages.incidents | incidentCounts | serviceLinks } %}
