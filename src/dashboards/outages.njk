@@ -14,23 +14,26 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
 <section>
   <div class="status-grid">
     {% for s in outages.services %}
-    <a class="card status-tile lvl-{{ s.level }} reveal" href="{{ s.url }}" rel="noopener" target="_blank">
+    {% set n = (outages.incidents | incidentsFor(s.name)).length %}
+    <a class="card status-tile lvl-{{ s.level }} reveal" href="#service={{ s.name | urlencode }}" aria-controls="incident-log"
+       data-service="{{ s.name }}" data-level="{{ s.level }}" data-url="{{ s.url }}" data-note="{{ s.note if s.level != 'ok' else '' }}">
       <span class="st-head"><span class="st-dot" aria-hidden="true"></span><img class="fav" src="{{ s.name | serviceDomain(s.url) | favicon }}" alt="" width="16" height="16" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><b>{{ s.name }}</b>
         <span class="st-word">{% if s.level == 'major' %}Major problem{% elif s.level == 'minor' %}Having issues{% else %}Operational{% endif %}</span></span>
       {% if s.level != 'ok' %}<span class="st-note">{{ s.note }}</span>{% endif %}
       {% if s.stale %}<span class="st-note muted">Status page didn't answer; showing the last known state.</span>{% endif %}
+      <span class="st-more">{% if n %}{{ n }} incident{{ 's' if n != 1 }} in 30 days{% else %}No incidents in 30 days{% endif %} <span aria-hidden="true">→</span></span>
     </a>
     {% endfor %}
   </div>
   <p class="muted live"><span class="pulse" aria-hidden="true"></span>Last checked {{ outages.checked | when }}</p>
 </section>
 
-{% set bars = { label: 'Incidents per service, last 30 days', unit: 'incidents', rows: outages.incidents | incidentCounts } %}
+{% set bars = { label: 'Incidents per service, last 30 days', unit: 'incidents', rows: outages.incidents | incidentCounts | serviceLinks } %}
 {% if bars.rows.length %}
 <section>
   <div class="card chart-card">
     <h2>Who had the most incidents</h2>
-    <p class="muted">Incidents each company reported on its status page in the last 30 days. More reports can mean more honesty, not just more trouble.</p>
+    <p class="muted">Incidents each company reported on its status page in the last 30 days. More reports can mean more honesty, not just more trouble. Click a bar to see that service's incidents.</p>
     <div class="chart" data-chart="bar" data-src="outage-bars"></div>
   </div>
 </section>
@@ -38,17 +41,69 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
 {% endif %}
 
 <section>
-  <div class="card">
-    <h2>Incident log</h2>
+  <div class="card" id="incident-log">
+    <h2 id="log-title">Incident log</h2>
+    <div class="svc-panel" id="svc-panel" hidden>
+      <div class="svc-head"><img class="fav" alt="" width="20" height="20" referrerpolicy="no-referrer"><b class="svc-name"></b><span class="tag svc-word"></span>
+        <button type="button" class="svc-clear">Show all services</button></div>
+      <p class="svc-note"></p>
+      <p class="muted svc-count"></p>
+    </div>
     <ul class="storylist">
-      {% for i in outages.incidents %}{% if loop.index <= 60 %}
-      <li><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
-        <b>{{ i.service }}</b>: <a href="{{ i.url }}" rel="noopener" target="_blank">{{ i.title }}</a>
+      {% for i in outages.incidents %}
+      <li data-service="{{ i.service }}"{% if i.observed %} data-observed{% endif %}{% if loop.index > 60 %} hidden{% endif %}><span class="tag lvl-{% if not i.end %}{{ i.impact }}{% else %}done{% endif %}">{% if not i.end %}Ongoing{% else %}Resolved{% endif %}</span>
+        <b>{{ i.service }}</b>: {{ i.title }}
         <div class="meta">{% if i.observed %}First seen by us{% else %}Started{% endif %} {{ i.start | when }}{% if i.end %} · lasted {{ i.start | lasted(i.end) }}{% endif %} · {{ i.impact }} impact</div></li>
-      {% endif %}{% endfor %}
+      {% endfor %}
     </ul>
+    <p class="muted svc-empty" hidden>No incidents reported in the last 30 days.</p>
   </div>
   <p class="muted">Sources: the public status pages of each service (Atlassian Statuspage, Google Cloud, AWS Health, Microsoft 365 and Slack status APIs).
     Microsoft 365, Slack and AWS only publish what is happening now, so their history is what this site has seen since 13 Nov 2026 (AWS since 1 Dec 2026), and their start time is when we first saw it.
     Crowd-sourced sites such as Downdetector don't offer open data, so they aren't included.</p>
 </section>
+
+<script>
+// Click a tile → filter the incident log to that service, on this page (#service=Name, so Back works and links can be shared)
+(() => {
+  const log = document.getElementById('incident-log'); if (!log) return;
+  const items = [...log.querySelectorAll('li[data-service]')];
+  const tiles = [...document.querySelectorAll('.status-tile[data-service]')];
+  const panel = document.getElementById('svc-panel'), title = document.getElementById('log-title'), empty = log.querySelector('.svc-empty');
+  const WORD = { major: 'Major problem', minor: 'Having issues', ok: 'Operational' };
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function apply(scroll) {
+    const m = location.hash.match(/^#service=(.+)$/);
+    const name = m ? decodeURIComponent(m[1]) : null;
+    const tile = tiles.find((t) => t.dataset.service === name);
+    tiles.forEach((t) => { t.classList.toggle('is-active', t === tile); t.setAttribute('aria-current', t === tile ? 'true' : 'false'); });
+    let n = 0, observed = false;
+    items.forEach((li, i) => {
+      const show = tile ? li.dataset.service === name : i < 60;
+      li.hidden = !show;
+      if (show && tile) { n++; observed ||= li.hasAttribute('data-observed'); }
+    });
+    panel.hidden = !tile; empty.hidden = !tile || n > 0;
+    title.textContent = tile ? `${name}: incidents in the last 30 days` : 'Incident log';
+    if (tile) {
+      const lvl = tile.dataset.level;
+      panel.className = `svc-panel lvl-${lvl}`;
+      panel.querySelector('.fav').src = tile.querySelector('.fav')?.src ?? '';
+      panel.querySelector('.svc-name').textContent = name;
+      panel.querySelector('.svc-word').textContent = WORD[lvl] ?? lvl;
+      panel.querySelector('.svc-note').textContent = tile.dataset.note || 'No problems reported right now.';
+      panel.querySelector('.svc-note').hidden = false;
+      panel.querySelector('.svc-count').textContent = `${n} incident${n === 1 ? '' : 's'} in the last 30 days.` +
+        (observed || ['Microsoft 365', 'Slack', 'AWS'].includes(name) ? ' This service only publishes what is happening now, so this history is what this site has seen itself.' : '');
+      if (scroll) log.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    }
+  }
+  panel.querySelector('.svc-clear').addEventListener('click', () => {
+    history.pushState(null, '', location.pathname + location.search); apply(false);
+    document.querySelector('.status-grid')?.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
+  });
+  addEventListener('hashchange', () => apply(true));
+  addEventListener('popstate', () => apply(false));
+  apply(!!location.hash);
+})();
+</script>

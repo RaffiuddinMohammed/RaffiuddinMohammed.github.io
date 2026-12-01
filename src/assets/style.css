@@ -520,6 +520,20 @@ dialog.mail::backdrop { background: rgba(10, 10, 12, .45); backdrop-filter: blur
 .status-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .status-tile { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; color: var(--text); border-left: 4px solid var(--lvl, var(--ok)); transition: transform .2s; }
 .status-tile:hover { text-decoration: none; transform: translateY(-2px); }
+.status-tile { cursor: pointer; }
+.status-tile.is-active { outline: 2px solid var(--lvl); outline-offset: 2px; }
+.st-more { display: block; margin-top: auto; font-size: .75rem; color: var(--muted); }
+.status-tile:hover .st-more, .status-tile.is-active .st-more { color: var(--text-2); }
+#incident-log { scroll-margin-top: 120px; }
+.svc-panel { border-left: 4px solid var(--lvl, var(--ok)); padding: 10px 14px; margin: 6px 0 10px; border-radius: 8px;
+  background: color-mix(in srgb, var(--lvl, var(--ok)) 7%, transparent); }
+.svc-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.svc-head .fav { width: 20px; height: 20px; }
+.svc-head .svc-name { font-size: 1.05rem; }
+.svc-clear { margin-left: auto; font: inherit; font-size: .8rem; font-weight: 600; padding: 4px 12px; border-radius: 999px; cursor: pointer;
+  color: var(--text); background: transparent; border: 1px solid var(--grid); }
+.svc-clear:hover { border-color: var(--text-2); }
+.svc-panel p { margin: 6px 0 0; }
 .lvl-ok { --lvl: var(--ok); } .lvl-minor { --lvl: var(--minor); } .lvl-major { --lvl: var(--major); } .lvl-done { --lvl: var(--muted); }
 .st-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .st-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--lvl); flex: none; }
@@ -720,9 +734,17 @@ dialog.mail::backdrop { background: rgba(10, 10, 12, .45); backdrop-filter: blur
 .outage-chip.lvl-ok { --lvl: var(--ok); } .outage-chip.lvl-minor { --lvl: var(--minor); } .outage-chip.lvl-major { --lvl: var(--major); }
 .outage-chip .st-dot { width: 7px; height: 7px; background: var(--lvl); }
 .outage-chip.lvl-major .st-dot, .outage-chip.lvl-minor .st-dot { animation: blink 1.2s steps(2, start) infinite; }
+/* live problem: solid red pill that flashes; no problem: muted 30-day history */
+.outage-chip.lvl-major { color: #fff; background: var(--major); border-color: var(--major); animation: oc-flash 1.2s ease-in-out infinite; }
+.outage-chip.lvl-major .st-dot { background: #fff; }
+.outage-chip.lvl-major:hover { background: color-mix(in srgb, var(--major) 85%, #000); }
+@keyframes oc-flash { 0%, 100% { opacity: 1; box-shadow: 0 0 0 0 color-mix(in srgb, var(--major) 70%, transparent); }
+  50% { opacity: .55; box-shadow: 0 0 0 6px transparent; } }
+.outage-chip.lvl-past { --lvl: var(--muted, #8b93a7); color: var(--muted, #8b93a7); font-weight: 600; }
+.outage-chip.lvl-past .st-dot { display: none; }
 .oc-short { display: none; }
 @media (max-width: 560px) { .oc-long { display: none; } .oc-short { display: inline; } .flash-rss { padding: 4px 6px; } }
-@media (prefers-reduced-motion: reduce) { .outage-chip .st-dot { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .outage-chip .st-dot, .outage-chip { animation: none !important; } }
 
 /* ================= v2.2 motion pass (18 Nov) ================= */
 /* 1. hero: text + live pipeline panel side by side */

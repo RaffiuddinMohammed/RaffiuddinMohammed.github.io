@@ -24,7 +24,6 @@ async function get(url) {
 
 // Services on Atlassian Statuspage share one JSON API: current state + their last 50 incidents
 const STATUSPAGE = [
-  ['Microsoft 365', null], // filled by microsoft() below; listed first so it leads the grid
   ['GitHub', 'www.githubstatus.com'],
   ['Cloudflare', 'www.cloudflarestatus.com'],
   ['OpenAI', 'status.openai.com'],
@@ -37,7 +36,7 @@ const STATUSPAGE = [
   ['npm', 'status.npmjs.org'],
   ['DigitalOcean', 'status.digitalocean.com'],
   ['Akamai', 'www.akamaistatus.com'],
-].filter(([, host]) => host);
+];
 
 const LEVEL = { none: 'ok', minor: 'minor', major: 'major', critical: 'major', maintenance: 'ok' };
 
@@ -142,6 +141,7 @@ results.forEach((r, i) => {
   console.log(`✓ ${name}: ${v.service.level}`);
 });
 incidents.push(...tracked);
+services.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' })); // A–Z on the page, case-insensitive (npm sits under N)
 
 // dedupe (a failed source re-adds its previous incidents), newest first
 const seen = new Set();

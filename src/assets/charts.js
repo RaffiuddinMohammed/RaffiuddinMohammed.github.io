@@ -162,8 +162,14 @@
       hit.addEventListener('focus', show);
       hit.addEventListener('pointerleave', () => tipRef.t.hide());
       hit.addEventListener('blur', () => tipRef.t.hide());
-      if (r.href) hit.addEventListener('click', () => window.open(r.href, '_blank', 'noopener'));
-      if (r.href) hit.style.cursor = 'pointer';
+      // "#..." links stay on this page (e.g. filter the outage log); anything else opens in a new tab
+      const go = () => (r.href.startsWith('#') ? (location.hash = r.href) : window.open(r.href, '_blank', 'noopener'));
+      if (r.href) {
+        hit.addEventListener('click', go);
+        hit.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+        hit.style.cursor = 'pointer';
+        hit.setAttribute('role', 'link');
+      }
     });
     box.replaceChildren(svg);
     tipRef.t = tooltip(box);
