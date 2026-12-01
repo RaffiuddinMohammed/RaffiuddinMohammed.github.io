@@ -1141,3 +1141,6 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: .7
 .nm-swipe { display: none; margin: 0 0 6px; } @media (max-width: 640px) { .nm-swipe { display: block; } }
 .badge.new { color: #241a00; background: var(--c5); }
 .status-summary { margin-top: 10px; max-width: 70ch; }
+.footer-roles a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; }
+.footer-roles a:hover { color: var(--text); text-decoration-color: currentColor; }
+#qa-lead, #agile, #gates { scroll-margin-top: 120px; }

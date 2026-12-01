@@ -114,7 +114,8 @@
     {{ content | safe }}
   </main>
   <footer class="wrap footer">
-    <p class="footer-roles">{{ site.name }} · QA Lead · Project Manager · Scrum Master · Delivery Lead · Release Manager · Test Automation Engineer · London, UK</p>
+    {% set footerRoles = [["QA Lead", "/projects/#qa-lead"], ["Project Manager", "/projects/"], ["Scrum Master", "/delivery/#agile"], ["Delivery Lead", "/delivery/"], ["Release Manager", "/delivery/#gates"], ["Test Automation Engineer", "/automation/"]] %}
+    <p class="footer-roles">{{ site.name }} · {% for r in footerRoles %}<a href="{{ r[1] }}">{{ r[0] }}</a> · {% endfor %}London, UK</p>
     <div class="contact">
       {% if site.email %}<button type="button" data-email-open aria-haspopup="dialog">✉️ Email me</button>{% endif %}
       {% if site.linkedin %}<a href="{{ site.linkedin }}" rel="noopener" target="_blank">in LinkedIn</a>{% endif %}
