@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-01T22:12:16.052Z",
+  "updated": "2026-12-01T22:20:56.938Z",
   "breaking": [
+    {
+      "title": "Suspicious package investigated at RAF Molesworth",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo",
+      "date": "2026-12-01T22:16:09.000Z"
+    },
     {
       "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
       "link": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no",
@@ -13,11 +18,6 @@
     }
   ],
   "latest": [
-    {
-      "title": "Suspicious package reported at RAF Molesworth",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo",
-      "date": "2026-12-01T20:59:21.000Z"
-    },
     {
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
@@ -42,9 +42,21 @@
       "title": "Inside a West Bank church set on fire by Israeli extremists",
       "link": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o",
       "date": "2026-12-01T19:05:05.000Z"
+    },
+    {
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo",
+      "date": "2026-12-01T16:25:14.000Z"
     }
   ],
   "business": [
+    {
+      "source": "Cointelegraph",
+      "title": "Binance admits delay in firing executive over suspicious transfers",
+      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01T22:13:01.000Z",
+      "breaking": true
+    },
     {
       "source": "Investing.com",
       "title": "Investors see geopolitics moving markets in 2027",
@@ -57,13 +69,6 @@
       "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
       "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
       "date": "2026-12-01T22:03:00.000Z",
-      "breaking": true
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T20:23:20.000Z",
       "breaking": false
     },
     {
@@ -85,7 +90,7 @@
       "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
       "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
       "date": "2026-12-01T21:58:00.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "Investing.com",
@@ -96,9 +101,9 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-      "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T19:26:48.000Z",
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01T20:23:20.000Z",
       "breaking": false
     },
     {
@@ -146,25 +151,25 @@
       "source": "BBC"
     },
     {
-      "term": "Euromillions Results Tuesday",
-      "traffic": "1000+",
-      "title": "EuroMillions results: Winning lottery and Thunderball numbers for Tuesday 1 December",
-      "link": "https://www.independent.co.uk/bulletin/news/euromillions-results-winning-lottery-tuesday-1-december-b3094938.html",
-      "source": "The Independent"
+      "term": "York City F.C. Vs Shrewsbury Town F.C. Standings",
+      "traffic": "500+",
+      "title": "York City v Shrewsbury Town: League Two stats & head-to-head",
+      "link": "https://www.bbc.co.uk/sport/football/live/c5y4j0rvr7p7t",
+      "source": "BBC"
     },
     {
-      "term": "Claire Sweeney Coronation Street",
-      "traffic": "500+",
-      "title": "Corrie's Claire Sweeney leaves campmates gobsmacked as she admits she was \"obsessed\" with unlikely celeb",
-      "link": "https://www.digitalspy.com/tv/reality-tv/a74579756/im-a-celebrity-claire-sweeney-obsessed-mr-tumble/",
-      "source": "Digital Spy"
+      "term": "Fire",
+      "traffic": "200+",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+      "source": "BBC"
     },
     {
-      "term": "Kyle Francis Kennedy",
-      "traffic": "500+",
-      "title": "Exclusive | Kyle Kennedy’s cause of death revealed as results raise new questions",
-      "link": "https://pagesix.com/2026/12/01/celebrity-news/kyle-kennedys-cause-of-death-revealed/",
-      "source": "Page Six"
+      "term": "Numancia Vs Athletic",
+      "traffic": "200+",
+      "title": "Numancia - Athletic, en directo: Copa del Rey, hoy en vivo",
+      "link": "https://as.com/futbol/copa_del_rey/numancia-athletic-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+      "source": "Diario AS"
     }
   ]
 }
