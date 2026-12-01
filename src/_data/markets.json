@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T14:45:27.286Z",
-  "headlineCount": 80,
+  "updated": "2026-12-01T14:55:57.121Z",
+  "headlineCount": 79,
   "sources": [
     {
       "name": "CNBC",
@@ -8,7 +8,7 @@
     },
     {
       "name": "Yahoo Finance",
-      "count": 40
+      "count": 39
     },
     {
       "name": "MarketWatch",
@@ -22,15 +22,15 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 15
+      "count": 12
     },
     {
       "name": "Interest rates",
-      "count": 7
+      "count": 5
     },
     {
       "name": "Inflation",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Earnings",
@@ -41,8 +41,12 @@
       "count": 2
     },
     {
+      "name": "Crypto",
+      "count": 1
+    },
+    {
       "name": "Housing",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Trade and tariffs",
@@ -51,20 +55,12 @@
     {
       "name": "Jobs",
       "count": 0
-    },
-    {
-      "name": "Crypto",
-      "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 12
-    },
-    {
-      "name": "Apple",
-      "count": 2
+      "count": 14
     },
     {
       "name": "Microsoft",
@@ -83,149 +79,153 @@
       "count": 1
     },
     {
+      "name": "Apple",
+      "count": 0
+    },
+    {
       "name": "Tesla",
-      "count": 1
+      "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
+      "title": "How I’m saving $1,300 on my health insurance next year",
+      "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
+      "date": "2026-12-01T14:52:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
       "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:28:00.000Z",
+      "date": "2026-12-01T14:49:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
-      "link": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
-      "date": "2026-12-01T14:26:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:25:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Nvidia partners with SpaceX on Kyber Galaxy AI infrastructure for orbital data centers",
-      "link": "https://finance.yahoo.com/video/nvidia-partners-with-spacex-on-kyber-galaxy-ai-infrastructure-for-orbital-data-centers-142453814.html?.tsrc=rss",
-      "date": "2026-12-01T14:24:53.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
-      "link": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
-      "date": "2026-12-01T14:24:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Global Discrete Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on AI and Data Center Demand as NVIDIA, AMD, Intel, and ASUSTeK Drive a $52.34 Billion Market by 2030",
-      "link": "https://finance.yahoo.com/technology/articles/global-discrete-graphics-processing-unit-142300713.html?.tsrc=rss",
-      "date": "2026-12-01T14:23:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "SpaceX-Tesla Merger Rumors Heat Up Ahead of a Key December Shareholder Meeting",
-      "link": "https://www.wallstreethorizon.com/blog/SpaceX-Tesla-Merger-Rumors-Heat-Up-Ahead-of-a-Key-December-Shareholder-Meeting?.tsrc=rss",
-      "date": "2026-12-01T14:21:17.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street's Fear Gauge",
-      "link": "https://247wallst.com/investing/2026/12/01/cboe-volatility-index-vix-drops-34-in-a-week-but-4-major-catalysts-could-reignite-wall-streets-fear-gauge/?.tsrc=rss",
-      "date": "2026-12-01T14:20:41.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally",
-      "link": "https://247wallst.com/investing/2026/12/01/sp-500-spx-looks-to-snap-3-month-losing-streak-but-a-95-chance-of-a-fed-rate-hike-threatens-the-rally/?.tsrc=rss",
-      "date": "2026-12-01T14:20:15.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Euro zone banks may have yet to see worst of oil shock, ECB says",
-      "link": "https://www.investing.com/news/economy-news/euro-zone-banks-may-have-yet-to-see-worst-of-oil-shock-ecb-says-5058890",
-      "date": "2026-12-01T14:19:07.000Z",
+      "title": "Who is Luiz Carlos Trabuco, the banker Lula tapped to steer Brazil's economy?",
+      "link": "https://www.investing.com/news/economy-news/who-is-luiz-carlos-trabuco-the-banker-lula-tapped-to-steer-brazils-economy-5058988",
+      "date": "2026-12-01T14:43:55.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Anthropic could attract $12.7 billion in passive buying with Nasdaq-100 entry",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-could-attract-127-billion-in-passive-buying-with-nasdaq100-entry-5058888",
-      "date": "2026-12-01T14:18:55.000Z",
+      "title": "SocGen announces Americas hires targeting US expansion",
+      "link": "https://www.investing.com/news/stock-market-news/socgen-announces-americas-hires-targeting-usexpansion-5058987",
+      "date": "2026-12-01T14:43:38.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Can orbital data centers even be valued yet?",
-      "link": "https://finance.yahoo.com/video/can-orbital-data-centers-even-be-valued-yet-141737264.html?.tsrc=rss",
-      "date": "2026-12-01T14:17:37.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Virtuix to Present Defense Buildout, M&A Plans, and Consumer Growth at Upcoming Investor Conferences",
-      "link": "https://finance.yahoo.com/technology/ai/articles/virtuix-present-defense-buildout-m-141700944.html?.tsrc=rss",
-      "date": "2026-12-01T14:17:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges",
-      "link": "https://247wallst.com/investing/2026/12/01/stock-market-today-sp-500-looks-to-put-worst-november-since-2008-behind-it-as-nvidia-surges/?.tsrc=rss",
-      "date": "2026-12-01T14:15:49.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang says he did not believe Alice Huang was a spy ahead of hearing",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-says-he-did-not-believe-alice-huang-was-a-spy-ahead-of-hearing-141513808.html?.tsrc=rss",
-      "date": "2026-12-01T14:15:13.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "X-Energy Just Won the First Construction Permit of Its Kind in Nearly 60 Years. Why Is the Stock Still 76% Below Its High?",
-      "link": "https://www.fool.com/investing/2026/12/01/x-energy-just-won-the-first-construction-permit-of-its-kind-in-nearly-60-years-why-is-the-stock-still-76-below-its-high/?.tsrc=rss",
-      "date": "2026-12-01T14:15:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Investors Return to Semiconductor, AI Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
-      "date": "2026-12-01T14:14:53.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "European shares kick off Dec at over one-week highs",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-kick-off-dec-at-over-oneweek-highs--ahead-of-cpi-5057639",
-      "date": "2026-12-01T14:12:56.000Z",
+      "title": "Central banks concerned about global payments systems attacks, study shows",
+      "link": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
+      "date": "2026-12-01T14:42:32.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Nvidia's Huang says he did not believe Alice Huang was a Chinese spy during interactions",
-      "link": "https://www.investing.com/news/stock-market-news/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-spy-during-interactions-5058830",
-      "date": "2026-12-01T14:12:56.000Z",
+      "title": "Jensen Huang says he didn't share sensitive info with alleged Chinese spy",
+      "link": "https://finance.yahoo.com/video/jensen-huang-says-he-didnt-share-sensitive-info-with-alleged-chinese-spy-144032362.html?.tsrc=rss",
+      "date": "2026-12-01T14:40:32.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Meta upgraded, Zillow downgraded: Wall Street's top analyst calls",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-upgraded-okta-downgraded-134312557.html?.tsrc=rss",
+      "date": "2026-12-01T14:40:22.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
+      "link": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
+      "date": "2026-12-01T14:38:51.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet",
+      "link": "https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html?.tsrc=rss",
+      "date": "2026-12-01T14:37:30.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Spain's likely next PM Feijoo says defending Ceuta, Melilla is his top priority",
+      "link": "https://www.investing.com/news/economy-news/spains-conservative-leader-feijoo-to-speak-in-first-party-meeting-after-election-victory-5057723",
+      "date": "2026-12-01T14:36:57.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why is Adeia stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-adeia-stock-surging-today-93CH-5058869",
-      "date": "2026-12-01T14:12:48.000Z",
+      "title": "U.S. stocks open higher as Nvidia rises, with all eyes on CEO Huang's testimony",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
+      "date": "2026-12-01T14:36:44.000Z",
       "source": "Investing.com"
+    },
+    {
+      "title": "Credo Is Still Down 15% in 2026: Will Its Dec. 1 Report Mark the Bottom?",
+      "link": "https://www.tikr.com/blog/credo-is-still-down-16-in-2026-will-its-dec-1-report-mark-the-bottom?ref=yahoofinance&tlnk=yf-261201-842v97mf&.tsrc=rss",
+      "date": "2026-12-01T14:36:19.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC",
+      "link": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html?.tsrc=rss",
+      "date": "2026-12-01T14:35:29.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+      "link": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
+      "date": "2026-12-01T14:35:22.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Why is Vaxcyte stock plunging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-vaxcyte-stock-plunging-today-93CH-5058952",
+      "date": "2026-12-01T14:35:14.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
+      "link": "https://www.fool.com/investing/2026/12/01/taiwan-semiconductor-tsmc-over-24-off-high-i-d-buy-the-dip/?.tsrc=rss",
+      "date": "2026-12-01T14:35:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Why is Aehr Test Systems stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-aehr-test-systems-stock-surging-today-93CH-5058945",
+      "date": "2026-12-01T14:34:17.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cerebras Soars 18% on Nvidia Inference Deal: CTO Says Each Model Generation “Changes the Shape of Inference”",
+      "link": "https://www.tikr.com/blog/cerebras-soars-18-on-nvidia-inference-deal-cto-says-each-model-generation-changes-the-shape-of-inference?ref=yahoofinance&tlnk=yf-261201-mc5v4f83&.tsrc=rss",
+      "date": "2026-12-01T14:34:10.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Global Robot Simulation Software Market Report 2026 | Capitalize on 16.3% CAGR Through 2030 as NVIDIA, ABB, FANUC and Dassault Systèmes Scale AI, Cloud and VR Simulation",
+      "link": "https://finance.yahoo.com/technology/ai/articles/global-robot-simulation-software-market-143400205.html?.tsrc=rss",
+      "date": "2026-12-01T14:34:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Prediction: Alphabet Stock Could Be One of 2027's Biggest AI Winners",
+      "link": "https://247wallst.com/investing/2026/12/01/prediction-alphabet-stock-could-be-one-of-2027s-biggest-ai-winners/?.tsrc=rss",
+      "date": "2026-12-01T14:33:24.000Z",
+      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
       "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:28:00.000Z",
+      "date": "2026-12-01T14:49:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
-      "link": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
-      "date": "2026-12-01T14:26:00.000Z",
+      "title": "Jensen Huang says he didn't share sensitive info with alleged Chinese spy",
+      "link": "https://finance.yahoo.com/video/jensen-huang-says-he-didnt-share-sensitive-info-with-alleged-chinese-spy-144032362.html?.tsrc=rss",
+      "date": "2026-12-01T14:40:32.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Euro zone banks may have yet to see worst of oil shock, ECB says",
-      "link": "https://www.investing.com/news/economy-news/euro-zone-banks-may-have-yet-to-see-worst-of-oil-shock-ecb-says-5058890",
-      "date": "2026-12-01T14:19:07.000Z",
+      "title": "U.S. stocks open higher as Nvidia rises, with all eyes on CEO Huang's testimony",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
+      "date": "2026-12-01T14:36:44.000Z",
       "source": "Investing.com"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:51:01.676Z",
+  "updated": "2026-12-01T15:04:20.042Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -10584,7 +10584,7 @@
         },
         {
           "name": "World",
-          "count": 21
+          "count": 23
         },
         {
           "name": "Business",
@@ -10592,7 +10592,7 @@
         },
         {
           "name": "Politics",
-          "count": 14
+          "count": 13
         },
         {
           "name": "Health",
@@ -10733,48 +10733,6 @@
           ]
         },
         {
-          "name": "China",
-          "lat": 35,
-          "lon": 104,
-          "count": 5,
-          "bySection": {
-            "Business": 2,
-            "World": 3
-          },
-          "stories": [
-            {
-              "title": "Jensen Huang denies giving sensitive information to alleged China spy",
-              "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
-              "date": "2026-12-01T14:44:14.000Z"
-            },
-            {
-              "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-              "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-01T13:35:22.000Z"
-            },
-            {
-              "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-              "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-01T12:57:05.000Z"
-            },
-            {
-              "title": "US issues rare warning over risks of doing business in China",
-              "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
-              "date": "2026-12-01T01:55:03.000Z"
-            },
-            {
-              "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-              "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-11-30T09:12:54.000Z"
-            }
-          ]
-        },
-        {
           "name": "Spain",
           "lat": 40,
           "lon": -4,
@@ -10806,6 +10764,42 @@
               "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
               "section": "World",
               "date": "2026-11-30T06:03:19.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 4,
+          "bySection": {
+            "World": 3,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+              "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T14:47:42.000Z"
+            },
+            {
+              "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+              "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T12:57:05.000Z"
+            },
+            {
+              "title": "US issues rare warning over risks of doing business in China",
+              "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-01T01:55:03.000Z"
+            },
+            {
+              "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+              "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T09:12:54.000Z"
             }
           ]
         },
@@ -10967,13 +10961,13 @@
           "lon": 10,
           "count": 1,
           "bySection": {
-            "Business": 1
+            "World": 1
           },
           "stories": [
             {
               "title": "Ford to end car production in Germany after more than 100 years",
               "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
+              "section": "World",
               "date": "2026-12-01T13:54:09.000Z"
             }
           ]
@@ -11117,9 +11111,9 @@
       ],
       "topHeadlines": [
         {
-          "title": "Jensen Huang denies giving sensitive information to alleged China spy",
+          "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
           "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "section": "Business"
+          "section": "World"
         },
         {
           "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
@@ -11146,12 +11140,12 @@
         {
           "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
           "url": "https://cirg.org/statements/1/",
-          "points": 735
+          "points": 736
         },
         {
           "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
           "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-          "points": 546
+          "points": 549
         },
         {
           "title": "CrowdGPT – A Collaboratively Trained AI",

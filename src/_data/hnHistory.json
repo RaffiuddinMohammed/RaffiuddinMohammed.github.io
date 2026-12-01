@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:51:01.673Z",
+  "updated": "2026-12-01T15:04:20.038Z",
   "months": [
     {
       "month": "2026-01",
@@ -325,23 +325,23 @@
       "stories": [
         {
           "title": "Hetzner Inference API",
-          "points": 348,
-          "comments": 122,
+          "points": 359,
+          "comments": 128,
           "date": "2026-12-01",
           "url": "https://www.hetzner.com/ai/inference-api/",
           "discuss": "https://news.ycombinator.com/item?id=50712416"
         },
         {
           "title": "Bob's Company",
-          "points": 318,
-          "comments": 167,
+          "points": 328,
+          "comments": 171,
           "date": "2026-12-01",
           "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
           "discuss": "https://news.ycombinator.com/item?id=50712373"
         },
         {
           "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-          "points": 301,
+          "points": 302,
           "comments": 72,
           "date": "2026-12-01",
           "url": "https://adventofpuzzles.io/",
