@@ -10,5 +10,6 @@
   "emailSubject": "Enquiry from your website",
   "emailMessage": "Hi Raffi,\n\nI found your website and I'd like to talk to you about:\n\n\nThanks,\n",
   "newsRelay": "https://news-relay.emailrafi.workers.dev/",
+  "outageRelay": "https://outage-live.emailrafi.workers.dev/",
   "dataBrand": "Live Data Lab"
 }

@@ -2,7 +2,7 @@
 layout: base.njk
 title: Outage watch
 permalink: /dashboards/outages/
-description: "Live status of major online services such as AWS, GitHub, OpenAI, Claude, Cloudflare, Akamai, Fastly, Zoom and Microsoft 365, checked every 30 minutes, with a 30-day incident log and RSS alerts."
+description: "Live status of major online services such as AWS, GitHub, OpenAI, Claude, Cloudflare, Akamai, Fastly, Zoom and Microsoft 365, updated live every minute, with a 30-day incident log and RSS alerts."
 ---
 {% set down = [] %}{% for s in outages.services %}{% if s.level != 'ok' %}{% set down = (down.push(s), down) %}{% endif %}{% endfor %}
 <div class="page-head has-photo" style="--photo: url(/assets/img/outages-hero.webp)">
@@ -25,8 +25,8 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
     </a>
     {% endfor %}
   </div>
-  <p class="muted live"><span class="pulse" aria-hidden="true"></span>Last checked {{ outages.checked | when }}</p>
-  <p class="lede status-summary">{% if down.length %}<b>{{ down.length }} of {{ outages.services.length }}</b> services we watch are reporting problems right now.{% else %}All {{ outages.services.length }} services we watch are running normally right now.{% endif %} Checked every 30 minutes against each company's own status page. <a href="/dashboards/outages/feed.xml">Subscribe by RSS</a> to hear about new problems as they happen.</p>
+  <p class="muted live"><span class="pulse" aria-hidden="true"></span>Last checked <time class="live-checked" datetime="{{ outages.checked }}">{{ outages.checked | when }}</time></p>
+  <p class="lede status-summary"><span class="status-count">{% if down.length %}<b>{{ down.length }} of {{ outages.services.length }}</b> services we watch are reporting problems right now.{% else %}All {{ outages.services.length }} services we watch are running normally right now.{% endif %}</span> Checked every minute against each company's own status page; the incident log and chart below update every 30 minutes. <a href="/dashboards/outages/feed.xml">Subscribe by RSS</a> to hear about new problems as they happen.</p>
 </section>
 
 {% set bars = { label: 'Incidents per service, last 30 days', unit: 'incidents', rows: outages.incidents | incidentCounts | serviceLinks } %}
@@ -74,8 +74,8 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
   const panel = document.getElementById('svc-panel'), title = document.getElementById('log-title'), empty = log.querySelector('.svc-empty');
   const WORD = { major: 'Major problem', minor: 'Having issues', ok: 'Operational' };
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const down = tiles.filter((t) => t.dataset.level !== 'ok');
   function now(scroll) { // #now (the red pill in the news bar): only what is broken right now
+    const down = tiles.filter((t) => t.dataset.level !== 'ok'); // read each time: outage-live.js updates the tiles
     tiles.forEach((t) => { const on = down.includes(t); t.classList.toggle('is-active', on); t.setAttribute('aria-current', on ? 'true' : 'false'); });
     let n = 0;
     items.forEach((li) => { const show = li.hasAttribute('data-ongoing') && down.some((t) => t.dataset.service === li.dataset.service); li.hidden = !show; if (show) n++; });
@@ -131,6 +131,7 @@ description: "Live status of major online services such as AWS, GitHub, OpenAI, 
   });
   addEventListener('hashchange', () => apply(true));
   addEventListener('popstate', () => apply(false));
+  document.addEventListener('outages:live', () => { if (location.hash) apply(false); }); // live status changed: redraw the open view
   // clicking the pill again while already on its view: no hashchange fires, so re-apply and scroll by hand
   document.querySelectorAll('a.outage-chip').forEach((a) => a.addEventListener('click', (e) => {
     if (a.pathname === location.pathname && a.hash === location.hash) { e.preventDefault(); apply(true); }

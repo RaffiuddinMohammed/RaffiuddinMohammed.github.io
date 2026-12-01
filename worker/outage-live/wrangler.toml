@@ -1,0 +1,9 @@
+# Live Outage watch + reliable 30-minute trigger for the GitHub workflow. See index.js.
+# Deploy: cd worker/outage-live && npx wrangler deploy
+# One-off: npx wrangler secret put GITHUB_TOKEN   (fine-grained token, this repo only, Actions: read and write)
+name = "outage-live"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["11,41 * * * *"]   # same minutes as outages.yml's own (unreliable) schedule

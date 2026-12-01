@@ -147,5 +147,6 @@
   <script src="/assets/charts.js"></script>
   <script src="/assets/site.js"></script>
   {% if site.newsRelay %}<script src="/assets/flash-live.js" defer></script>{% endif %}
+  {% if site.outageRelay and outages.services %}<script src="/assets/outage-live.js" data-outage-live="{{ site.outageRelay }}" defer></script>{% endif %}
 </body>
 </html>
