@@ -10,7 +10,7 @@
 import { sources } from '../../scripts/outage-sources.mjs';
 import { fastlyFrom, FASTLY_URL, FASTLY_UA } from '../../scripts/fastly-core.mjs';
 
-const TTL = 60e3; // a check is at most a minute old
+const TTL = 50e3; // under the page's 60s poll, so every poll gets a new check (60 here made it every other one)
 const UA = 'Mozilla/5.0 (outage-watch; +https://raffiuddinmohammed.github.io/dashboards/outages/)';
 const REPO = 'RaffiuddinMohammed/RaffiuddinMohammed.github.io';
 const ALLOWED = [/^https:\/\/raffiuddinmohammed\.github\.io$/, /^https?:\/\/localhost(:\d+)?$/];
@@ -36,7 +36,7 @@ const jobs = sources({
 
 // Kept per Worker instance: the latest good answer for each service, so one flaky status page shows its
 // last known state (marked stale) instead of flipping the tile.
-let cache = null, pending = null;
+let cache = null;
 const lastGood = new Map();
 
 async function check() {
@@ -56,13 +56,14 @@ async function check() {
   return { checked: new Date().toISOString(), services };
 }
 
-// Answer at once with the last check and refresh in the background, so nobody waits on a slow status page
-// (Fastly's takes a few seconds). Only the very first request after a restart waits.
-function current(ctx) {
+// A check over a minute old is redone inside the request that finds it, and that request waits for it (~1s;
+// the page fetches in the background, so nobody sees the wait). Deliberately no refresh shared between
+// requests: a background refresh started by one request didn't reliably replace the cache, so "checked"
+// froze on a long-lived instance.
+async function current() {
   if (cache && Date.now() - Date.parse(cache.checked) < TTL) return cache;
-  pending ??= check().then((d) => (cache = d)).finally(() => { pending = null; });
-  if (cache) { ctx.waitUntil(pending); return cache; }
-  return pending;
+  cache = await check();
+  return cache;
 }
 
 export default {
@@ -70,7 +71,7 @@ export default {
     const origin = req.headers.get('origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { headers: { ...cors(origin), 'access-control-allow-methods': 'GET' } });
     if (req.method !== 'GET') return new Response('Method not allowed', { status: 405 });
-    const data = await current(ctx);
+    const data = await current();
     return new Response(JSON.stringify(data), {
       headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=30', ...cors(origin) },
     });
