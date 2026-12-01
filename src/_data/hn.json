@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-01T14:21:57.684Z",
+  "updated": "2026-12-01T14:45:28.798Z",
   "stories": [
     {
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "url": "https://cirg.org/statements/1/",
       "discuss": "https://news.ycombinator.com/item?id=50707834",
-      "points": 728,
-      "comments": 374,
+      "points": 735,
+      "comments": 380,
       "domain": "cirg.org"
     },
     {
       "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
       "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
       "discuss": "https://news.ycombinator.com/item?id=50707866",
-      "points": 532,
-      "comments": 384,
+      "points": 546,
+      "comments": 393,
       "domain": "mediaplaynews.com"
     },
     {
       "title": "CrowdGPT – A Collaboratively Trained AI",
       "url": "https://www.crowdgpt.net/",
       "discuss": "https://news.ycombinator.com/item?id=50705136",
-      "points": 529,
-      "comments": 201,
+      "points": 537,
+      "comments": 203,
       "domain": "crowdgpt.net"
     },
     {
       "title": "A Visual Guide to Agent Harnesses",
       "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
       "discuss": "https://news.ycombinator.com/item?id=50702171",
-      "points": 372,
-      "comments": 62,
+      "points": 381,
+      "comments": 63,
       "domain": "newsletter.maartengrootendorst.com"
     },
     {
       "title": "Hetzner Inference API",
       "url": "https://www.hetzner.com/ai/inference-api/",
       "discuss": "https://news.ycombinator.com/item?id=50712416",
-      "points": 332,
-      "comments": 118,
+      "points": 347,
+      "comments": 120,
       "domain": "hetzner.com"
     },
     {
       "title": "Usb2shell: Root on Linux from a USB Plug-In",
       "url": "https://usb2shell.com/",
       "discuss": "https://news.ycombinator.com/item?id=50706614",
-      "points": 319,
-      "comments": 141,
+      "points": 326,
+      "comments": 142,
       "domain": "usb2shell.com"
-    },
-    {
-      "title": "Writing a paper is no longer a signal",
-      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-      "discuss": "https://news.ycombinator.com/item?id=50706635",
-      "points": 308,
-      "comments": 246,
-      "domain": "lemire.me"
     },
     {
       "title": "Bob's Company",
       "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
       "discuss": "https://news.ycombinator.com/item?id=50712373",
-      "points": 305,
-      "comments": 159,
+      "points": 316,
+      "comments": 165,
       "domain": "lucumr.pocoo.org"
+    },
+    {
+      "title": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "discuss": "https://news.ycombinator.com/item?id=50706635",
+      "points": 313,
+      "comments": 253,
+      "domain": "lemire.me"
     },
     {
       "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
       "url": "https://adventofpuzzles.io/",
       "discuss": "https://news.ycombinator.com/item?id=50708657",
-      "points": 293,
-      "comments": 68,
+      "points": 300,
+      "comments": 71,
       "domain": "adventofpuzzles.io"
     },
     {
       "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
       "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
       "discuss": "https://news.ycombinator.com/item?id=50707904",
-      "points": 287,
-      "comments": 152,
+      "points": 291,
+      "comments": 154,
       "domain": "github.com"
     }
   ],
-  "totalPoints": 6315,
+  "totalPoints": 6113,
   "storyCount": 30
 }

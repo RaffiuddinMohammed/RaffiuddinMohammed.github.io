@@ -1,23 +1,28 @@
 {
-  "updated": "2026-12-01T14:29:13.313Z",
+  "updated": "2026-12-01T14:51:02.101Z",
   "breaking": [
     {
       "title": "Jensen Huang denies giving sensitive information to alleged China spy",
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
-      "date": "2026-12-01T14:22:47.000Z"
+      "date": "2026-12-01T14:47:42.000Z"
     },
     {
-      "title": "Channel 4 board member resigns over Huw Edwards documentary",
-      "link": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do",
-      "date": "2026-12-01T14:09:23.000Z"
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+      "date": "2026-12-01T14:33:23.000Z"
     },
     {
-      "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o",
-      "date": "2026-12-01T13:56:17.000Z"
+      "title": "Man Utd director of football Wilcox leaves club",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no",
+      "date": "2026-12-01T14:27:16.000Z"
     }
   ],
   "latest": [
+    {
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+      "date": "2026-12-01T13:46:27.000Z"
+    },
     {
       "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
       "link": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o",
@@ -42,34 +47,29 @@
       "title": "Anthropic says it has found potential flaws in encryption technology",
       "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
       "date": "2026-12-01T08:40:34.000Z"
-    },
-    {
-      "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
-      "link": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo",
-      "date": "2026-12-01T00:13:15.000Z"
     }
   ],
   "business": [
     {
       "source": "MarketWatch",
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:25:00.000Z",
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+      "date": "2026-12-01T14:49:00.000Z",
+      "breaking": true
+    },
+    {
+      "source": "Investing.com",
+      "title": "SocGen announces Americas hires targeting US expansion",
+      "link": "https://www.investing.com/news/stock-market-news/socgen-announces-americas-hires-targeting-usexpansion-5058987",
+      "date": "2026-12-01T14:43:38.000Z",
       "breaking": true
     },
     {
       "source": "BBC Business",
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
       "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
-      "date": "2026-12-01T14:20:57.000Z",
-      "breaking": true
-    },
-    {
-      "source": "Investing.com",
-      "title": "Anthropic could attract $12.7 billion in passive buying with Nasdaq-100 entry",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-could-attract-127-billion-in-passive-buying-with-nasdaq100-entry-5058888",
-      "date": "2026-12-01T14:18:55.000Z",
-      "breaking": true
+      "date": "2026-12-01T14:33:23.000Z",
+      "breaking": false
     },
     {
       "source": "Cointelegraph",
@@ -87,16 +87,16 @@
     },
     {
       "source": "Investing.com",
-      "title": "European shares kick off Dec at over one-week highs",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-kick-off-dec-at-over-oneweek-highs--ahead-of-cpi-5057639",
-      "date": "2026-12-01T14:12:56.000Z",
-      "breaking": false
+      "title": "Central banks concerned about global payments systems attacks, study shows",
+      "link": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
+      "date": "2026-12-01T14:42:32.000Z",
+      "breaking": true
     },
     {
       "source": "MarketWatch",
-      "title": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
-      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "date": "2026-12-01T14:00:00.000Z",
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "date": "2026-12-01T14:25:00.000Z",
       "breaking": false
     },
     {
@@ -122,16 +122,16 @@
     },
     {
       "source": "Investing.com",
-      "title": "Nvidia’s Huang says he did not believe Alice Huang was a Chinese spy during interactions",
-      "link": "https://www.investing.com/news/stock-market-news/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-spy-during-interactions-5058830",
-      "date": "2026-12-01T14:12:56.000Z",
-      "breaking": false
+      "title": "U.S. stocks open higher as Nvidia rises, with all eyes on CEO Huang’s testimony",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
+      "date": "2026-12-01T14:36:44.000Z",
+      "breaking": true
     },
     {
       "source": "MarketWatch",
-      "title": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
-      "link": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
-      "date": "2026-12-01T13:54:00.000Z",
+      "title": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "date": "2026-12-01T14:00:00.000Z",
       "breaking": false
     }
   ],
@@ -152,8 +152,8 @@
     },
     {
       "term": "James Acaster",
-      "traffic": "500+",
-      "title": "James Acaster Doesn’t Show Up to His New Special",
+      "traffic": "1000+",
+      "title": "James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’",
       "link": "https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html",
       "source": "The New York Times"
     },

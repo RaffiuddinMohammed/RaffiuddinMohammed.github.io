@@ -1,35 +1,11 @@
 {
-  "checked": "2026-12-01T14:29:47.120Z",
+  "checked": "2026-12-01T14:51:01.727Z",
   "services": [
     {
-      "name": "Microsoft 365",
+      "name": "Akamai",
       "level": "minor",
-      "note": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
-      "url": "https://status.cloud.microsoft"
-    },
-    {
-      "name": "AWS",
-      "url": "https://health.aws.amazon.com/health/status",
-      "level": "ok",
-      "note": "Operational, apart from long-running disruption in UAE and Bahrain"
-    },
-    {
-      "name": "GitHub",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://www.githubstatus.com"
-    },
-    {
-      "name": "Cloudflare",
-      "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
-      "url": "https://www.cloudflarestatus.com"
-    },
-    {
-      "name": "OpenAI",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://status.openai.com"
+      "note": "Intermittent edge delivery issues with HTTP/3",
+      "url": "https://www.akamaistatus.com"
     },
     {
       "name": "Atlassian",
@@ -38,16 +14,22 @@
       "url": "https://status.atlassian.com"
     },
     {
-      "name": "Stripe",
+      "name": "AWS",
+      "url": "https://health.aws.amazon.com/health/status",
       "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://www.stripestatus.com"
+      "note": "Operational, apart from long-running disruption in UAE and Bahrain"
     },
     {
-      "name": "Reddit",
+      "name": "Cloudflare",
+      "level": "minor",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "url": "https://www.cloudflarestatus.com"
+    },
+    {
+      "name": "DigitalOcean",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.redditstatus.com"
+      "url": "https://status.digitalocean.com"
     },
     {
       "name": "Dropbox",
@@ -62,28 +44,10 @@
       "url": "https://status.figma.com"
     },
     {
-      "name": "Vercel",
+      "name": "GitHub",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.vercel-status.com"
-    },
-    {
-      "name": "npm",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://status.npmjs.org"
-    },
-    {
-      "name": "DigitalOcean",
-      "level": "ok",
-      "note": "All Systems Operational",
-      "url": "https://status.digitalocean.com"
-    },
-    {
-      "name": "Akamai",
-      "level": "minor",
-      "note": "Intermittent edge delivery issues with HTTP/3",
-      "url": "https://www.akamaistatus.com"
+      "url": "https://www.githubstatus.com"
     },
     {
       "name": "Google Cloud",
@@ -92,13 +56,57 @@
       "url": "https://status.cloud.google.com"
     },
     {
+      "name": "Microsoft 365",
+      "level": "minor",
+      "note": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "url": "https://status.cloud.microsoft"
+    },
+    {
+      "name": "npm",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://status.npmjs.org"
+    },
+    {
+      "name": "OpenAI",
+      "level": "minor",
+      "note": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+      "url": "https://status.openai.com"
+    },
+    {
+      "name": "Reddit",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.redditstatus.com"
+    },
+    {
       "name": "Slack",
       "level": "ok",
       "note": "All services operational",
       "url": "https://slack-status.com"
+    },
+    {
+      "name": "Stripe",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.stripestatus.com"
+    },
+    {
+      "name": "Vercel",
+      "level": "ok",
+      "note": "All Systems Operational",
+      "url": "https://www.vercel-status.com"
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+      "impact": "minor",
+      "start": "2026-12-01T14:43:33Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Cloudflare",
       "title": "Cloudflare Analytics API Increased Latency",

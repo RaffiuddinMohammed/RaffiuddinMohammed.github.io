@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T14:21:57.375Z",
-  "totalStories": 258,
+  "updated": "2026-12-01T14:45:28.524Z",
+  "totalStories": 260,
   "sections": [
     {
       "name": "UK",
-      "count": 32
+      "count": 31
     },
     {
       "name": "World",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Business",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Politics",
@@ -69,15 +69,15 @@
       "count": 6
     },
     {
+      "word": "china",
+      "count": 5
+    },
+    {
       "word": "staff",
       "count": 5
     },
     {
       "word": "nvidia",
-      "count": 5
-    },
-    {
-      "word": "warns",
       "count": 5
     }
   ],
@@ -108,7 +108,7 @@
           "date": "2026-12-01T13:56:17.000Z"
         },
         {
-          "title": "Emergency alerts to mobiles should be sent in English first and Welsh second, PM says",
+          "title": "Emergency alerts to mobiles should be sent in English first, PM indicates",
           "link": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o?at_medium=RSS&at_campaign=rss",
           "section": "UK",
           "date": "2026-12-01T10:52:51.000Z"
@@ -209,6 +209,48 @@
       ]
     },
     {
+      "name": "China",
+      "lat": 35,
+      "lon": 104,
+      "count": 5,
+      "bySection": {
+        "Business": 2,
+        "World": 3
+      },
+      "stories": [
+        {
+          "title": "Jensen Huang denies giving sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-01T14:44:14.000Z"
+        },
+        {
+          "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-01T13:35:22.000Z"
+        },
+        {
+          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-01T12:57:05.000Z"
+        },
+        {
+          "title": "US issues rare warning over risks of doing business in China",
+          "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-01T01:55:03.000Z"
+        },
+        {
+          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+          "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-11-30T09:12:54.000Z"
+        }
+      ]
+    },
+    {
       "name": "Spain",
       "lat": 40,
       "lon": -4,
@@ -240,42 +282,6 @@
           "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
           "section": "World",
           "date": "2026-11-30T06:03:19.000Z"
-        }
-      ]
-    },
-    {
-      "name": "China",
-      "lat": 35,
-      "lon": 104,
-      "count": 4,
-      "bySection": {
-        "World": 3,
-        "Business": 1
-      },
-      "stories": [
-        {
-          "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-01T13:35:22.000Z"
-        },
-        {
-          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-01T12:57:05.000Z"
-        },
-        {
-          "title": "US issues rare warning over risks of doing business in China",
-          "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-01T01:55:03.000Z"
-        },
-        {
-          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-          "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-11-30T09:12:54.000Z"
         }
       ]
     },
@@ -587,10 +593,28 @@
   ],
   "latest": [
     {
+      "title": "Jensen Huang denies giving sensitive information to alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T14:44:14.000Z",
+      "section": "Business"
+    },
+    {
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
       "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T14:20:57.000Z",
+      "date": "2026-12-01T14:33:23.000Z",
       "section": "Business"
+    },
+    {
+      "title": "What in the World",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T14:30:00.000Z",
+      "section": "Business"
+    },
+    {
+      "title": "Man Utd director of football Wilcox leaves club",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T14:27:16.000Z",
+      "section": "UK"
     },
     {
       "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
@@ -639,24 +663,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T13:35:22.000Z",
       "section": "World"
-    },
-    {
-      "title": "Two teenage boys dead after three-car crash",
-      "link": "https://www.bbc.co.uk/news/articles/cre3dk3qlqv8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T13:04:23.000Z",
-      "section": "UK"
-    },
-    {
-      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T12:57:05.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Whistleblower says deaths at Aberdeen hospital are 'tip of the iceberg'",
-      "link": "https://www.bbc.co.uk/news/articles/cv5y1983e09lo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T12:55:37.000Z",
-      "section": "UK"
     }
   ]
 }
