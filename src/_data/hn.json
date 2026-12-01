@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-01T23:19:46.868Z",
+  "updated": "2026-12-01T23:30:57.175Z",
   "stories": [
     {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "discuss": "https://news.ycombinator.com/item?id=50718402",
-      "points": 762,
-      "comments": 329,
+      "points": 781,
+      "comments": 335,
       "domain": "aboutamazon.com"
     },
     {
       "title": "Cryptopocalypse",
       "url": "https://www.argmin.net/p/cryptopocalypse",
       "discuss": "https://news.ycombinator.com/item?id=50716305",
-      "points": 427,
-      "comments": 244,
+      "points": 429,
+      "comments": 247,
       "domain": "argmin.net"
     },
     {
       "title": "Michael Caine has died",
       "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
       "discuss": "https://news.ycombinator.com/item?id=50717648",
-      "points": 405,
-      "comments": 154,
+      "points": 418,
+      "comments": 155,
       "domain": "deadline.com"
     },
     {
       "title": "Goals don't work. Rely on your values",
       "url": "https://adam.ci/train/goals-do-not-work/",
       "discuss": "https://news.ycombinator.com/item?id=50713342",
-      "points": 385,
-      "comments": 153,
+      "points": 388,
+      "comments": 154,
       "domain": "adam.ci"
     },
     {
       "title": "Ty 1.0: Fast Python type checker and language server",
       "url": "https://astral.sh/blog/ty-1.0",
       "discuss": "https://news.ycombinator.com/item?id=50717444",
-      "points": 357,
-      "comments": 91,
+      "points": 367,
+      "comments": 92,
       "domain": "astral.sh"
     },
     {
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
       "discuss": "https://news.ycombinator.com/item?id=50717029",
-      "points": 307,
-      "comments": 133,
+      "points": 311,
+      "comments": 137,
       "domain": "requesty.ai"
     },
     {
       "title": "Advent of Code 2026",
       "url": "https://adventofcode.com/",
       "discuss": "https://news.ycombinator.com/item?id=50698717",
-      "points": 289,
-      "comments": 482,
+      "points": 298,
+      "comments": 486,
       "domain": "adventofcode.com"
     },
     {
@@ -69,19 +69,19 @@
       "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
       "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
       "discuss": "https://news.ycombinator.com/item?id=50710127",
-      "points": 182,
-      "comments": 170,
+      "points": 184,
+      "comments": 173,
       "domain": "local3news.com"
     },
     {
       "title": "ATProto's private data protocol is now in beta",
       "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
       "discuss": "https://news.ycombinator.com/item?id=50719485",
-      "points": 164,
-      "comments": 59,
+      "points": 170,
+      "comments": 68,
       "domain": "atproto.com"
     }
   ],
-  "totalPoints": 4666,
+  "totalPoints": 4919,
   "storyCount": 30
 }

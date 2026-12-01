@@ -1,21 +1,29 @@
 {
-  "updated": "2026-12-01T23:28:42.489Z",
+  "updated": "2026-12-01T23:37:19.659Z",
   "breaking": [
+    {
+      "source": "Independent",
+      "title": "Warren Buffett, billionaire and legendary investor, dies at age 96",
+      "link": "https://www.independent.co.uk/news/world/americas/warren-buffett-dies-berkshire-hathaway-b3095023.html",
+      "date": "2026-12-01T23:34:46.000Z"
+    },
+    {
+      "source": "Independent",
+      "title": "Huw Edwards says Channel 4 ‘caved to the mob’ after documentary pulled",
+      "link": "https://www.independent.co.uk/news/uk/home-news/huw-edwards-channel-4-documentary-pulled-caved-to-the-mob-b3094985.html",
+      "date": "2026-12-01T23:25:33.000Z"
+    },
     {
       "title": "Channel 4 drops Huw Edwards documentary after backlash",
       "link": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo",
-      "date": "2026-12-01T22:56:51.000Z"
+      "date": "2026-12-01T22:56:51.000Z",
+      "source": "BBC"
     },
     {
       "title": "Thomas-Asante double earns Coventry win over Ipswich",
       "link": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo",
       "date": "2026-12-01T22:54:12.000Z",
       "source": "BBC"
-    },
-    {
-      "title": "California officials vote to strip John Wayne's name from airport",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo",
-      "date": "2026-12-01T22:36:32.000Z"
     }
   ],
   "latest": [
@@ -53,9 +61,21 @@
       "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
       "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo",
       "date": "2026-12-01T16:25:14.000Z"
+    },
+    {
+      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o",
+      "date": "2026-12-01T19:34:05.000Z"
     }
   ],
   "business": [
+    {
+      "source": "CNBC",
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "date": "2026-12-01T23:33:59.000Z",
+      "breaking": true
+    },
     {
       "source": "Investing.com",
       "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
@@ -64,10 +84,10 @@
       "breaking": true
     },
     {
-      "source": "CNBC",
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "date": "2026-12-01T23:17:42.000Z",
+      "source": "Cointelegraph",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01T23:23:33.000Z",
       "breaking": true
     },
     {
@@ -75,13 +95,6 @@
       "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
       "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
       "date": "2026-12-01T23:16:00.000Z",
-      "breaking": true
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T22:48:37.000Z",
       "breaking": false
     },
     {
@@ -100,16 +113,16 @@
     },
     {
       "source": "MarketWatch",
-      "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-      "date": "2026-12-01T22:55:00.000Z",
-      "breaking": false
+      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+      "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+      "date": "2026-12-01T23:16:00.000Z",
+      "breaking": true
     },
     {
       "source": "Cointelegraph",
-      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T22:25:41.000Z",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01T22:48:37.000Z",
       "breaking": false
     },
     {
@@ -134,27 +147,20 @@
       "breaking": true
     },
     {
-      "source": "MarketWatch",
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "date": "2026-12-01T22:22:00.000Z",
+      "source": "Cointelegraph",
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01T22:25:41.000Z",
       "breaking": false
     }
   ],
   "trending": [
     {
       "term": "Warren Buffett",
-      "traffic": "10000+",
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "source": "CNBC"
-    },
-    {
-      "term": "Warren Buffett",
-      "traffic": "2000+",
-      "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation",
-      "link": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/",
-      "source": "California State Portal | CA.gov"
+      "traffic": "20000+",
+      "title": "US billionaire investing magnate Warren Buffett dies aged 96",
+      "link": "https://www.bbc.co.uk/news/live/cq62p4jm5nmrt",
+      "source": "BBC"
     },
     {
       "term": "Theft",
@@ -164,25 +170,25 @@
       "source": "BBC"
     },
     {
-      "term": "Berkshire Hathaway Stock",
-      "traffic": "200+",
-      "title": "Warren Buffett's Successor, Greg Abel, Has 47% of Berkshire Hathaway's $346 Billion Portfolio Invested in 3 Proven Winners",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-successor-greg-abel-102602983.html",
-      "source": "Yahoo Finance"
+      "term": "Dune 3",
+      "traffic": "1000+",
+      "title": "‘Dune: Part 3’ Premiere Moved to Wednesday Due to Severe Weather Forecast",
+      "link": "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
+      "source": "Variety"
     },
     {
       "term": "巴菲特",
-      "traffic": "200+",
+      "traffic": "500+",
       "title": "96岁巴菲特再捐54.7亿美元 担忧子女年龄太大…",
       "link": "https://www.wenxuecity.com/news/2026/12/01/126851760.html",
       "source": "文学城"
     },
     {
-      "term": "Twtd",
+      "term": "Facundo Herrera",
       "traffic": "200+",
-      "title": "Philogene Returns at Coventry",
-      "link": "https://www.twtd.co.uk/ipswich-town-news/53302/philogene-returns-at-coventry",
-      "source": "TWTD"
+      "title": "Man Utd identify Argentinian centre-back as January target as transfer leverage is revealed",
+      "link": "https://www.football365.com/news/man-utd-want-herrera-january-transfer-leverage-boca-juniors",
+      "source": "Football365"
     }
   ]
 }
