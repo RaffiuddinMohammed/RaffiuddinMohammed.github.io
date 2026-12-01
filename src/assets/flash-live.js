@@ -27,7 +27,7 @@
       return d.business.map((h) => item(h.breaking ? 'k-breaking' : 'k-latest', h.breaking ? 'Breaking' : h.source, h.title, h.link, hidden, h.source));
     }
     const latest = (h) => item('k-latest', 'Latest', h.title, h.link, hidden);
-    const out = d.breaking.map((h) => item('k-breaking', 'Breaking', h.title, h.link, hidden));
+    const out = d.breaking.map((h) => item('k-breaking', h.source && h.source !== 'BBC' ? `Breaking · ${h.source}` : 'Breaking', h.title, h.link, hidden, h.source || 'BBC'));
     d.trending.forEach((t, i) => {
       out.push(item('k-trending', 'Trending', t.term, t.link, hidden, `${t.traffic} searches in the UK · ${t.source}`));
       if (i === 1) out.push(...d.latest.slice(0, 3).map(latest)); // a few stories between the trends

@@ -1,7 +1,7 @@
 // Feed fetching and parsing for the news tickers, shared by the build (scripts/fetch-flash.mjs)
 // and the live relay (worker/news-relay), so the two can never disagree about what a slider shows.
 // Only uses fetch and web APIs: runs in Node 22 and in a Cloudflare Worker.
-const BREAKING_MINUTES = 60; // a BBC top story this fresh is labelled "Breaking"
+const BREAKING_MINUTES = 120; // a top story this fresh is labelled "Breaking" (was 60: too few stories qualified)
 const decode = (s = '') => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '')
   .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
   .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
@@ -21,8 +21,24 @@ export async function bbc() {
   // even when newer, smaller stories land. Sorting by publish time used to push it out.
   if (items.length < 5) throw new Error(`only ${items.length} BBC items`);
   const fresh = (h) => Date.now() - Date.parse(h.date) < BREAKING_MINUTES * 60e3;
-  const breaking = items.filter(fresh).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
-  return { breaking, latest: items.filter((h) => !breaking.includes(h) && !fresh(h)).slice(0, 6) };
+  // Breaking = BBC plus The Independent, whose feed often has a story before BBC's feed does.
+  // Newest first, at most 2 from The Independent so BBC still leads. If it fails, BBC alone.
+  const indy = (await independent().catch((e) => { console.warn(`Independent: ${e.message}`); return []; })).filter(fresh).slice(0, 2);
+  const seen = new Set();
+  const breaking = [...items.filter(fresh).map((h) => ({ ...h, source: 'BBC' })), ...indy]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .filter((h) => { const k = h.title.toLowerCase().replace(/[^a-z0-9]/g, ''); return !seen.has(k) && seen.add(k); })
+    .slice(0, 4);
+  return { breaking, latest: items.filter((h) => !fresh(h)).slice(0, 6) };
+}
+
+async function independent() {
+  const xml = await get('https://www.independent.co.uk/rss');
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, it]) => {
+    const d = Date.parse(tag(it, 'pubDate'));
+    return { source: 'Independent', title: tag(it, 'title'), link: tag(it, 'link'), date: Number.isNaN(d) ? null : new Date(d).toISOString() };
+  }).filter((h) => h.title && h.link && h.date && !/\b(?:live|latest)\s*(?:updates?|blog)?\s*:/i.test(h.title) && /independent\.co\.uk\/news\/(?:uk|world)\//.test(h.link)) // hard news only: no TV, culture, sport or "bulletin" items
+    .sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export async function trends() {

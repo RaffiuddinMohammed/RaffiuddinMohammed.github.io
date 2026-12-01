@@ -1,28 +1,32 @@
 {
-  "updated": "2026-12-01T23:09:03.034Z",
+  "updated": "2026-12-01T23:14:19.475Z",
   "breaking": [
+    {
+      "source": "Independent",
+      "title": "Man in road rage arrest found to have storage locker filled with skeletal remains, police say",
+      "link": "https://www.independent.co.uk/news/world/americas/crime/human-remains-road-rage-new-hampshire-b3094924.html",
+      "date": "2026-12-01T23:06:34.000Z"
+    },
+    {
+      "source": "Independent",
+      "title": "Huw Edwards claims he told paedophile not to send him indecent images of children",
+      "link": "https://www.independent.co.uk/news/uk/home-news/huw-edwards-alex-williams-podcast-the-observer-b3095007.html",
+      "date": "2026-12-01T23:02:58.000Z"
+    },
     {
       "title": "Thomas-Asante double earns Coventry win over Ipswich",
       "link": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo",
-      "date": "2026-12-01T22:54:12.000Z"
+      "date": "2026-12-01T22:54:12.000Z",
+      "source": "BBC"
     },
     {
       "title": "California officials vote to strip John Wayne's name from airport",
       "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo",
-      "date": "2026-12-01T22:36:32.000Z"
-    },
-    {
-      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-      "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o",
-      "date": "2026-12-01T22:35:27.000Z"
+      "date": "2026-12-01T22:36:32.000Z",
+      "source": "BBC"
     }
   ],
   "latest": [
-    {
-      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
-      "link": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no",
-      "date": "2026-12-01T21:40:26.000Z"
-    },
     {
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
@@ -47,6 +51,11 @@
       "title": "Inside a West Bank church set on fire by Israeli extremists",
       "link": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o",
       "date": "2026-12-01T19:05:05.000Z"
+    },
+    {
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo",
+      "date": "2026-12-01T16:25:14.000Z"
     }
   ],
   "business": [
@@ -62,7 +71,7 @@
       "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
       "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
       "date": "2026-12-01T22:55:00.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "Cointelegraph",
@@ -90,7 +99,7 @@
       "title": "Nvidia CFO says ’everything is intact’ as CEO Huang denies sharing secrets",
       "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
       "date": "2026-12-01T22:54:42.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "Cointelegraph",
@@ -125,7 +134,7 @@
       "title": "’Crazy’ Nvidia saga offers governance and national security lessons, finance leaders say",
       "link": "https://www.investing.com/news/stock-market-news/crazy-nvidia-saga-offers-governance-and-national-security-lessons-finance-leaders-say-5059950",
       "date": "2026-12-01T22:54:29.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "Cointelegraph",
@@ -144,6 +153,13 @@
       "source": "The Independent"
     },
     {
+      "term": "Warren Buffett",
+      "traffic": "2000+",
+      "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation",
+      "link": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/",
+      "source": "California State Portal | CA.gov"
+    },
+    {
       "term": "Theft",
       "traffic": "2000+",
       "title": "Man accused of Washington crime spree claimed to be GTA character, police say",
@@ -151,25 +167,18 @@
       "source": "BBC"
     },
     {
+      "term": "Warren Buffet",
+      "traffic": "500+",
+      "title": "Bending Spoons CEO told us what he borrows from Warren Buffett's playbook — and what he leaves behind",
+      "link": "https://www.businessinsider.com/bending-spoons-luca-ferrari-warren-buffett-berkshire-acquisitions-culture-strategy-2026-11",
+      "source": "Business Insider"
+    },
+    {
       "term": "Fin Smith",
       "traffic": "500+",
       "title": "England fly-half Fin Smith stood down with immediate effect",
       "link": "https://www.ruck.co.uk/england-rugby-news/fin-smith-stood-down-with-immediate-effect",
       "source": "Ruck.co.uk"
-    },
-    {
-      "term": "Twtd",
-      "traffic": "200+",
-      "title": "Philogene Returns at Coventry",
-      "link": "https://www.twtd.co.uk/ipswich-town-news/53302/philogene-returns-at-coventry",
-      "source": "TWTD"
-    },
-    {
-      "term": "Vicky Pattison",
-      "traffic": "200+",
-      "title": "Vicky Pattison reveals why she turned down I'm a Celebrity ... South Africa",
-      "link": "https://uk.news.yahoo.com/vicky-pattison-reveals-why-she-080000606.html",
-      "source": "Yahoo News UK"
     }
   ]
 }

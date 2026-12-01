@@ -98,7 +98,7 @@
         <span class="flash-label"><span class="st-dot" aria-hidden="true"></span>Live · News</span>
         <div class="flash-track"><div class="flash-run" style="animation-duration: {{ nItems * 7 }}s">
           {% for r in [1, 2] %}<span class="flash-set"{% if r == 2 %} aria-hidden="true"{% endif %}>
-            {% for h in flash.breaking %}<a class="flash-item k-breaking" href="{{ h.link }}" rel="noopener" target="_blank"{% if r == 2 %} tabindex="-1"{% endif %}><b>Breaking</b>{{ h.title }}</a>{% endfor %}
+            {% for h in flash.breaking %}<a class="flash-item k-breaking" href="{{ h.link }}" rel="noopener" target="_blank" title="{{ h.source or 'BBC' }}"{% if r == 2 %} tabindex="-1"{% endif %}><b>Breaking{% if h.source and h.source != 'BBC' %} · {{ h.source }}{% endif %}</b>{{ h.title }}</a>{% endfor %}
             {% for t in flash.trending %}<a class="flash-item k-trending" href="{{ t.link }}" rel="noopener" target="_blank" title="{{ t.traffic }} searches in the UK · {{ t.source }}"{% if r == 2 %} tabindex="-1"{% endif %}><b>Trending</b>{{ t.term }}</a>{% if loop.index == 2 %}{% for h in flash.latest.slice(0, 3) %}<a class="flash-item k-latest" href="{{ h.link }}" rel="noopener" target="_blank"{% if r == 2 %} tabindex="-1"{% endif %}><b>Latest</b>{{ h.title }}</a>{% endfor %}{% endif %}{% endfor %}
             {% for h in flash.latest.slice(3 if flash.trending.length >= 2 else 0) %}<a class="flash-item k-latest" href="{{ h.link }}" rel="noopener" target="_blank"{% if r == 2 %} tabindex="-1"{% endif %}><b>Latest</b>{{ h.title }}</a>{% endfor %}
           </span>{% endfor %}
@@ -138,6 +138,7 @@
       <label>Message <textarea id="mail-body" rows="7">{{ site.emailMessage }}</textarea></label>
       <div class="mail-actions">
         <button type="button" class="btn" value="close" data-close>Cancel</button>
+        <button type="button" class="btn" data-copy-msg title="For Gmail or Outlook in the browser">Copy message</button>
         <button type="button" class="btn primary" data-send>Open in email app →</button>
       </div>
     </form>

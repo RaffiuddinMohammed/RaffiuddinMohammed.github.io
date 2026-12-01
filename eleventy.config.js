@@ -64,6 +64,15 @@ export default function (cfg) {
     return `${d} days` + (h ? ` ${h} h` : '');
   };
   cfg.addFilter('lasted', span);
+  // CV tenure chart: "Oct 2021 – present" -> { months, label: "5 yrs 2 mos" }
+  cfg.addFilter('tenure', (dates) => {
+    const [a, b] = String(dates).split(/\s*[–-]\s*/);
+    const at = (t) => (/present/i.test(t) ? new Date() : new Date(`1 ${t} UTC`));
+    const s = at(a), e = at(b || a);
+    const months = Math.max(1, (e.getUTCFullYear() - s.getUTCFullYear()) * 12 + e.getUTCMonth() - s.getUTCMonth() + 1);
+    const y = Math.floor(months / 12), m = months % 12;
+    return { months, label: [y && `${y} yr${y > 1 ? 's' : ''}`, m && `${m} mo${m > 1 ? 's' : ''}`].filter(Boolean).join(' ') };
+  });
   cfg.addFilter('ongoingFor', (start) => span(start, new Date().toISOString()));
   // End time: just the clock when it ended on the same UK day it started
   cfg.addFilter('endedAt', (end, start) => {

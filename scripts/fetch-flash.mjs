@@ -1,4 +1,4 @@
-// Flash news for the ticker bar under the nav: BBC breaking/latest + what the UK is searching for.
+// Flash news for the ticker bar under the nav: BBC + Independent breaking, BBC latest + what the UK is searching for.
 // Runs every 30 minutes from outages.yml (and before the daily build). Never fails the build:
 // if a source is down, its items from the previous run are kept.
 import { readFile, writeFile } from 'node:fs/promises';

@@ -73,10 +73,26 @@ description: "Raffiuddin Mohammed, London: delivery lead, project manager, Scrum
       <span class="go">See the projects →</span>
     </a>
   </div>
+  <h3 class="terms-head">However you hire me</h3>
+  <p class="muted terms-lede">Permanent, contract, or a short engagement to set up automation or unblock a stuck release. Whichever it is, you get:</p>
+  <div class="grid three terms">
+    <div class="card term reveal"><span class="term-ico" aria-hidden="true">💬</span><h4>Results where you already look</h4><p class="muted">Test runs and release status post to your Slack or Teams every week, so nobody has to ask how it's going.</p></div>
+    <div class="card term reveal"><span class="term-ico" aria-hidden="true">🔑</span><h4>The tests are yours</h4><p class="muted">Every test and pipeline goes into your repository from day one, written so your team can run and change it without me.</p></div>
+    <div class="card term reveal"><span class="term-ico" aria-hidden="true">🚦</span><h4>A gate and an owner at every step</h4><p class="muted">Nothing reaches production without passing a check that a named person owns, and the same tests run again on production.</p></div>
+  </div>
 </section>
 
 <section id="experience">
   <h2>Experience</h2>
+  {% set longest = 1 %}{% for job in cv.experience %}{% set t = job.dates | tenure %}{% if t.months > longest %}{% set longest = t.months %}{% endif %}{% endfor %}
+  <div class="card tenure reveal">
+    <p class="tenure-head"><b>Time in each role</b> <span class="muted">from a year and a half to thirteen years: I stay to see releases through</span></p>
+    <ul class="tenure-bars">
+      {% for job in cv.experience %}{% set t = job.dates | tenure %}
+      <li><span class="tb-name">{{ job.org }}</span><span class="tb-track"><span class="tb-bar tint-{{ (loop.index0 % 4) + 1 }}" style="--w: {{ (t.months / longest * 100) | round(1) }}%"></span></span><span class="tb-len">{{ t.label }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
   <ol class="timeline">
     {% for job in cv.experience %}
     <li class="reveal">
@@ -134,6 +150,14 @@ description: "Raffiuddin Mohammed, London: delivery lead, project manager, Scrum
 <section class="home-cta card tint-2 reveal" id="talk">
   <h2>Talk to me</h2>
   <p class="muted">Hiring a QA lead, project manager, Scrum Master or delivery lead in London or remote? Or got a project that needs shipping? Pitch me the idea and let's have a chat.</p>
+  <h3 class="first-email-head">What to put in the first email</h3>
+  <ol class="first-email">
+    <li><b>What you're building</b><span class="muted">The product, and who uses it.</span></li>
+    <li><b>Where it is now</b><span class="muted">Nothing yet, in testing, live, or stuck before a release.</span></li>
+    <li><b>The date that matters</b><span class="muted">A launch, an app store deadline, a contract start.</span></li>
+    <li><b>What you want from me</b><span class="muted">A role, a test suite, a release unblocked, or advice. "Not sure yet" is fine.</span></li>
+  </ol>
+  <p class="muted first-email-note">None of it is required: a paragraph is plenty. The email form below starts with these four headings filled in.</p>
   <div class="actions">
     {% if site.email %}<button type="button" class="btn primary" data-email-open aria-haspopup="dialog">✉️ Email me</button>{% endif %}
     {% if site.linkedin %}<a class="btn" href="{{ site.linkedin }}" rel="noopener" target="_blank">LinkedIn</a>{% endif %}

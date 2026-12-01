@@ -37,6 +37,12 @@
       location.href = `mailto:${address}?subject=${subject}&body=${body}`;
       dlg.close();
     });
+    const copyMsg = dlg.querySelector('[data-copy-msg]'); // webmail users: no email app to open
+    copyMsg?.addEventListener('click', async () => {
+      const text = `To: ${address}\nSubject: ${dlg.querySelector('#mail-subject').value}\n\n${dlg.querySelector('#mail-body').value}`;
+      try { await navigator.clipboard.writeText(text); copyMsg.textContent = 'Copied ✓'; } catch { copyMsg.textContent = 'Copy failed'; }
+      setTimeout(() => { copyMsg.textContent = 'Copy message'; }, 1800);
+    });
     const copy = dlg.querySelector('[data-copy]');
     copy.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(address); } catch { to.select(); document.execCommand('copy'); }

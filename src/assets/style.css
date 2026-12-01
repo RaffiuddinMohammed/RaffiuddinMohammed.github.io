@@ -1147,3 +1147,34 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: .7
 /* Outage watch: when a problem started and how long it has been going on */
 .st-time { display: block; font-size: .78rem; line-height: 1.45; color: var(--text-2); }
 .st-time b, .ongoing-for { color: var(--major); font-weight: 600; }
+
+/* Home: "However you hire me" terms */
+.terms-head { margin: 34px 0 4px; }
+.terms-lede { margin: 0 0 14px; max-width: 70ch; }
+.term { padding: 18px; }
+.term h4 { margin: 8px 0 6px; font-size: 1rem; }
+.term p { margin: 0; font-size: .9rem; }
+.term-ico { font-size: 1.4rem; }
+
+/* Home: time in each role (bars from cv.json dates) */
+.tenure { padding: 18px 20px; margin-bottom: 22px; }
+.tenure-head { margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.tenure-head .muted { font-size: .85rem; }
+.tenure-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.tenure-bars li { display: grid; grid-template-columns: 9.5rem 1fr 6.5rem; align-items: center; gap: 12px; font-size: .9rem; }
+.tb-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tb-track { height: 12px; border-radius: 999px; background: color-mix(in srgb, var(--text) 7%, transparent); overflow: hidden; }
+.tb-bar { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--c); transition: width 1.1s cubic-bezier(.2, .8, .2, 1); }
+.tenure.in .tb-bar, .no-js .tb-bar { width: var(--w); }
+.tb-len { color: var(--text-2); font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) { .tenure-bars li { grid-template-columns: 6.5rem 1fr; } .tb-len { grid-column: 2; margin-top: -6px; font-size: .8rem; } }
+@media (prefers-reduced-motion: reduce) { .tb-bar { transition: none; width: var(--w); } }
+
+/* Home: what to put in the first email */
+.first-email-head { margin: 18px 0 10px; font-size: 1rem; }
+.first-email { list-style: none; counter-reset: fe; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.first-email li { counter-increment: fe; display: grid; align-content: start; gap: 3px; padding: 12px 14px 12px 44px; position: relative; border-radius: 12px;
+  background: color-mix(in srgb, var(--surface) 70%, transparent); border: 1px solid var(--border); font-size: .88rem; text-align: left; }
+.first-email li::before { content: counter(fe); position: absolute; left: 12px; top: 12px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+  font-size: .75rem; font-weight: 700; color: #fff; background: var(--c, var(--c2)); }
+.first-email-note { font-size: .85rem; margin: 10px 0 16px; }
