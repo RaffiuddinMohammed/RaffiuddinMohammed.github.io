@@ -1,10 +1,10 @@
 {
-  "checked": "2026-11-30T17:13:49.682Z",
+  "checked": "2026-12-01T07:17:51.241Z",
   "services": [
     {
       "name": "Microsoft 365",
-      "level": "ok",
-      "note": "All services operational",
+      "level": "minor",
+      "note": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
       "url": "https://status.cloud.microsoft"
     },
     {
@@ -87,6 +87,47 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Microsoft 365",
+      "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-01T07:17:51.241Z",
+      "end": null
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Seoul, South Korea",
+      "impact": "minor",
+      "start": "2026-12-01T02:24:51.145Z",
+      "end": "2026-12-01T02:06:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Workers API errors during script uploads",
+      "impact": "minor",
+      "start": "2026-11-30T23:31:16.510Z",
+      "end": "2026-11-30T23:47:49.019Z",
+      "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors in ChatGPT",
+      "impact": "major",
+      "start": "2026-11-30T20:45:58Z",
+      "end": "2026-11-30T21:37:34Z",
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Paris, France",
+      "impact": "minor",
+      "start": "2026-11-30T18:04:58.354Z",
+      "end": "2026-11-30T10:21:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz"
+    },
     {
       "service": "OpenAI",
       "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
@@ -576,14 +617,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/ylj5po752g6h"
     },
     {
-      "service": "Cloudflare",
-      "title": "R2 elevated errors and timeouts for requests from South America",
-      "impact": "minor",
-      "start": "2026-11-17T20:05:29.550Z",
-      "end": "2026-11-17T22:08:34.050Z",
-      "url": "https://www.cloudflarestatus.com/incidents/gcn9xop0f7zm"
-    },
-    {
       "service": "Dropbox",
       "title": "Sign in with Apple is not working as expected for some users",
       "impact": "major",
@@ -601,27 +634,11 @@
     },
     {
       "service": "Cloudflare",
-      "title": "Network performance issues in Los Angeles (LAX) and Frankfurt (FRA) datacenters",
-      "impact": "minor",
-      "start": "2026-11-17T17:12:37.707Z",
-      "end": "2026-11-17T18:00:07.525Z",
-      "url": "https://www.cloudflarestatus.com/incidents/du63c25qjgjs"
-    },
-    {
-      "service": "Cloudflare",
       "title": "Errors and stalled predictions on some models",
       "impact": "minor",
       "start": "2026-11-17T15:02:47.698Z",
       "end": "2026-11-18T03:23:23.095Z",
       "url": "https://www.cloudflarestatus.com/incidents/sv9tnfpjiojf"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Turnstile verification failures",
-      "impact": "minor",
-      "start": "2026-11-17T10:24:59.409Z",
-      "end": "2026-11-17T16:37:10.717Z",
-      "url": "https://www.cloudflarestatus.com/incidents/5831aw44ia7i"
     },
     {
       "service": "GitHub",
@@ -954,6 +971,15 @@
       "observed": true,
       "start": "2026-11-13T10:56:00.670Z",
       "end": "2026-11-15T09:56:37.997Z"
+    },
+    {
+      "service": "Microsoft 365",
+      "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-01T07:17:51.241Z",
+      "end": null
     }
   ]
 }
