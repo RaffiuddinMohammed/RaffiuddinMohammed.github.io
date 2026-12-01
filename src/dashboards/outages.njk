@@ -2,7 +2,7 @@
 layout: base.njk
 title: Outage watch
 permalink: /dashboards/outages/
-description: "Live status of major online services such as GitHub, OpenAI, Cloudflare and Microsoft 365, checked every 30 minutes, with a 30-day incident log and RSS alerts."
+description: "Live status of major online services such as AWS, GitHub, OpenAI, Cloudflare, Akamai and Microsoft 365, checked every 30 minutes, with a 30-day incident log and RSS alerts."
 ---
 {% set down = [] %}{% for s in outages.services %}{% if s.level != 'ok' %}{% set down = (down.push(s), down) %}{% endif %}{% endfor %}
 <div class="page-head has-photo" style="--photo: url(/assets/img/outages-hero.webp)">
@@ -48,7 +48,7 @@ description: "Live status of major online services such as GitHub, OpenAI, Cloud
       {% endif %}{% endfor %}
     </ul>
   </div>
-  <p class="muted">Sources: the public status pages of each service (Atlassian Statuspage, Google Cloud, Microsoft 365 and Slack status APIs).
-    Microsoft 365 and Slack only publish what is happening now, so their history is what this site has seen since 13 Nov 2026, and their start time is when we first saw it.
+  <p class="muted">Sources: the public status pages of each service (Atlassian Statuspage, Google Cloud, AWS Health, Microsoft 365 and Slack status APIs).
+    Microsoft 365, Slack and AWS only publish what is happening now, so their history is what this site has seen since 13 Nov 2026 (AWS since 1 Dec 2026), and their start time is when we first saw it.
     Crowd-sourced sites such as Downdetector don't offer open data, so they aren't included.</p>
 </section>

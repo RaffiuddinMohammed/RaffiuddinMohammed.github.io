@@ -10,6 +10,12 @@ const FILE = new URL('../src/_data/outages.json', import.meta.url);
 const KEEP_DAYS = 30;
 const since = Date.now() - KEEP_DAYS * 864e5;
 
+async function curl(url) {
+  const { stdout } = await run('curl', ['-sSfL', '--max-time', '30', '--retry', '2', '-A', 'Mozilla/5.0 (outage-watch)', url],
+    { maxBuffer: 20 * 1024 * 1024, encoding: 'buffer' });
+  return stdout;
+}
+
 async function get(url) {
   const { stdout } = await run('curl', ['-sSfL', '--max-time', '30', '--retry', '2', '-A', 'Mozilla/5.0 (outage-watch)', url],
     { maxBuffer: 20 * 1024 * 1024 });
@@ -30,6 +36,7 @@ const STATUSPAGE = [
   ['Vercel', 'www.vercel-status.com'],
   ['npm', 'status.npmjs.org'],
   ['DigitalOcean', 'status.digitalocean.com'],
+  ['Akamai', 'www.akamaistatus.com'],
 ].filter(([, host]) => host);
 
 const LEVEL = { none: 'ok', minor: 'minor', major: 'major', critical: 'major', maintenance: 'ok' };
@@ -81,16 +88,39 @@ async function slack() {
   };
 }
 
+// AWS Health only lists open events (resolved ones drop off), so like M365/Slack its history is our own log.
+// The feed is UTF-16 JSON. status 3 = disruption, lower = degraded/informational. An event with no update
+// for a week is a long-running regional problem (UAE + Bahrain since March 2026), not news: it is named
+// in the note but doesn't turn the tile amber.
+const AWS_URL = 'https://health.aws.amazon.com/health/status';
+async function aws() {
+  const buf = await curl('https://health.aws.amazon.com/public/currentevents');
+  const text = buf[0] === 0xfe && buf[1] === 0xff ? buf.subarray(2).swap16().toString('utf16le')
+    : buf[0] === 0xff && buf[1] === 0xfe ? buf.subarray(2).toString('utf16le') : buf.toString('utf8');
+  const events = JSON.parse(text.trim() || '[]');
+  const lastUpdate = (e) => Math.max(Number(e.date) || 0, ...(e.event_log ?? []).map((l) => Number(l.timestamp) || 0)) * 1000;
+  const fresh = events.filter((e) => Date.now() - lastUpdate(e) < 7 * 864e5);
+  const longRunning = events.filter((e) => !fresh.includes(e));
+  const title = (e) => `${e.service_name}${e.region_name ? ` (${e.region_name})` : ''}: ${e.summary}`;
+  return {
+    service: { name: 'AWS', url: AWS_URL,
+      level: fresh.some((e) => String(e.status) === '3') ? 'major' : fresh.length ? 'minor' : 'ok',
+      note: fresh[0] ? title(fresh[0]) : longRunning.length
+        ? `Operational, apart from long-running disruption in ${longRunning.map((e) => e.region_name).join(' and ')}` : 'All services operational' },
+    active: fresh.map((e) => ({ service: 'AWS', title: title(e), impact: String(e.status) === '3' ? 'major' : 'minor', url: AWS_URL, observed: true })),
+  };
+}
+
 let prev = {};
 try { prev = JSON.parse(await readFile(FILE)); } catch {}
 const now = new Date().toISOString();
 
-const jobs = [microsoft(), ...STATUSPAGE.map(statuspage), google(), slack()];
-const names = ['Microsoft 365', ...STATUSPAGE.map(([n]) => n), 'Google Cloud', 'Slack'];
+const jobs = [microsoft(), aws(), ...STATUSPAGE.map(statuspage), google(), slack()];
+const names = ['Microsoft 365', 'AWS', ...STATUSPAGE.map(([n]) => n), 'Google Cloud', 'Slack'];
 const results = await Promise.allSettled(jobs);
 
 const services = [], incidents = [];
-let tracked = (prev.tracked ?? []).filter((t) => !t.end || Date.parse(t.end) > since); // our own log for M365 + Slack
+let tracked = (prev.tracked ?? []).filter((t) => !t.end || Date.parse(t.end) > since); // our own log for M365, AWS + Slack
 results.forEach((r, i) => {
   const name = names[i];
   if (r.status === 'rejected') {
