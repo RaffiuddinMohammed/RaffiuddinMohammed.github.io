@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T23:00:50.618Z",
-  "headlineCount": 83,
+  "updated": "2026-12-01T23:19:44.809Z",
+  "headlineCount": 84,
   "sources": [
     {
       "name": "CNBC",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Yahoo Finance",
@@ -22,14 +22,14 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 15
-    },
-    {
-      "name": "Earnings",
-      "count": 8
+      "count": 14
     },
     {
       "name": "Interest rates",
+      "count": 7
+    },
+    {
+      "name": "Earnings",
       "count": 7
     },
     {
@@ -60,11 +60,15 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 9
+      "count": 13
     },
     {
       "name": "Amazon",
-      "count": 4
+      "count": 3
+    },
+    {
+      "name": "Tesla",
+      "count": 2
     },
     {
       "name": "Microsoft",
@@ -72,10 +76,6 @@
     },
     {
       "name": "Alphabet",
-      "count": 1
-    },
-    {
-      "name": "Tesla",
       "count": 1
     },
     {
@@ -89,16 +89,70 @@
   ],
   "latest": [
     {
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "date": "2026-12-01T23:17:42.000Z",
+      "source": "CNBC"
+    },
+    {
+      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+      "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+      "date": "2026-12-01T23:16:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Conagra to reorganize into three units amid food industry shake-up",
+      "link": "https://www.investing.com/news/stock-market-news/conagra-to-reorganize-into-three-units-amid-food-industry-shakeup-5059960",
+      "date": "2026-12-01T23:00:39.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html?.tsrc=rss",
+      "date": "2026-12-01T23:00:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
       "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
       "date": "2026-12-01T22:55:00.000Z",
       "source": "MarketWatch"
     },
     {
+      "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
+      "date": "2026-12-01T22:54:47.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
+      "date": "2026-12-01T22:54:42.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "'Crazy' Nvidia saga offers governance and national security lessons, finance leaders say",
+      "link": "https://www.investing.com/news/stock-market-news/crazy-nvidia-saga-offers-governance-and-national-security-lessons-finance-leaders-say-5059950",
+      "date": "2026-12-01T22:54:29.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dec 9 Could Be A Huge Day For The Stock Market",
+      "link": "https://www.fool.com/investing/2026/12/01/dec-9-could-be-a-huge-day-for-the-stock-market/?.tsrc=rss",
+      "date": "2026-12-01T22:50:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
       "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
       "date": "2026-12-01T22:49:02.000Z",
       "source": "Yahoo Finance"
+    },
+    {
+      "title": "US Commerce Secretary Lutnick refuses to testify at Senate committee, Republican senator says",
+      "link": "https://www.investing.com/news/stock-market-news/us-commerce-secretarylutnick-refuses-to-testify-at-senatecommittee-republican-senator-says-5059945",
+      "date": "2026-12-01T22:48:22.000Z",
+      "source": "Investing.com"
     },
     {
       "title": "Stock Market Today, Dec. 1: Snap Surges as Wells Fargo Raises Price Target on Subscription Revenue Momentum",
@@ -153,73 +207,19 @@
       "link": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
       "date": "2026-12-01T22:25:54.000Z",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "Midland States Bancorp stock rises on $45M buyback approval",
-      "link": "https://www.investing.com/news/stock-market-news/midland-states-bancorp-stock-rises-on-45m-buyback-approval-5059894",
-      "date": "2026-12-01T22:25:13.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Zip Co eyes split of Australia, US businesses; US unit to seek Nasdaq listing",
-      "link": "https://www.investing.com/news/stock-market-news/zip-co-eyes-split-of-australia-us-businesses-us-unit-to-seek-nasdaq-listing-5059871",
-      "date": "2026-12-01T22:24:21.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jensen Huang's Denny's Plaque Still Says $1 Trillion. It's Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
-      "link": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
-      "date": "2026-12-01T22:23:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-      "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
-      "date": "2026-12-01T22:22:50.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Collegium Pharmaceutical stock drops on $200M convertible notes plan",
-      "link": "https://www.investing.com/news/stock-market-news/collegium-pharmaceutical-stock-drops-on-200m-convertible-notes-plan-5059889",
-      "date": "2026-12-01T22:22:33.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "date": "2026-12-01T22:22:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Musk Says FSD V15's Leap Is “25 Times,” Not 25%. Tesla's Robotaxi Rivals Should Pay Attention",
-      "link": "https://www.tikr.com/blog/musk-says-fsd-v15s-leap-is-25-times-not-25-teslas-robotaxi-rivals-should-pay-attention?ref=yahoofinance&tlnk=yf-261201-6pfj64r7&.tsrc=rss",
-      "date": "2026-12-01T22:20:30.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
-      "link": "https://www.fool.com/investing/2026/12/01/viking-therapeutics-now-has-an-injection-and-a-pill-in-phase-3-is-the-stock-a-buy-near-its-52-week-low/?.tsrc=rss",
-      "date": "2026-12-01T22:20:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "US Supreme Court split over Alaska's seizure of man's plane for smuggled beers",
-      "link": "https://www.investing.com/news/economy-news/excessive-punishment-us-supreme-court-weighs-seizure-of-plane-over-smuggled-beers-5057981",
-      "date": "2026-12-01T22:19:50.000Z",
-      "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "date": "2026-12-01T22:49:02.000Z",
+      "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html?.tsrc=rss",
+      "date": "2026-12-01T23:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
-      "link": "https://www.investing.com/news/stock-market-news/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-100-million-deal-5059757",
-      "date": "2026-12-01T22:36:41.000Z",
+      "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
+      "date": "2026-12-01T22:54:42.000Z",
       "source": "Investing.com"
     },
     {
