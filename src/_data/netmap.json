@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T08:41:42.085Z",
+ "checked": "2026-12-02T09:11:49.238Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -259,8 +259,8 @@
    "region": "Asia",
    "lat": 13.68,
    "lon": 100.75,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CPT",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -673,8 +673,8 @@
    "region": "Oceania",
    "lat": -17.55,
    "lon": -149.61,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CLE",
@@ -1087,8 +1087,8 @@
    "region": "Europe",
    "lat": 41.27,
    "lon": 28.73,
-   "level": "minor",
-   "word": "Degraded"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GUA",
@@ -1429,8 +1429,8 @@
    "region": "Africa",
    "lat": -22.48,
    "lon": 17.47,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MAN",
@@ -1456,8 +1456,8 @@
    "region": "Asia",
    "lat": -6.13,
    "lon": 106.66,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NQN",
@@ -1708,8 +1708,8 @@
    "region": "North America",
    "lat": 36.9,
    "lon": -76.2,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KHI",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RAO",
@@ -2131,8 +2131,8 @@
    "region": "Asia",
    "lat": 14.51,
    "lon": 121.02,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SAN",
@@ -2221,8 +2221,8 @@
    "region": "Asia",
    "lat": 21.09,
    "lon": 79.05,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YXE",
@@ -2248,8 +2248,8 @@
    "region": "Europe",
    "lat": 41.41,
    "lon": 19.72,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CAW",
@@ -2536,8 +2536,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -10.29,
    "lon": -48.36,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CVG",
@@ -2671,8 +2671,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CGB",
@@ -5075,16 +5075,6 @@
    "url": "https://www.fastlystatus.com/incident/379003"
   },
   {
-   "title": "Chicago (ORD) Maintenance",
-   "kind": "Maintenance",
-   "when": "2026-12-02T01:00:00.000Z",
-   "upcoming": false,
-   "codes": [
-    "ORD"
-   ],
-   "url": "https://www.fastlystatus.com/incident/379014"
-  },
-  {
    "title": "Changes to Fastly IP Address Space",
    "kind": "Maintenance",
    "when": "2026-09-14T17:56:00.000Z",
@@ -5103,7 +5093,7 @@
    "title": "Network Performance Issues in Istanbul, Turkey ",
    "impact": "minor",
    "start": "2026-12-02T06:52:47.164Z",
-   "end": null,
+   "end": "2026-12-02T09:01:12.096Z",
    "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv"
   },
   {
