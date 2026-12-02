@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T12:11:38.026Z",
+  "checked": "2026-12-02T12:41:40.457Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Disruption with some GitHub services",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Disruption with some GitHub services",
+      "impact": "minor",
+      "start": "2026-12-02T12:37:44.462Z",
+      "end": null,
+      "url": "https://stspg.io/pf9wn8kj0jh1"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia",
