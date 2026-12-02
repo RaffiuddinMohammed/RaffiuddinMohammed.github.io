@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T13:41:35.707Z",
+  "checked": "2026-12-02T14:11:35.904Z",
   "services": [
     {
       "name": "Akamai",
@@ -223,10 +223,10 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+      "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
       "impact": "minor",
       "start": "2026-12-01T15:36:54.832-08:00",
-      "end": null,
+      "end": "2026-12-02T05:57:44.722-08:00",
       "url": "https://stspg.io/rh86c2g8sy1b"
     },
     {
