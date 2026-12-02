@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T01:41:37.232Z",
+  "checked": "2026-12-02T02:11:36.271Z",
   "services": [
     {
       "name": "Akamai",
@@ -81,8 +81,8 @@
     },
     {
       "name": "Microsoft 365",
-      "level": "minor",
-      "note": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "level": "ok",
+      "note": "All services operational",
       "url": "https://status.cloud.microsoft"
     },
     {
@@ -268,7 +268,7 @@
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-01T07:17:51.241Z",
-      "end": null
+      "end": "2026-12-02T02:11:36.271Z"
     },
     {
       "service": "Twilio",
@@ -1821,7 +1821,7 @@
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-01T07:17:51.241Z",
-      "end": null
+      "end": "2026-12-02T02:11:36.271Z"
     }
   ]
 }
