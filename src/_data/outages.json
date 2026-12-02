@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T18:41:49.022Z",
+  "checked": "2026-12-02T19:11:34.610Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Network Performance Issues in Dallas–Fort Worth",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia",
+      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Viettel Vietnam",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Viettel Vietnam",
+      "impact": "minor",
+      "start": "2026-12-02T11:02:45.803-08:00",
+      "end": null,
+      "url": "https://stspg.io/fp7gy6dmzbck"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Dallas–Fort Worth",
+      "impact": "minor",
+      "start": "2026-12-02T18:57:36.914Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
+    },
     {
       "service": "GitHub",
       "title": "Incident with Webhooks and Actions",
@@ -883,14 +899,6 @@
       "url": "https://stspg.io/5qj9j0p5g4cr"
     },
     {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Italy",
-      "impact": "minor",
-      "start": "2026-11-25T06:49:12.539-08:00",
-      "end": "2026-11-25T13:34:00.057-08:00",
-      "url": "https://stspg.io/rp96f6745g5j"
-    },
-    {
       "service": "GitHub",
       "title": "MAI Code 2 Degredation",
       "impact": "minor",
@@ -1265,14 +1273,6 @@
       "start": "2026-11-18T12:15:02Z",
       "end": "2026-11-18T14:13:46Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network Performance Issues in North America",
-      "impact": "minor",
-      "start": "2026-11-18T10:56:57.188Z",
-      "end": "2026-11-18T10:00:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/76lqmua6x3tk"
     },
     {
       "service": "GitHub",
