@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T12:41:40.457Z",
+  "checked": "2026-12-02T13:11:37.279Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "Disruption with some GitHub services",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia",
+      "note": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Disruption with some GitHub services",
       "impact": "minor",
       "start": "2026-12-02T12:37:44.462Z",
-      "end": null,
+      "end": "2026-12-02T12:53:24.370Z",
       "url": "https://stspg.io/pf9wn8kj0jh1"
     },
     {
@@ -223,7 +223,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
+      "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
       "impact": "minor",
       "start": "2026-12-01T15:36:54.832-08:00",
       "end": null,
