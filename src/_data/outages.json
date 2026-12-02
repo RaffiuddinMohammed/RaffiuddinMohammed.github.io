@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T02:11:36.271Z",
+  "checked": "2026-12-02T02:41:48.678Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Elevated errors for R2 uploads in Eastern North America",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures betwee a Subset of Twilio Alphanumeric Senders to Multiple Networks in Mexico",
+      "note": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Senders to Multiple Networks in Mexico",
       "url": "https://status.twilio.com"
     },
     {
@@ -154,12 +154,12 @@
       "title": "Elevated errors for R2 uploads in Eastern North America",
       "impact": "major",
       "start": "2026-12-01T23:54:28.540Z",
-      "end": null,
+      "end": "2026-12-02T02:14:22.861Z",
       "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8"
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures betwee a Subset of Twilio Alphanumeric Senders to Multiple Networks in Mexico",
+      "title": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Senders to Multiple Networks in Mexico",
       "impact": "minor",
       "start": "2026-12-01T15:36:54.832-08:00",
       "end": null,
