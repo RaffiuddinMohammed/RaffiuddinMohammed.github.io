@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T14:11:35.904Z",
+  "checked": "2026-12-02T14:41:35.246Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia",
+      "note": "SMS Delivery Delays from Twilio to Claro Colombia",
       "url": "https://status.twilio.com"
     },
     {
