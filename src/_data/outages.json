@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T22:11:43.894Z",
+  "checked": "2026-12-02T22:41:38.924Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Disruption with some GitHub services",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Disruption with some GitHub services",
+      "impact": "minor",
+      "start": "2026-12-02T22:24:24.874Z",
+      "end": null,
+      "url": "https://stspg.io/y9p49lzj0f3f"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam",
