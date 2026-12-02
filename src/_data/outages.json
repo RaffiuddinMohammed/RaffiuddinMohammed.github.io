@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T13:11:37.279Z",
+  "checked": "2026-12-02T13:41:35.707Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+      "note": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia",
       "url": "https://status.twilio.com"
     },
     {
@@ -162,7 +162,7 @@
       "title": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
       "impact": "minor",
       "start": "2026-12-02T01:06:04.325-08:00",
-      "end": null,
+      "end": "2026-12-02T05:35:13.635-08:00",
       "url": "https://stspg.io/55f9xwxswkt5"
     },
     {

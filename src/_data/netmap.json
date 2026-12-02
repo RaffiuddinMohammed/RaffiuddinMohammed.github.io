@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T13:11:38.107Z",
+ "checked": "2026-12-02T13:41:36.364Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ASU",
@@ -448,8 +448,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -34.82,
    "lon": -58.54,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OTP",
