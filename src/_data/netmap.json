@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T06:41:38.296Z",
+ "checked": "2026-12-02T07:11:35.727Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -547,8 +547,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -26.79,
    "lon": -50.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "EBL",
@@ -1087,8 +1087,8 @@
    "region": "Europe",
    "lat": 41.27,
    "lon": 28.73,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "GUA",
@@ -1096,8 +1096,8 @@
    "region": "North America",
    "lat": 14.58,
    "lon": -90.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HNL",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -2815,8 +2815,8 @@
    "region": "Asia",
    "lat": 29.71,
    "lon": 106.65,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "XFN",
@@ -5094,6 +5094,18 @@
   }
  ],
  "history": [
+  {
+   "id": "nebo0t3d5ylv",
+   "provider": "Cloudflare",
+   "codes": [
+    "IST"
+   ],
+   "title": "Network Performance Issues in Istanbul, Turkey ",
+   "impact": "minor",
+   "start": "2026-12-02T06:52:47.164Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv"
+  },
   {
    "id": "16xh271yzdvu",
    "provider": "Cloudflare",

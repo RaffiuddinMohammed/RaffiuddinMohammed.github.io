@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T06:41:37.319Z",
+  "checked": "2026-12-02T07:11:35.019Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Network Performance Issues in Istanbul, Turkey ",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+      "note": "SMS Delivery Delays from Twilio to Claro Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -142,11 +142,27 @@
   ],
   "incidents": [
     {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Istanbul, Turkey ",
+      "impact": "minor",
+      "start": "2026-12-02T06:52:47.164Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Claro Colombia",
+      "impact": "minor",
+      "start": "2026-12-01T22:47:26.660-08:00",
+      "end": null,
+      "url": "https://stspg.io/wy365lhqj8y3"
+    },
+    {
       "service": "Twilio",
       "title": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
       "impact": "minor",
       "start": "2026-12-01T19:59:27.995-08:00",
-      "end": null,
+      "end": "2026-12-01T23:11:01.043-08:00",
       "url": "https://stspg.io/bssf3b591842"
     },
     {
@@ -987,14 +1003,6 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Vodacom South Africa",
-      "impact": "minor",
-      "start": "2026-11-23T09:37:31.830-08:00",
-      "end": "2026-11-24T06:35:19.076-08:00",
-      "url": "https://stspg.io/91mvmds8qz4y"
-    },
-    {
-      "service": "Twilio",
       "title": "Emergency Calling Configuration Issues for SIP Domains",
       "impact": "minor",
       "start": "2026-11-23T08:28:12.726-08:00",
@@ -1248,14 +1256,6 @@
       "start": "2026-11-18T09:00:12.808Z",
       "end": "2026-11-18T09:34:15.883Z",
       "url": "https://stspg.io/3sbmvyy2ctyx"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network disruption across multiple colocations in India",
-      "impact": "minor",
-      "start": "2026-11-18T08:04:29.059Z",
-      "end": "2026-11-18T08:46:42.445Z",
-      "url": "https://www.cloudflarestatus.com/incidents/njt9j3k2zdfw"
     },
     {
       "service": "Fastly",
