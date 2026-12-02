@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T17:11:50.273Z",
+ "checked": "2026-12-02T18:11:39.733Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DTW",
@@ -2005,8 +2005,8 @@
    "region": "North America",
    "lat": 37.51,
    "lon": -77.32,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SOD",
@@ -2428,8 +2428,8 @@
    "region": "North America",
    "lat": 27.98,
    "lon": -82.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LPB",
@@ -5070,7 +5070,7 @@
    "title": "Control Plane - Maintenance with a Downtime Window",
    "kind": "Maintenance",
    "when": "2026-12-02T18:00:00.000Z",
-   "upcoming": true,
+   "upcoming": false,
    "codes": [],
    "url": "https://www.fastlystatus.com/incident/379003"
   },
