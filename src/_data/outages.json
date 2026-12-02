@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T03:41:48.109Z",
+  "checked": "2026-12-02T04:11:34.558Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Degraded performance on claude.ai and platform.claude.com",
       "url": "https://status.claude.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+      "note": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
+      "impact": "minor",
+      "start": "2026-12-01T19:59:27.995-08:00",
+      "end": null,
+      "url": "https://stspg.io/bssf3b591842"
+    },
+    {
+      "service": "Claude",
+      "title": "Degraded performance on claude.ai and platform.claude.com",
+      "impact": "minor",
+      "start": "2026-12-02T03:56:57.047Z",
+      "end": null,
+      "url": "https://stspg.io/k6j638b4nthq"
+    },
     {
       "service": "OpenAI",
       "title": "Elevated errors with ChatGPT conversations",
@@ -159,7 +175,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+      "title": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
       "impact": "minor",
       "start": "2026-12-01T15:36:54.832-08:00",
       "end": null,
@@ -960,14 +976,6 @@
       "start": "2026-11-24T00:10:40.018Z",
       "end": "2026-11-30T20:45:25.173Z",
       "url": "https://stspg.io/ffdq2qfv8frk"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Receipt Delays from a Subset of Twilio Phone Numbers to Telstra Australia",
-      "impact": "minor",
-      "start": "2026-11-23T15:12:33.757-08:00",
-      "end": "2026-11-23T19:26:34.876-08:00",
-      "url": "https://stspg.io/3b33tn8vdlk0"
     },
     {
       "service": "Shopify",
