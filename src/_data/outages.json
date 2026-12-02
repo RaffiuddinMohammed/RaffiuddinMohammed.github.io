@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T00:41:35.373Z",
+  "checked": "2026-12-02T01:11:40.310Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen",
+      "note": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender to Multiple Networks in Mexico",
       "url": "https://status.twilio.com"
     },
     {

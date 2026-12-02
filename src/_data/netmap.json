@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T00:41:36.408Z",
+ "checked": "2026-12-02T01:11:41.072Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NBO",
@@ -1492,8 +1492,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.07,
    "lon": -79.38,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MEX",
@@ -2716,8 +2716,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 15.45,
    "lon": -87.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SZX",
@@ -2950,8 +2950,8 @@
    "region": "Asia",
    "lat": 27.16,
    "lon": 77.96,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CJB",
@@ -2995,8 +2995,8 @@
    "region": "Asia",
    "lat": 18.58,
    "lon": 73.92,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JRG",
@@ -3004,8 +3004,8 @@
    "region": "Asia",
    "lat": 21.91,
    "lon": 84.05,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AVA",
@@ -3040,8 +3040,8 @@
    "region": "Asia",
    "lat": 24.62,
    "lon": 73.9,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AIP",
@@ -5078,7 +5078,7 @@
    "title": "Chicago (ORD) Maintenance",
    "kind": "Maintenance",
    "when": "2026-12-02T01:00:00.000Z",
-   "upcoming": true,
+   "upcoming": false,
    "codes": [
     "ORD"
    ],
