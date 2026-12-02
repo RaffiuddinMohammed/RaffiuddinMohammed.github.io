@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:37:18.801Z",
+  "updated": "2026-12-02T00:08:05.224Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -11159,6 +11159,594 @@
           "title": "Michael Caine has died",
           "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
           "points": 418
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "totalStories": 259,
+      "sections": [
+        {
+          "name": "UK",
+          "count": 27
+        },
+        {
+          "name": "World",
+          "count": 18
+        },
+        {
+          "name": "Business",
+          "count": 13
+        },
+        {
+          "name": "Politics",
+          "count": 10
+        },
+        {
+          "name": "Science",
+          "count": 9
+        },
+        {
+          "name": "Technology",
+          "count": 5
+        },
+        {
+          "name": "Health",
+          "count": 4
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 14
+        },
+        {
+          "word": "health",
+          "count": 12
+        },
+        {
+          "word": "tech",
+          "count": 8
+        },
+        {
+          "word": "pay",
+          "count": 7
+        },
+        {
+          "word": "labour",
+          "count": 7
+        },
+        {
+          "word": "power",
+          "count": 6
+        },
+        {
+          "word": "mental",
+          "count": 6
+        },
+        {
+          "word": "europe",
+          "count": 6
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 24,
+          "bySection": {
+            "UK": 6,
+            "Politics": 10,
+            "Science": 2,
+            "Health": 4,
+            "Business": 2
+          },
+          "stories": [
+            {
+              "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+              "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T22:35:27.000Z"
+            },
+            {
+              "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+              "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T22:31:28.000Z"
+            },
+            {
+              "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
+              "link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-01T18:48:26.000Z"
+            },
+            {
+              "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+              "link": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T18:32:36.000Z"
+            },
+            {
+              "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+              "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T17:05:21.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 9,
+          "bySection": {
+            "World": 3,
+            "Business": 2,
+            "Science": 2,
+            "Technology": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+              "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T21:10:26.000Z"
+            },
+            {
+              "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+              "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T19:24:34.000Z"
+            },
+            {
+              "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+              "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T13:46:27.000Z"
+            },
+            {
+              "title": "US issues rare warning over risks of doing business in China",
+              "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-01T01:55:03.000Z"
+            },
+            {
+              "title": "Flights delayed across US on one of busiest travel days of the year",
+              "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-30T01:28:40.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "lat": 40,
+          "lon": -4,
+          "count": 5,
+          "bySection": {
+            "World": 5
+          },
+          "stories": [
+            {
+              "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+              "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T15:36:57.000Z"
+            },
+            {
+              "title": "What Spain's election means for Europe",
+              "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T19:23:04.000Z"
+            },
+            {
+              "title": "Who are Spain's People's Party and what do they stand for?",
+              "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T17:08:12.000Z"
+            },
+            {
+              "title": "Spain's likely new leader looks to his right as coalition looms",
+              "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T15:36:37.000Z"
+            },
+            {
+              "title": "Spain's far right eyeing role in power for first time in 51 years",
+              "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T06:03:19.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "lat": 31,
+          "lon": 35,
+          "count": 4,
+          "bySection": {
+            "Politics": 1,
+            "World": 3
+          },
+          "stories": [
+            {
+              "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
+              "link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-01T18:48:26.000Z"
+            },
+            {
+              "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+              "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T17:47:29.000Z"
+            },
+            {
+              "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+              "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T13:46:27.000Z"
+            },
+            {
+              "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+              "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T06:12:20.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 4,
+          "bySection": {
+            "World": 3,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+              "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T21:10:26.000Z"
+            },
+            {
+              "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+              "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T12:57:05.000Z"
+            },
+            {
+              "title": "US issues rare warning over risks of doing business in China",
+              "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-01T01:55:03.000Z"
+            },
+            {
+              "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+              "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T09:12:54.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 3,
+          "bySection": {
+            "UK": 2,
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+              "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T17:05:21.000Z"
+            },
+            {
+              "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+              "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T16:25:14.000Z"
+            },
+            {
+              "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+              "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T15:58:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
+          "count": 2,
+          "bySection": {
+            "UK": 1,
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+              "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T17:05:21.000Z"
+            },
+            {
+              "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+              "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T15:58:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Gaza",
+          "lat": 31.4,
+          "lon": 34.4,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+              "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T13:46:27.000Z"
+            },
+            {
+              "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+              "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T06:12:20.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 2,
+          "bySection": {
+            "Business": 1,
+            "Science": 1
+          },
+          "stories": [
+            {
+              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-30T00:20:52.000Z"
+            },
+            {
+              "title": "The rising cost of putting food on the table in India",
+              "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-11-25T01:02:13.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Canada",
+          "lat": 56,
+          "lon": -106,
+          "count": 1,
+          "bySection": {
+            "Technology": 1
+          },
+          "stories": [
+            {
+              "title": "Canada warns some public websites may go offline after AI cyber threats",
+              "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-01T19:35:47.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "France",
+          "lat": 46,
+          "lon": 2,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "French mother sentenced to 16 years for role as IS propagandist",
+              "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T11:16:35.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Germany",
+          "lat": 51,
+          "lon": 10,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Ford to end car production in Germany after more than 100 years",
+              "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T13:54:09.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Sweden",
+          "lat": 62,
+          "lon": 15,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "New Swedish clinic offers autism and ADHD reassessments",
+              "link": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-28T16:12:29.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Lebanon",
+          "lat": 34,
+          "lon": 36,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+              "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T17:47:29.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Iran",
+          "lat": 32,
+          "lon": 53,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "British couple detained in Iran back on hunger strike",
+              "link": "https://www.bbc.co.uk/news/articles/cqpv9d2edmm3o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-01T15:18:21.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ghana",
+          "lat": 8,
+          "lon": -1,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+              "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T16:44:17.000Z"
+            }
+          ]
+        },
+        {
+          "name": "North Korea",
+          "lat": 40,
+          "lon": 127,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+              "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-01T12:57:05.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Philippines",
+          "lat": 13,
+          "lon": 122,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+              "link": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-11-30T20:30:14.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+          "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+          "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
+          "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+          "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+          "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "points": 821
+        },
+        {
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "points": 453
+        },
+        {
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "points": 439
         }
       ]
     }

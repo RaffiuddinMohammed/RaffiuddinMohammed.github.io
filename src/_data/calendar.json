@@ -1,95 +1,6 @@
 {
-  "updated": "2026-12-01T23:30:43.063Z",
+  "updated": "2026-12-02T00:01:53.107Z",
   "days": [
-    {
-      "date": "2026-12-01",
-      "label": "Tue 1 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "BHP",
-          "name": "BHP Group",
-          "cap": 186097746000,
-          "when": null,
-          "eps": null,
-          "big": true,
-          "mag7": false,
-          "capText": "$186B"
-        },
-        {
-          "symbol": "MRVL",
-          "name": "Marvell Technology",
-          "cap": 127089115000,
-          "when": "after",
-          "eps": "$0.79",
-          "big": true,
-          "mag7": false,
-          "capText": "$127B"
-        },
-        {
-          "symbol": "OKTA",
-          "name": "Okta",
-          "cap": 37796286000,
-          "when": "after",
-          "eps": "$0.43",
-          "big": false,
-          "mag7": false,
-          "capText": "$38B"
-        },
-        {
-          "symbol": "NTAP",
-          "name": "NetApp",
-          "cap": 33234096100,
-          "when": "after",
-          "eps": "$2.14",
-          "big": false,
-          "mag7": false,
-          "capText": "$33B"
-        },
-        {
-          "symbol": "CPRT",
-          "name": "Copart",
-          "cap": 29597777900,
-          "when": "before",
-          "eps": "$0.40",
-          "big": false,
-          "mag7": false,
-          "capText": "$30B"
-        },
-        {
-          "symbol": "MDB",
-          "name": "MongoDB",
-          "cap": 26413619200,
-          "when": "after",
-          "eps": "$0.08",
-          "big": false,
-          "mag7": false,
-          "capText": "$26B"
-        },
-        {
-          "symbol": "TCOM",
-          "name": "Trip.com Group",
-          "cap": 25969043500,
-          "when": "after",
-          "eps": "$1.07",
-          "big": false,
-          "mag7": false,
-          "capText": "$26B"
-        },
-        {
-          "symbol": "CRDO",
-          "name": "Credo Technology Group",
-          "cap": 22635049000,
-          "when": "after",
-          "eps": "$1.03",
-          "big": false,
-          "mag7": false,
-          "capText": "$23B"
-        }
-      ],
-      "events": []
-    },
     {
       "date": "2026-12-02",
       "label": "Wed 2 Dec",
@@ -497,6 +408,52 @@
           "name": "Fed Interest Rate Decision",
           "time": "19:00",
           "previous": "4.00%",
+          "consensus": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Thu 10 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [
+        {
+          "symbol": "COST",
+          "name": "Costco Wholesale",
+          "cap": 478460051000,
+          "when": "after",
+          "eps": "$4.89",
+          "big": true,
+          "mag7": false,
+          "capText": "$478B"
+        },
+        {
+          "symbol": "CIEN",
+          "name": "Ciena",
+          "cap": 39197295000,
+          "when": "before",
+          "eps": "$1.77",
+          "big": false,
+          "mag7": false,
+          "capText": "$39B"
+        }
+      ],
+      "events": [
+        {
+          "country": "US",
+          "what": "Inflation (CPI)",
+          "name": "Core CPI",
+          "time": "13:30",
+          "previous": "0.3%",
+          "consensus": null
+        },
+        {
+          "country": "US",
+          "what": "Weekly jobless claims",
+          "name": "Initial Jobless Claims",
+          "time": "13:30",
+          "previous": null,
           "consensus": null
         }
       ]

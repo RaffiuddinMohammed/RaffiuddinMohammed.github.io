@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:37:18.795Z",
+  "updated": "2026-12-02T00:08:05.221Z",
   "months": [
     {
       "month": "2026-01",
@@ -325,15 +325,15 @@
       "stories": [
         {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "points": 803,
-          "comments": 343,
+          "points": 833,
+          "comments": 360,
           "date": "2026-12-01",
           "url": "https://www.aboutamazon.com/amazon-ergo",
           "discuss": "https://news.ycombinator.com/item?id=50718402"
         },
         {
           "title": "Advent of Code 2026",
-          "points": 742,
+          "points": 743,
           "comments": 4,
           "date": "2026-12-01",
           "url": "https://adventofcode.com/2026",
@@ -341,7 +341,7 @@
         },
         {
           "title": "Hetzner Inference API",
-          "points": 527,
+          "points": 529,
           "comments": 174,
           "date": "2026-12-01",
           "url": "https://www.hetzner.com/ai/inference-api/",
