@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-02T06:11:34.893Z",
+  "checked": "2026-12-02T06:41:37.319Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "Intermittent edge delivery issues with HTTP/3",
+      "note": "Customer Security Advisory: CVE-2026-114938",
       "url": "https://www.akamaistatus.com"
     },
     {
