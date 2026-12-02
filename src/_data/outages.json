@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T07:41:38.688Z",
+  "checked": "2026-12-02T08:11:42.095Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Claro Colombia",
+      "note": "SMS Delivery Delays from Twilio to Entel Peru",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Entel Peru",
+      "impact": "minor",
+      "start": "2026-12-01T23:51:46.818-08:00",
+      "end": null,
+      "url": "https://stspg.io/vhz6gx03xrbk"
+    },
     {
       "service": "Cloudflare",
       "title": "Network Performance Issues in Istanbul, Turkey ",
@@ -968,14 +976,6 @@
       "start": "2026-11-24T11:29:22.902Z",
       "end": "2026-11-25T08:16:26.220Z",
       "url": "https://www.cloudflarestatus.com/incidents/no721jcnlrbh"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from Twilio to Telekom Germany",
-      "impact": "minor",
-      "start": "2026-11-24T02:24:03.091-08:00",
-      "end": "2026-11-24T07:13:50.400-08:00",
-      "url": "https://stspg.io/038c3lcnyw43"
     },
     {
       "service": "Cloudflare",
