@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-02T00:02:05.400Z",
+  "updated": "2026-12-02T03:01:26.998Z",
   "stories": [
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "discuss": "https://news.ycombinator.com/item?id=50722317",
+      "points": 1187,
+      "comments": 457,
+      "domain": "cnbc.com"
+    },
     {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "discuss": "https://news.ycombinator.com/item?id=50718402",
-      "points": 821,
-      "comments": 357,
+      "points": 1054,
+      "comments": 439,
       "domain": "aboutamazon.com"
     },
     {
       "title": "Michael Caine has died",
       "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
       "discuss": "https://news.ycombinator.com/item?id=50717648",
-      "points": 453,
-      "comments": 158,
+      "points": 586,
+      "comments": 164,
       "domain": "deadline.com"
     },
     {
       "title": "Cryptopocalypse",
       "url": "https://www.argmin.net/p/cryptopocalypse",
       "discuss": "https://news.ycombinator.com/item?id=50716305",
-      "points": 439,
-      "comments": 250,
+      "points": 500,
+      "comments": 281,
       "domain": "argmin.net"
-    },
-    {
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "discuss": "https://news.ycombinator.com/item?id=50713342",
-      "points": 394,
-      "comments": 155,
-      "domain": "adam.ci"
     },
     {
       "title": "Ty 1.0: Fast Python type checker and language server",
       "url": "https://astral.sh/blog/ty-1.0",
       "discuss": "https://news.ycombinator.com/item?id=50717444",
-      "points": 387,
-      "comments": 96,
+      "points": 468,
+      "comments": 114,
       "domain": "astral.sh"
     },
     {
-      "title": "Warren Buffett has died",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "discuss": "https://news.ycombinator.com/item?id=50722317",
-      "points": 378,
-      "comments": 136,
-      "domain": "cnbc.com"
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "discuss": "https://news.ycombinator.com/item?id=50713342",
+      "points": 429,
+      "comments": 169,
+      "domain": "adam.ci"
     },
     {
       "title": "Advent of Code 2026",
       "url": "https://adventofcode.com/",
       "discuss": "https://news.ycombinator.com/item?id=50698717",
-      "points": 316,
-      "comments": 490,
+      "points": 397,
+      "comments": 524,
       "domain": "adventofcode.com"
     },
     {
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
       "discuss": "https://news.ycombinator.com/item?id=50717029",
-      "points": 316,
-      "comments": 140,
+      "points": 340,
+      "comments": 150,
       "domain": "requesty.ai"
     },
     {
       "title": "Micromorts – visualizing your chances of dying doing everyday activities",
       "url": "https://hugo0.com/micromorts",
       "discuss": "https://news.ycombinator.com/item?id=50715275",
-      "points": 291,
-      "comments": 156,
+      "points": 312,
+      "comments": 169,
       "domain": "hugo0.com"
     },
     {
-      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-      "discuss": "https://news.ycombinator.com/item?id=50710127",
-      "points": 189,
-      "comments": 173,
-      "domain": "local3news.com"
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "discuss": "https://news.ycombinator.com/item?id=50719485",
+      "points": 247,
+      "comments": 113,
+      "domain": "atproto.com"
     }
   ],
-  "totalPoints": 5448,
+  "totalPoints": 7340,
   "storyCount": 30
 }

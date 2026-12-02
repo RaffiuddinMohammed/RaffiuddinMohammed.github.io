@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:08:05.224Z",
+  "updated": "2026-12-02T03:07:48.990Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -11164,11 +11164,11 @@
     },
     {
       "date": "2026-12-02",
-      "totalStories": 259,
+      "totalStories": 261,
       "sections": [
         {
           "name": "UK",
-          "count": 27
+          "count": 26
         },
         {
           "name": "World",
@@ -11176,19 +11176,19 @@
         },
         {
           "name": "Business",
-          "count": 13
-        },
-        {
-          "name": "Politics",
-          "count": 10
+          "count": 15
         },
         {
           "name": "Science",
+          "count": 11
+        },
+        {
+          "name": "Politics",
           "count": 9
         },
         {
           "name": "Technology",
-          "count": 5
+          "count": 6
         },
         {
           "name": "Health",
@@ -11217,15 +11217,15 @@
           "count": 7
         },
         {
-          "word": "power",
-          "count": 6
-        },
-        {
           "word": "mental",
           "count": 6
         },
         {
           "word": "europe",
+          "count": 6
+        },
+        {
+          "word": "science",
           "count": 6
         }
       ],
@@ -11234,15 +11234,33 @@
           "name": "United Kingdom",
           "lat": 54,
           "lon": -2,
-          "count": 24,
+          "count": 26,
           "bySection": {
             "UK": 6,
+            "Health": 5,
+            "Science": 3,
             "Politics": 10,
-            "Science": 2,
-            "Health": 4,
             "Business": 2
           },
           "stories": [
+            {
+              "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+              "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-02T01:34:22.000Z"
+            },
+            {
+              "title": "Thousands of one-year-olds invited for flu vaccine across England",
+              "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-12-02T01:24:37.000Z"
+            },
+            {
+              "title": "England's waste mountains are growing. Why are they so hard to stop?",
+              "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-02T01:19:35.000Z"
+            },
             {
               "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
               "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
@@ -11250,28 +11268,10 @@
               "date": "2026-12-01T22:35:27.000Z"
             },
             {
-              "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-              "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-              "section": "UK",
-              "date": "2026-12-01T22:31:28.000Z"
-            },
-            {
               "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
               "link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
               "section": "Politics",
               "date": "2026-12-01T18:48:26.000Z"
-            },
-            {
-              "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-              "link": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-              "section": "UK",
-              "date": "2026-12-01T18:32:36.000Z"
-            },
-            {
-              "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-              "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
-              "section": "UK",
-              "date": "2026-12-01T17:05:21.000Z"
             }
           ]
         },
@@ -11279,12 +11279,11 @@
           "name": "United States",
           "lat": 39,
           "lon": -98,
-          "count": 9,
+          "count": 7,
           "bySection": {
             "World": 3,
             "Business": 2,
-            "Science": 2,
-            "Technology": 1,
+            "Science": 1,
             "Health": 1
           },
           "stories": [
@@ -11707,14 +11706,9 @@
       ],
       "topHeadlines": [
         {
-          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-          "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-          "section": "UK"
-        },
-        {
-          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-          "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-          "section": "World"
+          "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+          "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+          "section": "Science"
         },
         {
           "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
@@ -11722,31 +11716,36 @@
           "section": "UK"
         },
         {
-          "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-          "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-          "section": "UK"
+          "title": "Thousands of one-year-olds invited for flu vaccine across England",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+          "section": "Health"
         },
         {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "section": "World"
+          "title": "England's waste mountains are growing. Why are they so hard to stop?",
+          "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+          "section": "Science"
+        },
+        {
+          "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
+          "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+          "section": "Business"
         }
       ],
       "hnTop": [
         {
+          "title": "Warren Buffett has died",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "points": 1187
+        },
+        {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
           "url": "https://www.aboutamazon.com/amazon-ergo",
-          "points": 821
+          "points": 1054
         },
         {
           "title": "Michael Caine has died",
           "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "points": 453
-        },
-        {
-          "title": "Cryptopocalypse",
-          "url": "https://www.argmin.net/p/cryptopocalypse",
-          "points": 439
+          "points": 586
         }
       ]
     }

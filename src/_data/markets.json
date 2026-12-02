@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02T00:01:14.843Z",
+  "updated": "2026-12-02T03:01:10.332Z",
   "headlineCount": 83,
   "sources": [
     {
       "name": "CNBC",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Yahoo Finance",
-      "count": 39
+      "count": 38
     },
     {
       "name": "MarketWatch",
@@ -22,18 +22,14 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 11
+      "count": 16
     },
     {
       "name": "Interest rates",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Earnings",
-      "count": 4
-    },
-    {
-      "name": "Jobs",
       "count": 3
     },
     {
@@ -46,25 +42,25 @@
     },
     {
       "name": "Trade and tariffs",
-      "count": 0
+      "count": 1
     },
     {
-      "name": "Crypto",
-      "count": 0
+      "name": "Jobs",
+      "count": 1
     },
     {
       "name": "Housing",
+      "count": 1
+    },
+    {
+      "name": "Crypto",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 11
-    },
-    {
-      "name": "Apple",
-      "count": 1
+      "count": 10
     },
     {
       "name": "Microsoft",
@@ -75,8 +71,8 @@
       "count": 1
     },
     {
-      "name": "Tesla",
-      "count": 1
+      "name": "Apple",
+      "count": 0
     },
     {
       "name": "Alphabet",
@@ -85,147 +81,151 @@
     {
       "name": "Meta",
       "count": 0
+    },
+    {
+      "name": "Tesla",
+      "count": 0
     }
   ],
   "latest": [
     {
-      "title": "End of an era on Wall Street: 'Oracle of Omaha' Warren Buffett passes away at 96",
-      "link": "https://finance.yahoo.com/video/end-of-an-era-on-wall-street-oracle-of-omaha-warren-buffett-passes-away-at-96-234931460.html?.tsrc=rss",
-      "date": "2026-12-01T23:49:31.000Z",
+      "title": "Tech firms extend rally as AI trade picks up pace",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss",
+      "date": "2026-12-02T02:48:09.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Morgan Stanley's Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
-      "link": "https://www.tikr.com/blog/morgan-stanleys-mike-wilson-the-next-leg-of-the-bull-market-is-beginning-broadcom-not-nvidia-leads-it?ref=yahoofinance&tlnk=yf-261201-32358888&.tsrc=rss",
-      "date": "2026-12-01T23:45:46.000Z",
+      "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
+      "date": "2026-12-02T02:44:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "date": "2026-12-01T23:45:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Amazon Launches Discovery Labs to Find New Materials Faster",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-launches-discovery-labs-materials-234400200.html?.tsrc=rss",
-      "date": "2026-12-01T23:44:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "date": "2026-12-01T23:43:59.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
-      "link": "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007",
-      "date": "2026-12-01T23:42:49.000Z",
+      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
+      "link": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+      "date": "2026-12-02T02:42:55.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Warren Buffett, Legendary Investor And American Icon, Dies At 96",
-      "link": "https://finance.yahoo.com/m/83693fae-f729-3dab-97db-b31f9efad65d/warren-buffett%2C-legendary.html?.tsrc=rss",
-      "date": "2026-12-01T23:42:40.000Z",
+      "title": "Analysis-Japan's low-return supermarkets are tantalising to private equity",
+      "link": "https://www.investing.com/news/economy-news/analysisjapans-lowreturn-supermarkets-are-tantalising-to-private-equity-5060206",
+      "date": "2026-12-02T02:42:40.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, Bloomberg News reports",
+      "link": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216",
+      "date": "2026-12-02T02:42:27.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
+      "link": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/?.tsrc=rss",
+      "date": "2026-12-02T02:39:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96",
+      "title": "Explainer-Nvidia faces new congressional push to curb China's access to AI chips",
+      "link": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215",
+      "date": "2026-12-02T02:36:51.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tributes pour in for Warren Buffett after legendary investor dies",
       "link": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969",
-      "date": "2026-12-01T23:42:36.000Z",
+      "date": "2026-12-02T02:36:21.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Then and now: Warren Buffett's America in 1956",
-      "link": "https://www.investing.com/news/stock-market-news/then-and-now-warren-buffetts-america-in-1956-5060016",
-      "date": "2026-12-01T23:42:23.000Z",
+      "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
+      "date": "2026-12-02T02:24:38.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.",
-      "link": "https://www.fool.com/investing/2026/12/01/microsoft-stock-is-now-down-for-2026-here-s-where-i-stand-on-it/?.tsrc=rss",
-      "date": "2026-12-01T23:39:02.000Z",
+      "title": "SharonAI (SHAZ) Just Went on a Monster Rally. Here's What Happened",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sharonai-shaz-just-went-monster-022244110.html?.tsrc=rss",
+      "date": "2026-12-02T02:22:44.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
-      "link": "https://www.investing.com/news/stock-market-news/bmw-to-pay-237-million-over-us-customs-duties-on-x7-roof-rails-5059893",
-      "date": "2026-12-01T23:38:02.000Z",
+      "title": "White House says Lutnick to testify about Nvidia exports before Senate committee",
+      "link": "https://www.investing.com/news/stock-market-news/us-commerce-secretarylutnick-refuses-to-testify-at-senatecommittee-republican-senator-says-5059945",
+      "date": "2026-12-02T02:18:23.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Warren Buffett Dies At 96 After Building Berkshire Into A $1.2 Trillion Giant: Wall Street, Retail Pays Tribute To Oracle Of Omaha",
-      "link": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-dies-at-96-after-building-berkshire-into-a-1-2-trillion-giant-wall-street-retail-pays-tribute-to-oracle-of-omaha/cNP6ACtR9YB?.tsrc=rss",
-      "date": "2026-12-01T23:37:37.000Z",
+      "title": "Cerebras Systems (CBRS) Stock Is Breaking Records. What's Driving the Rally?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-breaking-021815639.html?.tsrc=rss",
+      "date": "2026-12-02T02:18:15.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-      "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-      "date": "2026-12-01T23:37:00.000Z",
-      "source": "MarketWatch"
+      "title": "Satya Nadella's Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
+      "link": "https://247wallst.com/investing/2026/12/01/satya-nadellas-microsoft-offered-60000-employees-a-buyout-a-57-year-old-who-takes-it-could-owe-9000-for-rolling-her-1-million-401k-into-an-ira/?.tsrc=rss",
+      "date": "2026-12-02T02:13:00.000Z",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "Warren Buffett's road to investing glory",
-      "link": "https://www.investing.com/news/stock-market-news/warren-buffetts-road-to-investing-glory-5060014",
-      "date": "2026-12-01T23:36:29.000Z",
+      "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
+      "link": "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "date": "2026-12-02T02:12:05.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Rocket Companies (RKT) Set To Join A Major Index And Broaden Its Investor Base",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-rkt-set-join-021028471.html?.tsrc=rss",
+      "date": "2026-12-02T02:10:28.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Rocket Companies Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do?",
+      "link": "https://www.fool.com/investing/2026/12/01/rocket-companies-joins-the-s-and-p-500-on-dec-4-should-you-buy-before-index-funds-do/?.tsrc=rss",
+      "date": "2026-12-02T02:07:41.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "+91%, +86%, +47%: AI books its profits as the new December picks go live",
+      "link": "https://www.investing.com/news/stock-market-news/91-86-47-ai-books-its-profits-as-the-new-december-picks-go-live-5060185",
+      "date": "2026-12-02T02:06:52.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "date": "2026-12-01T23:33:59.000Z",
-      "source": "CNBC"
-    },
-    {
-      "title": "Aptos settles a $900,000 transfer under a second",
-      "link": "https://www.thestreet.com/crypto/markets/aptos-settles-a-900000-transfer-under-a-second?.tsrc=rss",
-      "date": "2026-12-01T23:28:18.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/?.tsrc=rss",
-      "date": "2026-12-01T23:27:15.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Warren Buffett dies aged 96",
-      "link": "https://uk.finance.yahoo.com/news/warren-buffett-dies-aged-96-232509903.html?.tsrc=rss",
-      "date": "2026-12-01T23:25:09.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
-      "link": "https://www.investing.com/news/stock-market-news/marvell-forecasts-quarterly-revenue-largely-above-estimates-5059756",
-      "date": "2026-12-01T23:24:53.000Z",
+      "title": "'Even oracles are mortal': investors celebrate Buffett's legacy",
+      "link": "https://www.investing.com/news/stock-market-news/even-oracles-are-mortal-investors-celebrate-buffetts-legacy-5060063",
+      "date": "2026-12-02T02:06:22.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Australia's Coronado denies report of Glencore funding talks; says liquidity stable",
-      "link": "https://www.investing.com/news/stock-market-news/australias-coronado-denies-report-of-glencore-funding-talks-says-liquidity-stable-5059997",
-      "date": "2026-12-01T23:24:36.000Z",
+      "title": "Warren Buffet Left an Indelible Mark in the Markets. Here Are Some 5 Memorable Quotes From Him.",
+      "link": "https://www.ibtimes.com/warren-buffett-five-investing-lessons-quotes-3810386?.tsrc=rss",
+      "date": "2026-12-02T02:03:49.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
+      "link": "https://www.investing.com/news/stock-market-news/buffetts-big-bet-on-japan-trading-companies-helped-launch-worldbeating-nikkei-rally-5060168",
+      "date": "2026-12-02T02:00:21.000Z",
       "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "End of an era on Wall Street: 'Oracle of Omaha' Warren Buffett passes away at 96",
-      "link": "https://finance.yahoo.com/video/end-of-an-era-on-wall-street-oracle-of-omaha-warren-buffett-passes-away-at-96-234931460.html?.tsrc=rss",
-      "date": "2026-12-01T23:49:31.000Z",
+      "title": "Tech firms extend rally as AI trade picks up pace",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss",
+      "date": "2026-12-02T02:48:09.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
-      "link": "https://www.investing.com/news/stock-market-news/marvell-forecasts-quarterly-revenue-largely-above-estimates-5059756",
-      "date": "2026-12-01T23:24:53.000Z",
+      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
+      "link": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+      "date": "2026-12-02T02:42:55.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "date": "2026-12-01T22:22:00.000Z",
+      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+      "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+      "date": "2026-12-02T01:00:00.000Z",
       "source": "MarketWatch"
     }
   ],

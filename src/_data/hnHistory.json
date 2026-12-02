@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:08:05.221Z",
+  "updated": "2026-12-02T03:07:48.985Z",
   "months": [
     {
       "month": "2026-01",
@@ -324,28 +324,28 @@
       "month": "2026-12",
       "stories": [
         {
+          "title": "Warren Buffett has died",
+          "points": 1206,
+          "comments": 473,
+          "date": "2026-12-01",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "discuss": "https://news.ycombinator.com/item?id=50722317"
+        },
+        {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "points": 833,
-          "comments": 360,
+          "points": 1067,
+          "comments": 444,
           "date": "2026-12-01",
           "url": "https://www.aboutamazon.com/amazon-ergo",
           "discuss": "https://news.ycombinator.com/item?id=50718402"
         },
         {
           "title": "Advent of Code 2026",
-          "points": 743,
+          "points": 745,
           "comments": 4,
           "date": "2026-12-01",
           "url": "https://adventofcode.com/2026",
           "discuss": "https://news.ycombinator.com/item?id=50714945"
-        },
-        {
-          "title": "Hetzner Inference API",
-          "points": 529,
-          "comments": 174,
-          "date": "2026-12-01",
-          "url": "https://www.hetzner.com/ai/inference-api/",
-          "discuss": "https://news.ycombinator.com/item?id=50712416"
         }
       ]
     }

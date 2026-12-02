@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T00:01:54.821Z",
-  "totalStories": 259,
+  "updated": "2026-12-02T03:01:11.122Z",
+  "totalStories": 261,
   "sections": [
     {
       "name": "UK",
-      "count": 27
+      "count": 26
     },
     {
       "name": "World",
@@ -12,19 +12,19 @@
     },
     {
       "name": "Business",
-      "count": 13
-    },
-    {
-      "name": "Politics",
-      "count": 10
+      "count": 15
     },
     {
       "name": "Science",
+      "count": 11
+    },
+    {
+      "name": "Politics",
       "count": 9
     },
     {
       "name": "Technology",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Health",
@@ -53,10 +53,6 @@
       "count": 7
     },
     {
-      "word": "power",
-      "count": 6
-    },
-    {
       "word": "mental",
       "count": 6
     },
@@ -65,12 +61,12 @@
       "count": 6
     },
     {
-      "word": "energy",
+      "word": "science",
       "count": 6
     },
     {
-      "word": "science",
-      "count": 6
+      "word": "flu",
+      "count": 5
     },
     {
       "word": "rain",
@@ -79,6 +75,10 @@
     {
       "word": "staff",
       "count": 5
+    },
+    {
+      "word": "warns",
+      "count": 5
     }
   ],
   "places": [
@@ -86,26 +86,38 @@
       "name": "United Kingdom",
       "lat": 54,
       "lon": -2,
-      "count": 24,
+      "count": 26,
       "bySection": {
         "UK": 6,
+        "Health": 5,
+        "Science": 3,
         "Politics": 10,
-        "Science": 2,
-        "Health": 4,
         "Business": 2
       },
       "stories": [
+        {
+          "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+          "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-02T01:34:22.000Z"
+        },
+        {
+          "title": "Thousands of one-year-olds invited for flu vaccine across England",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+          "section": "Health",
+          "date": "2026-12-02T01:24:37.000Z"
+        },
+        {
+          "title": "England's waste mountains are growing. Why are they so hard to stop?",
+          "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+          "section": "Science",
+          "date": "2026-12-02T01:19:35.000Z"
+        },
         {
           "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
           "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
           "section": "UK",
           "date": "2026-12-01T22:35:27.000Z"
-        },
-        {
-          "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-          "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-          "section": "UK",
-          "date": "2026-12-01T22:31:28.000Z"
         },
         {
           "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
@@ -130,18 +142,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqpv9d2edmm3o?at_medium=RSS&at_campaign=rss",
           "section": "UK",
           "date": "2026-12-01T15:18:21.000Z"
-        },
-        {
-          "title": "Emergency alerts to mobiles should be sent in English first, PM indicates",
-          "link": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o?at_medium=RSS&at_campaign=rss",
-          "section": "UK",
-          "date": "2026-12-01T10:52:51.000Z"
-        },
-        {
-          "title": "London council raises fly-tipping fines to £5k",
-          "link": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo?at_medium=RSS&at_campaign=rss",
-          "section": "Science",
-          "date": "2026-12-01T06:12:52.000Z"
         }
       ]
     },
@@ -149,12 +149,11 @@
       "name": "United States",
       "lat": 39,
       "lon": -98,
-      "count": 9,
+      "count": 7,
       "bySection": {
         "World": 3,
         "Business": 2,
-        "Science": 2,
-        "Technology": 1,
+        "Science": 1,
         "Health": 1
       },
       "stories": [
@@ -189,22 +188,16 @@
           "date": "2026-11-30T01:28:40.000Z"
         },
         {
-          "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-          "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-          "section": "Science",
-          "date": "2026-11-28T01:55:33.000Z"
-        },
-        {
-          "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-          "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-          "section": "Technology",
-          "date": "2026-11-25T10:52:09.000Z"
-        },
-        {
           "title": "How a sex scandal at Nvidia is putting pressure on the White House",
           "link": "https://www.bbc.co.uk/news/articles/c67429m3vem3o?at_medium=RSS&at_campaign=rss",
           "section": "Business",
           "date": "2026-11-13T12:22:30.000Z"
+        },
+        {
+          "title": "Why a US-funded vaccine trial on babies was cancelled in Guinea-Bissau",
+          "link": "https://www.bbc.co.uk/news/articles/cm0rlxq08ejko?at_medium=RSS&at_campaign=rss",
+          "section": "Health",
+          "date": "2026-11-05T00:30:37.000Z"
         }
       ]
     },
@@ -595,6 +588,54 @@
   ],
   "latest": [
     {
+      "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+      "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T02:37:27.000Z",
+      "section": "Science"
+    },
+    {
+      "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+      "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T01:34:22.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Thousands of one-year-olds invited for flu vaccine across England",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T01:24:37.000Z",
+      "section": "Health"
+    },
+    {
+      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T01:19:35.000Z",
+      "section": "Science"
+    },
+    {
+      "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
+      "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T01:10:22.000Z",
+      "section": "Business"
+    },
+    {
+      "title": "Could hackers take control of your car?",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T00:49:42.000Z",
+      "section": "Business"
+    },
+    {
+      "title": "The Papers: 'The Cockney who conquered Hollywood' and 'Edwards film axed'",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T00:45:16.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T00:09:36.000Z",
+      "section": "Business"
+    },
+    {
       "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
       "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T22:35:27.000Z",
@@ -607,12 +648,6 @@
       "section": "World"
     },
     {
-      "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-      "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T22:31:28.000Z",
-      "section": "UK"
-    },
-    {
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
       "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T22:23:25.000Z",
@@ -623,48 +658,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T21:10:26.000Z",
       "section": "World"
-    },
-    {
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T20:30:00.000Z",
-      "section": "Technology"
-    },
-    {
-      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-      "link": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T20:00:58.000Z",
-      "section": "Science"
-    },
-    {
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T19:35:47.000Z",
-      "section": "Technology"
-    },
-    {
-      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T19:34:05.000Z",
-      "section": "UK"
-    },
-    {
-      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-      "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T19:24:34.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Ministers consider tougher rules to remove eating disorder posts",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rmydde2zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T19:05:53.000Z",
-      "section": "Politics"
-    },
-    {
-      "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
-      "link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T18:48:26.000Z",
-      "section": "Politics"
     }
   ]
 }
