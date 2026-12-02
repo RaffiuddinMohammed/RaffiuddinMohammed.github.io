@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T21:41:49.448Z",
+ "checked": "2026-12-02T22:11:44.353Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -43,8 +43,8 @@
    "region": "Africa",
    "lat": 5.61,
    "lon": -0.17,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMD",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASU",
@@ -700,8 +700,8 @@
    "region": "Middle East",
    "lat": 29.22,
    "lon": 47.97,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUB",
@@ -709,8 +709,8 @@
    "region": "Europe",
    "lat": 53.43,
    "lon": -6.26,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CMH",
@@ -1366,8 +1366,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.04,
    "lon": -60.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LYS",
@@ -1627,8 +1627,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -0.13,
    "lon": -78.35,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MUC",
@@ -1960,8 +1960,8 @@
    "region": "Africa",
    "lat": 36.28,
    "lon": 6.62,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GRU",
@@ -2320,8 +2320,8 @@
    "region": "North America",
    "lat": 43.59,
    "lon": -96.74,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BGI",

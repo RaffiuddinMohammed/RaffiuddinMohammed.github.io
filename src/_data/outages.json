@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T21:41:42.168Z",
+  "checked": "2026-12-02T22:11:43.894Z",
   "services": [
     {
       "name": "Akamai",
@@ -143,10 +143,10 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Viettel Vietnam",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam",
       "impact": "minor",
       "start": "2026-12-02T11:02:45.803-08:00",
-      "end": null,
+      "end": "2026-12-02T13:55:04.571-08:00",
       "url": "https://stspg.io/fp7gy6dmzbck"
     },
     {
