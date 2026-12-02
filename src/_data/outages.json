@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T22:41:38.924Z",
+  "checked": "2026-12-02T23:11:47.708Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "Disruption with some GitHub services",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender IDs to MTS Russia",
+      "note": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia",
       "url": "https://status.twilio.com"
     },
     {
@@ -142,11 +142,19 @@
   ],
   "incidents": [
     {
+      "service": "Cloudflare",
+      "title": "Cloudflare Pages and Workers Builds Outage",
+      "impact": "minor",
+      "start": "2026-12-02T22:46:05.811Z",
+      "end": "2026-12-02T02:30:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej"
+    },
+    {
       "service": "GitHub",
       "title": "Disruption with some GitHub services",
       "impact": "minor",
       "start": "2026-12-02T22:24:24.874Z",
-      "end": null,
+      "end": "2026-12-02T23:06:36.421Z",
       "url": "https://stspg.io/y9p49lzj0f3f"
     },
     {
@@ -192,7 +200,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender IDs to MTS Russia",
+      "title": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia",
       "impact": "minor",
       "start": "2026-12-02T02:18:31.304-08:00",
       "end": null,
@@ -1257,14 +1265,6 @@
       "start": "2026-11-18T07:56:21.187-08:00",
       "end": "2026-11-30T14:35:44.197-08:00",
       "url": "https://stspg.io/kckjlns5dw48"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "R2 Downloads Stalling in Japan",
-      "impact": "minor",
-      "start": "2026-11-18T13:45:19.653Z",
-      "end": "2026-11-18T15:03:07.334Z",
-      "url": "https://www.cloudflarestatus.com/incidents/2wjvsj2kqt07"
     },
     {
       "service": "Akamai",
