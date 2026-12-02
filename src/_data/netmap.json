@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T10:41:35.464Z",
+ "checked": "2026-12-02T11:11:39.149Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -484,8 +484,8 @@
    "region": "North America",
    "lat": 51.12,
    "lon": -114.01,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CEB",
