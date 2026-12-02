@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T18:11:39.733Z",
+ "checked": "2026-12-02T18:41:50.096Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -322,8 +322,8 @@
    "region": "Asia",
    "lat": 4.94,
    "lon": 114.93,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GUM",
@@ -916,8 +916,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.78,
    "lon": -38.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GOT",
@@ -943,8 +943,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 113.07,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "XNH",
@@ -1060,8 +1060,8 @@
    "region": "Asia",
    "lat": 25.93,
    "lon": 119.67,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "YHZ",
@@ -4160,8 +4160,8 @@
    "code": "QAW",
    "name": "Asansol",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 23.68,
    "lon": 86.98
@@ -4190,8 +4190,8 @@
    "code": "QAJ",
    "name": "Berhampur",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 19.31,
    "lon": 84.79
@@ -4240,8 +4240,8 @@
    "code": "QAL",
    "name": "Chandigarh",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 30.73,
    "lon": 76.78
@@ -4270,8 +4270,8 @@
    "code": "QAG",
    "name": "Delhi",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 28.61,
    "lon": 77.21
@@ -4280,8 +4280,8 @@
    "code": "HDO",
    "name": "Delhi-Vikaspuri",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 28.71,
    "lon": 77.36
@@ -4290,8 +4290,8 @@
    "code": "QAM",
    "name": "Dhanbad",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 23.8,
    "lon": 86.43
@@ -4300,8 +4300,8 @@
    "code": "QAX",
    "name": "Guwahati",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 26.14,
    "lon": 91.74
@@ -4310,8 +4310,8 @@
    "code": "QAC",
    "name": "Howrah",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 22.59,
    "lon": 88.31
@@ -4370,8 +4370,8 @@
    "code": "KNU",
    "name": "Kanpur",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 26.4,
    "lon": 80.41
@@ -4400,8 +4400,8 @@
    "code": "QAR",
    "name": "Kolkata",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 22.57,
    "lon": 88.36
@@ -4430,8 +4430,8 @@
    "code": "QAZ",
    "name": "Lucknow",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 26.85,
    "lon": 80.95
@@ -4460,8 +4460,8 @@
    "code": "QAD",
    "name": "Meerut",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 28.98,
    "lon": 77.71
@@ -4520,8 +4520,8 @@
    "code": "QBD",
    "name": "Noida",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 28.54,
    "lon": 77.39
@@ -4530,8 +4530,8 @@
    "code": "QBE",
    "name": "Patna",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 25.59,
    "lon": 85.14
@@ -4540,8 +4540,8 @@
    "code": "IXD",
    "name": "Prayagraj",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 25.44,
    "lon": 81.73
@@ -4570,8 +4570,8 @@
    "code": "IXR",
    "name": "Ranchi",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 23.31,
    "lon": 85.32
@@ -4600,8 +4600,8 @@
    "code": "SHL",
    "name": "Shillong",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 25.7,
    "lon": 91.98
@@ -4610,8 +4610,8 @@
    "code": "QBF",
    "name": "Shimla",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 31.1,
    "lon": 77.17
@@ -4620,8 +4620,8 @@
    "code": "IXB",
    "name": "Siliguri",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 26.68,
    "lon": 88.33
@@ -4660,8 +4660,8 @@
    "code": "VNS",
    "name": "Varanasi",
    "region": "India",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "monitoring",
    "notice": false,
    "lat": 25.45,
    "lon": 82.86
@@ -5067,14 +5067,6 @@
    "url": "https://www.fastlystatus.com/incident/378915"
   },
   {
-   "title": "Control Plane - Maintenance with a Downtime Window",
-   "kind": "Maintenance",
-   "when": "2026-12-02T18:00:00.000Z",
-   "upcoming": false,
-   "codes": [],
-   "url": "https://www.fastlystatus.com/incident/379003"
-  },
-  {
    "title": "Changes to Fastly IP Address Space",
    "kind": "Maintenance",
    "when": "2026-09-14T17:56:00.000Z",
@@ -5084,6 +5076,38 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379015",
+   "provider": "Fastly",
+   "codes": [
+    "QAW",
+    "QAJ",
+    "QAL",
+    "QAG",
+    "HDO",
+    "QAM",
+    "QAX",
+    "QAC",
+    "KNU",
+    "QAR",
+    "QAZ",
+    "QAD",
+    "QBD",
+    "QBE",
+    "IXD",
+    "IXR",
+    "SHL",
+    "QBF",
+    "IXB",
+    "VNS"
+   ],
+   "title": "Possible impact to our embedded POP network in India",
+   "impact": "minor",
+   "start": "2026-12-02T13:05:00.000Z",
+   "end": "2026-12-02T13:05:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379015"
+  },
   {
    "id": "nebo0t3d5ylv",
    "provider": "Cloudflare",
