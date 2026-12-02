@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T04:41:35.214Z",
+  "checked": "2026-12-02T05:11:41.171Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "minor",
-      "note": "Delays in the arrival of purchased Claude credits",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.claude.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Delays in the arrival of purchased Claude credits",
       "impact": "minor",
       "start": "2026-12-02T03:56:57.047Z",
-      "end": null,
+      "end": "2026-12-02T05:10:19.307Z",
       "url": "https://stspg.io/k6j638b4nthq"
     },
     {
