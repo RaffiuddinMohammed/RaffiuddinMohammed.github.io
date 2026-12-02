@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T09:41:35.657Z",
+  "checked": "2026-12-02T10:11:36.650Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Entel Peru",
+      "note": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
       "url": "https://status.twilio.com"
     },
     {
