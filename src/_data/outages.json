@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T20:41:37.196Z",
+  "checked": "2026-12-02T21:11:35.228Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "Incident with Webhooks and Actions",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -162,7 +162,7 @@
       "title": "Incident with Webhooks and Actions",
       "impact": "major",
       "start": "2026-12-02T16:26:01.677Z",
-      "end": null,
+      "end": "2026-12-02T20:51:24.527Z",
       "url": "https://stspg.io/1vhl5mtky7g3"
     },
     {
