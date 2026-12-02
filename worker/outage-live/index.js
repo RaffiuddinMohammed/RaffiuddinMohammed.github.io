@@ -2,7 +2,7 @@
 // 1. GET /  → the current level + note of every service, checked at most once a minute (outage-live.js on the
 //    site polls this, so tiles and the outage pill update without a rebuild). Same rules as the build:
 //    both use scripts/outage-sources.mjs.
-// 2. Every 30 minutes (cron in wrangler.toml) → starts the "Outage watch" GitHub workflow, which keeps the
+// 2. Every 30 minutes (cron in wrangler.toml) → starts the "Outage watch" GitHub workflow (and Ruqayyah's site refresh), which keeps the
 //    30-day incident log, charts and RSS. GitHub's own schedule skips most runs on small repos; a dispatch
 //    from here doesn't get skipped. Needs the GITHUB_TOKEN secret (fine-grained, Actions: write, this repo only);
 //    without it the cron does nothing.
@@ -78,13 +78,23 @@ export default {
   },
 
   async scheduled(event, env) {
-    if (!env.GITHUB_TOKEN) return console.log('GITHUB_TOKEN not set: skipping the workflow dispatch');
-    const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/outages.yml/dispatches`, {
-      method: 'POST',
-      headers: { authorization: `Bearer ${env.GITHUB_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'outage-live-worker',
-        'x-github-api-version': '2022-11-28', 'content-type': 'application/json' },
-      body: JSON.stringify({ ref: 'main' }),
-    });
-    if (!r.ok) throw new Error(`GitHub dispatch failed: HTTP ${r.status} ${await r.text()}`);
+    // Each site's refresh workflow, started every 30 minutes. GitHub skips most scheduled runs on small repos;
+    // a dispatch from here doesn't get skipped. Each needs its own token (fine-grained, that repo only, Actions: write).
+    const jobs = [
+      ['GITHUB_TOKEN', REPO, 'outages.yml'],                                      // Outage watch on this site
+      ['RUQAYYAH_TOKEN', 'ruqayyah-uk/ruqayyah-uk.github.io', 'deploy.yml'],     // Ruqayyah: vacancies, events, news
+    ];
+    const results = await Promise.allSettled(jobs.map(async ([key, repo, wf]) => {
+      if (!env[key]) return console.log(`${key} not set: skipping ${repo}`);
+      const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${wf}/dispatches`, {
+        method: 'POST',
+        headers: { authorization: `Bearer ${env[key]}`, accept: 'application/vnd.github+json', 'user-agent': 'outage-live-worker',
+          'x-github-api-version': '2022-11-28', 'content-type': 'application/json' },
+        body: JSON.stringify({ ref: 'main' }),
+      });
+      if (!r.ok) throw new Error(`${repo}: HTTP ${r.status} ${await r.text()}`);
+    }));
+    const failed = results.filter((r) => r.status === 'rejected').map((r) => r.reason.message);
+    if (failed.length) throw new Error(`GitHub dispatch failed: ${failed.join(' | ')}`); // one failing never stops the other
   },
 };
