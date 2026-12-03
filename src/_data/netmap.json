@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T13:41:42.237Z",
+ "checked": "2026-12-03T14:11:41.019Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -385,8 +385,8 @@
    "region": "Middle East",
    "lat": 26.47,
    "lon": 49.8,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BTS",
@@ -1393,8 +1393,8 @@
    "region": "North America",
    "lat": 33.94,
    "lon": -118.41,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MAD",
@@ -2203,8 +2203,8 @@
    "region": "North America",
    "lat": 37.36,
    "lon": -121.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SKG",
@@ -2266,8 +2266,8 @@
    "region": "North America",
    "lat": 47.45,
    "lon": -122.31,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "VIE",
