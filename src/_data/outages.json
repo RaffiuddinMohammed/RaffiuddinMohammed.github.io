@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T19:41:36.653Z",
+  "checked": "2026-12-03T20:11:35.468Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio Phone Numbers to Africell Angola",
+      "note": "SMS Delivery Delays from Twilio to Tigo Guatemala",
       "url": "https://status.twilio.com"
     },
     {
@@ -1257,14 +1257,6 @@
       "start": "2026-11-19T09:10:24.815Z",
       "end": "2026-11-19T09:33:18.884Z",
       "url": "https://stspg.io/nlb5fptv28h5"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Access Issue",
-      "impact": "minor",
-      "start": "2026-11-19T06:48:06.017Z",
-      "end": "2026-11-19T08:56:14.612Z",
-      "url": "https://www.cloudflarestatus.com/incidents/sd2sya0mc6df"
     },
     {
       "service": "DigitalOcean",
