@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T18:11:34.732Z",
+  "checked": "2026-12-03T18:41:43.837Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Network Performance Issues in Dallas–Fort Worth",
+      "note": "Network Performance Issues in Dallas and Amsterdam",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
+      "note": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,30 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Dallas and Amsterdam",
+      "impact": "minor",
+      "start": "2026-12-03T18:25:29.023Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+      "impact": "minor",
+      "start": "2026-12-03T10:19:47.821-08:00",
+      "end": null,
+      "url": "https://stspg.io/q91gtmbf96rt"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
+      "impact": "minor",
+      "start": "2026-12-03T10:14:48.737-08:00",
+      "end": null,
+      "url": "https://stspg.io/8lzqflgz0vgm"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom",
@@ -850,22 +874,6 @@
       "url": "https://stspg.io/38hb8kv3kqcy"
     },
     {
-      "service": "Twilio",
-      "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States",
-      "impact": "minor",
-      "start": "2026-11-26T18:20:41.299-08:00",
-      "end": "2026-11-27T06:49:01.067-08:00",
-      "url": "https://stspg.io/7hkn8yf0vc8x"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to OneNZ New Zealand",
-      "impact": "minor",
-      "start": "2026-11-26T17:15:26.329-08:00",
-      "end": "2026-11-27T03:23:59.079-08:00",
-      "url": "https://stspg.io/bk5cbp5q1s8j"
-    },
-    {
       "service": "Cloudflare",
       "title": "Cloudflare Dashboard and Cloudflare API service issues",
       "impact": "major",
@@ -1265,14 +1273,6 @@
       "start": "2026-11-19T04:37:54.324Z",
       "end": "2026-11-19T18:04:36.598Z",
       "url": "https://stspg.io/bnb8ltd5ct7l"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Degraded connectivity between Europe and Asia Pacific",
-      "impact": "minor",
-      "start": "2026-11-18T22:26:41.943Z",
-      "end": "2026-11-19T03:19:28.782Z",
-      "url": "https://www.cloudflarestatus.com/incidents/f33c51cw0ojd"
     },
     {
       "service": "Vercel",

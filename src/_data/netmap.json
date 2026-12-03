@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T18:11:35.369Z",
+ "checked": "2026-12-03T18:41:53.672Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "AMM",
@@ -367,8 +367,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 4.7,
    "lon": -74.15,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DKR",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "DUS",
@@ -5076,6 +5076,19 @@
   }
  ],
  "history": [
+  {
+   "id": "ocom6bohjq7l",
+   "provider": "Cloudflare",
+   "codes": [
+    "AMS",
+    "DFW"
+   ],
+   "title": "Network Performance Issues in Dallas and Amsterdam",
+   "impact": "minor",
+   "start": "2026-12-03T18:25:29.023Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l"
+  },
   {
    "id": "fastly-379015",
    "provider": "Fastly",
