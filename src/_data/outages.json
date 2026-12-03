@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T17:41:35.171Z",
+  "checked": "2026-12-03T18:11:34.732Z",
   "services": [
     {
       "name": "Akamai",
@@ -162,7 +162,7 @@
       "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
       "impact": "minor",
       "start": "2026-12-03T06:34:48.832-08:00",
-      "end": null,
+      "end": "2026-12-03T09:42:30.663-08:00",
       "url": "https://stspg.io/y4t028zdbpr4"
     },
     {
