@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T12:11:37.438Z",
+  "checked": "2026-12-03T12:41:36.977Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Cloudflare Tunnel and Cloudflare One Client Registration Issues",
+      "note": "Network Performance Issues in Dallas–Fort Worth",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -151,10 +151,10 @@
     },
     {
       "service": "Cloudflare",
-      "title": "Cloudflare Tunnel and Cloudflare One Client Registration Issues",
+      "title": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
       "impact": "minor",
       "start": "2026-12-03T11:12:01.506Z",
-      "end": null,
+      "end": "2026-12-03T12:28:26.334Z",
       "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
     },
     {
