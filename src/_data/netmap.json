@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T06:41:37.333Z",
+ "checked": "2026-12-03T07:11:35.043Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -187,8 +187,8 @@
    "region": "North America",
    "lat": 33.64,
    "lon": -84.43,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BEG",
@@ -871,8 +871,8 @@
    "region": "North America",
    "lat": 42.21,
    "lon": -83.35,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "GVA",
@@ -2005,8 +2005,8 @@
    "region": "North America",
    "lat": 37.51,
    "lon": -77.32,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SOD",
@@ -2068,8 +2068,8 @@
    "region": "Europe",
    "lat": 59.65,
    "lon": 17.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SLC",
@@ -2383,8 +2383,8 @@
    "region": "North America",
    "lat": 30.4,
    "lon": -84.35,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "STI",
