@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T23:41:34.347Z",
+ "checked": "2026-12-03T00:11:43.804Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -574,8 +574,8 @@
    "region": "North America",
    "lat": 41.98,
    "lon": -87.9,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SYD",
@@ -2959,8 +2959,8 @@
    "region": "Asia",
    "lat": 11.03,
    "lon": 77.04,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ACX",
