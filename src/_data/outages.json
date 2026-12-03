@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T12:41:36.977Z",
+  "checked": "2026-12-03T13:11:38.196Z",
   "services": [
     {
       "name": "Akamai",
@@ -33,8 +33,8 @@
     },
     {
       "name": "DigitalOcean",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Managed Kubernetes Worker Node Connectivity",
       "url": "https://status.digitalocean.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "DigitalOcean",
+      "title": "Managed Kubernetes Worker Node Connectivity",
+      "impact": "minor",
+      "start": "2026-12-03T13:03:34.592Z",
+      "end": null,
+      "url": "https://stspg.io/v5c1nmrzf8v3"
+    },
     {
       "service": "GitHub",
       "title": "Disruption with some GitHub services",
@@ -889,14 +897,6 @@
       "start": "2026-11-25T23:41:32.158-08:00",
       "end": "2026-11-26T10:38:01.586-08:00",
       "url": "https://stspg.io/0h9sgv6c925j"
-    },
-    {
-      "service": "Twilio",
-      "title": "Delay in Outbound SMS Send",
-      "impact": "minor",
-      "start": "2026-11-25T20:01:45.000-08:00",
-      "end": "2026-11-25T22:17:52.479-08:00",
-      "url": "https://stspg.io/61290pdd6tbv"
     },
     {
       "service": "GitHub",
