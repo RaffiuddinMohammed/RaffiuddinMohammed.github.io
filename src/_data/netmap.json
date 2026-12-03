@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T16:11:39.974Z",
+ "checked": "2026-12-03T16:41:36.833Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -655,8 +655,8 @@
    "region": "Africa",
    "lat": -17.93,
    "lon": 31.09,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JED",
@@ -1249,8 +1249,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -26.22,
    "lon": -48.8,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LHR",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
