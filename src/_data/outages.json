@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T11:11:37.645Z",
+  "checked": "2026-12-03T11:41:35.265Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Network Performance Issues in Dallas–Fort Worth",
+      "note": "Cloudflare Tunnel and Cloudflare One Client Registration Issues",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -69,8 +69,8 @@
     },
     {
       "name": "GitHub",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "major",
+      "note": "Disruption with some GitHub services",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Disruption with some GitHub services",
+      "impact": "major",
+      "start": "2026-12-03T11:29:40.634Z",
+      "end": null,
+      "url": "https://stspg.io/44r0zc0cdyxh"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Tunnel and Cloudflare One Client Registration Issues",
+      "impact": "minor",
+      "start": "2026-12-03T11:12:01.506Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
+    },
     {
       "service": "Dropbox",
       "title": "Replay is not working as expected for some users",
@@ -1257,14 +1273,6 @@
       "start": "2026-11-18T20:44:33.567Z",
       "end": "2026-11-18T23:53:54.342Z",
       "url": "https://stspg.io/mskmcg5p67tp"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Increased latency on Analytics API (GraphQL) queries",
-      "impact": "minor",
-      "start": "2026-11-18T20:35:12.303Z",
-      "end": "2026-11-18T23:22:32.893Z",
-      "url": "https://www.cloudflarestatus.com/incidents/9zpa7own49hb"
     },
     {
       "service": "Twilio",
