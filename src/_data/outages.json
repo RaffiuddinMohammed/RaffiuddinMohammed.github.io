@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T18:41:43.837Z",
+  "checked": "2026-12-03T19:11:44.493Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "20 data centres degraded"
+      "note": "20 data centres degraded",
+      "stale": true
     },
     {
       "name": "Figma",

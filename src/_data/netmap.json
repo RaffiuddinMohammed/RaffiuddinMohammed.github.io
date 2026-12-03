@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T18:41:53.672Z",
+ "checked": "2026-12-03T19:11:44.893Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1132,8 +1132,8 @@
    "region": "Middle East",
    "lat": 32.01,
    "lon": 34.89,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "IAH",
@@ -5037,7 +5037,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Upcoming change to geolocation metro code values",
