@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T15:41:45.636Z",
+  "checked": "2026-12-03T16:11:38.969Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Telefonica Colombia",
+      "note": "SMS Delivery Delays from a Subset of Twilio Long Codes to Free Mobile France",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,11 +136,19 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Free Mobile France",
+      "impact": "minor",
+      "start": "2026-12-03T08:01:27.241-08:00",
+      "end": null,
+      "url": "https://stspg.io/ygwpgqbh92sw"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
@@ -154,7 +162,7 @@
       "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
       "impact": "minor",
       "start": "2026-12-03T06:06:39.416-08:00",
-      "end": null,
+      "end": "2026-12-03T07:47:34.919-08:00",
       "url": "https://stspg.io/1p78yn3v4n4q"
     },
     {
@@ -848,14 +856,6 @@
       "start": "2026-11-26T17:15:26.329-08:00",
       "end": "2026-11-27T03:23:59.079-08:00",
       "url": "https://stspg.io/bk5cbp5q1s8j"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
-      "impact": "minor",
-      "start": "2026-11-26T14:16:45.838-08:00",
-      "end": "2026-11-26T19:23:09.624-08:00",
-      "url": "https://stspg.io/x6c34mr50tbd"
     },
     {
       "service": "Cloudflare",
