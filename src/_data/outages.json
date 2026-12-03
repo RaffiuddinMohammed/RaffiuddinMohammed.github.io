@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T23:11:36.612Z",
+  "checked": "2026-12-03T23:41:36.066Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+      "note": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
       "url": "https://status.twilio.com"
     },
     {
