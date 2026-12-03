@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T10:41:35.798Z",
+ "checked": "2026-12-03T11:11:38.777Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -187,8 +187,8 @@
    "region": "North America",
    "lat": 33.64,
    "lon": -84.43,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BEG",
@@ -385,8 +385,8 @@
    "region": "Middle East",
    "lat": 26.47,
    "lon": 49.8,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BTS",
@@ -1654,8 +1654,8 @@
    "region": "North America",
    "lat": 36.12,
    "lon": -86.68,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "EWR",
@@ -1744,8 +1744,8 @@
    "region": "Asia",
    "lat": 27.7,
    "lon": 85.36,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PMO",
@@ -2383,8 +2383,8 @@
    "region": "North America",
    "lat": 30.4,
    "lon": -84.35,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "STI",

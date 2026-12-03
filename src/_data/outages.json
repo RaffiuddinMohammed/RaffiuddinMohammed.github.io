@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T10:41:35.021Z",
+  "checked": "2026-12-03T11:11:37.645Z",
   "services": [
     {
       "name": "Akamai",
@@ -51,8 +51,8 @@
     },
     {
       "name": "Dropbox",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "major",
+      "note": "Replay is not working as expected for some users",
       "url": "https://status.dropbox.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Dropbox",
+      "title": "Replay is not working as expected for some users",
+      "impact": "major",
+      "start": "2026-12-03T11:08:56.223Z",
+      "end": null,
+      "url": "https://stspg.io/k424fs40znsz"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Failures from Twilio to A1 Austria",
