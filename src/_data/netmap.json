@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T19:11:44.893Z",
+ "checked": "2026-12-03T19:41:37.158Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -5037,7 +5037,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Upcoming change to geolocation metro code values",

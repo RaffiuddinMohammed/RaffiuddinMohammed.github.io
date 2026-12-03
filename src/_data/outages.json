@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T19:11:44.493Z",
+  "checked": "2026-12-03T19:41:36.653Z",
   "services": [
     {
       "name": "Akamai",
@@ -33,7 +33,7 @@
     },
     {
       "name": "DigitalOcean",
-      "level": "minor",
+      "level": "ok",
       "note": "Managed Kubernetes Worker Node Connectivity",
       "url": "https://status.digitalocean.com"
     },
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "20 data centres degraded",
-      "stale": true
+      "note": "20 data centres degraded"
     },
     {
       "name": "Figma",
@@ -125,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+      "note": "SMS Delivery Delays from Twilio Phone Numbers to Africell Angola",
       "url": "https://status.twilio.com"
     },
     {
@@ -152,7 +151,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+      "title": "SMS Delivery Delays from Twilio Phone Numbers to Africell Angola",
       "impact": "minor",
       "start": "2026-12-03T10:19:47.821-08:00",
       "end": null,
@@ -291,7 +290,7 @@
       "title": "Network Performance Issues in Dallas–Fort Worth",
       "impact": "minor",
       "start": "2026-12-02T18:57:36.914Z",
-      "end": null,
+      "end": "2026-12-03T19:11:51.611Z",
       "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
     },
     {
