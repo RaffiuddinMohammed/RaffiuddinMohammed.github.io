@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02T03:01:10.332Z",
-  "headlineCount": 83,
+  "updated": "2026-12-03T05:17:21.758Z",
+  "headlineCount": 86,
   "sources": [
     {
       "name": "CNBC",
-      "count": 15
+      "count": 17
     },
     {
       "name": "Yahoo Finance",
-      "count": 38
+      "count": 40
     },
     {
       "name": "MarketWatch",
@@ -16,24 +16,24 @@
     },
     {
       "name": "Investing.com",
-      "count": 20
+      "count": 19
     }
   ],
   "themes": [
     {
       "name": "AI and chips",
-      "count": 16
+      "count": 15
     },
     {
       "name": "Interest rates",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Earnings",
-      "count": 3
+      "count": 6
     },
     {
-      "name": "Oil and energy",
+      "name": "Jobs",
       "count": 3
     },
     {
@@ -42,191 +42,191 @@
     },
     {
       "name": "Trade and tariffs",
-      "count": 1
+      "count": 0
     },
     {
-      "name": "Jobs",
-      "count": 1
-    },
-    {
-      "name": "Housing",
-      "count": 1
+      "name": "Oil and energy",
+      "count": 0
     },
     {
       "name": "Crypto",
+      "count": 0
+    },
+    {
+      "name": "Housing",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 10
+      "count": 8
     },
     {
       "name": "Microsoft",
-      "count": 1
+      "count": 2
     },
     {
-      "name": "Amazon",
-      "count": 1
+      "name": "Alphabet",
+      "count": 2
+    },
+    {
+      "name": "Tesla",
+      "count": 2
     },
     {
       "name": "Apple",
       "count": 0
     },
     {
-      "name": "Alphabet",
+      "name": "Amazon",
       "count": 0
     },
     {
       "name": "Meta",
       "count": 0
-    },
-    {
-      "name": "Tesla",
-      "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Tech firms extend rally as AI trade picks up pace",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss",
-      "date": "2026-12-02T02:48:09.000Z",
+      "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+      "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss",
+      "date": "2026-12-03T05:04:23.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
-      "date": "2026-12-02T02:44:01.000Z",
+      "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss",
+      "date": "2026-12-03T05:03:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
-      "link": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
-      "date": "2026-12-02T02:42:55.000Z",
+      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+      "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+      "date": "2026-12-03T05:01:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Walmart names Rohit Bhagat as Flipkart CEO, Bloomberg News reports",
+      "link": "https://www.investing.com/news/stock-market-news/walmart-names-rohit-bhagat-as-flipkart-ceo-bloomberg-news-reports-5063243",
+      "date": "2026-12-03T04:54:21.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Analysis-Japan's low-return supermarkets are tantalising to private equity",
-      "link": "https://www.investing.com/news/economy-news/analysisjapans-lowreturn-supermarkets-are-tantalising-to-private-equity-5060206",
-      "date": "2026-12-02T02:42:40.000Z",
+      "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
+      "link": "https://www.investing.com/news/stock-market-news/dayone-data-centers-moves-to-cut-ties-with-megaspeed-unit-after-us-blacklist-5063238",
+      "date": "2026-12-03T04:46:21.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, Bloomberg News reports",
-      "link": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216",
-      "date": "2026-12-02T02:42:27.000Z",
-      "source": "Investing.com"
+      "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "date": "2026-12-03T04:36:00.000Z",
+      "source": "MarketWatch"
     },
     {
-      "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
-      "link": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/?.tsrc=rss",
-      "date": "2026-12-02T02:39:01.000Z",
+      "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss",
+      "date": "2026-12-03T04:32:44.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Explainer-Nvidia faces new congressional push to curb China's access to AI chips",
-      "link": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215",
-      "date": "2026-12-02T02:36:51.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Tributes pour in for Warren Buffett after legendary investor dies",
-      "link": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969",
-      "date": "2026-12-02T02:36:21.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
-      "date": "2026-12-02T02:24:38.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SharonAI (SHAZ) Just Went on a Monster Rally. Here's What Happened",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sharonai-shaz-just-went-monster-022244110.html?.tsrc=rss",
-      "date": "2026-12-02T02:22:44.000Z",
+      "title": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-looks-reasonable-043158678.html?.tsrc=rss",
+      "date": "2026-12-03T04:31:58.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "White House says Lutnick to testify about Nvidia exports before Senate committee",
-      "link": "https://www.investing.com/news/stock-market-news/us-commerce-secretarylutnick-refuses-to-testify-at-senatecommittee-republican-senator-says-5059945",
-      "date": "2026-12-02T02:18:23.000Z",
+      "title": "Microsoft AI Partnership Might Change The Case For Investing In V2X (VVX)",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-partnership-might-change-043140095.html?.tsrc=rss",
+      "date": "2026-12-03T04:31:40.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Copper rebound faces ceiling as supply growth threatens to cap gains, ANZ says",
+      "link": "https://www.investing.com/news/stock-market-news/copper-rebound-faces-ceiling-as-supply-growth-threatens-to-cap-gains-anz-says-5063211",
+      "date": "2026-12-03T04:29:28.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Cerebras Systems (CBRS) Stock Is Breaking Records. What's Driving the Rally?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-breaking-021815639.html?.tsrc=rss",
-      "date": "2026-12-02T02:18:15.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Satya Nadella's Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
-      "link": "https://247wallst.com/investing/2026/12/01/satya-nadellas-microsoft-offered-60000-employees-a-buyout-a-57-year-old-who-takes-it-could-owe-9000-for-rolling-her-1-million-401k-into-an-ira/?.tsrc=rss",
-      "date": "2026-12-02T02:13:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
-      "link": "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "date": "2026-12-02T02:12:05.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Rocket Companies (RKT) Set To Join A Major Index And Broaden Its Investor Base",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-rkt-set-join-021028471.html?.tsrc=rss",
-      "date": "2026-12-02T02:10:28.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Rocket Companies Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do?",
-      "link": "https://www.fool.com/investing/2026/12/01/rocket-companies-joins-the-s-and-p-500-on-dec-4-should-you-buy-before-index-funds-do/?.tsrc=rss",
-      "date": "2026-12-02T02:07:41.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "+91%, +86%, +47%: AI books its profits as the new December picks go live",
-      "link": "https://www.investing.com/news/stock-market-news/91-86-47-ai-books-its-profits-as-the-new-december-picks-go-live-5060185",
-      "date": "2026-12-02T02:06:52.000Z",
+      "title": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+      "link": "https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
+      "date": "2026-12-03T04:06:41.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "'Even oracles are mortal': investors celebrate Buffett's legacy",
-      "link": "https://www.investing.com/news/stock-market-news/even-oracles-are-mortal-investors-celebrate-buffetts-legacy-5060063",
-      "date": "2026-12-02T02:06:22.000Z",
+      "title": "Hyundai Motor shares rise as automaker opens new EV factory in South Korea",
+      "link": "https://www.investing.com/news/stock-market-news/hyundai-motor-shares-rise-as-automaker-opens-new-ev-factory-in-south-korea-5063198",
+      "date": "2026-12-03T04:06:22.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Warren Buffet Left an Indelible Mark in the Markets. Here Are Some 5 Memorable Quotes From Him.",
-      "link": "https://www.ibtimes.com/warren-buffett-five-investing-lessons-quotes-3810386?.tsrc=rss",
-      "date": "2026-12-02T02:03:49.000Z",
+      "title": "‘Big Short' Investor Steve Eisman Sees A Correction Ahead — His 2027 Playbook Starts With SPY And Adds QQQ For The Bold",
+      "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-correction-ahead-2027-spy-adds-qqq-for-bold/cN55fybR9qa?.tsrc=rss",
+      "date": "2026-12-03T04:02:45.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
-      "link": "https://www.investing.com/news/stock-market-news/buffetts-big-bet-on-japan-trading-companies-helped-launch-worldbeating-nikkei-rally-5060168",
-      "date": "2026-12-02T02:00:21.000Z",
+      "title": "Dollar rallies on US growth, interest rate bets",
+      "link": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
+      "date": "2026-12-03T04:00:39.000Z",
       "source": "Investing.com"
+    },
+    {
+      "title": "Airbus, Boeing need busy December to hit 2026 jet delivery targets",
+      "link": "https://www.investing.com/news/stock-market-news/airbus-boeing-need-busy-december-to-hit-2026-jet-delivery-targets-5063183",
+      "date": "2026-12-03T04:00:23.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+      "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "date": "2026-12-03T03:53:51.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Taylor Swift wins Hollywood leadership honor with Oscar in sight",
+      "link": "https://www.investing.com/news/stock-market-news/taylor-swift-wins-hollywood-leadership-honor-with-oscar-in-sight-5062865",
+      "date": "2026-12-03T03:48:39.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Food & Life Companies stock tumbling today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-food--life-companies-stock-tumbling-today-93CH-5063175",
+      "date": "2026-12-03T03:47:53.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TEPCO shares rise on report of non-nuclear unit spinoff plan",
+      "link": "https://www.investing.com/news/stock-market-news/tepco-shares-rise-on-report-of-nonnuclear-unit-spinoff-plan-93CH-5063174",
+      "date": "2026-12-03T03:47:51.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Google gives American parents 3 new ways to manage screen time",
+      "link": "https://www.thestreet.com/investing/google-parents-ask-family-link-gemini-ai-assistant-to-manage-childrens-screen-time?.tsrc=rss",
+      "date": "2026-12-03T03:47:00.000Z",
+      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Tech firms extend rally as AI trade picks up pace",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss",
-      "date": "2026-12-02T02:48:09.000Z",
+      "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+      "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss",
+      "date": "2026-12-03T05:04:23.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
-      "link": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
-      "date": "2026-12-02T02:42:55.000Z",
+      "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
+      "link": "https://www.investing.com/news/stock-market-news/dayone-data-centers-moves-to-cut-ties-with-megaspeed-unit-after-us-blacklist-5063238",
+      "date": "2026-12-03T04:46:21.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-      "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-      "date": "2026-12-02T01:00:00.000Z",
-      "source": "MarketWatch"
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "date": "2026-12-03T02:44:30.000Z",
+      "source": "CNBC"
     }
   ],
   "yields": {

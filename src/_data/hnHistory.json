@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:07:48.985Z",
+  "updated": "2026-12-03T05:24:12.595Z",
   "months": [
     {
       "month": "2026-01",
@@ -313,7 +313,7 @@
         {
           "title": "Astra can read and write weights to improve Qwen",
           "points": 2971,
-          "comments": 902,
+          "comments": 900,
           "date": "2026-11-02",
           "url": "https://rikiyat.github.io/blog/weight-space-programming/",
           "discuss": "https://news.ycombinator.com/item?id=50341174"
@@ -325,27 +325,27 @@
       "stories": [
         {
           "title": "Warren Buffett has died",
-          "points": 1206,
-          "comments": 473,
+          "points": 2077,
+          "comments": 855,
           "date": "2026-12-01",
           "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
           "discuss": "https://news.ycombinator.com/item?id=50722317"
         },
         {
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "points": 1844,
+          "comments": 919,
+          "date": "2026-12-02",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "discuss": "https://news.ycombinator.com/item?id=50730738"
+        },
+        {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "points": 1067,
-          "comments": 444,
+          "points": 1784,
+          "comments": 699,
           "date": "2026-12-01",
           "url": "https://www.aboutamazon.com/amazon-ergo",
           "discuss": "https://news.ycombinator.com/item?id=50718402"
-        },
-        {
-          "title": "Advent of Code 2026",
-          "points": 745,
-          "comments": 4,
-          "date": "2026-12-01",
-          "url": "https://adventofcode.com/2026",
-          "discuss": "https://news.ycombinator.com/item?id=50714945"
         }
       ]
     }
