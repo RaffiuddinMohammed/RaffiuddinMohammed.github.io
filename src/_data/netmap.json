@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T00:41:35.426Z",
+ "checked": "2026-12-03T01:11:35.589Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -565,8 +565,8 @@
    "region": "Asia",
    "lat": 30.67,
    "lon": 76.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ORD",
@@ -1627,8 +1627,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -0.13,
    "lon": -78.35,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MUC",
@@ -2671,8 +2671,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CGB",
@@ -2959,8 +2959,8 @@
    "region": "Asia",
    "lat": 11.03,
    "lon": 77.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ACX",
@@ -3076,8 +3076,8 @@
    "region": "Asia",
    "lat": 30.85,
    "lon": 75.95,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JAI",

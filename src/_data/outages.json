@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T00:41:34.746Z",
+  "checked": "2026-12-03T01:11:34.835Z",
   "services": [
     {
       "name": "Akamai",
@@ -123,8 +123,8 @@
     },
     {
       "name": "Twilio",
-      "level": "minor",
-      "note": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia",
+      "level": "ok",
+      "note": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+      "note": "Service Under Maintenance",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -203,7 +203,7 @@
       "title": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia",
       "impact": "minor",
       "start": "2026-12-02T02:18:31.304-08:00",
-      "end": null,
+      "end": "2026-12-02T16:56:15.715-08:00",
       "url": "https://stspg.io/xzzcxt21qznq"
     },
     {
@@ -363,7 +363,7 @@
       "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
       "impact": "minor",
       "start": "2026-12-01T04:45:29.609-08:00",
-      "end": null,
+      "end": "2026-12-02T16:56:02.349-08:00",
       "url": "https://stspg.io/bl75vnhj3bjz"
     },
     {
@@ -587,10 +587,10 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen",
+      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
       "impact": "minor",
       "start": "2026-11-28T07:30:21.011-08:00",
-      "end": null,
+      "end": "2026-12-02T16:41:49.589-08:00",
       "url": "https://stspg.io/8gnhykvbr6sg"
     },
     {
