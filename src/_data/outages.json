@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T08:11:37.104Z",
+  "checked": "2026-12-03T08:41:34.631Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from Twilio Alphanumeric Sender Type to A1 Austria",
+      "note": "SMS Delivery Delays from Twilio to Tigo Guatemala",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures from Twilio Alphanumeric Sender Type to A1 Austria",
+      "title": "SMS Delivery Failures from Twilio to A1 Austria",
       "impact": "minor",
       "start": "2026-12-03T00:09:47.923-08:00",
       "end": null,
