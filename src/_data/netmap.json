@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T08:41:35.370Z",
+ "checked": "2026-12-03T09:11:36.674Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1015,8 +1015,8 @@
    "region": "North America",
    "lat": 20.52,
    "lon": -103.31,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HEL",
@@ -1096,8 +1096,8 @@
    "region": "North America",
    "lat": 14.58,
    "lon": -90.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HNL",
@@ -1654,8 +1654,8 @@
    "region": "North America",
    "lat": 36.12,
    "lon": -86.68,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "EWR",
