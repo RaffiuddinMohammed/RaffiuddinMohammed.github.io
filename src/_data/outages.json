@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T15:11:34.857Z",
+  "checked": "2026-12-03T15:41:45.636Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "note": "SMS Delivery Delays from Twilio to Telefonica Colombia",
       "url": "https://status.twilio.com"
     },
     {
