@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T07:11:34.442Z",
+  "checked": "2026-12-03T07:41:34.709Z",
   "services": [
     {
       "name": "Akamai",
@@ -123,8 +123,8 @@
     },
     {
       "name": "Twilio",
-      "level": "ok",
-      "note": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "level": "minor",
+      "note": "SMS Delivery Delays from Twilio to Tigo Guatemala",
       "url": "https://status.twilio.com"
     },
     {
