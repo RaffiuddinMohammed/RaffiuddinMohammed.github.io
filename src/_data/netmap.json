@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T22:11:46.601Z",
+ "checked": "2026-12-03T22:41:43.939Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -439,8 +439,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -15.87,
    "lon": -47.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "EZE",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DTW",
@@ -1123,8 +1123,8 @@
    "region": "Africa",
    "lat": 35.62,
    "lon": -0.62,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TLV",
@@ -5037,7 +5037,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Upcoming change to geolocation metro code values",
