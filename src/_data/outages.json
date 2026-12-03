@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T14:11:40.128Z",
+  "checked": "2026-12-03T14:41:34.578Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+      "note": "SMS Delivery Delays from Twilio to Telefonica Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,12 +135,20 @@
     },
     {
       "name": "Zoom",
-      "level": "minor",
+      "level": "ok",
       "note": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
+      "impact": "minor",
+      "start": "2026-12-03T06:34:48.832-08:00",
+      "end": null,
+      "url": "https://stspg.io/y4t028zdbpr4"
+    },
     {
       "service": "Zoom",
       "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
@@ -1081,14 +1089,6 @@
       "start": "2026-11-23T12:54:00.000-05:00",
       "end": "2026-11-23T13:47:12.000-05:00",
       "url": "https://stspg.io/3hqwrkt6w96w"
-    },
-    {
-      "service": "Twilio",
-      "title": "Emergency Calling Configuration Issues for SIP Domains",
-      "impact": "minor",
-      "start": "2026-11-23T08:28:12.726-08:00",
-      "end": "2026-11-26T12:35:02.321-08:00",
-      "url": "https://stspg.io/cvjkwmkmx7d3"
     },
     {
       "service": "OpenAI",
