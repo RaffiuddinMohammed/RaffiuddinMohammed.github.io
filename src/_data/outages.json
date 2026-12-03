@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T11:41:35.265Z",
+  "checked": "2026-12-03T12:11:37.438Z",
   "services": [
     {
       "name": "Akamai",
@@ -51,8 +51,8 @@
     },
     {
       "name": "Dropbox",
-      "level": "major",
-      "note": "Replay is not working as expected for some users",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.dropbox.com"
     },
     {
@@ -69,8 +69,8 @@
     },
     {
       "name": "GitHub",
-      "level": "major",
-      "note": "Disruption with some GitHub services",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "ok",
-      "note": "SMS Delivery Failures from Twilio to A1 Austria",
+      "note": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Disruption with some GitHub services",
       "impact": "major",
       "start": "2026-12-03T11:29:40.634Z",
-      "end": null,
+      "end": "2026-12-03T11:57:58.987Z",
       "url": "https://stspg.io/44r0zc0cdyxh"
     },
     {
@@ -162,7 +162,7 @@
       "title": "Replay is not working as expected for some users",
       "impact": "major",
       "start": "2026-12-03T11:08:56.223Z",
-      "end": null,
+      "end": "2026-12-03T12:02:50.782Z",
       "url": "https://stspg.io/k424fs40znsz"
     },
     {
@@ -170,7 +170,7 @@
       "title": "SMS Delivery Failures from Twilio to A1 Austria",
       "impact": "minor",
       "start": "2026-12-03T00:09:47.923-08:00",
-      "end": null,
+      "end": "2026-12-03T04:00:02.010-08:00",
       "url": "https://stspg.io/wryc5tyxm74r"
     },
     {
