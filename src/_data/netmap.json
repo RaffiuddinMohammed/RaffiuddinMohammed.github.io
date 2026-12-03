@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T09:11:36.674Z",
+ "checked": "2026-12-03T09:41:35.785Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -574,8 +574,8 @@
    "region": "North America",
    "lat": 41.98,
    "lon": -87.9,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SYD",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUS",
@@ -3552,7 +3552,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 29.98,
    "lon": -95.34
   },
@@ -5039,6 +5039,16 @@
  ],
  "fastlyStale": false,
  "fastlyNotices": [
+  {
+   "title": "Houston (IAH) Rerouted Traffic",
+   "kind": "Notice",
+   "when": "2026-12-03T09:22:00.000Z",
+   "upcoming": false,
+   "codes": [
+    "IAH"
+   ],
+   "url": "https://www.fastlystatus.com/incident/379016"
+  },
   {
    "title": "Upcoming change to geolocation metro code values",
    "kind": "Notice",
