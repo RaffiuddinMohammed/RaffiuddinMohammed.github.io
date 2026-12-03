@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T20:11:35.468Z",
+  "checked": "2026-12-03T20:41:36.090Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+      "note": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
       "url": "https://status.twilio.com"
     },
     {
