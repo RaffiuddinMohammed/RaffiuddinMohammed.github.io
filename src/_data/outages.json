@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T01:11:52.156Z",
+  "checked": "2026-12-04T01:41:38.863Z",
   "services": [
     {
       "name": "Akamai",
@@ -69,7 +69,7 @@
     },
     {
       "name": "GitHub",
-      "level": "minor",
+      "level": "ok",
       "note": "Incident with Actions",
       "url": "https://www.githubstatus.com"
     },
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
+      "note": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
       "url": "https://status.twilio.com"
     },
     {
