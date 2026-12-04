@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T20:11:36.385Z",
+ "checked": "2026-12-04T20:41:35.542Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2565,6 +2565,15 @@
    "lon": -50.42,
    "level": "ok",
    "word": "Operational"
+  },
+  {
+   "code": "MTY",
+   "name": "Monterrey, Mexico",
+   "region": "North America",
+   "lat": 25.78,
+   "lon": -100.11,
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "POS",
