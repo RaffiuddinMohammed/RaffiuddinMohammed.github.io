@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T00:11:43.012Z",
+  "checked": "2026-12-04T00:41:37.806Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
+      "note": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Helsinki",
+      "impact": "minor",
+      "start": "2026-12-04T00:18:16.479Z",
+      "end": "2026-12-04T22:59:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8"
+    },
     {
       "service": "Cloudflare",
       "title": "Issues with Sending Email on recent workers paid accounts",
@@ -175,7 +183,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom",
+      "title": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
       "impact": "minor",
       "start": "2026-12-03T08:55:14.730-08:00",
       "end": null,
@@ -1225,14 +1233,6 @@
       "start": "2026-11-19T17:06:26.807Z",
       "end": "2026-11-19T18:17:42.581Z",
       "url": "https://stspg.io/pvjz2g01trc7"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Observability ingestion delay and query failures",
-      "impact": "minor",
-      "start": "2026-11-19T16:30:04.141Z",
-      "end": "2026-11-19T21:55:44.489Z",
-      "url": "https://www.cloudflarestatus.com/incidents/ljrvdciu7syf"
     },
     {
       "service": "OpenAI",
