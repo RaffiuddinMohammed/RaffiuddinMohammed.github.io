@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T22:30:03.940Z",
+  "checked": "2026-12-04T22:41:47.623Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Workers for Platforms deploy errors in Wrangler",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Workers for Platforms deploy errors in Wrangler",
+      "impact": "minor",
+      "start": "2026-12-04T22:39:46.603Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j"
+    },
     {
       "service": "Twilio",
       "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Romania",
@@ -1234,14 +1242,6 @@
       "start": "2026-11-20T19:28:42.886Z",
       "end": "2026-11-20T20:13:28.038Z",
       "url": "https://stspg.io/njzlzrzr1yyh"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cache Purging Delays in Amsterdam",
-      "impact": "minor",
-      "start": "2026-11-20T18:00:33.129Z",
-      "end": "2026-11-20T19:41:49.904Z",
-      "url": "https://www.cloudflarestatus.com/incidents/xsgbfncq7of7"
     },
     {
       "service": "Akamai",
