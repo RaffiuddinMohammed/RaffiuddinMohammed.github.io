@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T22:11:37.989Z",
+  "checked": "2026-12-04T22:30:03.940Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Mobile Numbers to Romania",
+      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Romania",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from a Subset of Twilio Mobile Numbers to Romania",
+      "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Romania",
       "impact": "minor",
       "start": "2026-12-04T13:57:28.057-08:00",
       "end": null,
