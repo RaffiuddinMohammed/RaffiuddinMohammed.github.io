@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T11:41:37.000Z",
+ "checked": "2026-12-04T12:11:37.344Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUS",
@@ -1807,8 +1807,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.99,
    "lon": -84.21,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SCL",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T11:41:35.968Z",
+  "checked": "2026-12-04T12:11:36.236Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+      "note": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,11 +136,19 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Service Under Maintenance",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Programmable Messaging API Errors and Latency",
+      "impact": "minor",
+      "start": "2026-12-04T03:51:19.446-08:00",
+      "end": "2026-12-04T04:09:49.499-08:00",
+      "url": "https://stspg.io/dlt5sdzfkc4m"
+    },
     {
       "service": "Fastly",
       "title": "Impacted Performance in Osaka (ITM)",
@@ -905,14 +913,6 @@
       "start": "2026-11-27T14:49:03.546Z",
       "end": "2026-11-27T15:05:32.622Z",
       "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Izzi Mexico",
-      "impact": "minor",
-      "start": "2026-11-27T04:10:31.907-08:00",
-      "end": "2026-11-27T11:29:58.494-08:00",
-      "url": "https://stspg.io/xkkw0lh2ttmb"
     },
     {
       "service": "Claude",
