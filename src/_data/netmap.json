@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T00:41:38.422Z",
+ "checked": "2026-12-04T01:11:53.275Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -16,8 +16,8 @@
    "region": "Middle East",
    "lat": 31.72,
    "lon": 35.99,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ADL",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
