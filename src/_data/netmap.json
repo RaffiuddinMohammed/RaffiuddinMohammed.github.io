@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T20:41:35.542Z",
+ "checked": "2026-12-04T21:11:35.237Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -214,8 +214,8 @@
    "region": "Asia",
    "lat": 13.2,
    "lon": 77.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TNR",
@@ -1006,8 +1006,8 @@
    "region": "Asia",
    "lat": 33.59,
    "lon": 130.45,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GDL",
@@ -2239,8 +2239,8 @@
    "region": "Asia",
    "lat": 26.19,
    "lon": 127.64,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TIA",
