@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T15:41:37.188Z",
+  "checked": "2026-12-04T16:11:36.633Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "R2 performance issues in Canada",
+      "note": "Elevated R2 latency for North America region",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Telefonica Peru",
+      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
       "url": "https://status.twilio.com"
     },
     {
@@ -142,8 +142,16 @@
   ],
   "incidents": [
     {
+      "service": "Twilio",
+      "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
+      "impact": "minor",
+      "start": "2026-12-04T07:57:27.181-08:00",
+      "end": null,
+      "url": "https://stspg.io/0gqfwlwxl9bx"
+    },
+    {
       "service": "Cloudflare",
-      "title": "R2 performance issues in Canada",
+      "title": "Elevated R2 latency for North America region",
       "impact": "minor",
       "start": "2026-12-04T15:36:29.188Z",
       "end": null,
@@ -921,14 +929,6 @@
       "start": "2026-11-27T09:07:46.858-08:00",
       "end": "2026-11-27T17:50:17.547-08:00",
       "url": "https://stspg.io/gyrgw2z3kzpz"
-    },
-    {
-      "service": "Twilio",
-      "title": "MMS Delivery Status From Twilio Short-Code to US/CA Carriers",
-      "impact": "minor",
-      "start": "2026-11-27T08:57:50.744-08:00",
-      "end": "2026-11-27T17:39:50.592-08:00",
-      "url": "https://stspg.io/4ytn0nz8xcgp"
     },
     {
       "service": "Cloudflare",
@@ -1819,14 +1819,6 @@
       "start": "2026-11-04T17:40:33.675Z",
       "end": "2026-11-04T18:16:08.361Z",
       "url": "https://stspg.io/7pwv28hvkmz8"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Actions and Pages",
-      "impact": "major",
-      "start": "2026-11-04T16:05:31.580Z",
-      "end": "2026-11-04T17:01:11.503Z",
-      "url": "https://stspg.io/pjgptg3cfc6n"
     }
   ],
   "tracked": [
