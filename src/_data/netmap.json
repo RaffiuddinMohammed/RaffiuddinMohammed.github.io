@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T04:11:35.907Z",
+ "checked": "2026-12-04T04:41:37.047Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -79,8 +79,8 @@
    "region": "Europe",
    "lat": 37.94,
    "lon": 23.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ARI",
@@ -1024,8 +1024,8 @@
    "region": "Europe",
    "lat": 60.32,
    "lon": 24.96,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RUH",
@@ -3430,6 +3430,11 @@
   "issues": [
    {
     "name": "Edge Delivery",
+    "level": "minor",
+    "word": "Degraded"
+   },
+   {
+    "name": "Web Security Analytics",
     "level": "minor",
     "word": "Degraded"
    }

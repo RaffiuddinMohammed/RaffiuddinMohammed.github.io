@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-04T04:11:34.185Z",
+  "checked": "2026-12-04T04:41:36.551Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "Customer Security Advisory: CVE-2026-114938",
+      "note": "Latency issues in Web Security Analytics",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Lebara Germany",
+      "note": "Routing Issues with Emergency Calls in the US and Canada",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Akamai",
+      "title": "Latency issues in Web Security Analytics",
+      "impact": "minor",
+      "start": "2026-12-04T04:19:12.961Z",
+      "end": null,
+      "url": "https://stspg.io/hyj0x1v0vvgt"
+    },
     {
       "service": "GitHub",
       "title": "Incident with Actions",
