@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T08:41:45.843Z",
+ "checked": "2026-12-04T09:11:34.250Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -682,8 +682,8 @@
    "region": "North America",
    "lat": 41.41,
    "lon": -81.85,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JNB",
@@ -2194,8 +2194,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.26,
    "lon": -40.28,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SJC",
@@ -5044,14 +5044,6 @@
  ],
  "fastlyStale": false,
  "fastlyNotices": [
-  {
-   "title": "Upcoming change to geolocation metro code values",
-   "kind": "Notice",
-   "when": "2026-12-01T09:00:00.000Z",
-   "upcoming": false,
-   "codes": [],
-   "url": "https://www.fastlystatus.com/incident/378958"
-  },
   {
    "title": "Third-Party Vulnerability Disclosure – php2shell (CVE-2026-109618 & CVE-2026-109619)",
    "kind": "Notice",
