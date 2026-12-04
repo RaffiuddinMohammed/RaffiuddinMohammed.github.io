@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T06:05:29.315Z",
-  "headlineCount": 84,
+  "updated": "2026-12-04T17:18:15.278Z",
+  "headlineCount": 81,
   "sources": [
     {
       "name": "CNBC",
-      "count": 17
+      "count": 13
     },
     {
       "name": "Yahoo Finance",
@@ -16,71 +16,71 @@
     },
     {
       "name": "Investing.com",
-      "count": 19
+      "count": 20
     }
   ],
   "themes": [
     {
       "name": "AI and chips",
-      "count": 13
-    },
-    {
-      "name": "Crypto",
-      "count": 7
+      "count": 10
     },
     {
       "name": "Interest rates",
-      "count": 5
-    },
-    {
-      "name": "Inflation",
-      "count": 4
+      "count": 8
     },
     {
       "name": "Jobs",
+      "count": 8
+    },
+    {
+      "name": "Crypto",
       "count": 4
     },
     {
       "name": "Earnings",
-      "count": 2
+      "count": 3
     },
     {
-      "name": "Trade and tariffs",
-      "count": 1
-    },
-    {
-      "name": "Housing",
+      "name": "Inflation",
       "count": 1
     },
     {
       "name": "Oil and energy",
+      "count": 1
+    },
+    {
+      "name": "Trade and tariffs",
+      "count": 0
+    },
+    {
+      "name": "Housing",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 6
+      "count": 8
     },
     {
-      "name": "Tesla",
+      "name": "Microsoft",
+      "count": 2
+    },
+    {
+      "name": "Alphabet",
       "count": 2
     },
     {
       "name": "Apple",
-      "count": 0
-    },
-    {
-      "name": "Microsoft",
-      "count": 0
-    },
-    {
-      "name": "Alphabet",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Amazon",
-      "count": 0
+      "count": 1
+    },
+    {
+      "name": "Tesla",
+      "count": 1
     },
     {
       "name": "Meta",
@@ -89,144 +89,144 @@
   ],
   "latest": [
     {
-      "title": "India's central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "date": "2026-12-04T06:03:37.000Z",
-      "source": "CNBC"
-    },
-    {
-      "title": "UK new car sales hit best November since 2017, EVs surge",
-      "link": "https://www.investing.com/news/economy-news/uk-new-car-sales-hit-best-november-since-2017-evs-surge-93CH-5066185",
-      "date": "2026-12-04T05:43:52.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Morning Bid: From AI jitters to crypto nerves",
-      "link": "https://www.investing.com/news/economy-news/morning-bid-from-ai-jitters-to-crypto-nerves-5066181",
-      "date": "2026-12-04T05:42:55.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-      "link": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
-      "date": "2026-12-04T05:42:40.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
-      "link": "https://www.investing.com/news/economy-news/india-raises-policy-rate-by-a-surprise-50-bps-as-inflation-risks-grow-5066130",
-      "date": "2026-12-04T05:42:25.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-      "link": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
-      "date": "2026-12-04T05:36:00.000Z",
+      "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
+      "link": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html?.tsrc=rss",
+      "date": "2026-12-04T17:09:18.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Brookfield faces UK tax probe over intragroup loans- FT",
-      "link": "https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174",
-      "date": "2026-12-04T05:32:39.000Z",
+      "title": "This hedge-fund manager says these two stocks could be the real AI play",
+      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+      "date": "2026-12-04T17:08:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Belgium stocks higher at close of trade; BEL 20 up 0.60%",
+      "link": "https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-060-5067754",
+      "date": "2026-12-04T17:05:04.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "link": "https://www.investing.com/news/economy-news/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing-5063876",
-      "date": "2026-12-04T05:30:20.000Z",
+      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+      "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+      "date": "2026-12-04T17:01:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Why is Icahn Enterprises stock collapsing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-icahn-enterprises-stock-collapsing-today-93CH-5067747",
+      "date": "2026-12-04T17:00:55.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.44%",
-      "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-044-5066164",
-      "date": "2026-12-04T05:30:04.000Z",
+      "title": "US unveils prediction market rules for sports, war, affirming support for industry",
+      "link": "https://www.investing.com/news/economy-news/us-regulator-unveils-prediction-market-rules-for-bets-onactivities-including-gaming-war-5067632",
+      "date": "2026-12-04T17:00:42.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
-      "link": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152",
-      "date": "2026-12-04T05:24:19.000Z",
+      "title": "Sweden stocks lower at close of trade; OMX Stockholm 30 down 0.10%",
+      "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-lower-at-close-of-trade-omx-stockholm-30-down-010-5067746",
+      "date": "2026-12-04T17:00:30.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "SpaceX's Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-      "link": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-      "date": "2026-12-04T05:23:20.000Z",
+      "title": "EU antitrust chief Ribera backs digital tax on Big Tech, calls it 'peanuts'",
+      "link": "https://www.investing.com/news/stock-market-news/eu-antitrust-chief-ribera-backs-digital-tax-on-big-tech-calls-it-peanuts-5067654",
+      "date": "2026-12-04T17:00:26.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Finland stocks lower at close of trade; OMX Helsinki 25 down 0.33%",
+      "link": "https://www.investing.com/news/stock-market-news/finland-stocks-lower-at-close-of-trade-omx-helsinki-25-down-033-5067742",
+      "date": "2026-12-04T17:00:03.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Salesforce is trying to reinvent itself. Here's what CX leaders should know.",
+      "link": "https://www.customerexperiencedive.com/news/salesforce-trying-reinvent-itself-here-is-what-cx-leaders-should-know/876353/?.tsrc=rss",
+      "date": "2026-12-04T17:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
-      "link": "https://www.fool.com/investing/2026/12/04/this-1-projection-could-be-why-micron-is-the-best-performing-s-and-p-500-stock-of-2027/?.tsrc=rss",
-      "date": "2026-12-04T05:20:02.000Z",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "date": "2026-12-04T17:00:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Top Midday Stories: November Jobs Report Significantly Undershoots Expectations; Nvidia Expected to Postpone 10-Q Filing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-november-jobs-165924487.html?.tsrc=rss",
+      "date": "2026-12-04T16:59:24.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-      "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-      "date": "2026-12-04T05:17:33.000Z",
-      "source": "CNBC"
-    },
-    {
-      "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
-      "date": "2026-12-04T05:14:22.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-      "link": "https://www.investing.com/news/economy-news/india-central-bank-surprises-with-outsized-50basispoint-hike-as-inflation-risks-grow-5066118",
-      "date": "2026-12-04T05:12:32.000Z",
+      "title": "10 large-cap stocks poised to rebound after tax-loss selling",
+      "link": "https://www.investing.com/news/stock-market-news/10-largecap-stocks-poised-to-rebound-after-taxloss-selling-93CH-5067741",
+      "date": "2026-12-04T16:59:12.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
-      "link": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "date": "2026-12-04T05:12:29.000Z",
+      "title": "Why Is Apple the Only $5 Trillion Company on the Planet?",
+      "link": "https://www.fool.com/investing/2026/12/04/why-is-apple-the-only-usd5-trillion-company-on-the-planet/?.tsrc=rss",
+      "date": "2026-12-04T16:57:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Slower pace of US job growth anticipated in November after October's surge",
-      "link": "https://www.investing.com/news/economy-news/slower-pace-of-us-job-growth-anticipated-in-november-after-octobers-surge-5066149",
-      "date": "2026-12-04T05:06:24.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "RBI delivers bigger-than-expected rate hike as inflation breaches tolerance band",
-      "link": "https://www.investing.com/news/economy-news/rbi-raises-repo-rate-by-50-bps-to-6-keeps-calibrated-tightening-stance-5066119",
-      "date": "2026-12-04T05:03:35.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "AP Top Extended Financial Headlines at 12:36 a.m. EST",
-      "link": "https://finance.yahoo.com/economy/articles/ap-top-extended-financial-headlines-050000928.html?.tsrc=rss",
-      "date": "2026-12-04T05:00:00.000Z",
+      "title": "European Stocks Close Mostly Higher Friday as Investors Assess Huang Testimony, Iran Outlook",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-close-mostly-higher-165650527.html?.tsrc=rss",
+      "date": "2026-12-04T16:56:50.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "AP Top Financial News at 12:36 a.m. EST",
-      "link": "https://finance.yahoo.com/economy/articles/ap-top-financial-news-12-050000189.html?.tsrc=rss",
-      "date": "2026-12-04T05:00:00.000Z",
+      "title": "Why is Wealthfront stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-wealthfront-stock-surging-today-93CH-5067740",
+      "date": "2026-12-04T16:56:43.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Archer Aviation stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-archer-aviation-stock-sliding-today-93CH-5067739",
+      "date": "2026-12-04T16:56:40.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is AtriCure stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-atricure-stock-surging-today-93CH-5067738",
+      "date": "2026-12-04T16:56:37.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Best stocks to own during an AI rotation: defensive screen results",
+      "link": "https://www.investing.com/news/stock-market-news/best-stocks-to-own-during-an-ai-rotation-defensive-screen-results-93CH-5067735",
+      "date": "2026-12-04T16:53:03.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AppLovin vs. Snap: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/04/applovin-vs-snap-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-04T16:52:41.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "India's central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "date": "2026-12-04T06:03:37.000Z",
-      "source": "CNBC"
-    },
-    {
-      "title": "UK new car sales hit best November since 2017, EVs surge",
-      "link": "https://www.investing.com/news/economy-news/uk-new-car-sales-hit-best-november-since-2017-evs-surge-93CH-5066185",
-      "date": "2026-12-04T05:43:52.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-      "link": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
-      "date": "2026-12-04T05:36:00.000Z",
+      "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
+      "link": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html?.tsrc=rss",
+      "date": "2026-12-04T17:09:18.000Z",
       "source": "Yahoo Finance"
+    },
+    {
+      "title": "This hedge-fund manager says these two stocks could be the real AI play",
+      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+      "date": "2026-12-04T17:08:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Belgium stocks higher at close of trade; BEL 20 up 0.60%",
+      "link": "https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-060-5067754",
+      "date": "2026-12-04T17:05:04.000Z",
+      "source": "Investing.com"
     }
   ],
   "yields": {

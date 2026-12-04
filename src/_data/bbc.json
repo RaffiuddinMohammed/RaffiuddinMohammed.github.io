@@ -1,71 +1,75 @@
 {
-  "updated": "2026-12-04T06:06:02.015Z",
-  "totalStories": 253,
+  "updated": "2026-12-04T17:18:51.756Z",
+  "totalStories": 244,
   "sections": [
     {
-      "name": "World",
-      "count": 32
+      "name": "UK",
+      "count": 26
     },
     {
-      "name": "Science",
-      "count": 22
+      "name": "World",
+      "count": 24
     },
     {
       "name": "Business",
-      "count": 18
-    },
-    {
-      "name": "UK",
-      "count": 17
-    },
-    {
-      "name": "Health",
-      "count": 13
+      "count": 20
     },
     {
       "name": "Politics",
-      "count": 11
+      "count": 20
+    },
+    {
+      "name": "Science",
+      "count": 17
     },
     {
       "name": "Technology",
-      "count": 7
+      "count": 9
+    },
+    {
+      "name": "Health",
+      "count": 6
     }
   ],
   "topWords": [
     {
       "word": "burnham",
-      "count": 14
+      "count": 13
+    },
+    {
+      "word": "tech",
+      "count": 11
     },
     {
       "word": "health",
       "count": 11
     },
     {
-      "word": "tech",
-      "count": 10
-    },
-    {
-      "word": "huang",
-      "count": 8
-    },
-    {
       "word": "flu",
       "count": 8
     },
     {
-      "word": "government",
+      "word": "huang",
       "count": 7
     },
     {
-      "word": "plans",
-      "count": 6
+      "word": "hospital",
+      "count": 7
     },
     {
       "word": "jensen",
       "count": 6
     },
     {
-      "word": "china",
+      "word": "decision",
+      "count": 6
+    },
+    {
+      "word": "world",
+      "count": 6
+    },
+    {
+      "word": "record",
       "count": 6
     },
     {
@@ -75,10 +79,6 @@
     {
       "word": "deal",
       "count": 6
-    },
-    {
-      "word": "nhs",
-      "count": 6
     }
   ],
   "places": [
@@ -86,62 +86,63 @@
       "name": "United Kingdom",
       "lat": 54,
       "lon": -2,
-      "count": 20,
+      "count": 24,
       "bySection": {
-        "Science": 2,
-        "Business": 2,
-        "UK": 2,
-        "Politics": 10,
+        "Politics": 9,
+        "UK": 4,
+        "Business": 3,
+        "World": 1,
+        "Science": 3,
         "Health": 4
       },
       "stories": [
         {
-          "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-          "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-          "section": "Science",
-          "date": "2026-12-03T22:41:31.000Z"
+          "title": "What is the EU-UK youth experience scheme and when will it start?",
+          "link": "https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics",
+          "date": "2026-12-04T16:43:41.000Z"
         },
         {
-          "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-          "link": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
+          "title": "Number of places for each country under UK-EU youth travel scheme revealed",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics",
+          "date": "2026-12-04T16:23:03.000Z"
+        },
+        {
+          "title": "British foosball champion held by US immigration",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy91q88n7zo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-04T15:14:22.000Z"
+        },
+        {
+          "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+          "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
           "section": "Business",
-          "date": "2026-12-03T19:07:34.000Z"
+          "date": "2026-12-04T12:17:21.000Z"
         },
         {
-          "title": "'Landlord tax' to be introduced in Scotland, Gilruth announces in Budget",
-          "link": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
+          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-04T12:00:42.000Z"
+        },
+        {
+          "title": "Dolphin sightings off west coast of Scotland reach record levels",
+          "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
           "section": "UK",
-          "date": "2026-12-03T17:44:42.000Z"
+          "date": "2026-12-04T11:56:19.000Z"
         },
         {
-          "title": "England and Wales saw record number of abortions in 2024, latest data shows",
-          "link": "https://www.bbc.co.uk/news/articles/c6evrnepp21mo?at_medium=RSS&at_campaign=rss",
-          "section": "UK",
-          "date": "2026-12-03T16:19:02.000Z"
-        },
-        {
-          "title": "Potential delays to space radar project worry UK minister",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y12enr2v6o?at_medium=RSS&at_campaign=rss",
+          "title": "Gilruth denies Scottish Budget 'creative accounting' claims",
+          "link": "https://www.bbc.co.uk/news/articles/crd91e5py37no?at_medium=RSS&at_campaign=rss",
           "section": "Politics",
-          "date": "2026-12-02T19:04:04.000Z"
+          "date": "2026-12-04T11:37:54.000Z"
         },
         {
-          "title": "Thousands of one-year-olds invited for flu vaccine across England",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
-          "section": "Health",
-          "date": "2026-12-02T01:24:37.000Z"
-        },
-        {
-          "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
-          "link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-01T18:48:26.000Z"
-        },
-        {
-          "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-          "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-01T17:05:21.000Z"
+          "title": "Dolphin sightings hit record levels off west coast of Scotland",
+          "link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+          "section": "Science",
+          "date": "2026-12-04T11:36:23.000Z"
         }
       ]
     },
@@ -149,18 +150,32 @@
       "name": "United States",
       "lat": 39,
       "lon": -98,
-      "count": 8,
+      "count": 9,
       "bySection": {
-        "World": 4,
         "Business": 3,
+        "UK": 1,
+        "World": 3,
+        "Politics": 1,
         "Health": 1
       },
       "stories": [
         {
-          "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-04T17:01:21.000Z"
+        },
+        {
+          "title": "British foosball champion held by US immigration",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy91q88n7zo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-04T15:14:22.000Z"
+        },
+        {
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-04T03:39:36.000Z"
+          "date": "2026-12-04T14:59:42.000Z"
         },
         {
           "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -183,80 +198,14 @@
         {
           "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
           "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
+          "section": "Politics",
           "date": "2026-12-02T10:18:44.000Z"
-        },
-        {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-02T04:40:45.000Z"
         },
         {
           "title": "How a sex scandal at Nvidia is putting pressure on the White House",
           "link": "https://www.bbc.co.uk/news/articles/c67429m3vem3o?at_medium=RSS&at_campaign=rss",
           "section": "Business",
           "date": "2026-11-13T12:22:30.000Z"
-        },
-        {
-          "title": "Why a US-funded vaccine trial on babies was cancelled in Guinea-Bissau",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rlxq08ejko?at_medium=RSS&at_campaign=rss",
-          "section": "Health",
-          "date": "2026-11-05T00:30:37.000Z"
-        }
-      ]
-    },
-    {
-      "name": "China",
-      "lat": 35,
-      "lon": 104,
-      "count": 7,
-      "bySection": {
-        "World": 4,
-        "Business": 3
-      },
-      "stories": [
-        {
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-03T23:02:31.000Z"
-        },
-        {
-          "title": "China seeks to regulate relationships between humans and robots",
-          "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-03T18:53:03.000Z"
-        },
-        {
-          "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-          "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-03T14:20:47.000Z"
-        },
-        {
-          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-          "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-03T10:18:30.000Z"
-        },
-        {
-          "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-          "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-03T07:15:29.000Z"
-        },
-        {
-          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-02T16:12:07.000Z"
-        },
-        {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-02T04:40:45.000Z"
         }
       ]
     },
@@ -264,12 +213,24 @@
       "name": "Russia",
       "lat": 60,
       "lon": 90,
-      "count": 4,
+      "count": 5,
       "bySection": {
-        "World": 2,
-        "Politics": 2
+        "World": 4,
+        "Politics": 1
       },
       "stories": [
+        {
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-04T15:41:38.000Z"
+        },
+        {
+          "title": "What we know about deadly accident at Russian nuclear centre",
+          "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-04T14:19:25.000Z"
+        },
         {
           "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
           "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
@@ -283,12 +244,6 @@
           "date": "2026-12-03T18:48:17.000Z"
         },
         {
-          "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-          "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-01T17:05:21.000Z"
-        },
-        {
           "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
           "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
           "section": "Politics",
@@ -297,73 +252,44 @@
       ]
     },
     {
-      "name": "Ukraine",
-      "lat": 49,
-      "lon": 32,
-      "count": 3,
+      "name": "China",
+      "lat": 35,
+      "lon": 104,
+      "count": 5,
       "bySection": {
-        "World": 2,
-        "Politics": 1
+        "Business": 2,
+        "World": 3
       },
       "stories": [
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-03T22:21:29.000Z"
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-04T12:41:08.000Z"
         },
         {
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "title": "Young Africans increasingly keen to study and work in China, report shows",
+          "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-02T23:41:16.000Z"
+          "date": "2026-12-04T09:59:28.000Z"
         },
         {
-          "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-          "link": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-01T17:05:21.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Israel",
-      "lat": 31,
-      "lon": 35,
-      "count": 2,
-      "bySection": {
-        "World": 1,
-        "Politics": 1
-      },
-      "stories": [
-        {
-          "title": "Race to form new Israeli governing coalition hit by ultimatum",
-          "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+          "title": "China seeks to regulate relationships between humans and robots",
+          "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-03T13:51:18.000Z"
+          "date": "2026-12-03T18:53:03.000Z"
         },
         {
-          "title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
-          "link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-01T18:48:26.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Canada",
-      "lat": 56,
-      "lon": -106,
-      "count": 1,
-      "bySection": {
-        "Technology": 1
-      },
-      "stories": [
+          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-03T10:18:30.000Z"
+        },
         {
-          "title": "Canada warns some public websites may go offline after AI cyber threats",
-          "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-          "section": "Technology",
-          "date": "2026-12-02T17:43:28.000Z"
+          "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+          "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-03T07:15:29.000Z"
         }
       ]
     },
@@ -402,53 +328,36 @@
       ]
     },
     {
-      "name": "Germany",
-      "lat": 51,
-      "lon": 10,
-      "count": 1,
-      "bySection": {
-        "Business": 1
-      },
-      "stories": [
-        {
-          "title": "Ford to end car production in Germany after more than 100 years",
-          "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-01T13:54:09.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Norway",
-      "lat": 62,
-      "lon": 10,
+      "name": "Ukraine",
+      "lat": 49,
+      "lon": 32,
       "count": 1,
       "bySection": {
         "World": 1
       },
       "stories": [
         {
-          "title": "Norway ousts Nobel Peace Prize chair in rare move",
-          "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-03T15:17:53.000Z"
+          "date": "2026-12-03T22:21:29.000Z"
         }
       ]
     },
     {
-      "name": "Gaza",
-      "lat": 31.4,
-      "lon": 34.4,
+      "name": "Israel",
+      "lat": 31,
+      "lon": 35,
       "count": 1,
       "bySection": {
         "World": 1
       },
       "stories": [
         {
-          "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-          "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+          "title": "Race to form new Israeli governing coalition hit by ultimatum",
+          "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-03T14:52:17.000Z"
+          "date": "2026-12-03T13:51:18.000Z"
         }
       ]
     },
@@ -487,40 +396,6 @@
       ]
     },
     {
-      "name": "Ethiopia",
-      "lat": 9,
-      "lon": 40,
-      "count": 1,
-      "bySection": {
-        "World": 1
-      },
-      "stories": [
-        {
-          "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-          "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-03T18:50:25.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Nigeria",
-      "lat": 9,
-      "lon": 8,
-      "count": 1,
-      "bySection": {
-        "World": 1
-      },
-      "stories": [
-        {
-          "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-          "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-03T14:20:47.000Z"
-        }
-      ]
-    },
-    {
       "name": "India",
       "lat": 22,
       "lon": 79,
@@ -547,7 +422,7 @@
       },
       "stories": [
         {
-          "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+          "title": "The Taliban didn't ban the use of women's names - but it's complicated",
           "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
           "section": "World",
           "date": "2026-12-03T22:59:13.000Z"
@@ -564,10 +439,27 @@
       },
       "stories": [
         {
-          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "section": "World",
           "date": "2026-12-04T04:38:48.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "lat": -2,
+      "lon": 118,
+      "count": 1,
+      "bySection": {
+        "World": 1
+      },
+      "stories": [
+        {
+          "title": "How deadly riots in Indonesia's Papua region unfolded",
+          "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-04T16:00:32.000Z"
         }
       ]
     },
@@ -591,76 +483,76 @@
   ],
   "latest": [
     {
-      "title": "The survivor who still can't go home 100 days after Nepal flood",
-      "link": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T06:01:06.000Z",
-      "section": "Science"
+      "title": "Girl dies after Channel small boat crossing attempt",
+      "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T17:04:06.000Z",
+      "section": "UK"
     },
     {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T05:45:05.000Z",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T17:01:21.000Z",
       "section": "Business"
     },
     {
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T05:10:30.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T04:38:48.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T04:22:31.000Z",
-      "section": "World"
-    },
-    {
-      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T03:39:36.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T01:51:56.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T01:41:18.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T01:41:14.000Z",
-      "section": "Science"
-    },
-    {
-      "title": "How 2026 became one of the most extraordinary weather years on record",
-      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T00:56:00.000Z",
+      "title": "The crime that saw 'Dexter' killer handed a life sentence",
+      "link": "https://www.bbc.co.uk/news/videos/cwx2ep92kmldo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:57:58.000Z",
       "section": "UK"
     },
     {
-      "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
-      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T00:42:54.000Z",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:52:39.000Z",
+      "section": "World"
+    },
+    {
+      "title": "GB News loses legal challenge over £100,000 Ofcom fine",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:48:06.000Z",
       "section": "UK"
     },
     {
-      "title": "The Papers: David Jason says he is 'not a sexual predator' and Trump on 'Netflix tax'",
-      "link": "https://www.bbc.co.uk/news/articles/crn4k2w03pp5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T00:36:34.000Z",
+      "title": "Man, 28, denies killing politician Ann Widdecombe",
+      "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:43:44.000Z",
       "section": "UK"
+    },
+    {
+      "title": "What is the EU-UK youth experience scheme and when will it start?",
+      "link": "https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:43:41.000Z",
+      "section": "Politics"
+    },
+    {
+      "title": "Row as sacked officer becomes deputy council leader",
+      "link": "https://www.bbc.co.uk/news/articles/c6evrnmpmdm0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:33:37.000Z",
+      "section": "Politics"
+    },
+    {
+      "title": "Number of places for each country under UK-EU youth travel scheme revealed",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:23:03.000Z",
+      "section": "Politics"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:09:39.000Z",
+      "section": "World"
+    },
+    {
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:00:32.000Z",
+      "section": "World"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T15:41:38.000Z",
+      "section": "World"
     }
   ]
 }

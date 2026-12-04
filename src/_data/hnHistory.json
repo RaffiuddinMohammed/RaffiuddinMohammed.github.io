@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:12:42.256Z",
+  "updated": "2026-12-04T17:25:05.264Z",
   "months": [
     {
       "month": "2026-01",
@@ -325,15 +325,15 @@
       "stories": [
         {
           "title": "NSA advises immediate transition to post-quantum cryptography",
-          "points": 2728,
-          "comments": 1285,
+          "points": 2750,
+          "comments": 1293,
           "date": "2026-12-02",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
           "discuss": "https://news.ycombinator.com/item?id=50730738"
         },
         {
           "title": "Warren Buffett has died",
-          "points": 2104,
+          "points": 2110,
           "comments": 872,
           "date": "2026-12-01",
           "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
@@ -341,8 +341,8 @@
         },
         {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "points": 1816,
-          "comments": 714,
+          "points": 1820,
+          "comments": 716,
           "date": "2026-12-01",
           "url": "https://www.aboutamazon.com/amazon-ergo",
           "discuss": "https://news.ycombinator.com/item?id=50718402"

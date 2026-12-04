@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-04T06:06:02.323Z",
+  "updated": "2026-12-04T17:18:52.081Z",
   "stories": [
     {
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "discuss": "https://news.ycombinator.com/item?id=50749376",
-      "points": 850,
-      "comments": 213,
-      "domain": "openeurollm.eu"
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "discuss": "https://news.ycombinator.com/item?id=50749139",
+      "points": 1009,
+      "comments": 351,
+      "domain": "superlogical.com"
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "discuss": "https://news.ycombinator.com/item?id=50755448",
+      "points": 906,
+      "comments": 220,
+      "domain": "huggingface.co"
     },
     {
       "title": "Cloudflare will be fully post-quantum in 2027",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "discuss": "https://news.ycombinator.com/item?id=50744609",
-      "points": 800,
-      "comments": 418,
+      "points": 897,
+      "comments": 446,
       "domain": "blog.cloudflare.com"
     },
     {
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "discuss": "https://news.ycombinator.com/item?id=50749139",
-      "points": 774,
-      "comments": 268,
-      "domain": "superlogical.com"
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "discuss": "https://news.ycombinator.com/item?id=50754860",
+      "points": 790,
+      "comments": 408,
+      "domain": "drawsolve.com"
     },
     {
       "title": "How far behind are open-weight models?",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "discuss": "https://news.ycombinator.com/item?id=50748168",
-      "points": 599,
-      "comments": 483,
+      "points": 769,
+      "comments": 599,
       "domain": "sebastianraschka.com"
     },
     {
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "discuss": "https://news.ycombinator.com/item?id=50747624",
-      "points": 461,
-      "comments": 153,
-      "domain": "github.com"
-    },
-    {
-      "title": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "discuss": "https://news.ycombinator.com/item?id=50751083",
-      "points": 437,
-      "comments": 184,
-      "domain": "nixos.org"
-    },
-    {
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "discuss": "https://news.ycombinator.com/item?id=50755448",
-      "points": 433,
-      "comments": 82,
-      "domain": "huggingface.co"
-    },
-    {
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "discuss": "https://news.ycombinator.com/item?id=50748433",
-      "points": 415,
-      "comments": 129,
+      "points": 549,
+      "comments": 189,
       "domain": "github.com"
     },
     {
       "title": "Post-quantum key exchange in Tailscale v1.106",
       "url": "https://tailscale.com/blog/pqc-key-exchange",
       "discuss": "https://news.ycombinator.com/item?id=50750276",
-      "points": 379,
-      "comments": 66,
+      "points": 489,
+      "comments": 95,
       "domain": "tailscale.com"
     },
     {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "discuss": "https://news.ycombinator.com/item?id=50754860",
-      "points": 343,
-      "comments": 199,
-      "domain": "drawsolve.com"
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "discuss": "https://news.ycombinator.com/item?id=50756729",
+      "points": 434,
+      "comments": 234,
+      "domain": "blog.google"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "discuss": "https://news.ycombinator.com/item?id=50751970",
+      "points": 380,
+      "comments": 96,
+      "domain": "axel-labs.com"
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "discuss": "https://news.ycombinator.com/item?id=50760520",
+      "points": 369,
+      "comments": 176,
+      "domain": "reddit.com"
     }
   ],
-  "totalPoints": 8055,
+  "totalPoints": 9731,
   "storyCount": 30
 }

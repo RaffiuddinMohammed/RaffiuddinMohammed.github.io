@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:06:01.098Z",
+  "updated": "2026-12-04T17:18:50.905Z",
   "days": [
     {
       "date": "2026-12-04",
@@ -13,7 +13,7 @@
           "what": "US jobs report",
           "name": "Nonfarm Payrolls",
           "time": "13:30",
-          "previous": "165K",
+          "previous": "144K",
           "consensus": "92K"
         },
         {
@@ -30,7 +30,7 @@
           "name": "Michigan Consumer Sentiment",
           "time": "15:00",
           "previous": "51.5",
-          "consensus": "53.1"
+          "consensus": "53.4"
         }
       ]
     },
@@ -43,7 +43,7 @@
         {
           "symbol": "TOL",
           "name": "Toll Brothers",
-          "cap": 13403702300,
+          "cap": 13265481700,
           "when": "after",
           "eps": "$4.88",
           "big": false,
@@ -79,17 +79,17 @@
         {
           "symbol": "BHP",
           "name": "BHP Group",
-          "cap": 189398548000,
+          "cap": 192212287000,
           "when": null,
           "eps": null,
           "big": true,
           "mag7": false,
-          "capText": "$189B"
+          "capText": "$192B"
         },
         {
           "symbol": "SNPS",
           "name": "Synopsys",
-          "cap": 81895924000,
+          "cap": 81627628000,
           "when": "after",
           "eps": "$3.09",
           "big": false,
@@ -99,7 +99,7 @@
         {
           "symbol": "AZO",
           "name": "AutoZone",
-          "cap": 51101626000,
+          "cap": 50803556000,
           "when": "before",
           "eps": "$36.06",
           "big": false,
@@ -109,17 +109,17 @@
         {
           "symbol": "SUNB",
           "name": "Sunbelt Rentals",
-          "cap": 34002290700,
+          "cap": 34682499000,
           "when": "before",
           "eps": "$1.16",
           "big": false,
           "mag7": false,
-          "capText": "$34B"
+          "capText": "$35B"
         },
         {
           "symbol": "CASY",
           "name": "Caseys General Stores",
-          "cap": 25940863000,
+          "cap": 26263525400,
           "when": "after",
           "eps": "$5.78",
           "big": false,
@@ -129,17 +129,17 @@
         {
           "symbol": "SAIL",
           "name": "SailPoint",
-          "cap": 13325077500,
+          "cap": 15677233200,
           "when": "before",
           "eps": "$0.08",
           "big": false,
           "mag7": false,
-          "capText": "$13B"
+          "capText": "$16B"
         },
         {
           "symbol": "GME",
           "name": "GameStop",
-          "cap": 12960630800,
+          "cap": 12829460500,
           "when": null,
           "eps": "$0.20",
           "big": false,
@@ -149,7 +149,7 @@
         {
           "symbol": "LULU",
           "name": "lululemon athletica",
-          "cap": 10972278800,
+          "cap": 10890972200,
           "when": "after",
           "eps": "$0.98",
           "big": false,
@@ -168,34 +168,25 @@
         {
           "symbol": "AVGO",
           "name": "Broadcom",
-          "cap": 1624752650000,
+          "cap": 1642510550000,
           "when": "after",
           "eps": "$3.45",
           "big": true,
           "mag7": false,
-          "capText": "$1.62T"
+          "capText": "$1.64T"
         },
         {
           "symbol": "ADBE",
           "name": "Adobe",
-          "cap": 86717653000,
+          "cap": 84771652000,
           "when": "after",
           "eps": "$5.11",
           "big": false,
           "mag7": false,
-          "capText": "$87B"
+          "capText": "$85B"
         }
       ],
-      "events": [
-        {
-          "country": "US",
-          "what": "Interest rate decision",
-          "name": "Fed Interest Rate Decision",
-          "time": "19:00",
-          "previous": "4.00%",
-          "consensus": null
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-10",
@@ -206,22 +197,22 @@
         {
           "symbol": "COST",
           "name": "Costco Wholesale",
-          "cap": 483139486000,
+          "cap": 485341856000,
           "when": "after",
-          "eps": "$4.89",
+          "eps": "$4.88",
           "big": true,
           "mag7": false,
-          "capText": "$483B"
+          "capText": "$485B"
         },
         {
           "symbol": "CIEN",
           "name": "Ciena",
-          "cap": 41314497000,
+          "cap": 41606623000,
           "when": "before",
           "eps": "$1.77",
           "big": false,
           "mag7": false,
-          "capText": "$41B"
+          "capText": "$42B"
         }
       ],
       "events": [
@@ -231,14 +222,14 @@
           "name": "Core CPI",
           "time": "13:30",
           "previous": "0.3%",
-          "consensus": null
+          "consensus": "0.2%"
         },
         {
           "country": "US",
           "what": "Weekly jobless claims",
           "name": "Initial Jobless Claims",
           "time": "13:30",
-          "previous": null,
+          "previous": "181K",
           "consensus": null
         }
       ]
