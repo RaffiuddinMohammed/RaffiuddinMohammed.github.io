@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T05:11:38.406Z",
+ "checked": "2026-12-04T05:41:42.557Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -709,8 +709,8 @@
    "region": "Europe",
    "lat": 53.43,
    "lon": -6.26,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CMH",
@@ -916,8 +916,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.78,
    "lon": -38.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GOT",
