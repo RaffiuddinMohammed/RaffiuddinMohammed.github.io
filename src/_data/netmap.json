@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T10:11:39.218Z",
+ "checked": "2026-12-04T10:41:38.648Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -808,8 +808,8 @@
    "region": "Middle East",
    "lat": 23.6,
    "lon": 58.29,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DEN",
@@ -1870,8 +1870,8 @@
    "region": "Europe",
    "lat": 56.92,
    "lon": 23.97,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SDQ",
