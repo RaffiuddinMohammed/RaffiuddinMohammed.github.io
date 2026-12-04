@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:25:05.269Z",
+  "updated": "2026-12-04T17:43:05.863Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -12379,7 +12379,7 @@
         },
         {
           "name": "Politics",
-          "count": 20
+          "count": 19
         },
         {
           "name": "Science",
@@ -12387,7 +12387,7 @@
         },
         {
           "name": "Technology",
-          "count": 9
+          "count": 8
         },
         {
           "name": "Health",
@@ -12444,16 +12444,16 @@
           },
           "stories": [
             {
+              "title": "Number of places for each country under UK-EU youth travel scheme revealed",
+              "link": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-04T17:32:07.000Z"
+            },
+            {
               "title": "What is the EU-UK youth experience scheme and when will it start?",
               "link": "https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo?at_medium=RSS&at_campaign=rss",
               "section": "Politics",
               "date": "2026-12-04T16:43:41.000Z"
-            },
-            {
-              "title": "Number of places for each country under UK-EU youth travel scheme revealed",
-              "link": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
-              "section": "Politics",
-              "date": "2026-12-04T16:23:03.000Z"
             },
             {
               "title": "British foosball champion held by US immigration",
@@ -12794,6 +12794,21 @@
       ],
       "topHeadlines": [
         {
+          "title": "Number of places for each country under UK-EU youth travel scheme revealed",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
+        },
+        {
+          "title": "Government backs proposed law extending compulsory sex education to 18",
+          "link": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
+        },
+        {
+          "title": "Equalities head warns conversion practices bill risks criminalising parents",
+          "link": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
+        },
+        {
           "title": "Girl dies after Channel small boat crossing attempt",
           "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
           "section": "UK"
@@ -12802,38 +12817,23 @@
           "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
           "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
           "section": "Business"
-        },
-        {
-          "title": "The crime that saw 'Dexter' killer handed a life sentence",
-          "link": "https://www.bbc.co.uk/news/videos/cwx2ep92kmldo?at_medium=RSS&at_campaign=rss",
-          "section": "UK"
-        },
-        {
-          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-          "section": "World"
-        },
-        {
-          "title": "GB News loses legal challenge over £100,000 Ofcom fine",
-          "link": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
-          "section": "UK"
         }
       ],
       "hnTop": [
         {
           "title": "Rex is now available to everyone",
           "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-          "points": 1009
-        },
-        {
-          "title": "Qwen4-35B-A3B",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "points": 906
+          "points": 1013
         },
         {
           "title": "Cloudflare will be fully post-quantum in 2027",
           "url": "https://blog.cloudflare.com/project-quantum-leap/",
-          "points": 897
+          "points": 898
+        },
+        {
+          "title": "I quit big tech to build with AI",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "points": 795
         }
       ]
     }

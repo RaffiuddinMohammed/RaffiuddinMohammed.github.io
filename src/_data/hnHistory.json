@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:25:05.264Z",
+  "updated": "2026-12-04T17:43:05.859Z",
   "months": [
     {
       "month": "2026-01",
@@ -325,7 +325,7 @@
       "stories": [
         {
           "title": "NSA advises immediate transition to post-quantum cryptography",
-          "points": 2750,
+          "points": 2751,
           "comments": 1293,
           "date": "2026-12-02",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
@@ -341,7 +341,7 @@
         },
         {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "points": 1820,
+          "points": 1821,
           "comments": 716,
           "date": "2026-12-01",
           "url": "https://www.aboutamazon.com/amazon-ergo",

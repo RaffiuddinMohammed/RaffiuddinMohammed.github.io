@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T17:25:05.329Z",
+  "checked": "2026-12-04T17:43:05.923Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
+      "note": "SMS Delivery Delays from Twilio to Telefonica Peru",
       "url": "https://status.twilio.com"
     },
     {
@@ -1811,14 +1811,6 @@
       "start": "2026-11-05T15:25:03Z",
       "end": "2026-11-06T04:31:37Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Actions",
-      "impact": "major",
-      "start": "2026-11-04T17:40:33.675Z",
-      "end": "2026-11-04T18:16:08.361Z",
-      "url": "https://stspg.io/7pwv28hvkmz8"
     }
   ],
   "tracked": [

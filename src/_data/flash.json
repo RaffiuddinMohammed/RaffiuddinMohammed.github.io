@@ -1,36 +1,46 @@
 {
-  "updated": "2026-12-04T17:25:06.559Z",
+  "updated": "2026-12-04T17:43:07.756Z",
   "breaking": [
-    {
-      "title": "Equalities head warns conversion practices bill risks criminalising parents",
-      "link": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo",
-      "date": "2026-12-04T17:22:10.000Z",
-      "source": "BBC"
-    },
-    {
-      "title": "Chancellor confirms £1.2bn miners' pension cash move",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o",
-      "date": "2026-12-04T17:18:49.000Z",
-      "source": "BBC"
-    },
     {
       "title": "Girl dies after Channel small boat crossing attempt",
       "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno",
-      "date": "2026-12-04T17:18:47.000Z",
+      "date": "2026-12-04T17:42:32.000Z",
       "source": "BBC"
     },
     {
       "source": "Independent",
-      "title": "Child dies after small boat incident in English Channel",
-      "link": "https://www.independent.co.uk/news/uk/home-news/child-death-migrants-english-channel-b3097013.html",
-      "date": "2026-12-04T17:18:24.000Z"
+      "title": "Revealed: Huw Edwards tried to return to BBC HQ to empty basement locker",
+      "link": "https://www.independent.co.uk/news/uk/home-news/huw-edwards-bbc-hq-london-channel-4-documentary-b3096814.html",
+      "date": "2026-12-04T17:39:20.000Z"
+    },
+    {
+      "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no",
+      "date": "2026-12-04T17:39:13.000Z",
+      "source": "BBC"
+    },
+    {
+      "source": "Independent",
+      "title": "Uri Geller buys spoon he bent for Ann Widdecombe nearly 30 years ago: ‘A bittersweet reunion’",
+      "link": "https://www.independent.co.uk/news/uk/home-news/ann-widdecombe-uri-geller-spoon-auction-b3097055.html",
+      "date": "2026-12-04T17:39:03.000Z"
     }
   ],
   "latest": [
     {
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo",
+      "date": "2026-12-04T15:32:43.000Z"
+    },
+    {
       "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
       "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo",
       "date": "2026-12-04T13:27:20.000Z"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+      "date": "2026-12-04T15:41:38.000Z"
     },
     {
       "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
@@ -46,38 +56,28 @@
       "title": "Watch: Packages stolen from doorways tracked by BBC",
       "link": "https://www.bbc.co.uk/news/videos/cm752x3l25eno",
       "date": "2026-12-04T05:59:48.000Z"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
-      "date": "2026-12-04T12:00:42.000Z"
-    },
-    {
-      "title": "Celine Dion announces first UK concerts for eight years",
-      "link": "https://www.bbc.co.uk/news/articles/cm702lg869j1o",
-      "date": "2026-12-04T12:01:14.000Z"
     }
   ],
   "business": [
+    {
+      "source": "Investing.com",
+      "title": "Jefferies names top picks in U.S. machinery sector for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-picks-in-us-machinery-sector-for-2027-5067782",
+      "date": "2026-12-04T17:23:08.000Z",
+      "breaking": false
+    },
     {
       "source": "Cointelegraph",
       "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
       "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-04T17:18:57.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "MarketWatch",
       "title": "This hedge-fund manager says these two stocks could be the real AI play",
       "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
       "date": "2026-12-04T17:08:00.000Z",
-      "breaking": false
-    },
-    {
-      "source": "Investing.com",
-      "title": "Belgium stocks higher at close of trade; BEL 20 up 0.60%",
-      "link": "https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-060-5067754",
-      "date": "2026-12-04T17:05:04.000Z",
       "breaking": false
     },
     {
@@ -95,6 +95,13 @@
       "breaking": false
     },
     {
+      "source": "Investing.com",
+      "title": "Large-cap dividend stocks with yields above 3%",
+      "link": "https://www.investing.com/news/stock-market-news/largecap-dividend-stocks-with-yields-above-3-93CH-5067773",
+      "date": "2026-12-04T17:12:57.000Z",
+      "breaking": false
+    },
+    {
       "source": "Cointelegraph",
       "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
       "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -106,13 +113,6 @@
       "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
       "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
       "date": "2026-12-04T17:01:00.000Z",
-      "breaking": false
-    },
-    {
-      "source": "Investing.com",
-      "title": "Why is Icahn Enterprises stock collapsing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-icahn-enterprises-stock-collapsing-today-93CH-5067747",
-      "date": "2026-12-04T17:00:55.000Z",
       "breaking": false
     },
     {
@@ -131,9 +131,9 @@
     },
     {
       "source": "Investing.com",
-      "title": "Sweden stocks lower at close of trade; OMX Stockholm 30 down 0.10%",
-      "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-lower-at-close-of-trade-omx-stockholm-30-down-010-5067746",
-      "date": "2026-12-04T17:00:30.000Z",
+      "title": "Blackstone’s $74.5 billion private credit fund sees fewer withdrawal requests",
+      "link": "https://www.investing.com/news/stock-market-news/blackstones-745-billion-private-credit-fund-sees-fewer-withdrawal-requests-5067515",
+      "date": "2026-12-04T17:12:51.000Z",
       "breaking": false
     },
     {
