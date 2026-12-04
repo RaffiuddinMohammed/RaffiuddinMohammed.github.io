@@ -1,0 +1,20 @@
+// The website itself, hosted on Cloudflare (Workers static assets).
+// Deployed by .github/workflows/deploy.yml and outages.yml after every build: `npx wrangler deploy`.
+// The two other Workers (news-relay, outage-live) have their own configs under worker/.
+{
+  "name": "qualitywright",
+  "main": "site-worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "account_id": "b15aa3ef9c0febc9c4bbff6f22f0c34c",
+  "assets": {
+    "directory": "./_site",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "qualitywright.com", "custom_domain": true },
+    { "pattern": "www.qualitywright.com", "custom_domain": true }
+  ],
+  "workers_dev": true
+}

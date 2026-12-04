@@ -13,10 +13,10 @@ import { fastlyFrom, FASTLY_URL, FASTLY_UA } from '../../scripts/fastly-core.mjs
 const TTL = 50e3; // under the page's 60s poll, so every poll gets a new check (60 here made it every other one)
 const UA = 'Mozilla/5.0 (outage-watch; +https://raffiuddinmohammed.github.io/dashboards/outages/)';
 const REPO = 'RaffiuddinMohammed/RaffiuddinMohammed.github.io';
-const ALLOWED = [/^https:\/\/raffiuddinmohammed\.github\.io$/, /^https?:\/\/localhost(:\d+)?$/];
+const ALLOWED = [/^https:\/\/(www\.)?qualitywright\.com$/, /^https:\/\/raffiuddinmohammed\.github\.io$/, /^https?:\/\/localhost(:\d+)?$/];
 
 const cors = (origin) => ({
-  'access-control-allow-origin': ALLOWED.some((re) => re.test(origin)) ? origin : 'https://raffiuddinmohammed.github.io',
+  'access-control-allow-origin': ALLOWED.some((re) => re.test(origin)) ? origin : 'https://qualitywright.com',
   'vary': 'origin',
 });
 
