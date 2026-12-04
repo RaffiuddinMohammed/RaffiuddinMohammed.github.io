@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T09:41:47.606Z",
+  "checked": "2026-12-04T10:11:36.675Z",
   "services": [
     {
       "name": "Akamai",
@@ -135,8 +135,8 @@
     },
     {
       "name": "Zoom",
-      "level": "minor",
-      "note": "Service Degradation Affecting Zoom Billing and Payments Pages.",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -154,7 +154,7 @@
       "title": "Service Degradation Affecting Zoom Billing and Payments Pages.",
       "impact": "minor",
       "start": "2026-12-04T01:00:54.878-08:00",
-      "end": null,
+      "end": "2026-12-04T01:56:39.822-08:00",
       "url": "https://stspg.io/9njbq9flk6d0"
     },
     {
@@ -1827,14 +1827,6 @@
       "start": "2026-11-04T16:05:31.580Z",
       "end": "2026-11-04T17:01:11.503Z",
       "url": "https://stspg.io/pjgptg3cfc6n"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Pull Requests, Git Operations and Issues",
-      "impact": "major",
-      "start": "2026-11-04T09:49:55.685Z",
-      "end": "2026-11-04T11:50:06.424Z",
-      "url": "https://stspg.io/18blsgwnbyy6"
     }
   ],
   "tracked": [
