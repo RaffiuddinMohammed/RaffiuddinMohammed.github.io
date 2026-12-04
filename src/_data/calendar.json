@@ -1,170 +1,6 @@
 {
-  "updated": "2026-12-03T05:18:02.606Z",
+  "updated": "2026-12-04T06:06:01.098Z",
   "days": [
-    {
-      "date": "2026-12-03",
-      "label": "Thu 3 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "RY",
-          "name": "Royal Bank Of Canada",
-          "cap": 256750928000,
-          "when": "before",
-          "eps": "$2.94",
-          "big": true,
-          "mag7": false,
-          "capText": "$257B"
-        },
-        {
-          "symbol": "TD",
-          "name": "The Toronto Dominion Bank",
-          "cap": 188289434000,
-          "when": "before",
-          "eps": "$1.76",
-          "big": true,
-          "mag7": false,
-          "capText": "$188B"
-        },
-        {
-          "symbol": "CM",
-          "name": "Canadian Imperial Bank of Commerce",
-          "cap": 93759799000,
-          "when": "before",
-          "eps": "$1.73",
-          "big": false,
-          "mag7": false,
-          "capText": "$94B"
-        },
-        {
-          "symbol": "VEEV",
-          "name": "Veeva Systems",
-          "cap": 43020800000,
-          "when": "after",
-          "eps": "$1.68",
-          "big": false,
-          "mag7": false,
-          "capText": "$43B"
-        },
-        {
-          "symbol": "KR",
-          "name": "The Kroger Company",
-          "cap": 39161938000,
-          "when": "before",
-          "eps": "$1.17",
-          "big": false,
-          "mag7": false,
-          "capText": "$39B"
-        },
-        {
-          "symbol": "DG",
-          "name": "Dollar General",
-          "cap": 29657516000,
-          "when": "before",
-          "eps": "$1.40",
-          "big": false,
-          "mag7": false,
-          "capText": "$30B"
-        },
-        {
-          "symbol": "ULTA",
-          "name": "Ulta Beauty",
-          "cap": 27563175900,
-          "when": "after",
-          "eps": "$5.71",
-          "big": false,
-          "mag7": false,
-          "capText": "$28B"
-        },
-        {
-          "symbol": "IOT",
-          "name": "Samsara",
-          "cap": 23711154200,
-          "when": "after",
-          "eps": "$0.03",
-          "big": false,
-          "mag7": false,
-          "capText": "$24B"
-        },
-        {
-          "symbol": "DOCU",
-          "name": "DocuSign",
-          "cap": 14546617300,
-          "when": "after",
-          "eps": "$0.53",
-          "big": false,
-          "mag7": false,
-          "capText": "$15B"
-        },
-        {
-          "symbol": "BF.A",
-          "name": "Brown Forman",
-          "cap": 13476843500,
-          "when": "before",
-          "eps": null,
-          "big": false,
-          "mag7": false,
-          "capText": "$13B"
-        },
-        {
-          "symbol": "GWRE",
-          "name": "Guidewire Software",
-          "cap": 12617783300,
-          "when": "after",
-          "eps": "$0.36",
-          "big": false,
-          "mag7": false,
-          "capText": "$13B"
-        },
-        {
-          "symbol": "HRL",
-          "name": "Hormel Foods",
-          "cap": 12217787400,
-          "when": "before",
-          "eps": "$0.38",
-          "big": false,
-          "mag7": false,
-          "capText": "$12B"
-        },
-        {
-          "symbol": "COO",
-          "name": "The Cooper Companies",
-          "cap": 11162116100,
-          "when": "after",
-          "eps": "$1.07",
-          "big": false,
-          "mag7": false,
-          "capText": "$11B"
-        }
-      ],
-      "events": [
-        {
-          "country": "UK",
-          "what": "Business activity (PMI)",
-          "name": "S&P Global Composite PMI",
-          "time": "09:30",
-          "previous": "52.3",
-          "consensus": "52.3"
-        },
-        {
-          "country": "US",
-          "what": "Weekly jobless claims",
-          "name": "Initial Jobless Claims",
-          "time": "13:30",
-          "previous": "189K",
-          "consensus": "188K"
-        },
-        {
-          "country": "US",
-          "what": "Business activity (PMI)",
-          "name": "S&P Global Composite PMI",
-          "time": "14:45",
-          "previous": "54.6",
-          "consensus": "54.6"
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "label": "Fri 4 Dec",
@@ -207,12 +43,12 @@
         {
           "symbol": "TOL",
           "name": "Toll Brothers",
-          "cap": 13583389700,
+          "cap": 13403702300,
           "when": "after",
           "eps": "$4.88",
           "big": false,
           "mag7": false,
-          "capText": "$14B"
+          "capText": "$13B"
         }
       ],
       "events": [
@@ -222,6 +58,14 @@
           "name": "BRC Retail Sales Monitor",
           "time": "00:01",
           "previous": "1.1%",
+          "consensus": null
+        },
+        {
+          "country": "UK",
+          "what": "Central bank chief speaks",
+          "name": "BoE Gov Bailey Speaks",
+          "time": "09:15",
+          "previous": null,
           "consensus": null
         }
       ]
@@ -235,37 +79,37 @@
         {
           "symbol": "BHP",
           "name": "BHP Group",
-          "cap": 188325249000,
+          "cap": 189398548000,
           "when": null,
           "eps": null,
           "big": true,
           "mag7": false,
-          "capText": "$188B"
+          "capText": "$189B"
         },
         {
           "symbol": "SNPS",
           "name": "Synopsys",
-          "cap": 83538248000,
+          "cap": 81895924000,
           "when": "after",
           "eps": "$3.09",
           "big": false,
           "mag7": false,
-          "capText": "$84B"
+          "capText": "$82B"
         },
         {
           "symbol": "AZO",
           "name": "AutoZone",
-          "cap": 51839713000,
+          "cap": 51101626000,
           "when": "before",
-          "eps": "$36.04",
+          "eps": "$36.06",
           "big": false,
           "mag7": false,
-          "capText": "$52B"
+          "capText": "$51B"
         },
         {
           "symbol": "SUNB",
           "name": "Sunbelt Rentals",
-          "cap": 33629405200,
+          "cap": 34002290700,
           "when": "before",
           "eps": "$1.16",
           "big": false,
@@ -275,9 +119,9 @@
         {
           "symbol": "CASY",
           "name": "Caseys General Stores",
-          "cap": 25559803900,
+          "cap": 25940863000,
           "when": "after",
-          "eps": "$5.80",
+          "eps": "$5.78",
           "big": false,
           "mag7": false,
           "capText": "$26B"
@@ -285,7 +129,7 @@
         {
           "symbol": "SAIL",
           "name": "SailPoint",
-          "cap": 13370750000,
+          "cap": 13325077500,
           "when": "before",
           "eps": "$0.08",
           "big": false,
@@ -295,7 +139,7 @@
         {
           "symbol": "GME",
           "name": "GameStop",
-          "cap": 12920270800,
+          "cap": 12960630800,
           "when": null,
           "eps": "$0.20",
           "big": false,
@@ -305,7 +149,7 @@
         {
           "symbol": "LULU",
           "name": "lululemon athletica",
-          "cap": 10970167300,
+          "cap": 10972278800,
           "when": "after",
           "eps": "$0.98",
           "big": false,
@@ -324,17 +168,17 @@
         {
           "symbol": "AVGO",
           "name": "Broadcom",
-          "cap": 1631913120000,
+          "cap": 1624752650000,
           "when": "after",
           "eps": "$3.45",
           "big": true,
           "mag7": false,
-          "capText": "$1.63T"
+          "capText": "$1.62T"
         },
         {
           "symbol": "ADBE",
           "name": "Adobe",
-          "cap": 86846087000,
+          "cap": 86717653000,
           "when": "after",
           "eps": "$5.11",
           "big": false,
@@ -362,22 +206,22 @@
         {
           "symbol": "COST",
           "name": "Costco Wholesale",
-          "cap": 477276897000,
+          "cap": 483139486000,
           "when": "after",
           "eps": "$4.89",
           "big": true,
           "mag7": false,
-          "capText": "$477B"
+          "capText": "$483B"
         },
         {
           "symbol": "CIEN",
           "name": "Ciena",
-          "cap": 41990922000,
+          "cap": 41314497000,
           "when": "before",
           "eps": "$1.77",
           "big": false,
           "mag7": false,
-          "capText": "$42B"
+          "capText": "$41B"
         }
       ],
       "events": [

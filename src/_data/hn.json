@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-03T05:18:04.759Z",
+  "updated": "2026-12-04T06:06:02.323Z",
   "stories": [
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "discuss": "https://news.ycombinator.com/item?id=50730738",
-      "points": 1834,
-      "comments": 917,
-      "domain": "nsa.gov"
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "discuss": "https://news.ycombinator.com/item?id=50749376",
+      "points": 850,
+      "comments": 213,
+      "domain": "openeurollm.eu"
     },
     {
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "discuss": "https://news.ycombinator.com/item?id=50734452",
-      "points": 697,
-      "comments": 207,
-      "domain": "words.filippo.io"
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "discuss": "https://news.ycombinator.com/item?id=50744609",
+      "points": 800,
+      "comments": 418,
+      "domain": "blog.cloudflare.com"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "discuss": "https://news.ycombinator.com/item?id=50735572",
-      "points": 636,
-      "comments": 408,
-      "domain": "dwarkesh.com"
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "discuss": "https://news.ycombinator.com/item?id=50749139",
+      "points": 774,
+      "comments": 268,
+      "domain": "superlogical.com"
     },
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "discuss": "https://news.ycombinator.com/item?id=50736464",
-      "points": 596,
-      "comments": 140,
-      "domain": "lists.zx2c4.com"
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "discuss": "https://news.ycombinator.com/item?id=50748168",
+      "points": 599,
+      "comments": 483,
+      "domain": "sebastianraschka.com"
     },
     {
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "discuss": "https://news.ycombinator.com/item?id=50732864",
-      "points": 427,
-      "comments": 372,
-      "domain": "marcarea.com"
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "discuss": "https://news.ycombinator.com/item?id=50747624",
+      "points": 461,
+      "comments": 153,
+      "domain": "github.com"
     },
     {
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "discuss": "https://news.ycombinator.com/item?id=50730556",
-      "points": 377,
-      "comments": 1099,
-      "domain": "nextplatform.com"
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "discuss": "https://news.ycombinator.com/item?id=50751083",
+      "points": 437,
+      "comments": 184,
+      "domain": "nixos.org"
     },
     {
-      "title": "OpenSSH Post-Quantum Cryptography",
-      "url": "https://www.openssh.org/pq.html",
-      "discuss": "https://news.ycombinator.com/item?id=50734745",
-      "points": 219,
-      "comments": 25,
-      "domain": "openssh.org"
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "discuss": "https://news.ycombinator.com/item?id=50755448",
+      "points": 433,
+      "comments": 82,
+      "domain": "huggingface.co"
     },
     {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "discuss": "https://news.ycombinator.com/item?id=50729675",
-      "points": 218,
-      "comments": 227,
-      "domain": "gamemaker.io"
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "discuss": "https://news.ycombinator.com/item?id=50748433",
+      "points": 415,
+      "comments": 129,
+      "domain": "github.com"
     },
     {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "discuss": "https://news.ycombinator.com/item?id=50733552",
-      "points": 207,
-      "comments": 95,
-      "domain": "8e9f.github.io"
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "discuss": "https://news.ycombinator.com/item?id=50750276",
+      "points": 379,
+      "comments": 66,
+      "domain": "tailscale.com"
     },
     {
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "discuss": "https://news.ycombinator.com/item?id=50733624",
-      "points": 200,
-      "comments": 49,
-      "domain": "codeberg.org"
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "discuss": "https://news.ycombinator.com/item?id=50754860",
+      "points": 343,
+      "comments": 199,
+      "domain": "drawsolve.com"
     }
   ],
-  "totalPoints": 7489,
+  "totalPoints": 8055,
   "storyCount": 30
 }
