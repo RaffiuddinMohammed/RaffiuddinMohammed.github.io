@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T23:11:36.982Z",
+ "checked": "2026-12-04T23:41:45.135Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -763,8 +763,8 @@
    "region": "Middle East",
    "lat": 26.27,
    "lon": 50.64,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KGL",
@@ -1087,8 +1087,8 @@
    "region": "Europe",
    "lat": 41.27,
    "lon": 28.73,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GUA",
@@ -1672,8 +1672,8 @@
    "region": "Europe",
    "lat": 34.88,
    "lon": 33.62,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KHH",
