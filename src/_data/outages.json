@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T22:41:47.623Z",
+  "checked": "2026-12-04T23:11:35.890Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "ok",
-      "note": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "level": "minor",
+      "note": "Elevated error rates in the Agents API",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Romania",
+      "note": "Voice Call Modification Errors",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Voice Call Modification Errors",
+      "impact": "minor",
+      "start": "2026-12-04T15:10:05.921-08:00",
+      "end": null,
+      "url": "https://stspg.io/97xhbf0s3vyf"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Elevated error rates in the Agents API",
+      "impact": "minor",
+      "start": "2026-12-04T22:46:18Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Cloudflare",
       "title": "Workers for Platforms deploy errors in Wrangler",
@@ -162,7 +178,7 @@
       "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
       "impact": "minor",
       "start": "2026-12-04T07:57:27.181-08:00",
-      "end": null,
+      "end": "2026-12-04T15:00:21.104-08:00",
       "url": "https://stspg.io/0gqfwlwxl9bx"
     },
     {
@@ -913,14 +929,6 @@
       "start": "2026-11-27T19:53:11.897-08:00",
       "end": "2026-11-27T22:39:35.524-08:00",
       "url": "https://stspg.io/lpls35w8mbw6"
-    },
-    {
-      "service": "Twilio",
-      "title": "MMS Delivery Status From Twilio Long Code to US/CA Carriers",
-      "impact": "minor",
-      "start": "2026-11-27T13:11:02.783-08:00",
-      "end": "2026-11-27T18:07:16.665-08:00",
-      "url": "https://stspg.io/z6kc8xc5l037"
     },
     {
       "service": "Twilio",
