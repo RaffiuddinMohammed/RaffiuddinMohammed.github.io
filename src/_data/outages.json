@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T19:41:37.581Z",
+  "checked": "2026-12-04T20:11:35.313Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Elevated R2 latency for North America region",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
+      "note": "SMS Delivery Failures from Twilio to Telefonica Peru",
       "url": "https://status.twilio.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Elevated R2 latency for North America region",
       "impact": "minor",
       "start": "2026-12-04T15:36:29.188Z",
-      "end": null,
+      "end": "2026-12-04T19:54:18.077Z",
       "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6"
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
+      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
       "impact": "minor",
       "start": "2026-12-04T00:07:50.901-08:00",
       "end": null,
