@@ -1,4 +1,4 @@
-# Live news relay for the site's ticker bars. Deploy: cd worker/news-relay && npx wrangler deploy
+# Live news relay for the site's ticker bars. Deploy: cd worker/news-relay && npx wrangler deploy --config wrangler.toml   (--config is required: without it wrangler picks up the site's wrangler.jsonc at the repo root and redeploys the website instead)
 name = "news-relay"
 main = "index.js"
 compatibility_date = "2026-11-01"

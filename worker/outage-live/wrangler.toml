@@ -1,5 +1,5 @@
 # Live Outage watch + reliable 30-minute trigger for the GitHub workflow. See index.js.
-# Deploy: cd worker/outage-live && npx wrangler deploy
+# Deploy: cd worker/outage-live && npx wrangler deploy --config wrangler.toml   (--config is required, see news-relay)
 # One-off: npx wrangler secret put GITHUB_TOKEN   (fine-grained token, this repo only, Actions: read and write)
 name = "outage-live"
 main = "index.js"

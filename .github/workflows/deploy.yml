@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}   # the token itself is only given to the deploy step
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
@@ -56,6 +58,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - name: Deploy to Cloudflare (qualitywright.com)
+        # Skips itself until the CLOUDFLARE_API_TOKEN repo secret exists. continue-on-error while
+        # GitHub Pages is still the live copy, so a Cloudflare hiccup never blocks the github.io deploy.
+        if: env.HAS_CLOUDFLARE == 'true'
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4 deploy
 
   deploy:
     needs: build

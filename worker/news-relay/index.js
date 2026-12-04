@@ -4,10 +4,10 @@
 import { bbc, business, trends } from '../../scripts/flash-core.mjs';
 
 const TTL = 60; // seconds: breaking news shows within about a minute, and the feeds see ~1 hit a minute
-const ALLOWED = [/^https:\/\/raffiuddinmohammed\.github\.io$/, /^https?:\/\/localhost(:\d+)?$/];
+const ALLOWED = [/^https:\/\/(www\.)?qualitywright\.com$/, /^https:\/\/raffiuddinmohammed\.github\.io$/, /^https?:\/\/localhost(:\d+)?$/];
 
 const cors = (origin) => ({
-  'access-control-allow-origin': ALLOWED.some((re) => re.test(origin)) ? origin : 'https://raffiuddinmohammed.github.io',
+  'access-control-allow-origin': ALLOWED.some((re) => re.test(origin)) ? origin : 'https://qualitywright.com',
   'vary': 'origin',
 });
 
