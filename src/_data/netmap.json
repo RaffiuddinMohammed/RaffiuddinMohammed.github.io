@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T23:41:37.007Z",
+ "checked": "2026-12-04T00:11:44.005Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -808,8 +808,8 @@
    "region": "Middle East",
    "lat": 23.6,
    "lon": 58.29,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DEN",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LIM",
@@ -1627,8 +1627,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -0.13,
    "lon": -78.35,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MUC",
@@ -1744,8 +1744,8 @@
    "region": "Asia",
    "lat": 27.7,
    "lon": 85.36,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PMO",
@@ -2662,8 +2662,8 @@
    "region": "Europe",
    "lat": 42.57,
    "lon": 21.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "COK",
@@ -3067,8 +3067,8 @@
    "region": "Asia",
    "lat": 38.54,
    "lon": 68.82,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LUH",
