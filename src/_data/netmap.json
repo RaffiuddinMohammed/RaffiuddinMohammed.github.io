@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T07:41:37.678Z",
+ "checked": "2026-12-04T08:11:48.241Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DUS",
@@ -1042,8 +1042,8 @@
    "region": "Africa",
    "lat": -1.32,
    "lon": 36.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GYN",
@@ -1393,8 +1393,8 @@
    "region": "North America",
    "lat": 33.94,
    "lon": -118.41,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MAD",
@@ -1807,8 +1807,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.99,
    "lon": -84.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SCL",
@@ -2671,8 +2671,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CGB",
