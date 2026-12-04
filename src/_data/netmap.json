@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T06:13:12.327Z",
+ "checked": "2026-12-04T06:41:35.329Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -916,8 +916,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.78,
    "lon": -38.53,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GOT",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "QRO",
@@ -2059,8 +2059,8 @@
    "region": "North America",
    "lat": 38.7,
    "lon": -121.59,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ARN",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MNL",
