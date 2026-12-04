@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T05:41:41.451Z",
+  "checked": "2026-12-04T05:56:41.893Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Lebara Germany",
+      "note": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
       "url": "https://status.twilio.com"
     },
     {
