@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T12:11:36.236Z",
+  "checked": "2026-12-04T12:41:38.270Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
+      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Western North America",
+      "impact": "minor",
+      "start": "2026-12-04T12:27:49.644Z",
+      "end": "2026-12-04T10:45:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3"
+    },
     {
       "service": "Twilio",
       "title": "Programmable Messaging API Errors and Latency",
@@ -184,7 +192,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
       "impact": "minor",
       "start": "2026-12-04T00:07:50.901-08:00",
       "end": null,
@@ -1242,14 +1250,6 @@
       "start": "2026-11-20T03:20:17.463Z",
       "end": "2026-11-23T10:01:37.124Z",
       "url": "https://stspg.io/h7t3df7yqy78"
-    },
-    {
-      "service": "Cloudflare",
-      "title": " R2 and Durable Objects availability issues",
-      "impact": "minor",
-      "start": "2026-11-20T02:52:58.156Z",
-      "end": "2026-11-20T04:35:18.149Z",
-      "url": "https://www.cloudflarestatus.com/incidents/pfwuex7qix27"
     },
     {
       "service": "GitHub",
