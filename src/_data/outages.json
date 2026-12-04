@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T04:41:36.551Z",
+  "checked": "2026-12-04T05:11:37.656Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Routing Issues with Emergency Calls in the US and Canada",
+      "note": "SMS Delivery Delays from Twilio to Lebara Germany",
       "url": "https://status.twilio.com"
     },
     {
@@ -242,7 +242,7 @@
       "title": "Routing Issues with Emergency Calls in the US and Canada",
       "impact": "minor",
       "start": "2026-12-03T05:26:44.476-08:00",
-      "end": null,
+      "end": "2026-12-03T20:45:26.536-08:00",
       "url": "https://stspg.io/zr93qdpxsrng"
     },
     {
