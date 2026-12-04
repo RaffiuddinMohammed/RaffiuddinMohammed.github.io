@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T01:41:39.471Z",
+ "checked": "2026-12-04T02:11:37.650Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "minor",
-   "word": "Degraded"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMM",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "minor",
-   "word": "Degraded"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUS",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
@@ -5098,7 +5098,7 @@
    "title": "Network Performance Issues in Dallas and Amsterdam",
    "impact": "minor",
    "start": "2026-12-03T18:25:29.023Z",
-   "end": null,
+   "end": "2026-12-04T01:56:17.680Z",
    "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l"
   },
   {
