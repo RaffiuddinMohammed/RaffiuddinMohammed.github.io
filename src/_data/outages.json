@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T18:11:35.799Z",
+  "checked": "2026-12-04T19:11:37.585Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Intermittent errors starting and resuming Codex Cloud tasks",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Lebara France",
+      "note": "SMS Delivery Failures from Twilio to Telefonica Peru",
       "url": "https://status.twilio.com"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Telefonica Peru",
+      "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
       "impact": "minor",
       "start": "2026-12-04T06:30:40.469-08:00",
       "end": null,
@@ -1803,14 +1803,6 @@
       "start": "2026-11-05T16:50:11.086Z",
       "end": "2026-11-05T17:42:35.425Z",
       "url": "https://stspg.io/lv4q3xm9r0rk"
-    },
-    {
-      "service": "OpenAI",
-      "title": "ChatGPT Work and Dots Errors",
-      "impact": "minor",
-      "start": "2026-11-05T15:25:03Z",
-      "end": "2026-11-06T04:31:37Z",
-      "url": "https://status.openai.com"
     }
   ],
   "tracked": [
