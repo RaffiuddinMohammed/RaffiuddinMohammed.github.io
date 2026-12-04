@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T11:11:34.767Z",
+  "checked": "2026-12-04T11:41:35.968Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Lebara France",
+      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,15 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Osaka (ITM)",
+      "impact": "minor",
+      "start": "2026-12-04T11:00:00.000Z",
+      "end": "2026-12-04T11:00:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379019"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Lebara France",
@@ -1321,15 +1330,6 @@
       "start": "2026-11-18T09:00:12.808Z",
       "end": "2026-11-18T09:34:15.883Z",
       "url": "https://stspg.io/3sbmvyy2ctyx"
-    },
-    {
-      "service": "Fastly",
-      "title": "North America with Possible Impact",
-      "impact": "minor",
-      "start": "2026-11-18T01:50:00.000Z",
-      "end": "2026-11-18T01:50:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/378993"
     },
     {
       "service": "Claude",

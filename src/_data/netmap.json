@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T11:11:35.514Z",
+ "checked": "2026-12-04T11:41:37.000Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RAO",
@@ -1870,8 +1870,8 @@
    "region": "Europe",
    "lat": 56.92,
    "lon": 23.97,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SDQ",
@@ -5079,6 +5079,19 @@
    "start": "2026-12-04T21:07:00.000Z",
    "end": "2026-12-04T22:59:00.000Z",
    "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8"
+  },
+  {
+   "id": "fastly-379019",
+   "provider": "Fastly",
+   "codes": [
+    "ITM"
+   ],
+   "title": "Impacted Performance in Osaka (ITM)",
+   "impact": "minor",
+   "start": "2026-12-04T11:00:00.000Z",
+   "end": "2026-12-04T11:00:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379019"
   },
   {
    "id": "ocom6bohjq7l",
