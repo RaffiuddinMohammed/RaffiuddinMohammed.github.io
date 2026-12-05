@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T18:41:33.939Z",
+  "checked": "2026-12-05T19:41:36.780Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Elevated error rates in the Agents API",
+      "level": "ok",
+      "note": "Intermittent errors starting and resuming Codex Cloud tasks",
       "url": "https://status.openai.com"
     },
     {
@@ -184,9 +184,9 @@
     {
       "service": "OpenAI",
       "title": "Elevated error rates in the Agents API",
-      "impact": "minor",
+      "impact": "major",
       "start": "2026-12-04T22:46:18Z",
-      "end": null,
+      "end": "2026-12-05T19:20:24Z",
       "url": "https://status.openai.com"
     },
     {
