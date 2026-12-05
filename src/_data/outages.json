@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T21:11:33.956Z",
+  "checked": "2026-12-05T21:30:18.286Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Elevated R2 errors for buckets in Western North America",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated R2 errors for buckets in Western North America",
+      "impact": "minor",
+      "start": "2026-12-05T21:28:34.669Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44"
+    },
     {
       "service": "Cloudflare",
       "title": "Elevated R2 error rates in Dar es Salaam",
@@ -1242,14 +1250,6 @@
       "start": "2026-11-22T16:22:55.727-08:00",
       "end": "2026-11-22T18:56:24.566-08:00",
       "url": "https://stspg.io/dqmw1j2fr2wy"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network Performance Issues in Chicago datacenter (ORD)",
-      "impact": "minor",
-      "start": "2026-11-22T00:32:59.264Z",
-      "end": "2026-11-22T01:11:58.075Z",
-      "url": "https://www.cloudflarestatus.com/incidents/d2m4kw94ut4f"
     },
     {
       "service": "Dropbox",
