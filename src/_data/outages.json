@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T00:11:37.982Z",
+  "checked": "2026-12-05T00:41:33.797Z",
   "services": [
     {
       "name": "Akamai",
@@ -143,10 +143,10 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "Voice Calls API Modify Errors",
+      "title": "Voice API Errors Modifying Calls",
       "impact": "minor",
       "start": "2026-12-04T15:10:05.921-08:00",
-      "end": null,
+      "end": "2026-12-04T16:39:23.302-08:00",
       "url": "https://stspg.io/97xhbf0s3vyf"
     },
     {
