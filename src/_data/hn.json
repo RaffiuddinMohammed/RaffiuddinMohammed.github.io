@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T14:40:32.863Z",
+  "updated": "2026-12-05T14:52:35.742Z",
   "stories": [
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "discuss": "https://news.ycombinator.com/item?id=50762585",
-      "points": 947,
+      "points": 951,
       "comments": 637,
       "domain": "an.dywa.ng"
     },
@@ -13,15 +13,15 @@
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "discuss": "https://news.ycombinator.com/item?id=50768834",
-      "points": 703,
-      "comments": 351,
+      "points": 709,
+      "comments": 355,
       "domain": "echo.ls"
     },
     {
       "title": "Intellectual Debt After Generative AI",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "discuss": "https://news.ycombinator.com/item?id=50757517",
-      "points": 626,
+      "points": 628,
       "comments": 418,
       "domain": "noemamag.com"
     },
@@ -29,7 +29,7 @@
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
       "url": "https://cleanyour.tv",
       "discuss": "https://news.ycombinator.com/item?id=50762368",
-      "points": 564,
+      "points": 566,
       "comments": 190,
       "domain": "cleanyour.tv"
     },
@@ -37,39 +37,39 @@
       "title": "Into which trinitarian heresy hath ye fallen?",
       "url": "https://blesswrong.com",
       "discuss": "https://news.ycombinator.com/item?id=50764235",
-      "points": 535,
-      "comments": 393,
+      "points": 539,
+      "comments": 396,
       "domain": "blesswrong.com"
     },
     {
       "title": "Attention Costs $100k",
       "url": "https://tornikeo.com/your-attention-costs-100k/",
       "discuss": "https://news.ycombinator.com/item?id=50772169",
-      "points": 459,
-      "comments": 210,
+      "points": 499,
+      "comments": 230,
       "domain": "tornikeo.com"
     },
     {
       "title": "Google Play Integrity locks out alternative operating systems",
       "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "discuss": "https://news.ycombinator.com/item?id=50770970",
-      "points": 442,
-      "comments": 193,
+      "points": 456,
+      "comments": 205,
       "domain": "consumerrights.wiki"
     },
     {
       "title": "Claude still falls for old jailbreak exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "discuss": "https://news.ycombinator.com/item?id=50764475",
-      "points": 383,
-      "comments": 225,
+      "points": 384,
+      "comments": 226,
       "domain": "spectrum.ieee.org"
     },
     {
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
       "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "discuss": "https://news.ycombinator.com/item?id=50767789",
-      "points": 312,
+      "points": 317,
       "comments": 111,
       "domain": "sethmlarson.dev"
     },
@@ -77,11 +77,11 @@
       "title": "California to require businesses to provide customers with human support",
       "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
       "discuss": "https://news.ycombinator.com/item?id=50771319",
-      "points": 252,
-      "comments": 153,
+      "points": 267,
+      "comments": 161,
       "domain": "calmatters.digitaldemocracy.org"
     }
   ],
-  "totalPoints": 7035,
+  "totalPoints": 7202,
   "storyCount": 30
 }

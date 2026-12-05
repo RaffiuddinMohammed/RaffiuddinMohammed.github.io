@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T14:46:26.680Z",
+  "checked": "2026-12-05T14:57:47.621Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased latency and errors for Workflows in WNAM",
+      "note": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Cloudflare",
-      "title": "Increased latency and errors for Workflows in WNAM",
+      "title": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
       "impact": "minor",
       "start": "2026-12-05T14:08:13.437Z",
       "end": null,

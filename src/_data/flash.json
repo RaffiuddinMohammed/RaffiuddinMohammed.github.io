@@ -1,32 +1,37 @@
 {
-  "updated": "2026-12-05T14:45:46.248Z",
+  "updated": "2026-12-05T14:57:48.750Z",
   "breaking": [
     {
       "source": "Independent",
-      "title": "Luigi Mangione tells judge ‘I’m not a hero’ and asks for leniency ahead of sentencing",
-      "link": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentence-brian-thompson-b3097270.html",
-      "date": "2026-12-05T14:42:27.000Z"
+      "title": "MI6 chief warns of ‘catastrophic risk’ of AI developing chemical weapons and accuses Russia of sabotage",
+      "link": "https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html",
+      "date": "2026-12-05T14:55:59.000Z"
     },
     {
       "source": "Independent",
-      "title": "MI6 chief warns of ‘catastrophic risk’ of AI speeding up development of chemical weapons",
-      "link": "https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html",
-      "date": "2026-12-05T14:31:19.000Z"
+      "title": "Israel welcomed Andrey X as a Jewish migrant. Now it wants to strip him of his passport",
+      "link": "https://www.independent.co.uk/news/world/middle-east/andrey-x-israel-passport-revoked-west-bank-settler-violence-b3095430.html",
+      "date": "2026-12-05T14:55:06.000Z"
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "date": "2026-12-05T14:54:37.000Z",
+      "source": "BBC"
     },
     {
       "title": "Girl who died crossing Channel was 11 and Turkish",
       "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo",
       "date": "2026-12-05T13:37:00.000Z",
       "source": "BBC"
-    },
-    {
-      "title": "After the Burnham bounce, is this week the government's first wobble?",
-      "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o",
-      "date": "2026-12-05T13:30:12.000Z",
-      "source": "BBC"
     }
   ],
   "latest": [
+    {
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo",
+      "date": "2026-12-05T12:57:42.000Z"
+    },
     {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
@@ -36,11 +41,6 @@
       "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
       "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
       "date": "2026-12-05T08:53:14.000Z"
-    },
-    {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-      "date": "2026-12-05T11:46:11.000Z"
     },
     {
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
@@ -64,7 +64,7 @@
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-05T14:31:00.000Z",
-      "breaking": true
+      "breaking": false
     },
     {
       "source": "Investing.com",
@@ -146,38 +146,38 @@
   ],
   "trending": [
     {
-      "term": "Gloucester Vs Newcastle",
-      "traffic": "1000+",
-      "title": "TEAM NEWS: RED BULLS SIDE TO FACE GLOUCESTER",
-      "link": "https://www.newcastleredbulls.com/en/articles/team-v-glos-dec-2026",
-      "source": "Newcastle Red Bulls"
-    },
-    {
-      "term": "Joe Gomez",
-      "traffic": "500+",
-      "title": "Chelsea v Liverpool: Team news",
-      "link": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3",
-      "source": "Liverpool FC"
-    },
-    {
-      "term": "Leverkusen Vs MöNchengladbach",
+      "term": "Sweden Vs Scotland",
       "traffic": "200+",
-      "title": "Leverkusen gegen Gladbach: die offiziellen Aufstellungen im Derby",
-      "link": "https://www.tufutbolero.com/de/nachrichten/leverkusen-gegen-gladbach-die-offiziellen-aufstellungen-im-654c95",
-      "source": "Tu Futbolero"
-    },
-    {
-      "term": "Southend Utd Vs Harrogate Town",
-      "traffic": "200+",
-      "title": "Southend United vs Harrogate Town: National League stats & head-to-head",
-      "link": "https://www.bbc.co.uk/sport/football/live/cx4gn7ynje07t",
+      "title": "Sweden vs Scotland: Women's WC Qualification Europe - watch & follow live text",
+      "link": "https://www.bbc.co.uk/sport/football/live/c5j9m7gmz417t",
       "source": "BBC"
     },
     {
-      "term": "Peterborough Vs Oxford Utd",
+      "term": "Wigan Athletic Vs Barnsley",
       "traffic": "200+",
-      "title": "Peterborough United vs Oxford United: League One stats & head-to-head",
-      "link": "https://www.bbc.co.uk/sport/football/live/cwvg2k52v8get",
+      "title": "Wigan vs Barnsley Prediction, Betting Tips, Lineups & Odds | 05 Dec 2026",
+      "link": "https://www.sportsgambler.com/betting-tips/football/wigan-vs-barnsley-prediction-lineups-odds-2026-12-05/",
+      "source": "Sportsgambler"
+    },
+    {
+      "term": "Rb Leipzig Vs Mainz",
+      "traffic": "200+",
+      "title": "Bundesliga heute: RB Leipzig – 1. FSV Mainz 05 im Live-Ticker",
+      "link": "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-rb-leipzig-1-fsv-mainz-05-im-live-ticker-6b13e6885dd56e60f2c8e3a1",
+      "source": "Sport Bild"
+    },
+    {
+      "term": "Reading Vs Stockport",
+      "traffic": "200+",
+      "title": "Reading v Stockport County: FA Cup stats & head-to-head",
+      "link": "https://www.bbc.co.uk/sport/football/live/cmy86vw659jlt",
+      "source": "BBC"
+    },
+    {
+      "term": "Port Vale Vs Leyton Orient",
+      "traffic": "200+",
+      "title": "Port Vale v Leyton Orient: FA Cup stats & head-to-head",
+      "link": "https://www.bbc.co.uk/sport/football/live/cqvg2mj2ned1t",
       "source": "BBC"
     }
   ]

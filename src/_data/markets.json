@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:40:04.732Z",
+  "updated": "2026-12-05T14:52:33.845Z",
   "headlineCount": 86,
   "sources": [
     {
@@ -22,7 +22,7 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Interest rates",
@@ -38,7 +38,7 @@
     },
     {
       "name": "Crypto",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Earnings",
@@ -60,11 +60,15 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Tesla",
-      "count": 3
+      "count": 4
+    },
+    {
+      "name": "Alphabet",
+      "count": 1
     },
     {
       "name": "Amazon",
@@ -79,15 +83,29 @@
       "count": 0
     },
     {
-      "name": "Alphabet",
-      "count": 0
-    },
-    {
       "name": "Meta",
       "count": 0
     }
   ],
   "latest": [
+    {
+      "title": "Here's What a $10,000 Investment in Sandisk (SNDK) Stock -- Which Recently Split 8 for 1 -- Could Be Worth in 2027, 2030, and 2035",
+      "link": "https://www.fool.com/investing/2026/12/05/here-s-what-a-usd10-000-investment-in-sandisk-sndk-stock-which-recently-split-8-for-1-could-be-worth-in-2027-2030-and-2035/?.tsrc=rss",
+      "date": "2026-12-05T14:35:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
+      "link": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss",
+      "date": "2026-12-05T14:33:46.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+      "date": "2026-12-05T14:30:21.000Z",
+      "source": "Investing.com"
+    },
     {
       "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
       "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
@@ -189,37 +207,19 @@
       "link": "https://www.tikr.com/blog/teslas-robotaxi-is-coming-next-to-las-vegas-where-uber-already-runs-driverless-rivals?ref=yahoofinance&tlnk=yf-261205-pf259g8q&.tsrc=rss",
       "date": "2026-12-05T13:36:14.000Z",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "How to Know If You Have Enough to Retire in 2028 — A Simple Framework",
-      "link": "https://www.fool.com/retirement/2026/12/05/how-to-know-if-you-have-enough-to-retire-in-2028-a-simple-framework/?.tsrc=rss",
-      "date": "2026-12-05T13:35:16.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Where Could Rocket Lab Stock Be in 5 Years? Start With the Business It Already Has.",
-      "link": "https://www.fool.com/investing/2026/12/05/where-could-rocket-lab-stock-be-in-5-years-start-with-the-business-it-already-has/?.tsrc=rss",
-      "date": "2026-12-05T13:35:03.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
-      "link": "https://www.fool.com/investing/2026/12/05/taiwan-semiconductor-tsmc-stock-no-real-rival-why-no-brainer-buy/?.tsrc=rss",
-      "date": "2026-12-05T13:35:02.000Z",
-      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
-      "date": "2026-12-05T14:21:02.000Z",
+      "title": "Here's What a $10,000 Investment in Sandisk (SNDK) Stock -- Which Recently Split 8 for 1 -- Could Be Worth in 2027, 2030, and 2035",
+      "link": "https://www.fool.com/investing/2026/12/05/here-s-what-a-usd10-000-investment-in-sandisk-sndk-stock-which-recently-split-8-for-1-could-be-worth-in-2027-2030-and-2035/?.tsrc=rss",
+      "date": "2026-12-05T14:35:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Morgan Stanley's bull signal: Why European stocks could be set for a rebound",
-      "link": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-      "date": "2026-12-05T14:07:45.000Z",
+      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+      "date": "2026-12-05T14:30:21.000Z",
       "source": "Investing.com"
     },
     {
