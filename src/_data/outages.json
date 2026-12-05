@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T16:41:41.082Z",
+  "checked": "2026-12-05T17:11:40.539Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
       "impact": "minor",
       "start": "2026-12-05T14:08:13.437Z",
-      "end": null,
+      "end": "2026-12-05T16:55:59.759Z",
       "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp"
     },
     {
@@ -162,7 +162,7 @@
       "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
       "impact": "minor",
       "start": "2026-12-05T05:24:51.176-08:00",
-      "end": null,
+      "end": "2026-12-05T08:52:49.859-08:00",
       "url": "https://stspg.io/yl0jw8bnkpqj"
     },
     {
@@ -1811,14 +1811,6 @@
       "start": "2026-11-05T18:25:10.527Z",
       "end": "2026-11-05T18:50:23.107Z",
       "url": "https://stspg.io/y6fmg7s9m5t2"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Actions",
-      "impact": "minor",
-      "start": "2026-11-05T16:50:11.086Z",
-      "end": "2026-11-05T17:42:35.425Z",
-      "url": "https://stspg.io/lv4q3xm9r0rk"
     }
   ],
   "tracked": [
