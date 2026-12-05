@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T12:41:35.556Z",
+  "checked": "2026-12-05T13:41:43.274Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from Twilio to Telefonica Peru",
+      "note": "SMS Delivery Delays from Twilio to MTN Nigeria",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
+      "impact": "minor",
+      "start": "2026-12-05T05:24:51.176-08:00",
+      "end": null,
+      "url": "https://stspg.io/yl0jw8bnkpqj"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
@@ -937,14 +945,6 @@
       "start": "2026-11-27T19:53:11.897-08:00",
       "end": "2026-11-27T22:39:35.524-08:00",
       "url": "https://stspg.io/lpls35w8mbw6"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Status From Twilio Short-Code to US/CA Carriers",
-      "impact": "minor",
-      "start": "2026-11-27T10:05:28.028-08:00",
-      "end": "2026-11-27T20:50:20.894-08:00",
-      "url": "https://stspg.io/vmh0kp4xg1kq"
     },
     {
       "service": "Cloudflare",
