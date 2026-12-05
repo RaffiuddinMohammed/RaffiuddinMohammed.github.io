@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T16:11:34.985Z",
+  "checked": "2026-12-05T16:41:41.082Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Elevated R2 error rates in Dar es Salaam",
+      "note": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to MTN Nigeria",
+      "note": "SMS Delivery Failures from Twilio to Telefonica Peru",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Elevated R2 error rates in Dar es Salaam",
       "impact": "minor",
       "start": "2026-12-05T15:58:01.904Z",
-      "end": null,
+      "end": "2026-12-05T16:13:01.257Z",
       "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
     },
     {

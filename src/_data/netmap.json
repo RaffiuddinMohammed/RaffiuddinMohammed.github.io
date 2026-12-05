@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T16:11:35.754Z",
+ "checked": "2026-12-05T16:41:42.142Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -5086,7 +5086,7 @@
    "title": "Elevated R2 error rates in Dar es Salaam",
    "impact": "minor",
    "start": "2026-12-05T15:58:01.904Z",
-   "end": null,
+   "end": "2026-12-05T16:13:01.257Z",
    "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
   },
   {
