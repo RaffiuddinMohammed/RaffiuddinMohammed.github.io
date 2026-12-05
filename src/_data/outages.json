@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T17:11:40.539Z",
+  "checked": "2026-12-05T18:41:33.939Z",
   "services": [
     {
       "name": "Akamai",
@@ -1803,14 +1803,6 @@
       "start": "2026-11-05T23:36:06.204Z",
       "end": "2026-11-06T00:20:49.344Z",
       "url": "https://stspg.io/s5bs6jn41fwh"
-    },
-    {
-      "service": "Vercel",
-      "title": "Build delays and degraded Vercel Dashboard performance",
-      "impact": "minor",
-      "start": "2026-11-05T18:25:10.527Z",
-      "end": "2026-11-05T18:50:23.107Z",
-      "url": "https://stspg.io/y6fmg7s9m5t2"
     }
   ],
   "tracked": [
