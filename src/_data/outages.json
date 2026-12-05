@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T22:11:34.076Z",
+  "checked": "2026-12-05T22:41:34.492Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Elevated R2 errors for buckets in Western North America",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Elevated R2 errors for buckets in Western North America",
       "impact": "minor",
       "start": "2026-12-05T21:28:34.669Z",
-      "end": null,
+      "end": "2026-12-05T22:13:57.933Z",
       "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44"
     },
     {
