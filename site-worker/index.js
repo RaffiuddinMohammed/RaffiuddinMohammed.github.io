@@ -33,9 +33,23 @@ const SECURITY = {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.hostname === 'www.qualitywright.com') {
+    // http → https and www → apex in a single hop (also covered by the zone's
+    // "Always Use HTTPS" setting, but this works even if that is switched off).
+    if (url.protocol === 'http:' || url.hostname === 'www.qualitywright.com') {
+      url.protocol = 'https:';
       url.hostname = 'qualitywright.com';
       return Response.redirect(url.toString(), 301);
+    }
+    // Google Search Console's HTML-file check must get a 200, but the assets layer
+    // redirects /x.html → /x (307). Serve the verification file straight from its
+    // pretty path instead. NEVER delete src/google*.html — verification is lost.
+    const gsc = url.pathname.match(/^\/(google[0-9a-f]+)\.html$/);
+    if (gsc) {
+      const file = await env.ASSETS.fetch(new Request(new URL('/' + gsc[1], url), request));
+      return new Response(file.body, {
+        status: file.status,
+        headers: { 'content-type': 'text/html; charset=utf-8', ...SECURITY },
+      });
     }
     const res = await env.ASSETS.fetch(request);
     const out = new Response(res.body, res);
