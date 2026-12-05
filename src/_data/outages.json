@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T13:41:43.274Z",
+  "checked": "2026-12-05T14:11:35.167Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Increased latency and errors for Workflows in WNAM",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Increased latency and errors for Workflows in WNAM",
+      "impact": "minor",
+      "start": "2026-12-05T14:08:13.437Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
