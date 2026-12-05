@@ -1,39 +1,6 @@
 {
-  "updated": "2026-12-04T17:36:30.825Z",
+  "updated": "2026-12-05T14:30:16.270Z",
   "days": [
-    {
-      "date": "2026-12-04",
-      "label": "Fri 4 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [],
-      "events": [
-        {
-          "country": "US",
-          "what": "US jobs report",
-          "name": "Nonfarm Payrolls",
-          "time": "13:30",
-          "previous": "144K",
-          "consensus": "92K"
-        },
-        {
-          "country": "US",
-          "what": "Unemployment rate",
-          "name": "U6 Unemployment Rate",
-          "time": "13:30",
-          "previous": "7.9%",
-          "consensus": null
-        },
-        {
-          "country": "US",
-          "what": "Consumer sentiment (Michigan)",
-          "name": "Michigan Consumer Sentiment",
-          "time": "15:00",
-          "previous": "51.5",
-          "consensus": "53.4"
-        }
-      ]
-    },
     {
       "date": "2026-12-07",
       "label": "Mon 7 Dec",
@@ -186,7 +153,16 @@
           "capText": "$85B"
         }
       ],
-      "events": []
+      "events": [
+        {
+          "country": "US",
+          "what": "Interest rate decision",
+          "name": "Fed Interest Rate Decision",
+          "time": "19:00",
+          "previous": "4.00%",
+          "consensus": "4.25%"
+        }
+      ]
     },
     {
       "date": "2026-12-10",

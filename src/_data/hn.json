@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-04T17:36:32.900Z",
+  "updated": "2026-12-05T14:30:18.691Z",
   "stories": [
     {
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "discuss": "https://news.ycombinator.com/item?id=50749139",
-      "points": 1013,
-      "comments": 356,
-      "domain": "superlogical.com"
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "discuss": "https://news.ycombinator.com/item?id=50762585",
+      "points": 945,
+      "comments": 636,
+      "domain": "an.dywa.ng"
     },
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "discuss": "https://news.ycombinator.com/item?id=50744609",
-      "points": 898,
-      "comments": 446,
-      "domain": "blog.cloudflare.com"
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "discuss": "https://news.ycombinator.com/item?id=50768834",
+      "points": 701,
+      "comments": 348,
+      "domain": "echo.ls"
     },
     {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "discuss": "https://news.ycombinator.com/item?id=50754860",
-      "points": 795,
-      "comments": 416,
-      "domain": "drawsolve.com"
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "discuss": "https://news.ycombinator.com/item?id=50757517",
+      "points": 623,
+      "comments": 417,
+      "domain": "noemamag.com"
     },
     {
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "discuss": "https://news.ycombinator.com/item?id=50748168",
-      "points": 771,
-      "comments": 602,
-      "domain": "sebastianraschka.com"
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "discuss": "https://news.ycombinator.com/item?id=50762368",
+      "points": 563,
+      "comments": 189,
+      "domain": "cleanyour.tv"
     },
     {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "discuss": "https://news.ycombinator.com/item?id=50747624",
-      "points": 551,
-      "comments": 192,
-      "domain": "github.com"
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "discuss": "https://news.ycombinator.com/item?id=50764235",
+      "points": 535,
+      "comments": 393,
+      "domain": "blesswrong.com"
     },
     {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "discuss": "https://news.ycombinator.com/item?id=50750276",
-      "points": 490,
-      "comments": 95,
-      "domain": "tailscale.com"
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "discuss": "https://news.ycombinator.com/item?id=50772169",
+      "points": 438,
+      "comments": 202,
+      "domain": "tornikeo.com"
     },
     {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "discuss": "https://news.ycombinator.com/item?id=50756729",
-      "points": 440,
-      "comments": 235,
-      "domain": "blog.google"
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "discuss": "https://news.ycombinator.com/item?id=50770970",
+      "points": 432,
+      "comments": 185,
+      "domain": "consumerrights.wiki"
     },
     {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "discuss": "https://news.ycombinator.com/item?id=50760520",
-      "points": 387,
-      "comments": 182,
-      "domain": "reddit.com"
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "discuss": "https://news.ycombinator.com/item?id=50764475",
+      "points": 381,
+      "comments": 225,
+      "domain": "spectrum.ieee.org"
     },
     {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "discuss": "https://news.ycombinator.com/item?id=50751970",
-      "points": 380,
-      "comments": 96,
-      "domain": "axel-labs.com"
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "discuss": "https://news.ycombinator.com/item?id=50767789",
+      "points": 310,
+      "comments": 111,
+      "domain": "sethmlarson.dev"
     },
     {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "discuss": "https://news.ycombinator.com/item?id=50759957",
-      "points": 372,
-      "comments": 121,
-      "domain": "melurna.com"
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "discuss": "https://news.ycombinator.com/item?id=50764364",
+      "points": 261,
+      "comments": 75,
+      "domain": "oaklandside.org"
     }
   ],
-  "totalPoints": 9176,
+  "totalPoints": 7184,
   "storyCount": 30
 }
