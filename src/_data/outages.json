@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T21:30:18.286Z",
+  "checked": "2026-12-05T22:11:34.076Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "ok",
-      "note": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "level": "minor",
+      "note": "Elevated errors in ChatGPT conversations",
       "url": "https://status.openai.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors in ChatGPT conversations",
+      "impact": "minor",
+      "start": "2026-12-05T22:08:45Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Cloudflare",
       "title": "Elevated R2 errors for buckets in Western North America",
@@ -1755,14 +1763,6 @@
       "start": "2026-11-08T16:07:48.240-08:00",
       "end": "2026-11-08T17:08:13.169-08:00",
       "url": "https://stspg.io/kvsn81c4blyx"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated errors with image generation",
-      "impact": "minor",
-      "start": "2026-11-08T15:11:15Z",
-      "end": "2026-11-08T17:00:42Z",
-      "url": "https://status.openai.com"
     },
     {
       "service": "GitHub",
