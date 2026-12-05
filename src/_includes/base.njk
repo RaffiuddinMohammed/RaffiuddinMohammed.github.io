@@ -151,5 +151,7 @@
   <script src="/assets/site.js"></script>
   {% if site.newsRelay %}<script src="/assets/flash-live.js" defer></script>{% endif %}
   {% if site.outageRelay and outages.services %}<script src="/assets/outage-live.js" data-outage-live="{{ site.outageRelay }}" defer></script>{% endif %}
+  {#- Cloudflare Web Analytics: cookie-free visit counts (no consent banner needed). Token is public. -#}
+  {% if site.cfAnalyticsToken %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cfAnalyticsToken }}"}'></script>{% endif %}
 </body>
 </html>

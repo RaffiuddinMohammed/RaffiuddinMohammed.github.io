@@ -15,11 +15,11 @@ const SECURITY = {
   // script/widget/API host, add it here or the browser will block it.
   'content-security-policy': [
     "default-src 'self'",
-    "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://s3.tradingview.com",
+    "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://s3.tradingview.com https://static.cloudflareinsights.com",
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' data: https://fonts.gstatic.com",
     "img-src 'self' data: blob: https:",
-    "connect-src 'self' https://news-relay.emailrafi.workers.dev https://outage-live.emailrafi.workers.dev https://cdn.jsdelivr.net",
+    "connect-src 'self' https://news-relay.emailrafi.workers.dev https://outage-live.emailrafi.workers.dev https://cdn.jsdelivr.net https://cloudflareinsights.com",
     "frame-src https://*.tradingview.com https://*.tradingview-widget.com",
     "worker-src 'self' blob:",
     "object-src 'none'",

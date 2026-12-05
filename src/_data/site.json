@@ -11,5 +11,6 @@
   "emailMessage": "Hi Raffi,\n\nWhat we're building:\n\nWhere it is now:\n\nThe date that matters:\n\nWhat we'd like from you:\n\nThanks,\n",
   "newsRelay": "https://news-relay.emailrafi.workers.dev/",
   "outageRelay": "https://outage-live.emailrafi.workers.dev/",
+  "cfAnalyticsToken": "9eadc8c1b9514bc9a0faf42771c8a2bb",
   "dataBrand": "Live Data Lab"
 }
