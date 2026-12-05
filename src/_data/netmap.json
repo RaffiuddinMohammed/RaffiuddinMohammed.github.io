@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T03:41:42.491Z",
+ "checked": "2026-12-05T03:49:46.559Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Third-Party Vulnerability Disclosure – php2shell (CVE-2026-109618 & CVE-2026-109619)",

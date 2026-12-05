@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T03:41:42.064Z",
+  "checked": "2026-12-05T03:49:46.040Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "20 data centres degraded",
-      "stale": true
+      "note": "20 data centres degraded"
     },
     {
       "name": "Figma",
@@ -125,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
+      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
       "url": "https://status.twilio.com"
     },
     {
