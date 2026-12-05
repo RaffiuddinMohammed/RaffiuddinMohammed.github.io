@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T15:19:54.672Z",
+ "checked": "2026-12-05T16:11:35.754Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -430,8 +430,8 @@
    "region": "Africa",
    "lat": -6.87,
    "lon": 39.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BSB",
@@ -5077,6 +5077,18 @@
   }
  ],
  "history": [
+  {
+   "id": "hy3lj647bygg",
+   "provider": "Cloudflare",
+   "codes": [
+    "DAR"
+   ],
+   "title": "Elevated R2 error rates in Dar es Salaam",
+   "impact": "minor",
+   "start": "2026-12-05T15:58:01.904Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
+  },
   {
    "id": "2t8v134lo6g8",
    "provider": "Cloudflare",

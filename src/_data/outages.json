@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T15:19:53.702Z",
+  "checked": "2026-12-05T16:11:34.985Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
+      "note": "Elevated R2 error rates in Dar es Salaam",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated R2 error rates in Dar es Salaam",
+      "impact": "minor",
+      "start": "2026-12-05T15:58:01.904Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
+    },
     {
       "service": "Cloudflare",
       "title": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
@@ -1242,14 +1250,6 @@
       "start": "2026-11-22T00:32:59.264Z",
       "end": "2026-11-22T01:11:58.075Z",
       "url": "https://www.cloudflarestatus.com/incidents/d2m4kw94ut4f"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network Performance Issues in Washington, DC datacenter (IAD)",
-      "impact": "minor",
-      "start": "2026-11-20T20:35:16.792Z",
-      "end": "2026-11-21T07:44:10.787Z",
-      "url": "https://www.cloudflarestatus.com/incidents/oz6to8yacrxe"
     },
     {
       "service": "Dropbox",
