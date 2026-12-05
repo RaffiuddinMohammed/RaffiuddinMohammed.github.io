@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:39:19.779Z",
+  "updated": "2026-12-05T14:45:45.073Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -12851,7 +12851,7 @@
         },
         {
           "name": "Politics",
-          "count": 17
+          "count": 16
         },
         {
           "name": "Business",
@@ -13241,17 +13241,17 @@
         {
           "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
           "url": "https://an.dywa.ng/ecc.html",
-          "points": 945
+          "points": 947
         },
         {
           "title": "My OpenAI Dot made a discovery without me asking",
           "url": "https://echo.ls/dots-cwc/",
-          "points": 701
+          "points": 703
         },
         {
           "title": "Intellectual Debt After Generative AI",
           "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-          "points": 623
+          "points": 626
         }
       ]
     }
