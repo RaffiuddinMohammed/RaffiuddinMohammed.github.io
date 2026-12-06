@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T15:11:33.701Z",
+ "checked": "2026-12-06T15:41:38.211Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -943,8 +943,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 113.07,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "XNH",
@@ -1060,8 +1060,8 @@
    "region": "Asia",
    "lat": 25.93,
    "lon": 119.67,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "YHZ",
