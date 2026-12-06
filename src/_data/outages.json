@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T17:11:36.253Z",
+  "checked": "2026-12-06T19:11:35.684Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Elevated R2 errors in Tel Aviv region",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated R2 errors in Tel Aviv region",
+      "impact": "minor",
+      "start": "2026-12-06T19:09:01.874Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi"
+    },
     {
       "service": "Twilio",
       "title": "Issue Preventing Account-Related Emails",
