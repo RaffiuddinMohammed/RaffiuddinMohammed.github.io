@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T23:41:34.469Z",
+  "checked": "2026-12-06T00:11:33.785Z",
   "services": [
     {
       "name": "Akamai",
@@ -34,7 +34,7 @@
     {
       "name": "DigitalOcean",
       "level": "ok",
-      "note": "Managed Kubernetes Worker Node Connectivity",
+      "note": "All Systems Operational",
       "url": "https://status.digitalocean.com"
     },
     {
@@ -427,7 +427,7 @@
       "title": "Managed Kubernetes Worker Node Connectivity",
       "impact": "minor",
       "start": "2026-12-03T13:03:34.592Z",
-      "end": null,
+      "end": "2026-12-05T23:57:37.402Z",
       "url": "https://stspg.io/v5c1nmrzf8v3"
     },
     {
