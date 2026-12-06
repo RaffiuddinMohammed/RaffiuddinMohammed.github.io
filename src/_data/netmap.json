@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T19:11:36.911Z",
+ "checked": "2026-12-06T19:41:37.665Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
