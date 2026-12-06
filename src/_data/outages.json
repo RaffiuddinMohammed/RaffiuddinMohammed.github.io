@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T01:11:37.235Z",
+  "checked": "2026-12-06T01:41:34.850Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "minor",
-      "note": "Elevated errors in ChatGPT conversations",
+      "note": "Delayed sign-in verification in ChatGPT",
       "url": "https://status.openai.com"
     },
     {
@@ -143,10 +143,18 @@
   "incidents": [
     {
       "service": "OpenAI",
+      "title": "Delayed sign-in verification in ChatGPT",
+      "impact": "minor",
+      "start": "2026-12-06T01:34:55Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
+    {
+      "service": "OpenAI",
       "title": "Elevated errors in ChatGPT conversations",
       "impact": "minor",
       "start": "2026-12-05T22:08:45Z",
-      "end": null,
+      "end": "2026-12-06T01:29:11Z",
       "url": "https://status.openai.com"
     },
     {
@@ -1714,14 +1722,6 @@
       "impact": "minor",
       "start": "2026-11-09T23:08:12Z",
       "end": "2026-11-09T23:50:46Z",
-      "url": "https://status.openai.com"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated ChatGPT Conversation Errors",
-      "impact": "minor",
-      "start": "2026-11-09T18:16:30Z",
-      "end": "2026-11-09T19:08:31Z",
       "url": "https://status.openai.com"
     },
     {
