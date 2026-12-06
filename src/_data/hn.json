@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-05T15:14:25.317Z",
+  "updated": "2026-12-06T14:31:56.481Z",
   "stories": [
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "discuss": "https://news.ycombinator.com/item?id=50762585",
-      "points": 954,
-      "comments": 639,
-      "domain": "an.dywa.ng"
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "discuss": "https://news.ycombinator.com/item?id=50775641",
+      "points": 1163,
+      "comments": 775,
+      "domain": "anthropic.com"
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "discuss": "https://news.ycombinator.com/item?id=50768834",
-      "points": 720,
-      "comments": 357,
-      "domain": "echo.ls"
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "discuss": "https://news.ycombinator.com/item?id=50774578",
+      "points": 447,
+      "comments": 152,
+      "domain": "mistral.ai"
     },
     {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "discuss": "https://news.ycombinator.com/item?id=50757517",
-      "points": 630,
-      "comments": 421,
-      "domain": "noemamag.com"
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "discuss": "https://news.ycombinator.com/item?id=50779419",
+      "points": 413,
+      "comments": 136,
+      "domain": "hatchery.build"
     },
     {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "url": "https://cleanyour.tv",
-      "discuss": "https://news.ycombinator.com/item?id=50762368",
-      "points": 570,
-      "comments": 190,
-      "domain": "cleanyour.tv"
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "discuss": "https://news.ycombinator.com/item?id=50778049",
+      "points": 377,
+      "comments": 88,
+      "domain": "openbridge.no"
     },
     {
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "url": "https://blesswrong.com",
-      "discuss": "https://news.ycombinator.com/item?id=50764235",
-      "points": 548,
-      "comments": 398,
-      "domain": "blesswrong.com"
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "discuss": "https://news.ycombinator.com/item?id=50775795",
+      "points": 366,
+      "comments": 198,
+      "domain": "int08h.com"
     },
     {
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "discuss": "https://news.ycombinator.com/item?id=50772169",
-      "points": 534,
-      "comments": 254,
-      "domain": "tornikeo.com"
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "discuss": "https://news.ycombinator.com/item?id=50776982",
+      "points": 349,
+      "comments": 285,
+      "domain": "blog.ovalerio.net"
     },
     {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "discuss": "https://news.ycombinator.com/item?id=50770970",
-      "points": 468,
-      "comments": 210,
-      "domain": "consumerrights.wiki"
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "discuss": "https://news.ycombinator.com/item?id=50780836",
+      "points": 309,
+      "comments": 94,
+      "domain": "microsoft.ai"
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "discuss": "https://news.ycombinator.com/item?id=50764475",
-      "points": 385,
-      "comments": 227,
-      "domain": "spectrum.ieee.org"
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "discuss": "https://news.ycombinator.com/item?id=50781297",
+      "points": 283,
+      "comments": 71,
+      "domain": "github.com"
     },
     {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "discuss": "https://news.ycombinator.com/item?id=50767789",
-      "points": 319,
-      "comments": 112,
-      "domain": "sethmlarson.dev"
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "discuss": "https://news.ycombinator.com/item?id=50778976",
+      "points": 255,
+      "comments": 97,
+      "domain": "oleksgorpynich.com"
     },
     {
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "discuss": "https://news.ycombinator.com/item?id=50771319",
-      "points": 295,
-      "comments": 172,
-      "domain": "calmatters.digitaldemocracy.org"
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "discuss": "https://news.ycombinator.com/item?id=50722008",
+      "points": 249,
+      "comments": 50,
+      "domain": "sciencefocus.com"
     }
   ],
-  "totalPoints": 7317,
+  "totalPoints": 6109,
   "storyCount": 30
 }

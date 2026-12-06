@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05T15:14:23.877Z",
-  "headlineCount": 86,
+  "updated": "2026-12-06T14:31:18.430Z",
+  "headlineCount": 62,
   "sources": [
     {
       "name": "CNBC",
-      "count": 17
+      "count": 7
     },
     {
       "name": "Yahoo Finance",
-      "count": 39
+      "count": 25
     },
     {
       "name": "MarketWatch",
@@ -21,31 +21,27 @@
   ],
   "themes": [
     {
-      "name": "AI and chips",
-      "count": 11
-    },
-    {
       "name": "Interest rates",
-      "count": 4
+      "count": 7
     },
     {
-      "name": "Jobs",
-      "count": 4
-    },
-    {
-      "name": "Crypto",
-      "count": 4
-    },
-    {
-      "name": "Oil and energy",
-      "count": 3
+      "name": "AI and chips",
+      "count": 6
     },
     {
       "name": "Earnings",
+      "count": 3
+    },
+    {
+      "name": "Jobs",
       "count": 2
     },
     {
       "name": "Inflation",
+      "count": 1
+    },
+    {
+      "name": "Oil and energy",
       "count": 1
     },
     {
@@ -55,177 +51,181 @@
     {
       "name": "Trade and tariffs",
       "count": 0
+    },
+    {
+      "name": "Crypto",
+      "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 7
+      "count": 6
+    },
+    {
+      "name": "Amazon",
+      "count": 2
     },
     {
       "name": "Tesla",
-      "count": 5
+      "count": 2
+    },
+    {
+      "name": "Apple",
+      "count": 1
     },
     {
       "name": "Alphabet",
       "count": 1
     },
     {
-      "name": "Amazon",
+      "name": "Meta",
       "count": 1
     },
     {
-      "name": "Apple",
-      "count": 0
-    },
-    {
       "name": "Microsoft",
-      "count": 0
-    },
-    {
-      "name": "Meta",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
-      "link": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
-      "date": "2026-12-05T14:51:05.000Z",
+      "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "link": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
+      "date": "2026-12-06T14:05:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Iran says U.S. achieved none of its war aims, claims F-16 downed by own side",
-      "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681",
-      "date": "2026-12-05T14:49:22.000Z",
+      "title": "Jim Cramer singles out one stock from Buffett's investing empire",
+      "link": "https://www.thestreet.com/investing/jim-cramer-berkshire-hathaway-stock?.tsrc=rss",
+      "date": "2026-12-06T14:03:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
+      "link": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
+      "date": "2026-12-06T14:00:26.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "SpaceX Is Building 3GW on “If You Build It, They Will Come.” GPU Rents Just Eased 10%, per SemiAnalysis",
-      "link": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis?ref=yahoofinance&tlnk=yf-261205-9gw48pjq&.tsrc=rss",
-      "date": "2026-12-05T14:35:36.000Z",
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "date": "2026-12-06T14:00:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That's a Warning for Tesla",
+      "link": "https://www.tikr.com/blog/jim-chanos-says-uber-trades-at-only-2x-revenues-about-what-waymo-is-worth-thats-a-warning-for-tesla?ref=yahoofinance&tlnk=yf-261206-hc4hc6hv&.tsrc=rss",
+      "date": "2026-12-06T13:51:06.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Here's What a $10,000 Investment in Sandisk (SNDK) Stock -- Which Recently Split 8 for 1 -- Could Be Worth in 2027, 2030, and 2035",
-      "link": "https://www.fool.com/investing/2026/12/05/here-s-what-a-usd10-000-investment-in-sandisk-sndk-stock-which-recently-split-8-for-1-could-be-worth-in-2027-2030-and-2035/?.tsrc=rss",
-      "date": "2026-12-05T14:35:02.000Z",
+      "title": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
+      "link": "https://www.tikr.com/blog/jeff-bezos-sold-amazon-stock-on-the-day-of-its-2026-high-his-stake-has-lost-26-billion-since?ref=yahoofinance&tlnk=yf-261206-vwcvm4gc&.tsrc=rss",
+      "date": "2026-12-06T13:51:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
-      "link": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss",
-      "date": "2026-12-05T14:33:46.000Z",
+      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+      "date": "2026-12-06T13:48:52.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-      "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-      "date": "2026-12-05T14:30:21.000Z",
+      "title": "Billionaire Ron Baron's Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, SpaceX",
+      "link": "https://247wallst.com/investing/2026/12/06/billionaire-ron-barons-baron-capital-has-36-6-of-its-59-8-billion-stock-portfolio-in-one-stock-spacex/?.tsrc=rss",
+      "date": "2026-12-06T13:48:17.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Here's what a 10-share, £20k Stocks and Shares ISA earning £1,000+ of annual passive income could look like…",
+      "link": "https://www.twelfthmagpie.com/2026/12/06/heres-what-a-10-share-20k-stocks-and-shares-isa-earning-1000-of-annual-passive-income-could-look-like/?.tsrc=rss",
+      "date": "2026-12-06T13:36:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "What If You \"Only\" Earn the Stock Market's Average Return? You Could Still Get Rich. Here's the Math.",
+      "link": "https://www.fool.com/investing/2026/12/06/what-if-you-only-earn-the-stock-market-s-average-return-you-could-still-get-rich-here-s-the-math/?.tsrc=rss",
+      "date": "2026-12-06T13:31:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Prediction: Energy Transfer's Annual Distribution Will Be $6.10 (or More) Per Unit by 2030. Here's the Math.",
+      "link": "https://www.fool.com/investing/2026/12/06/prediction-energy-transfer-s-annual-distribution-will-be-usd6-10-or-more-per-unit-by-2030-here-s-the-math/?.tsrc=rss",
+      "date": "2026-12-06T13:22:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Apple's First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT's Kevin Roose. That's Upside for Apple's 4% Growth Forecast",
+      "link": "https://www.tikr.com/blog/apples-first-folding-iphone-is-an-insane-imperfect-device-says-nyts-kevin-roose-thats-upside-for-apples-4-growth-forecast?ref=yahoofinance&tlnk=yf-261206-6vqxgjc9&.tsrc=rss",
+      "date": "2026-12-06T13:20:27.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day' For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy'",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9td?.tsrc=rss",
+      "date": "2026-12-06T13:19:52.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
+      "link": "https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/?.tsrc=rss",
+      "date": "2026-12-06T13:10:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Micron Is “Pretty Much Out of Mobile NAND,” Says CEO Sanjay Mehrotra. That's Good News for Sandisk",
+      "link": "https://www.tikr.com/blog/micron-is-pretty-much-out-of-mobile-nand-says-ceo-sanjay-mehrotra-thats-good-news-for-sandisk?ref=yahoofinance&tlnk=yf-261206-gw24c8rv&.tsrc=rss",
+      "date": "2026-12-06T13:05:25.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+      "link": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
+      "date": "2026-12-06T13:00:21.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
-      "date": "2026-12-05T14:21:02.000Z",
+      "title": "Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen",
+      "link": "https://www.fool.com/investing/2026/12/06/here-s-when-betting-markets-expect-a-spacex-tesla-merger-to-happen/?.tsrc=rss",
+      "date": "2026-12-06T13:00:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "HF Sinclair: A Beaten-Down Energy Stock With Growing Shareholder Returns",
-      "link": "https://finance.yahoo.com/energy/articles/hf-sinclair-beaten-down-energy-141958106.html?.tsrc=rss",
-      "date": "2026-12-05T14:19:58.000Z",
+      "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+      "link": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html?.tsrc=rss",
+      "date": "2026-12-06T13:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "UGI: A Diversified Energy Business With a Strong Regional Presence",
-      "link": "https://finance.yahoo.com/energy/articles/ugi-diversified-energy-business-strong-141949300.html?.tsrc=rss",
-      "date": "2026-12-05T14:19:49.000Z",
+      "title": "Warren Buffett once said market volatility is ‘nothing' — how to ride the turbulence while growing your money",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-once-said-market-130000318.html?.tsrc=rss",
+      "date": "2026-12-06T13:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Southern Copper Is Trading at a Discount. Is Now the Time to Buy?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/southern-copper-trading-discount-now-141942524.html?.tsrc=rss",
-      "date": "2026-12-05T14:19:42.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Pan American Silver: A Beaten-Down Miner With Exposure to Gold and Silver",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-beaten-down-141934822.html?.tsrc=rss",
-      "date": "2026-12-05T14:19:34.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Musk Says Grok Bot “Is Great at Finding You the Best Deals.” Shopify Says AI Agents Shaped Black Friday",
-      "link": "https://www.tikr.com/blog/musk-says-grok-bot-is-great-at-finding-you-the-best-deals-shopify-says-ai-agents-shaped-black-friday?ref=yahoofinance&tlnk=yf-261205-4vj777pg&.tsrc=rss",
-      "date": "2026-12-05T14:18:06.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "date": "2026-12-05T14:11:08.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Morgan Stanley's bull signal: Why European stocks could be set for a rebound",
-      "link": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-      "date": "2026-12-05T14:07:45.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
-      "link": "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8&.tsrc=rss",
-      "date": "2026-12-05T14:05:36.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI's Revenue Stall",
-      "link": "https://www.tikr.com/blog/forget-nvidia-cerebras-has-more-to-lose-from-openais-revenue-stall?ref=yahoofinance&tlnk=yf-261205-884m96v7&.tsrc=rss",
-      "date": "2026-12-05T14:05:28.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-      "date": "2026-12-05T14:00:22.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Elon Musk Is Becoming the Landlord of the AI Industry. And the Rent Is Nearly $1 Billion a Month.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
-      "date": "2026-12-05T14:00:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "3 Tips to Boost Your Retirement Savings in 2027",
-      "link": "https://www.fool.com/retirement/2026/12/05/3-tips-to-boost-your-retirement-savings-in-2027/?.tsrc=rss",
-      "date": "2026-12-05T13:56:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "date": "2026-12-05T13:54:33.000Z",
-      "source": "CNBC"
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "date": "2026-12-06T13:00:00.000Z",
+      "source": "MarketWatch"
     }
   ],
   "featured": [
     {
-      "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
-      "link": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
-      "date": "2026-12-05T14:51:05.000Z",
+      "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "link": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
+      "date": "2026-12-06T14:05:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-      "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-      "date": "2026-12-05T14:30:21.000Z",
+      "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
+      "link": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
+      "date": "2026-12-06T14:00:26.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "date": "2026-12-05T13:31:00.000Z",
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "date": "2026-12-06T14:00:00.000Z",
       "source": "MarketWatch"
     }
   ],

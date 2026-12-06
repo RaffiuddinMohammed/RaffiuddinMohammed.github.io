@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:19:53.653Z",
+  "updated": "2026-12-06T14:37:59.421Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -13252,6 +13252,484 @@
           "title": "Intellectual Debt After Generative AI",
           "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
           "points": 630
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "totalStories": 256,
+      "sections": [
+        {
+          "name": "UK",
+          "count": 21
+        },
+        {
+          "name": "World",
+          "count": 18
+        },
+        {
+          "name": "Business",
+          "count": 8
+        },
+        {
+          "name": "Science",
+          "count": 5
+        },
+        {
+          "name": "Politics",
+          "count": 3
+        },
+        {
+          "name": "Technology",
+          "count": 2
+        },
+        {
+          "name": "Health",
+          "count": 2
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 15
+        },
+        {
+          "word": "tech",
+          "count": 11
+        },
+        {
+          "word": "health",
+          "count": 10
+        },
+        {
+          "word": "nhs",
+          "count": 8
+        },
+        {
+          "word": "flu",
+          "count": 8
+        },
+        {
+          "word": "warns",
+          "count": 6
+        },
+        {
+          "word": "decision",
+          "count": 6
+        },
+        {
+          "word": "science",
+          "count": 6
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 28,
+          "bySection": {
+            "UK": 4,
+            "Science": 5,
+            "Politics": 12,
+            "Health": 4,
+            "Business": 3
+          },
+          "stories": [
+            {
+              "title": "Two British men freed after 18 years in Dubai prison",
+              "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-06T11:04:08.000Z"
+            },
+            {
+              "title": "British runner 'stable' after Colombia crash",
+              "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-06T10:48:06.000Z"
+            },
+            {
+              "title": "Meet the goats soft-launching Scottish-grown cashmere",
+              "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-06T08:02:46.000Z"
+            },
+            {
+              "title": "£70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary",
+              "link": "https://www.bbc.co.uk/news/articles/c3y0x9ely540o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-06T07:58:59.000Z"
+            },
+            {
+              "title": "'An extraordinary year' for UK weather",
+              "link": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-06T06:25:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 10,
+          "bySection": {
+            "World": 4,
+            "Technology": 1,
+            "Business": 4,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "US military executes Fort Hood attacker by firing squad",
+              "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T21:48:29.000Z"
+            },
+            {
+              "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+              "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-05T20:56:26.000Z"
+            },
+            {
+              "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T19:04:15.000Z"
+            },
+            {
+              "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+              "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T10:04:08.000Z"
+            },
+            {
+              "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+              "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T08:54:40.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 5,
+          "bySection": {
+            "UK": 1,
+            "Politics": 3,
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+              "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-05T12:57:42.000Z"
+            },
+            {
+              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+              "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-04T18:34:47.000Z"
+            },
+            {
+              "title": "What we know about deadly accident at Russian nuclear centre",
+              "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-04T14:19:25.000Z"
+            },
+            {
+              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-03T18:48:17.000Z"
+            },
+            {
+              "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+              "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-01T16:25:14.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Pakistan",
+          "lat": 30,
+          "lon": 70,
+          "count": 3,
+          "bySection": {
+            "World": 3
+          },
+          "stories": [
+            {
+              "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+              "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-06T03:21:21.000Z"
+            },
+            {
+              "title": "The Pakistani dramas winning fans in India – despite the divide",
+              "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T23:02:49.000Z"
+            },
+            {
+              "title": "Watch: What we know about attack on Pakistan mine",
+              "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T22:59:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 3,
+          "bySection": {
+            "World": 1,
+            "Business": 2
+          },
+          "stories": [
+            {
+              "title": "Highway tunnel fire in China kills 26, state media reports",
+              "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T06:05:38.000Z"
+            },
+            {
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-04T12:41:08.000Z"
+            },
+            {
+              "title": "China seeks to regulate relationships between humans and robots",
+              "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-03T18:53:03.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 2,
+          "bySection": {
+            "UK": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Ireland's Dunne makes history with Formula 2 title",
+              "link": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-06T10:31:55.000Z"
+            },
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 2,
+          "bySection": {
+            "World": 1,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "The Pakistani dramas winning fans in India – despite the divide",
+              "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T23:02:49.000Z"
+            },
+            {
+              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-30T00:20:52.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Australia",
+          "lat": -25,
+          "lon": 134,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "Surfer dies in shark attack in eastern Australia",
+              "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-06T13:24:41.000Z"
+            },
+            {
+              "title": "One year on from Bondi Beach shooting, Australia remembers",
+              "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-06T13:04:25.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Colombia",
+          "lat": 4,
+          "lon": -73,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "British runner 'stable' after Colombia crash",
+              "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-06T10:48:06.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Cuba",
+          "lat": 22,
+          "lon": -79,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+              "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T15:55:50.000Z"
+            }
+          ]
+        },
+        {
+          "name": "France",
+          "lat": 46,
+          "lon": 2,
+          "count": 1,
+          "bySection": {
+            "Politics": 1
+          },
+          "stories": [
+            {
+              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+              "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-04T18:34:47.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Greece",
+          "lat": 39,
+          "lon": 22,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Greece tax site temporarily taken offline over cyber-attack",
+              "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-05T20:16:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Gaza",
+          "lat": 31.4,
+          "lon": 34.4,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Hamas military chief killed in overnight Gaza strike",
+              "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-06T12:17:02.000Z"
+            }
+          ]
+        },
+        {
+          "name": "UAE",
+          "lat": 24,
+          "lon": 54,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "Two British men freed after 18 years in Dubai prison",
+              "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-06T11:04:08.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Mince pies litter road after lorry strikes bridge",
+          "link": "https://www.bbc.co.uk/news/articles/cw24edj2p17mo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Business secretary warns against laws to slow AI development",
+          "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Two men arrested after girl dies crossing Channel",
+          "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
+          "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+          "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "points": 1163
+        },
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "points": 447
+        },
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "points": 413
         }
       ]
     }

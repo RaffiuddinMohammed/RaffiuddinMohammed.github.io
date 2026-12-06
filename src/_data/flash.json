@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-05T15:19:55.277Z",
+  "updated": "2026-12-06T14:38:00.615Z",
   "breaking": [
     {
-      "source": "Independent",
-      "title": "Trump sparks confusion after touting ‘our great election’ in which Democrats regained Congress",
-      "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-midterm-election-results-democrats-b3097302.html",
-      "date": "2026-12-05T15:12:49.000Z"
-    },
-    {
-      "source": "Independent",
-      "title": "All (well, some) of the things Trump and his team are still blaming Biden for",
-      "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-blames-biden-nvidia-measles-b3097125.html",
-      "date": "2026-12-05T15:07:08.000Z"
-    },
-    {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-      "date": "2026-12-05T14:54:37.000Z",
+      "title": "Police probe part of Lucy Letby investigation",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno",
+      "date": "2026-12-06T14:06:13.000Z",
       "source": "BBC"
     },
     {
-      "title": "Girl who died crossing Channel was 11 and Turkish",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo",
-      "date": "2026-12-05T13:37:00.000Z",
+      "title": "Business secretary warns against laws to slow AI development",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+      "date": "2026-12-06T13:49:15.000Z",
       "source": "BBC"
+    },
+    {
+      "title": "Two men arrested after girl dies crossing Channel",
+      "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro",
+      "date": "2026-12-06T13:48:30.000Z",
+      "source": "BBC"
+    },
+    {
+      "source": "Independent",
+      "title": "Reform at war again as Jenrick dismisses Yusuf’s tweet banning Meghan from UK",
+      "link": "https://www.independent.co.uk/news/uk/politics/reform-uk-meghan-markle-jenrick-policy-b3097543.html",
+      "date": "2026-12-06T13:43:12.000Z"
     }
   ],
   "latest": [
     {
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo",
-      "date": "2026-12-05T12:57:42.000Z"
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+      "date": "2026-12-06T00:28:18.000Z"
     },
     {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-      "date": "2026-12-05T10:59:40.000Z"
+      "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
+      "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o",
+      "date": "2026-12-06T00:19:34.000Z"
     },
     {
-      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
-      "date": "2026-12-05T08:53:14.000Z"
+      "title": "The games that made 2026 and the ones you might have missed",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+      "date": "2026-12-06T10:17:43.000Z"
     },
     {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
-      "date": "2026-12-05T08:54:40.000Z"
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+      "date": "2026-12-06T01:04:36.000Z"
     },
     {
-      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo",
-      "date": "2026-12-05T01:00:02.000Z"
+      "title": "Slopaganda, human and mogging - what we can read into the words of the year",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo",
+      "date": "2026-12-06T00:01:16.000Z"
     },
     {
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
-      "date": "2026-12-05T06:02:51.000Z"
+      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o",
+      "date": "2026-12-06T06:08:17.000Z"
     }
   ],
   "business": [
@@ -63,63 +63,63 @@
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-05T14:31:00.000Z",
+      "date": "2026-12-06T14:20:00.000Z",
+      "breaking": false
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "date": "2026-12-06T14:00:00.000Z",
+      "breaking": false
+    },
+    {
+      "source": "BBC Business",
+      "title": "Business secretary warns against laws to slow AI development",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+      "date": "2026-12-06T13:49:15.000Z",
       "breaking": false
     },
     {
       "source": "Investing.com",
-      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-      "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-      "date": "2026-12-05T14:30:21.000Z",
+      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+      "link": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
+      "date": "2026-12-06T13:00:21.000Z",
       "breaking": false
     },
     {
       "source": "CNBC",
-      "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "date": "2026-12-05T13:54:33.000Z",
-      "breaking": false
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "date": "2026-12-05T13:31:00.000Z",
-      "breaking": false
-    },
-    {
-      "source": "BBC Business",
-      "title": "Thousands of toys on offer from £1 at charity sale",
-      "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo",
-      "date": "2026-12-05T07:16:33.000Z",
+      "date": "2026-12-05T16:58:33.000Z",
       "breaking": false
     },
     {
       "source": "Cointelegraph",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-05T14:23:00.000Z",
-      "breaking": false
-    },
-    {
-      "source": "Investing.com",
-      "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
-      "link": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-      "date": "2026-12-05T14:07:45.000Z",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06T14:08:00.000Z",
       "breaking": false
     },
     {
       "source": "MarketWatch",
-      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-      "date": "2026-12-05T13:30:00.000Z",
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "date": "2026-12-06T13:00:00.000Z",
+      "breaking": false
+    },
+    {
+      "source": "Investing.com",
+      "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
+      "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+      "date": "2026-12-06T12:48:20.000Z",
       "breaking": false
     },
     {
       "source": "BBC Business",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-      "date": "2026-12-05T02:34:15.000Z",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+      "date": "2026-12-06T00:57:49.000Z",
       "breaking": false
     },
     {
@@ -130,54 +130,54 @@
       "breaking": false
     },
     {
-      "source": "Investing.com",
-      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-      "date": "2026-12-05T14:00:22.000Z",
+      "source": "Cointelegraph",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06T14:00:00.000Z",
       "breaking": false
     },
     {
-      "source": "MarketWatch",
-      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "date": "2026-12-05T13:24:00.000Z",
+      "source": "Investing.com",
+      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.33%",
+      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-033-5069620",
+      "date": "2026-12-06T12:45:03.000Z",
       "breaking": false
     }
   ],
   "trending": [
     {
-      "term": "Chesterfield Vs Cheltenham",
-      "traffic": "500+",
-      "title": "Chesterfield v Cheltenham Town: FA Cup stats & head-to-head",
-      "link": "https://www.bbc.co.uk/sport/football/live/cmn50190q7drt",
-      "source": "BBC"
+      "term": "Athletic Vs Real Madrid",
+      "traffic": "2000+",
+      "title": "Athletic - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy",
+      "link": "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html",
+      "source": "MARCA"
     },
     {
-      "term": "Shrewsbury Vs Burton",
-      "traffic": "500+",
-      "title": "Shrewsbury Town v Burton Albion: FA Cup stats & head-to-head",
-      "link": "https://www.bbc.co.uk/sport/football/live/cme39xe9201yt",
-      "source": "BBC"
+      "term": "Driver Of The Day",
+      "traffic": "2000+",
+      "title": "‘In tune’ Oscar Piastri takes positive steps after second straight F1 podium finish",
+      "link": "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026",
+      "source": "The Guardian"
     },
     {
-      "term": "Partick Thistle Vs Dunfermline Athletic",
-      "traffic": "200+",
-      "title": "Partick Thistle vs Dunfermline Athletic: Championship stats & head-to-head",
-      "link": "https://www.bbc.co.uk/sport/football/live/c5vg2kl2vym4t",
-      "source": "BBC"
+      "term": "Man City Punishment",
+      "traffic": "2000+",
+      "title": "Phil Foden out in the cold at Man City AND England as Maresca admits he's braced for January transfer exodus",
+      "link": "https://www.thesun.co.uk/sport/41272398/phil-foden-man-city-england-enzo-maresca-january-transfer/",
+      "source": "The Sun"
     },
     {
-      "term": "Aldershot Town Vs Forest Green",
-      "traffic": "200+",
-      "title": "Aldershot Town vs Forest Green Rovers: National League stats & head-to-head",
-      "link": "https://www.bbc.co.uk/sport/football/live/c6z0kxjk8ydnt",
-      "source": "BBC"
+      "term": "Jos Verstappen",
+      "traffic": "1000+",
+      "title": "Inside the F1 drivers' end-of-season dinner",
+      "link": "https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk",
+      "source": "Formula 1"
     },
     {
-      "term": "Yeovil Town Vs Hartlepool",
-      "traffic": "200+",
-      "title": "Yeovil Town vs Hartlepool United: National League stats & head-to-head",
-      "link": "https://www.bbc.co.uk/sport/football/live/cq4gnwynkjgnt",
+      "term": "Genoa Cfc Vs Torino Fc Standings",
+      "traffic": "1000+",
+      "title": "Genoa vs Torino: Italian Serie A stats & head-to-head",
+      "link": "https://www.bbc.co.uk/sport/football/live/c94gn488jmm4t",
       "source": "BBC"
     }
   ]
