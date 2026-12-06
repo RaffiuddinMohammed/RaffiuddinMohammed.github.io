@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T19:41:37.665Z",
+ "checked": "2026-12-06T20:11:37.314Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -898,8 +898,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -27.67,
    "lon": -48.55,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NJF",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "RAO",
