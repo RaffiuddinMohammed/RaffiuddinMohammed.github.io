@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T06:41:32.620Z",
+  "checked": "2026-12-06T07:11:37.928Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "On Call Engineers are Investigating",
+      "note": "Issue Preventing Account-Related Emails",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "On Call Engineers are Investigating",
+      "title": "Issue Preventing Account-Related Emails",
       "impact": "minor",
       "start": "2026-12-05T22:14:04.419-08:00",
       "end": null,
