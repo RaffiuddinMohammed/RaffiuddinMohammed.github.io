@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T22:11:35.044Z",
+ "checked": "2026-12-07T22:41:42.048Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -70,8 +70,8 @@
    "region": "Oceania",
    "lat": -37.01,
    "lon": 174.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ATH",
@@ -2608,8 +2608,8 @@
    "region": "Asia",
    "lat": 47.84,
    "lon": 106.77,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "VTE",
