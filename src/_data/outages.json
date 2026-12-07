@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T19:11:35.074Z",
+  "checked": "2026-12-07T19:41:37.195Z",
   "services": [
     {
       "name": "Akamai",
@@ -69,8 +69,8 @@
     },
     {
       "name": "GitHub",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "major",
+      "note": "Disruption with GitHub Actions",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Disruption with GitHub Actions",
+      "impact": "major",
+      "start": "2026-12-07T19:29:21.279Z",
+      "end": null,
+      "url": "https://stspg.io/cnznxb68y8n8"
+    },
     {
       "service": "Cloudflare",
       "title": "Degraded R2 download performance in Western North America",
