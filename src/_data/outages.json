@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T19:41:37.195Z",
+  "checked": "2026-12-07T20:11:34.380Z",
   "services": [
     {
       "name": "Akamai",
@@ -69,8 +69,8 @@
     },
     {
       "name": "GitHub",
-      "level": "major",
-      "note": "Disruption with GitHub Actions",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Disruption with GitHub Actions",
       "impact": "major",
       "start": "2026-12-07T19:29:21.279Z",
-      "end": null,
+      "end": "2026-12-07T20:09:21.968Z",
       "url": "https://stspg.io/cnznxb68y8n8"
     },
     {
