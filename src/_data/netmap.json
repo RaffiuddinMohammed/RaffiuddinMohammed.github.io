@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T09:41:37.538Z",
+ "checked": "2026-12-07T10:11:35.220Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -268,8 +268,8 @@
    "region": "Africa",
    "lat": -33.97,
    "lon": 18.6,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CNF",
@@ -691,8 +691,8 @@
    "region": "Africa",
    "lat": -26.14,
    "lon": 28.25,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KWI",
@@ -1393,8 +1393,8 @@
    "region": "North America",
    "lat": 33.94,
    "lon": -118.41,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MAD",
@@ -2203,8 +2203,8 @@
    "region": "North America",
    "lat": 37.36,
    "lon": -121.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SKG",
@@ -2230,8 +2230,8 @@
    "region": "North America",
    "lat": 52.17,
    "lon": -106.7,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OKA",
@@ -2266,8 +2266,8 @@
    "region": "North America",
    "lat": 47.45,
    "lon": -122.31,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "VIE",
