@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T21:11:44.087Z",
+  "checked": "2026-12-07T21:41:37.742Z",
   "services": [
     {
       "name": "Akamai",
@@ -81,8 +81,8 @@
     },
     {
       "name": "Microsoft 365",
-      "level": "ok",
-      "note": "All services operational",
+      "level": "minor",
+      "note": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
       "url": "https://status.cloud.microsoft"
     },
     {
@@ -141,6 +141,15 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Microsoft 365",
+      "title": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-07T21:41:37.742Z",
+      "end": null
+    },
     {
       "service": "Cloudflare",
       "title": "Stream Subscription Update Issue",
@@ -1831,6 +1840,15 @@
       "observed": true,
       "start": "2026-12-01T07:17:51.241Z",
       "end": "2026-12-02T02:11:36.271Z"
+    },
+    {
+      "service": "Microsoft 365",
+      "title": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-07T21:41:37.742Z",
+      "end": null
     }
   ]
 }
