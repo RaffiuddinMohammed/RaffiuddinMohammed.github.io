@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T12:11:35.659Z",
+ "checked": "2026-12-07T12:41:37.008Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1933,8 +1933,8 @@
    "region": "Europe",
    "lat": 59.8,
    "lon": 30.26,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PKX",
@@ -2374,8 +2374,8 @@
    "region": "Asia",
    "lat": 11.55,
    "lon": 104.84,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TLH",
