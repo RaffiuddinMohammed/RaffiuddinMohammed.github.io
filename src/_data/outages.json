@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T08:11:49.196Z",
+  "checked": "2026-12-07T08:41:34.115Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "major",
-      "note": "Elevated errors for multiple models",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.claude.com"
     },
     {
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "20 data centres degraded",
-      "stale": true
+      "note": "20 data centres degraded"
     },
     {
       "name": "Figma",
@@ -147,7 +146,7 @@
       "title": "Elevated errors for multiple models",
       "impact": "major",
       "start": "2026-12-07T07:30:15.950Z",
-      "end": null,
+      "end": "2026-12-07T08:21:35.527Z",
       "url": "https://stspg.io/cqvbn61lxbwh"
     },
     {
