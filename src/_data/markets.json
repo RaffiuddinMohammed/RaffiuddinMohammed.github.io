@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-06T14:31:18.430Z",
-  "headlineCount": 62,
+  "updated": "2026-12-07T17:14:02.748Z",
+  "headlineCount": 69,
   "sources": [
     {
       "name": "CNBC",
-      "count": 7
+      "count": 3
     },
     {
       "name": "Yahoo Finance",
-      "count": 25
+      "count": 36
     },
     {
       "name": "MarketWatch",
@@ -22,26 +22,30 @@
   "themes": [
     {
       "name": "Interest rates",
-      "count": 7
+      "count": 10
     },
     {
       "name": "AI and chips",
-      "count": 6
+      "count": 8
+    },
+    {
+      "name": "Inflation",
+      "count": 2
     },
     {
       "name": "Earnings",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Jobs",
       "count": 2
     },
     {
-      "name": "Inflation",
+      "name": "Trade and tariffs",
       "count": 1
     },
     {
-      "name": "Oil and energy",
+      "name": "Crypto",
       "count": 1
     },
     {
@@ -49,183 +53,179 @@
       "count": 1
     },
     {
-      "name": "Trade and tariffs",
-      "count": 0
-    },
-    {
-      "name": "Crypto",
+      "name": "Oil and energy",
       "count": 0
     }
   ],
   "mag7": [
     {
-      "name": "Nvidia",
+      "name": "Tesla",
       "count": 6
     },
     {
-      "name": "Amazon",
-      "count": 2
-    },
-    {
-      "name": "Tesla",
-      "count": 2
-    },
-    {
-      "name": "Apple",
-      "count": 1
-    },
-    {
-      "name": "Alphabet",
-      "count": 1
+      "name": "Nvidia",
+      "count": 3
     },
     {
       "name": "Meta",
       "count": 1
     },
     {
+      "name": "Apple",
+      "count": 0
+    },
+    {
       "name": "Microsoft",
+      "count": 0
+    },
+    {
+      "name": "Alphabet",
+      "count": 0
+    },
+    {
+      "name": "Amazon",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-      "link": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
-      "date": "2026-12-06T14:05:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Jim Cramer singles out one stock from Buffett's investing empire",
-      "link": "https://www.thestreet.com/investing/jim-cramer-berkshire-hathaway-stock?.tsrc=rss",
-      "date": "2026-12-06T14:03:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
-      "link": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
-      "date": "2026-12-06T14:00:26.000Z",
+      "title": "Belgium stocks lower at close of trade; BEL 20 down 0.47%",
+      "link": "https://www.investing.com/news/stock-market-news/belgium-stocks-lower-at-close-of-trade-bel-20-down-047-5071470",
+      "date": "2026-12-07T17:05:04.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-      "date": "2026-12-06T14:00:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That's a Warning for Tesla",
-      "link": "https://www.tikr.com/blog/jim-chanos-says-uber-trades-at-only-2x-revenues-about-what-waymo-is-worth-thats-a-warning-for-tesla?ref=yahoofinance&tlnk=yf-261206-hc4hc6hv&.tsrc=rss",
-      "date": "2026-12-06T13:51:06.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
-      "link": "https://www.tikr.com/blog/jeff-bezos-sold-amazon-stock-on-the-day-of-its-2026-high-his-stake-has-lost-26-billion-since?ref=yahoofinance&tlnk=yf-261206-vwcvm4gc&.tsrc=rss",
-      "date": "2026-12-06T13:51:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-      "date": "2026-12-06T13:48:52.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Billionaire Ron Baron's Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, SpaceX",
-      "link": "https://247wallst.com/investing/2026/12/06/billionaire-ron-barons-baron-capital-has-36-6-of-its-59-8-billion-stock-portfolio-in-one-stock-spacex/?.tsrc=rss",
-      "date": "2026-12-06T13:48:17.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Here's what a 10-share, £20k Stocks and Shares ISA earning £1,000+ of annual passive income could look like…",
-      "link": "https://www.twelfthmagpie.com/2026/12/06/heres-what-a-10-share-20k-stocks-and-shares-isa-earning-1000-of-annual-passive-income-could-look-like/?.tsrc=rss",
-      "date": "2026-12-06T13:36:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "What If You \"Only\" Earn the Stock Market's Average Return? You Could Still Get Rich. Here's the Math.",
-      "link": "https://www.fool.com/investing/2026/12/06/what-if-you-only-earn-the-stock-market-s-average-return-you-could-still-get-rich-here-s-the-math/?.tsrc=rss",
-      "date": "2026-12-06T13:31:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Prediction: Energy Transfer's Annual Distribution Will Be $6.10 (or More) Per Unit by 2030. Here's the Math.",
-      "link": "https://www.fool.com/investing/2026/12/06/prediction-energy-transfer-s-annual-distribution-will-be-usd6-10-or-more-per-unit-by-2030-here-s-the-math/?.tsrc=rss",
-      "date": "2026-12-06T13:22:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Apple's First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT's Kevin Roose. That's Upside for Apple's 4% Growth Forecast",
-      "link": "https://www.tikr.com/blog/apples-first-folding-iphone-is-an-insane-imperfect-device-says-nyts-kevin-roose-thats-upside-for-apples-4-growth-forecast?ref=yahoofinance&tlnk=yf-261206-6vqxgjc9&.tsrc=rss",
-      "date": "2026-12-06T13:20:27.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day' For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy'",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9td?.tsrc=rss",
-      "date": "2026-12-06T13:19:52.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
-      "link": "https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/?.tsrc=rss",
-      "date": "2026-12-06T13:10:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Micron Is “Pretty Much Out of Mobile NAND,” Says CEO Sanjay Mehrotra. That's Good News for Sandisk",
-      "link": "https://www.tikr.com/blog/micron-is-pretty-much-out-of-mobile-nand-says-ceo-sanjay-mehrotra-thats-good-news-for-sandisk?ref=yahoofinance&tlnk=yf-261206-gw24c8rv&.tsrc=rss",
-      "date": "2026-12-06T13:05:25.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
-      "link": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
-      "date": "2026-12-06T13:00:21.000Z",
+      "title": "Trivago stock rises after Meta's Muse AI agent integration",
+      "link": "https://www.investing.com/news/stock-market-news/trivago-stock-rises-after-metas-muse-ai-agent-integration-5071469",
+      "date": "2026-12-07T17:05:03.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen",
-      "link": "https://www.fool.com/investing/2026/12/06/here-s-when-betting-markets-expect-a-spacex-tesla-merger-to-happen/?.tsrc=rss",
-      "date": "2026-12-06T13:00:02.000Z",
+      "title": "The tool behind the CIA and FBI hacks was built to stop hackers",
+      "link": "https://www.thestreet.com/technology/artex-hacking-tool-built-to-stop-hackers-cia-fbi?.tsrc=rss",
+      "date": "2026-12-07T17:03:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
-      "link": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html?.tsrc=rss",
-      "date": "2026-12-06T13:00:00.000Z",
+      "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
+      "link": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html?.tsrc=rss",
+      "date": "2026-12-07T17:01:46.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Warren Buffett once said market volatility is ‘nothing' — how to ride the turbulence while growing your money",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-once-said-market-130000318.html?.tsrc=rss",
-      "date": "2026-12-06T13:00:00.000Z",
+      "title": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "date": "2026-12-07T17:00:51.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sweden stocks lower at close of trade; OMX Stockholm 30 down 0.07%",
+      "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-lower-at-close-of-trade-omx-stockholm-30-down-007-5071461",
+      "date": "2026-12-07T17:00:32.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Finland stocks lower at close of trade; OMX Helsinki 25 down 0.06%",
+      "link": "https://www.investing.com/news/stock-market-news/finland-stocks-lower-at-close-of-trade-omx-helsinki-25-down-006-5071454",
+      "date": "2026-12-07T17:00:04.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Linux Foundation Announces Intent to Launch Velox Foundation",
+      "link": "https://finance.yahoo.com/technology/ai/articles/linux-foundation-announces-intent-launch-170000814.html?.tsrc=rss",
+      "date": "2026-12-07T17:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "date": "2026-12-06T13:00:00.000Z",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "date": "2026-12-07T17:00:00.000Z",
       "source": "MarketWatch"
+    },
+    {
+      "title": "AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
+      "link": "https://beincrypto.com/ai-unwind-consumer-staples-dot-com/?.tsrc=rss",
+      "date": "2026-12-07T16:59:27.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Top Midday Stories: DOJ Investigating Alice Huang Over Possible Ties to China; Tesla and SpaceX End Merger Talks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-doj-investigating-165924322.html?.tsrc=rss",
+      "date": "2026-12-07T16:59:24.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Audi board unanimously backs $4 billion Georgia plant to offset U.S. tariffs",
+      "link": "https://www.investing.com/news/stock-market-news/audi-board-unanimously-backs-4-billion-georgia-plant-to-offset-us-tariffs-5071453",
+      "date": "2026-12-07T16:56:45.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Berkshire Hathaway (BRK-A) Leverages Fortress Balance Sheet for Opportunistic Investments",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-leverages-fortress-165616701.html?.tsrc=rss",
+      "date": "2026-12-07T16:56:16.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "US soldier faces trial on charges of gambling on Maduro ouster",
+      "link": "https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427",
+      "date": "2026-12-07T16:55:11.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Explainer-Why would the US government shut down?",
+      "link": "https://www.investing.com/news/economy-news/explainerwhy-would-the-us-government-shut-down-5071452",
+      "date": "2026-12-07T16:54:54.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bond investors brace for Fed hike, but some wonder if it's warranted",
+      "link": "https://www.investing.com/news/economy-news/bond-investors-brace-for-fed-hike-but-some-wonder-if-its-warranted-5071448",
+      "date": "2026-12-07T16:54:38.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic.",
+      "link": "https://finance.yahoo.com/m/adf17fee-fe54-386a-b88f-55554fb82bd2/the-fed-is-about-to-make-a.html?.tsrc=rss",
+      "date": "2026-12-07T16:53:38.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Rogers Communications (RCI) Completed Full Acquisition of Maple Leaf Sports & Entertainment",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rogers-communications-rci-completed-full-165258382.html?.tsrc=rss",
+      "date": "2026-12-07T16:52:58.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "How Much Upside Is Left In Accenture Stock?",
+      "link": "https://www.trefis.com/stock/acn/articles/631775/how-much-upside-is-left-in-accenture-stock/2026-12-07?.tsrc=rss",
+      "date": "2026-12-07T16:52:29.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "‘Good idea, no consensus on price': Why Elon Musk's plan to merge Tesla with SpaceX just fell apart, hitting both stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/good-idea-no-consensus-price-165000673.html?.tsrc=rss",
+      "date": "2026-12-07T16:50:00.000Z",
+      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-      "link": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
-      "date": "2026-12-06T14:05:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
-      "link": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
-      "date": "2026-12-06T14:00:26.000Z",
+      "title": "Belgium stocks lower at close of trade; BEL 20 down 0.47%",
+      "link": "https://www.investing.com/news/stock-market-news/belgium-stocks-lower-at-close-of-trade-bel-20-down-047-5071470",
+      "date": "2026-12-07T17:05:04.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-      "date": "2026-12-06T14:00:00.000Z",
+      "title": "AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
+      "link": "https://beincrypto.com/ai-unwind-consumer-staples-dot-com/?.tsrc=rss",
+      "date": "2026-12-07T16:59:27.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "date": "2026-12-07T16:00:00.000Z",
       "source": "MarketWatch"
     }
   ],

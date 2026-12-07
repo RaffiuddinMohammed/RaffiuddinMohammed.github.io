@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:31:54.785Z",
+  "updated": "2026-12-07T17:14:47.130Z",
   "days": [
     {
       "date": "2026-12-07",
@@ -10,7 +10,7 @@
         {
           "symbol": "TOL",
           "name": "Toll Brothers",
-          "cap": 13265481700,
+          "cap": 13412917200,
           "when": "after",
           "eps": "$4.88",
           "big": false,
@@ -18,24 +18,7 @@
           "capText": "$13B"
         }
       ],
-      "events": [
-        {
-          "country": "UK",
-          "what": "Retail sales",
-          "name": "BRC Retail Sales Monitor",
-          "time": "00:01",
-          "previous": "1.1%",
-          "consensus": "1.3%"
-        },
-        {
-          "country": "UK",
-          "what": "Central bank chief speaks",
-          "name": "BoE Gov Bailey Speaks",
-          "time": "09:15",
-          "previous": null,
-          "consensus": null
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-08",
@@ -46,27 +29,27 @@
         {
           "symbol": "BHP",
           "name": "BHP Group",
-          "cap": 192212287000,
+          "cap": 193096417000,
           "when": null,
           "eps": null,
           "big": true,
           "mag7": false,
-          "capText": "$192B"
+          "capText": "$193B"
         },
         {
           "symbol": "SNPS",
           "name": "Synopsys",
-          "cap": 81627628000,
+          "cap": 77890716000,
           "when": "after",
           "eps": "$3.09",
           "big": false,
           "mag7": false,
-          "capText": "$82B"
+          "capText": "$78B"
         },
         {
           "symbol": "AZO",
           "name": "AutoZone",
-          "cap": 50803556000,
+          "cap": 50632634000,
           "when": "before",
           "eps": "$36.06",
           "big": false,
@@ -76,37 +59,37 @@
         {
           "symbol": "SUNB",
           "name": "Sunbelt Rentals",
-          "cap": 34682499000,
+          "cap": 33662185500,
           "when": "before",
           "eps": "$1.16",
           "big": false,
           "mag7": false,
-          "capText": "$35B"
+          "capText": "$34B"
         },
         {
           "symbol": "CASY",
           "name": "Caseys General Stores",
-          "cap": 26263525400,
+          "cap": 26704459800,
           "when": "after",
           "eps": "$5.78",
           "big": false,
           "mag7": false,
-          "capText": "$26B"
+          "capText": "$27B"
         },
         {
           "symbol": "SAIL",
           "name": "SailPoint",
-          "cap": 15677233200,
+          "cap": 14997849100,
           "when": "before",
           "eps": "$0.08",
           "big": false,
           "mag7": false,
-          "capText": "$16B"
+          "capText": "$15B"
         },
         {
           "symbol": "GME",
           "name": "GameStop",
-          "cap": 12829460500,
+          "cap": 12713424900,
           "when": null,
           "eps": "$0.20",
           "big": false,
@@ -116,9 +99,9 @@
         {
           "symbol": "LULU",
           "name": "lululemon athletica",
-          "cap": 10890972200,
+          "cap": 10829726700,
           "when": "after",
-          "eps": "$0.98",
+          "eps": "$0.99",
           "big": false,
           "mag7": false,
           "capText": "$11B"
@@ -135,17 +118,17 @@
         {
           "symbol": "AVGO",
           "name": "Broadcom",
-          "cap": 1642510550000,
+          "cap": 1514099970000,
           "when": "after",
           "eps": "$3.45",
           "big": true,
           "mag7": false,
-          "capText": "$1.64T"
+          "capText": "$1.51T"
         },
         {
           "symbol": "ADBE",
           "name": "Adobe",
-          "cap": 84771652000,
+          "cap": 85079122000,
           "when": "after",
           "eps": "$5.11",
           "big": false,
@@ -173,42 +156,25 @@
         {
           "symbol": "COST",
           "name": "Costco Wholesale",
-          "cap": 485341856000,
+          "cap": 489675653000,
           "when": "after",
-          "eps": "$4.88",
+          "eps": "$4.90",
           "big": true,
           "mag7": false,
-          "capText": "$485B"
+          "capText": "$490B"
         },
         {
           "symbol": "CIEN",
           "name": "Ciena",
-          "cap": 41606623000,
+          "cap": 39424188000,
           "when": "before",
           "eps": "$1.77",
           "big": false,
           "mag7": false,
-          "capText": "$42B"
+          "capText": "$39B"
         }
       ],
-      "events": [
-        {
-          "country": "US",
-          "what": "Inflation (CPI)",
-          "name": "Core CPI",
-          "time": "13:30",
-          "previous": "0.3%",
-          "consensus": "0.2%"
-        },
-        {
-          "country": "US",
-          "what": "Weekly jobless claims",
-          "name": "Initial Jobless Claims",
-          "time": "13:30",
-          "previous": "181K",
-          "consensus": "193K"
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-11",
@@ -216,16 +182,7 @@
       "closed": null,
       "early": null,
       "earnings": [],
-      "events": [
-        {
-          "country": "UK",
-          "what": "GDP (economic growth)",
-          "name": "GDP",
-          "time": "07:00",
-          "previous": "0.2%",
-          "consensus": "0.1%"
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-14",
@@ -236,15 +193,51 @@
         {
           "symbol": "ORCL",
           "name": "Oracle",
-          "cap": 325626135000,
+          "cap": 294874743000,
           "when": "after",
           "eps": "$1.56",
           "big": true,
           "mag7": false,
-          "capText": "$326B"
+          "capText": "$295B"
         }
       ],
       "events": []
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Tue 15 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [
+        {
+          "symbol": "NDSN",
+          "name": "Nordson",
+          "cap": 18727798800,
+          "when": "after",
+          "eps": "$3.46",
+          "big": false,
+          "mag7": false,
+          "capText": "$19B"
+        }
+      ],
+      "events": [
+        {
+          "country": "UK",
+          "what": "Unemployment rate",
+          "name": "Unemployment Rate",
+          "time": "07:00",
+          "previous": "4.6%",
+          "consensus": null
+        },
+        {
+          "country": "US",
+          "what": "Producer prices (PPI)",
+          "name": "Core PPI",
+          "time": "13:30",
+          "previous": "5.0%",
+          "consensus": null
+        }
+      ]
     }
   ]
 }
