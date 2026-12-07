@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T10:41:34.038Z",
+  "checked": "2026-12-07T11:11:34.059Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to the United States",
+      "note": "Voice Call Failures and Post Dial Delay from Twilio Phone Numbers to T-Mobile United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to the United States",
+      "title": "Voice Call Failures and Post Dial Delay from Twilio Phone Numbers to T-Mobile United States",
       "impact": "minor",
       "start": "2026-12-06T23:22:30.989-08:00",
       "end": null,
