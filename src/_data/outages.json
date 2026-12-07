@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T15:41:38.684Z",
+  "checked": "2026-12-07T16:11:36.427Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Romania",
       "url": "https://status.twilio.com"
     },
     {
