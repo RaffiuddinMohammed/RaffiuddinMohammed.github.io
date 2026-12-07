@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T13:11:34.697Z",
+ "checked": "2026-12-07T13:41:34.829Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -52,8 +52,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 72.63,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ABQ",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -556,8 +556,8 @@
    "region": "Middle East",
    "lat": 36.24,
    "lon": 43.95,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "IXC",
@@ -655,8 +655,8 @@
    "region": "Africa",
    "lat": -17.93,
    "lon": 31.09,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JED",
@@ -673,8 +673,8 @@
    "region": "Oceania",
    "lat": -17.55,
    "lon": -149.61,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CLE",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -934,8 +934,8 @@
    "region": "Africa",
    "lat": -25.92,
    "lon": 32.57,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FUO",
@@ -1708,8 +1708,8 @@
    "region": "North America",
    "lat": 36.9,
    "lon": -76.2,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KHI",
@@ -2221,8 +2221,8 @@
    "region": "Asia",
    "lat": 21.09,
    "lon": 79.05,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YXE",
@@ -2248,8 +2248,8 @@
    "region": "Europe",
    "lat": 41.41,
    "lon": 19.72,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CAW",
@@ -2320,8 +2320,8 @@
    "region": "North America",
    "lat": 43.59,
    "lon": -96.74,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BGI",
@@ -2536,8 +2536,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -10.29,
    "lon": -48.36,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CVG",
@@ -2617,8 +2617,8 @@
    "region": "Asia",
    "lat": 17.99,
    "lon": 102.57,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KHN",
@@ -2923,8 +2923,8 @@
    "region": "Asia",
    "lat": 42.87,
    "lon": 74.59,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MLG",

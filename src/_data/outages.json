@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T13:11:34.036Z",
+  "checked": "2026-12-07T13:41:34.222Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+      "note": "Voice Call Failures and Post Dial Delay From a Subset of Twilio Phone Numbers to T-Mobile United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+      "impact": "minor",
+      "start": "2026-12-07T05:28:34.430-08:00",
+      "end": null,
+      "url": "https://stspg.io/b0jtf2vjtzkn"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to BSNL India",
@@ -167,7 +175,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures and Post Dial Delay from Twilio Phone Numbers to T-Mobile United States",
+      "title": "Voice Call Failures and Post Dial Delay From a Subset of Twilio Phone Numbers to T-Mobile United States",
       "impact": "minor",
       "start": "2026-12-06T23:22:30.989-08:00",
       "end": null,
@@ -977,14 +985,6 @@
       "start": "2026-11-28T07:30:21.011-08:00",
       "end": "2026-12-02T16:41:49.589-08:00",
       "url": "https://stspg.io/8gnhykvbr6sg"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
-      "impact": "minor",
-      "start": "2026-11-28T07:08:32.081-08:00",
-      "end": "2026-11-28T22:05:28.533-08:00",
-      "url": "https://stspg.io/c31gg6w2lqzz"
     },
     {
       "service": "Cloudflare",
