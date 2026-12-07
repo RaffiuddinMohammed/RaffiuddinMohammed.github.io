@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T16:11:37.211Z",
+ "checked": "2026-12-07T16:41:37.584Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASU",
@@ -1690,8 +1690,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -8.13,
    "lon": -34.92,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "OSL",
@@ -1771,8 +1771,8 @@
    "region": "Europe",
    "lat": 49.01,
    "lon": 2.55,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "OMA",
@@ -2203,8 +2203,8 @@
    "region": "North America",
    "lat": 37.36,
    "lon": -121.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SKG",
@@ -5077,6 +5077,18 @@
   }
  ],
  "history": [
+  {
+   "id": "sx0zydi694sa",
+   "provider": "Cloudflare",
+   "codes": [
+    "CDG"
+   ],
+   "title": "Cloudflare Network Interconnect Performance Issues",
+   "impact": "minor",
+   "start": "2026-12-07T16:12:55.371Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa"
+  },
   {
    "id": "hy3lj647bygg",
    "provider": "Cloudflare",
