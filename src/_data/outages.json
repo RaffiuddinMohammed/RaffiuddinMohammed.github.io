@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T17:41:34.816Z",
+  "checked": "2026-12-07T18:11:36.808Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Cloudflare Network Interconnect Performance Issues",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "name": "Dropbox",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Dropbox is not working as expected for some users",
       "url": "https://status.dropbox.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Romania",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,17 +136,25 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Under Maintenance",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
     {
+      "service": "Dropbox",
+      "title": "Dropbox is not working as expected for some users",
+      "impact": "minor",
+      "start": "2026-12-07T17:53:20.664Z",
+      "end": null,
+      "url": "https://stspg.io/h4n93dydh55g"
+    },
+    {
       "service": "Cloudflare",
       "title": "Cloudflare Network Interconnect Performance Issues",
       "impact": "minor",
       "start": "2026-12-07T16:12:55.372Z",
-      "end": null,
+      "end": "2026-12-07T18:06:01.612Z",
       "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa"
     },
     {

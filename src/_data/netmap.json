@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T17:41:35.711Z",
+ "checked": "2026-12-07T18:11:37.582Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ASU",
@@ -664,8 +664,8 @@
    "region": "Middle East",
    "lat": 21.68,
    "lon": 39.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PPT",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LIM",
@@ -1456,8 +1456,8 @@
    "region": "Asia",
    "lat": -6.13,
    "lon": 106.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "NQN",
@@ -1771,8 +1771,8 @@
    "region": "Europe",
    "lat": 49.01,
    "lon": 2.55,
-   "level": "minor",
-   "word": "Degraded"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OMA",
@@ -2500,8 +2500,8 @@
    "region": "Asia",
    "lat": 1.35,
    "lon": 103.99,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "YWG",
@@ -2554,8 +2554,8 @@
    "region": "Asia",
    "lat": 25.08,
    "lon": 121.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ARU",
@@ -5086,7 +5086,7 @@
    "title": "Cloudflare Network Interconnect Performance Issues",
    "impact": "minor",
    "start": "2026-12-07T16:12:55.371Z",
-   "end": null,
+   "end": "2026-12-07T18:06:01.612Z",
    "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa"
   },
   {
