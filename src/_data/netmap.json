@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T16:41:37.584Z",
+ "checked": "2026-12-07T17:11:35.146Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1312,8 +1312,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.02,
    "lon": -77.11,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LUX",
@@ -1690,8 +1690,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -8.13,
    "lon": -34.92,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OSL",
@@ -2302,8 +2302,8 @@
    "region": "Asia",
    "lat": 34.43,
    "lon": 135.24,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "VNO",
@@ -2455,8 +2455,8 @@
    "region": "Asia",
    "lat": 37.47,
    "lon": 126.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ZRH",
@@ -2599,8 +2599,8 @@
    "region": "Asia",
    "lat": 35.77,
    "lon": 140.39,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ULN",
