@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T22:41:36.393Z",
+ "checked": "2026-12-07T00:11:35.337Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -3451,7 +3451,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 38.94,
    "lon": -77.46
   },
@@ -3461,7 +3461,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 33.88,
    "lon": -84.3
   },
@@ -3471,7 +3471,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 42.36,
    "lon": -71.01
   },
@@ -3491,7 +3491,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 41.88,
    "lon": -87.63
   },
@@ -3511,7 +3511,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 40,
    "lon": -82.89
   },
@@ -3521,7 +3521,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 32.9,
    "lon": -97.04
   },
@@ -3531,7 +3531,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 39.86,
    "lon": -104.67
   },
@@ -3591,7 +3591,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 33.92,
    "lon": -118.33
   },
@@ -3601,7 +3601,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 34.2,
    "lon": -118.36
   },
@@ -3611,7 +3611,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 33.94,
    "lon": -118.41
   },
@@ -3631,7 +3631,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 25.8,
    "lon": -80.29
   },
@@ -3671,7 +3671,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 40.69,
    "lon": -74.17
   },
@@ -3681,7 +3681,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 40.71,
    "lon": -74.01
   },
@@ -3691,7 +3691,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 40.71,
    "lon": -74.01
   },
@@ -3741,7 +3741,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 37.36,
    "lon": -121.93
   },
@@ -3751,7 +3751,7 @@
    "region": "North America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 47.53,
    "lon": -122.3
   },
@@ -3791,7 +3791,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 52.31,
    "lon": 4.76
   },
@@ -3801,7 +3801,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 51.96,
    "lon": 4.44
   },
@@ -3811,7 +3811,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 52.36,
    "lon": 13.5
   },
@@ -3861,7 +3861,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 50.03,
    "lon": 8.56
   },
@@ -3891,7 +3891,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 51.51,
    "lon": -0.13
   },
@@ -3901,7 +3901,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 51.51,
    "lon": -0.13
   },
@@ -3951,7 +3951,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 40.49,
    "lon": -3.57
   },
@@ -3961,7 +3961,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 40.49,
    "lon": -3.46
   },
@@ -3981,7 +3981,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 43.44,
    "lon": 5.21
   },
@@ -4001,7 +4001,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 45.45,
    "lon": 9.28
   },
@@ -4031,7 +4031,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 48.35,
    "lon": 11.79
   },
@@ -4041,7 +4041,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 48.86,
    "lon": 2.35
   },
@@ -4061,7 +4061,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 42.7,
    "lon": 23.42
   },
@@ -4071,7 +4071,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 59.35,
    "lon": 17.94
   },
@@ -4091,7 +4091,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 48.11,
    "lon": 16.57
   },
@@ -4101,7 +4101,7 @@
    "region": "Mexico",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 20.62,
    "lon": -100.19
   },
@@ -4711,7 +4711,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 13.68,
    "lon": 100.75
   },
@@ -4781,7 +4781,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 1.36,
    "lon": 103.91
   },
@@ -4791,7 +4791,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 1.35,
    "lon": 103.99
   },
@@ -4801,7 +4801,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 35.68,
    "lon": 139.69
   },
@@ -4911,7 +4911,7 @@
    "region": "South America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 4.7,
    "lon": -74.15
   },
@@ -4931,7 +4931,7 @@
    "region": "South America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": -34.82,
    "lon": -58.54
   },
@@ -4961,7 +4961,7 @@
    "region": "South America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": -12.02,
    "lon": -77.11
   },
@@ -4971,7 +4971,7 @@
    "region": "South America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": -22.81,
    "lon": -43.25
   },
@@ -4981,7 +4981,7 @@
    "region": "South America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": -33.39,
    "lon": -70.79
   },
@@ -4991,7 +4991,7 @@
    "region": "South America",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": -23.43,
    "lon": -46.47
   },
