@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T17:23:05.760Z",
+  "checked": "2026-12-07T17:41:34.816Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "ok",
-      "note": "Elevated errors with ChatGPT conversations",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -178,7 +178,7 @@
       "title": "SMS Delivery Delays from Twilio to Airtel Nigeria",
       "impact": "minor",
       "start": "2026-12-07T03:42:22.437-08:00",
-      "end": null,
+      "end": "2026-12-07T09:41:14.720-08:00",
       "url": "https://stspg.io/nw3dgnssxp1j"
     },
     {
@@ -202,7 +202,7 @@
       "title": "Elevated errors with ChatGPT conversations",
       "impact": "minor",
       "start": "2026-12-07T02:58:56Z",
-      "end": null,
+      "end": "2026-12-07T17:33:52Z",
       "url": "https://status.openai.com"
     },
     {
