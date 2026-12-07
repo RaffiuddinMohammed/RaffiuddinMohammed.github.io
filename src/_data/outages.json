@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T23:11:35.892Z",
+  "checked": "2026-12-07T23:41:33.870Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Digi.Mobil Romania",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Failures from Twilio to Natcom Haiti",
+      "impact": "minor",
+      "start": "2026-12-07T15:23:43.106-08:00",
+      "end": null,
+      "url": "https://stspg.io/002c31kd7x44"
+    },
     {
       "service": "Microsoft 365",
       "title": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
