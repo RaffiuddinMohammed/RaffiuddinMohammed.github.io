@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T21:41:37.742Z",
+  "checked": "2026-12-07T22:11:34.377Z",
   "services": [
     {
       "name": "Akamai",
@@ -82,7 +82,7 @@
     {
       "name": "Microsoft 365",
       "level": "minor",
-      "note": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
+      "note": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
       "url": "https://status.cloud.microsoft"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Romania",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,12 +143,21 @@
   "incidents": [
     {
       "service": "Microsoft 365",
+      "title": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-07T22:11:34.377Z",
+      "end": null
+    },
+    {
+      "service": "Microsoft 365",
       "title": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
       "impact": "minor",
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-07T21:41:37.742Z",
-      "end": null
+      "end": "2026-12-07T22:11:34.377Z"
     },
     {
       "service": "Cloudflare",
@@ -1848,6 +1857,15 @@
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-07T21:41:37.742Z",
+      "end": "2026-12-07T22:11:34.377Z"
+    },
+    {
+      "service": "Microsoft 365",
+      "title": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-07T22:11:34.377Z",
       "end": null
     }
   ]
