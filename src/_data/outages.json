@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T20:41:38.078Z",
+  "checked": "2026-12-07T21:11:44.087Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Stream Subscription Update Issue",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Stream Subscription Update Issue",
       "impact": "minor",
       "start": "2026-12-07T20:20:41.362Z",
-      "end": null,
+      "end": "2026-12-07T21:01:10.008Z",
       "url": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1"
     },
     {
