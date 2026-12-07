@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T14:11:39.158Z",
+  "checked": "2026-12-07T14:41:34.241Z",
   "services": [
     {
       "name": "Akamai",
@@ -34,7 +34,7 @@
     {
       "name": "DigitalOcean",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Service Under Maintenance",
       "url": "https://status.digitalocean.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures and Post Dial Delay From a Subset of Twilio Phone Numbers to T-Mobile United States",
+      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
       "url": "https://status.twilio.com"
     },
     {
@@ -1795,14 +1795,6 @@
       "start": "2026-11-08T08:28:32.818Z",
       "end": "2026-11-08T08:54:43.667Z",
       "url": "https://stspg.io/3m3q1nwb142k"
-    },
-    {
-      "service": "npm",
-      "title": "Minor issues impacting package publish",
-      "impact": "minor",
-      "start": "2026-11-07T14:28:25.152Z",
-      "end": "2026-11-07T15:05:04.230Z",
-      "url": "https://stspg.io/tf64mpt4xjfv"
     }
   ],
   "tracked": [
