@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T15:11:37.915Z",
+ "checked": "2026-12-07T15:42:03.063Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -916,8 +916,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.78,
    "lon": -38.53,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GOT",
