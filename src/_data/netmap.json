@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T21:41:35.242Z",
+ "checked": "2026-12-08T22:11:37.334Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -97,8 +97,8 @@
    "region": "Africa",
    "lat": 36.69,
    "lon": 3.21,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ALA",
@@ -763,8 +763,8 @@
    "region": "Middle East",
    "lat": 26.27,
    "lon": 50.64,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KGL",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LIM",
@@ -1960,8 +1960,8 @@
    "region": "Africa",
    "lat": 36.28,
    "lon": 6.62,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GRU",
@@ -2500,8 +2500,8 @@
    "region": "Asia",
    "lat": 1.35,
    "lon": 103.99,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YWG",
@@ -2941,8 +2941,8 @@
    "region": "Asia",
    "lat": 31.52,
    "lon": 74.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CTU",
