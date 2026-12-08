@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T02:41:34.086Z",
+  "checked": "2026-12-08T03:11:36.292Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from Twilio to Natcom Haiti",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Romania",
       "url": "https://status.twilio.com"
     },
     {
