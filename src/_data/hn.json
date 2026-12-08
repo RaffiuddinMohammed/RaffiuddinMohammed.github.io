@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-08T15:27:14.358Z",
+  "updated": "2026-12-08T16:53:21.790Z",
   "stories": [
     {
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
       "discuss": "https://news.ycombinator.com/item?id=50798828",
-      "points": 1185,
-      "comments": 144,
+      "points": 1214,
+      "comments": 146,
       "domain": "news.ycombinator.com"
     },
     {
       "title": "Ten years ago I asked HN for help",
       "url": "https://news.ycombinator.com/item?id=50805617",
       "discuss": "https://news.ycombinator.com/item?id=50805617",
-      "points": 937,
-      "comments": 158,
+      "points": 1076,
+      "comments": 179,
       "domain": "news.ycombinator.com"
     },
     {
       "title": "Ask HN: Is learning a waste of time?",
       "url": "https://news.ycombinator.com/item?id=50797973",
       "discuss": "https://news.ycombinator.com/item?id=50797973",
-      "points": 878,
-      "comments": 766,
+      "points": 917,
+      "comments": 793,
       "domain": "news.ycombinator.com"
     },
     {
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "discuss": "https://news.ycombinator.com/item?id=50800677",
-      "points": 704,
-      "comments": 160,
+      "points": 723,
+      "comments": 167,
       "domain": "openwall.com"
     },
     {
       "title": "They are vibecoding in the field",
       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
       "discuss": "https://news.ycombinator.com/item?id=50797510",
-      "points": 639,
-      "comments": 339,
+      "points": 656,
+      "comments": 349,
       "domain": "fig.blue"
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "discuss": "https://news.ycombinator.com/item?id=50807594",
+      "points": 603,
+      "comments": 228,
+      "domain": "discuss.hashicorp.com"
     },
     {
       "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
       "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "discuss": "https://news.ycombinator.com/item?id=50802204",
-      "points": 515,
-      "comments": 487,
+      "points": 577,
+      "comments": 552,
       "domain": "twitter.com"
-    },
-    {
-      "title": "HashiCorp Has Been Breached",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "discuss": "https://news.ycombinator.com/item?id=50807594",
-      "points": 469,
-      "comments": 165,
-      "domain": "discuss.hashicorp.com"
-    },
-    {
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "url": "https://defyallchallenges.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50799160",
-      "points": 455,
-      "comments": 98,
-      "domain": "defyallchallenges.com"
     },
     {
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "discuss": "https://news.ycombinator.com/item?id=50796504",
-      "points": 438,
-      "comments": 390,
+      "points": 456,
+      "comments": 411,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "discuss": "https://news.ycombinator.com/item?id=50799662",
-      "points": 401,
-      "comments": 115,
-      "domain": "cohere.com"
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "discuss": "https://news.ycombinator.com/item?id=50800830",
+      "points": 342,
+      "comments": 113,
+      "domain": "orca.security"
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "discuss": "https://news.ycombinator.com/item?id=50803268",
+      "points": 332,
+      "comments": 195,
+      "domain": "techcrunch.com"
     }
   ],
-  "totalPoints": null,
-  "storyCount": 30
+  "totalPoints": 8469,
+  "storyCount": 29
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:26:32.333Z",
+  "updated": "2026-12-08T16:53:19.774Z",
   "headlineCount": 76,
   "sources": [
     {
@@ -22,11 +22,15 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 10
+      "count": 6
     },
     {
       "name": "Interest rates",
-      "count": 4
+      "count": 6
+    },
+    {
+      "name": "Crypto",
+      "count": 3
     },
     {
       "name": "Earnings",
@@ -45,10 +49,6 @@
       "count": 1
     },
     {
-      "name": "Crypto",
-      "count": 1
-    },
-    {
       "name": "Jobs",
       "count": 0
     },
@@ -60,11 +60,7 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 3
-    },
-    {
-      "name": "Tesla",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Microsoft",
@@ -85,148 +81,152 @@
     {
       "name": "Meta",
       "count": 0
+    },
+    {
+      "name": "Tesla",
+      "count": 0
     }
   ],
   "latest": [
     {
-      "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-      "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
-      "date": "2026-12-08T15:18:00.000Z",
-      "source": "MarketWatch"
+      "title": "UK Shares Edge Down Amid Retail Weakness; British American Tobacco Falls",
+      "link": "https://uk.finance.yahoo.com/news/uk-shares-edge-down-amid-164832157.html?.tsrc=rss",
+      "date": "2026-12-08T16:48:32.000Z",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "Exclusive: PACS Group CEO on sustaining growth, rebuilding trust and scaling up",
-      "link": "https://www.investing.com/news/stock-market-news/exclusive-pacs-group-ceo-on-sustaining-growth-rebuilding-trust-and-scaling-up-5074123",
-      "date": "2026-12-08T15:14:13.000Z",
+      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "date": "2026-12-08T16:48:19.000Z",
+      "source": "CNBC"
+    },
+    {
+      "title": "UK Tax Concerns and Brazil Online Gaming Ban Pulled Back Inspired Entertainment (INSE) in Q3",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/uk-tax-concerns-brazil-online-163736563.html?.tsrc=rss",
+      "date": "2026-12-08T16:37:36.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Do You Believe in the Growth Prospectus of Artesian Resources Corp. (ARTNA)?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/believe-growth-prospectus-artesian-resources-163550790.html?.tsrc=rss",
+      "date": "2026-12-08T16:35:50.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "GRAIL (GRAL): Positive FDA Advisory Committee Vote Brings GRAIL Galleri Test Closer to Approval",
+      "link": "https://finance.yahoo.com/healthcare/articles/grail-gral-positive-fda-advisory-163316612.html?.tsrc=rss",
+      "date": "2026-12-08T16:33:16.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Scott Galloway makes a grim prediction about Nvidia's leadership",
+      "link": "https://www.thestreet.com/investing/galloway-nvidia-jensen-huang-prediction?.tsrc=rss",
+      "date": "2026-12-08T16:33:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Jefferies cuts CSX, Canadian Pacific Kansas City to Hold, upgrades Landstar",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cuts-csx-canadian-pacific-163225678.html?.tsrc=rss",
+      "date": "2026-12-08T16:32:25.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Here's What Pulled Back Anterix (ATEX) in Q3",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pulled-back-anterix-atex-q3-163105721.html?.tsrc=rss",
+      "date": "2026-12-08T16:31:05.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Wall Street regulator charges 26 people and 8 entities in cross-border anti-fraud effort",
+      "link": "https://www.investing.com/news/stock-market-news/sec-charges-26-people-and-8-entities-in-crossborder-antifraud-effort-5074001",
+      "date": "2026-12-08T16:30:53.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.17%",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-017-5074119",
-      "date": "2026-12-08T15:10:04.000Z",
+      "title": "Factbox-Here are the Republicans emerging as potential 2028 presidential candidates",
+      "link": "https://www.investing.com/news/stock-market-news/factboxhere-are-the-republicans-emerging-as-potential-2028-presidential-candidates-5074264",
+      "date": "2026-12-08T16:30:42.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why is Space Exploration Technologies stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-climbing-today-93CH-5074110",
-      "date": "2026-12-08T15:06:45.000Z",
+      "title": "Denmark stocks lower at close of trade; OMX Copenhagen 20 down 0.15%",
+      "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-015-5074267",
+      "date": "2026-12-08T16:30:03.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
-      "link": "https://finance.yahoo.com/video/why-teslas-valuation-may-have-been-too-hard-to-price-for-a-spacex-merger-150640710.html?.tsrc=rss",
-      "date": "2026-12-08T15:06:40.000Z",
+      "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to “Block Several Super Micro Opportunities”",
+      "link": "https://www.tikr.com/blog/super-micro-sinks-7-as-nvidia-lawyer-testifies-it-was-able-to-block-several-super-micro-opportunities?ref=yahoofinance&tlnk=yf-261208-3pxxv6p7&.tsrc=rss",
+      "date": "2026-12-08T16:29:22.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Is Wall Street starting to lose faith in the memory chip trade?",
-      "link": "https://finance.yahoo.com/video/is-wall-street-starting-to-lose-faith-in-the-memory-chip-trade-150624305.html?.tsrc=rss",
-      "date": "2026-12-08T15:06:24.000Z",
+      "title": "‘I don't want to be presiding over a Financial Collapse': Trump defends pushing for Huang reinstatement. Was he right?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/don-t-want-presiding-over-162500751.html?.tsrc=rss",
+      "date": "2026-12-08T16:25:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features",
-      "link": "https://www.investing.com/news/stock-market-news/british-under16-social-media-ban-could-cover-200-platforms-but-offers-way-round-5073219",
-      "date": "2026-12-08T15:06:23.000Z",
+      "title": "Amazon, Microsoft ordered to comply with EU's Big Tech gatekeeper rules",
+      "link": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750",
+      "date": "2026-12-08T16:24:26.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why is International Business Machines stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-international-business-machines-stock-rallying-today-93CH-5074108",
-      "date": "2026-12-08T15:05:26.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Prediction: AMD Stock May Have More Upside Than Wall Street Expects",
-      "link": "https://247wallst.com/investing/2026/12/08/prediction-amd-stock-may-have-more-upside-than-wall-street-expects/?.tsrc=rss",
-      "date": "2026-12-08T15:04:54.000Z",
+      "title": "Why OpenAI could rebound after GPT-6.2",
+      "link": "https://finance.yahoo.com/video/why-openai-could-rebound-after-gpt-62-162403063.html?.tsrc=rss",
+      "date": "2026-12-08T16:24:03.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Why is Snowflake stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-surging-today-93CH-5074096",
-      "date": "2026-12-08T15:03:50.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cathie Wood makes a $7.8 million bet on SpaceX despite Tesla merger collapse",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-7-8-150331123.html?.tsrc=rss",
-      "date": "2026-12-08T15:03:31.000Z",
+      "title": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel's. But There Is a Cheaper Route",
+      "link": "https://www.tikr.com/blog/a-trump-admin-stake-in-nvidia-would-cost-far-more-than-intels-but-there-is-a-cheaper-route?ref=yahoofinance&tlnk=yf-261208-63p344xp&.tsrc=rss",
+      "date": "2026-12-08T16:23:45.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Lululemon earnings setup: low bar, weak technicals, and key levels to watch",
-      "link": "https://www.investing.com/news/stock-market-news/lululemon-earnings-setup-low-bar-weak-technicals-and-key-levels-to-watch-93CH-5074092",
-      "date": "2026-12-08T15:02:29.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Citi's Tyler Radke Still Sees $270 for Oracle Even After Cutting His Target. The Stock Is Up 2% After a 50% Tumble This Year. Here's What It Means for a 65-Year-Old With $100,000 in Oracle",
-      "link": "https://247wallst.com/investing/2026/12/08/citis-tyler-radke-still-sees-270-for-oracle-even-after-cutting-his-target-the-stock-is-up-2-after-a-50-tumble-this-year-heres-what-it-means-for-a-65-year-old-with-100000-in-oracle/?.tsrc=rss",
-      "date": "2026-12-08T15:02:15.000Z",
+      "title": "Sergey Brin's Alphabet Stake Has Lost $83 Billion Since May. Alphabet's Proxy Counts Only About Half of It",
+      "link": "https://www.tikr.com/blog/sergey-brins-alphabet-stake-has-lost-83-billion-since-may-alphabets-proxy-counts-only-about-half-of-it?ref=yahoofinance&tlnk=yf-261208-jvqv9p67&.tsrc=rss",
+      "date": "2026-12-08T16:23:40.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "date": "2026-12-08T15:01:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
-      "link": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
-      "date": "2026-12-08T15:01:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "The reason data center projects keep government NDAs secret",
-      "link": "https://finance.yahoo.com/video/the-reason-data-center-projects-keep-government-ndas-secret-150054869.html?.tsrc=rss",
-      "date": "2026-12-08T15:00:54.000Z",
+      "title": "Europe Is Pulling the Kill Switch on Chinese Imports",
+      "link": "https://app.moby.co/home/news/news-europe-is-pulling-the-kill-switch-on-chinese-imports?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "date": "2026-12-08T16:23:12.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Nvidia's top lawyer reveals why the company blocked certain Super Micro deals",
-      "link": "https://finance.yahoo.com/technology/articles/nvidias-top-lawyer-reveals-why-150027836.html?.tsrc=rss",
-      "date": "2026-12-08T15:00:27.000Z",
+      "title": "Netflix's Forward P/E Is 16x, 48% Below Its 5-Year Average of 32x. Is the Discount Earned?",
+      "link": "https://www.tikr.com/blog/netflixs-forward-p-e-is-16x-48-below-its-5-year-average-of-32x-is-the-discount-earned?ref=yahoofinance&tlnk=yf-261208-wc562fg3&.tsrc=rss",
+      "date": "2026-12-08T16:21:53.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Will the Stock Market Crash in 2027?",
-      "link": "https://www.fool.com/investing/2026/12/08/will-the-stock-market-crash-in-2027/?.tsrc=rss",
-      "date": "2026-12-08T15:00:01.000Z",
+      "title": "Opinion: 26x Earnings Would Put AMD Stock Back at $649. Its 5-Year Average Is 34x",
+      "link": "https://www.tikr.com/blog/opinion-26x-earnings-would-put-amd-stock-back-at-649-its-5-year-average-is-34x?ref=yahoofinance&tlnk=yf-261208-vrc6665v&.tsrc=rss",
+      "date": "2026-12-08T16:21:32.000Z",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "Bitwarden Announces General Availability of Privileged Controls to Secure Business-Critical Credentials and Reduce Overprivileged Access Risk",
-      "link": "https://finance.yahoo.com/technology/ai/articles/bitwarden-announces-general-availability-privileged-150000817.html?.tsrc=rss",
-      "date": "2026-12-08T15:00:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
-      "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
-      "date": "2026-12-08T15:00:00.000Z",
-      "source": "MarketWatch"
     }
   ],
   "featured": [
     {
-      "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-      "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
-      "date": "2026-12-08T15:18:00.000Z",
-      "source": "MarketWatch"
+      "title": "UK Shares Edge Down Amid Retail Weakness; British American Tobacco Falls",
+      "link": "https://uk.finance.yahoo.com/news/uk-shares-edge-down-amid-164832157.html?.tsrc=rss",
+      "date": "2026-12-08T16:48:32.000Z",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.17%",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-017-5074119",
-      "date": "2026-12-08T15:10:04.000Z",
+      "title": "Wall Street regulator charges 26 people and 8 entities in cross-border anti-fraud effort",
+      "link": "https://www.investing.com/news/stock-market-news/sec-charges-26-people-and-8-entities-in-crossborder-antifraud-effort-5074001",
+      "date": "2026-12-08T16:30:53.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
-      "link": "https://finance.yahoo.com/video/why-teslas-valuation-may-have-been-too-hard-to-price-for-a-spacex-merger-150640710.html?.tsrc=rss",
-      "date": "2026-12-08T15:06:40.000Z",
-      "source": "Yahoo Finance"
+      "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+      "date": "2026-12-08T16:18:00.000Z",
+      "source": "MarketWatch"
     }
   ],
   "yields": {

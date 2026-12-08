@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:32:24.565Z",
+  "updated": "2026-12-08T16:57:12.773Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -14296,11 +14296,11 @@
     },
     {
       "date": "2026-12-08",
-      "totalStories": 247,
+      "totalStories": 248,
       "sections": [
         {
           "name": "World",
-          "count": 20
+          "count": 21
         },
         {
           "name": "UK",
@@ -14308,19 +14308,19 @@
         },
         {
           "name": "Business",
-          "count": 15
+          "count": 14
         },
         {
           "name": "Politics",
-          "count": 11
+          "count": 12
         },
         {
           "name": "Science",
-          "count": 7
+          "count": 8
         },
         {
           "name": "Technology",
-          "count": 5
+          "count": 6
         },
         {
           "name": "Health",
@@ -14380,7 +14380,7 @@
               "title": "TRNSMT organisers axe Scotland's biggest music festival",
               "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
               "section": "UK",
-              "date": "2026-12-08T14:34:49.000Z"
+              "date": "2026-12-08T16:40:12.000Z"
             },
             {
               "title": "Seven key questions about the UK's social media ban for under-16s",
@@ -14412,11 +14412,11 @@
           "name": "United States",
           "lat": 39,
           "lon": -98,
-          "count": 8,
+          "count": 7,
           "bySection": {
             "World": 4,
             "Business": 1,
-            "Technology": 2,
+            "Technology": 1,
             "Health": 1
           },
           "stories": [
@@ -14523,6 +14523,37 @@
           ]
         },
         {
+          "name": "France",
+          "lat": 46,
+          "lon": 2,
+          "count": 3,
+          "bySection": {
+            "World": 1,
+            "Business": 1,
+            "Politics": 1
+          },
+          "stories": [
+            {
+              "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+              "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T15:16:32.000Z"
+            },
+            {
+              "title": "Moment French billionaire is slapped in the face as he arrives at court",
+              "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-08T02:05:35.000Z"
+            },
+            {
+              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+              "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-04T18:34:47.000Z"
+            }
+          ]
+        },
+        {
           "name": "India",
           "lat": 22,
           "lon": 79,
@@ -14549,30 +14580,6 @@
               "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
               "section": "Business",
               "date": "2026-11-30T00:20:52.000Z"
-            }
-          ]
-        },
-        {
-          "name": "France",
-          "lat": 46,
-          "lon": 2,
-          "count": 2,
-          "bySection": {
-            "Business": 1,
-            "Politics": 1
-          },
-          "stories": [
-            {
-              "title": "Moment French billionaire is slapped in the face as he arrives at court",
-              "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
-              "date": "2026-12-08T02:05:35.000Z"
-            },
-            {
-              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-              "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-              "section": "Politics",
-              "date": "2026-12-04T18:34:47.000Z"
             }
           ]
         },
@@ -14762,7 +14769,7 @@
               "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
               "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
               "section": "World",
-              "date": "2026-12-08T11:15:45.000Z"
+              "date": "2026-12-08T16:42:33.000Z"
             }
           ]
         },
@@ -14803,28 +14810,28 @@
       ],
       "topHeadlines": [
         {
-          "title": "Boy, 14, found guilty of murdering teenage girl stabbed multiple times",
-          "link": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "section": "Technology"
+        },
+        {
+          "title": "Men plead guilty to arson over mosque fire",
+          "link": "https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss",
           "section": "UK"
         },
         {
-          "title": "Lauren Laverne to step down as Desert Island Discs host",
-          "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
-          "section": "UK"
-        },
-        {
-          "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-          "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-          "section": "Business"
-        },
-        {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
           "section": "World"
         },
         {
           "title": "TRNSMT organisers axe Scotland's biggest music festival",
           "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Household levy being considered for BBC funding, minister confirms",
+          "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
           "section": "UK"
         }
       ],
@@ -14832,17 +14839,17 @@
         {
           "title": "Thank You HN: Six Years of Mathematics",
           "url": "https://news.ycombinator.com/item?id=50798828",
-          "points": 1185
+          "points": 1214
         },
         {
           "title": "Ten years ago I asked HN for help",
           "url": "https://news.ycombinator.com/item?id=50805617",
-          "points": 937
+          "points": 1076
         },
         {
           "title": "Ask HN: Is learning a waste of time?",
           "url": "https://news.ycombinator.com/item?id=50797973",
-          "points": 878
+          "points": 917
         }
       ]
     }
