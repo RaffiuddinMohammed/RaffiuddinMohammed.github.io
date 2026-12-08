@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T00:11:36.462Z",
+ "checked": "2026-12-08T00:41:47.088Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -43,8 +43,8 @@
    "region": "Africa",
    "lat": 5.61,
    "lon": -0.17,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMD",
@@ -1798,8 +1798,8 @@
    "region": "Asia",
    "lat": 22.65,
    "lon": 88.45,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SJO",

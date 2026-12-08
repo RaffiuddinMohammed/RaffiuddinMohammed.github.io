@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T00:11:33.926Z",
+  "checked": "2026-12-08T00:41:45.834Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Messaging Bulk Event Processing Issues",
+      "note": "SMS Delivery Failures from Twilio to Natcom Haiti",
       "url": "https://status.twilio.com"
     },
     {
