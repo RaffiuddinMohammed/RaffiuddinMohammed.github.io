@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T23:12:02.756Z",
+ "checked": "2026-12-08T23:31:29.635Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -106,8 +106,8 @@
    "region": "Europe",
    "lat": 43.35,
    "lon": 77.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LLK",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BLR",
@@ -5055,6 +5055,16 @@
    "upcoming": true,
    "codes": [],
    "url": "https://www.fastlystatus.com/incident/379022"
+  },
+  {
+   "title": "Upcoming change to post-quantum key exchange default for origin connections",
+   "kind": "Notice",
+   "when": "2026-12-08T23:15:00.000Z",
+   "upcoming": false,
+   "codes": [
+    "CDN"
+   ],
+   "url": "https://www.fastlystatus.com/incident/379026"
   },
   {
    "title": "Commit spend email sent in error",
