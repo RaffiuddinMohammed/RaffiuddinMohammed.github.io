@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T01:11:34.708Z",
+ "checked": "2026-12-08T01:41:34.635Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2140,8 +2140,8 @@
    "region": "North America",
    "lat": 32.73,
    "lon": -117.19,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "TLL",
