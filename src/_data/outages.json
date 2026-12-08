@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T18:41:36.586Z",
+  "checked": "2026-12-08T19:11:37.483Z",
   "services": [
     {
       "name": "Akamai",
@@ -51,8 +51,8 @@
     },
     {
       "name": "Dropbox",
-      "level": "minor",
-      "note": "Dropbox is not working as expected for some users",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.dropbox.com"
     },
     {
@@ -163,7 +163,7 @@
       "title": "Dropbox is not working as expected for some users",
       "impact": "minor",
       "start": "2026-12-08T18:00:12.119Z",
-      "end": null,
+      "end": "2026-12-08T19:05:09.715Z",
       "url": "https://stspg.io/3nkxmczlvvft"
     },
     {
