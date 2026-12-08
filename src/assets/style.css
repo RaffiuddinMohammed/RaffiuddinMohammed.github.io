@@ -1245,3 +1245,52 @@ a.side-project .data-tick-when { flex: 1 0 100%; margin: -4px 0 0; font-size: va
 
 /* two weights: 400 and 600 */
 b, strong, th { font-weight: 600; }
+
+/* ============================================================
+   One accent (Dec 2026)
+   Blue (--c1) is the only brand colour: primary buttons, links,
+   the active page and the headline. Everything else is neutral.
+   Status colours (ok / minor / major) and chart series keep
+   their colours, because they carry meaning.
+   ============================================================ */
+
+/* nav: neutral pills, blue only for the page you are on */
+.links a.pill:is(.n1, .n2, .n3, .n4, .n5, .n6) {
+  --c: var(--c1); --ink: var(--ink1); --deep: var(--deep1);
+  color: var(--text-2); border: 1px solid var(--border); background: transparent; box-shadow: none; }
+.links a.pill:is(.n1, .n2, .n3, .n4, .n5, .n6):is(:hover, :focus-visible) {
+  color: var(--text); background: var(--pill-hover); border-color: var(--border); box-shadow: none; }
+.links a.pill:is(.n1, .n2, .n3, .n4, .n5, .n6).active {
+  color: var(--ink1); background: color-mix(in oklch, var(--c1) 12%, transparent);
+  border-color: color-mix(in oklch, var(--c1) 35%, transparent); box-shadow: none; }
+
+/* role chips and the platform strip: neutral */
+.role-chips li { color: var(--text-2); border-color: var(--border); background: var(--surface); }
+.platforms { background: var(--border); box-shadow: none; }
+.platforms .pf-web, .platforms .pf-ios, .platforms .pf-and { color: var(--text); }
+.eyebrow .dot { background: var(--c1); }
+
+/* cards: no coloured tops or tints; links and numbers in the accent */
+.tint-1, .tint-2, .tint-3, .tint-4, .tint-5 { --c: var(--c1); --ink: var(--ink1); }
+.card[class*="tint-"] { border-top: 1px solid var(--border); background: var(--surface); }
+.dash .icon, .role-card .icon, .project .icon { background: color-mix(in oklch, var(--text) 6%, transparent); }
+
+/* numbered steps and the who-does-what table: one colour */
+.steps.colourful li { --c: var(--c1); }
+.raci tr td.own { --c: var(--c1); }
+
+/* one accent: the remaining UI chrome */
+.btn:not(.primary):hover, .footer .contact a:hover, .footer .contact button:hover, .mini-btn:hover { border-color: var(--c1); }
+.ranges button[aria-pressed="true"], .speed button[aria-pressed="true"] { background: var(--c1); }
+.mail-form { border-image: none; border-top-color: var(--c1); }
+.callout { border-left-color: var(--c1); background: color-mix(in oklch, var(--c1) 6%, transparent); }
+.globe-label.clickable:hover, .globe-label.clickable:focus-visible { border-color: var(--c1); box-shadow: 0 4px 14px color-mix(in oklch, var(--c1) 30%, transparent); }
+.gt-row input { accent-color: var(--c1); }
+.gp-x:hover { background: var(--c1); border-color: var(--c1); }
+.hero-globe { background: var(--surface); }
+.mk-fact { background: var(--surface); }
+.mk-fact b { color: var(--ink1); }
+.mk-fact:hover { border-color: var(--c1); }
+.globe-panel { border-top-color: var(--c1); }
+.demo-mini { background: var(--surface); }
+.fs-opt b::after { color: var(--text-2); background: transparent; border-color: var(--border); }
