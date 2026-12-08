@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T17:11:33.717Z",
+  "checked": "2026-12-08T17:41:35.535Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Access Configuration Update Delays",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Access Configuration Update Delays",
+      "impact": "minor",
+      "start": "2026-12-08T17:20:54.240Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
@@ -1333,14 +1341,6 @@
       "start": "2026-11-23T15:50:14Z",
       "end": "2026-11-23T16:38:46Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Workers API – Delayed or Inconsistent Responses",
-      "impact": "minor",
-      "start": "2026-11-23T13:52:11.144Z",
-      "end": "2026-11-24T21:35:41.514Z",
-      "url": "https://www.cloudflarestatus.com/incidents/00dp7cliyqqt"
     },
     {
       "service": "Claude",
