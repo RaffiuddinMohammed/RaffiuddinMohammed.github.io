@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T18:11:35.194Z",
+ "checked": "2026-12-08T18:41:37.680Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1141,8 +1141,8 @@
    "region": "North America",
    "lat": 29.98,
    "lon": -95.34,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "GYE",
@@ -5057,6 +5057,14 @@
    "url": "https://www.fastlystatus.com/incident/379022"
   },
   {
+   "title": "Commit spend email sent in error",
+   "kind": "Notice",
+   "when": "2026-12-08T17:56:00.000Z",
+   "upcoming": false,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/379025"
+  },
+  {
    "title": "[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)",
    "kind": "Notice",
    "when": "2026-10-20T01:18:00.000Z",
@@ -5077,6 +5085,18 @@
   }
  ],
  "history": [
+  {
+   "id": "nmqedpx9x5rc",
+   "provider": "Cloudflare",
+   "codes": [
+    "CNI"
+   ],
+   "title": "Unable to Change CNI Configuration",
+   "impact": "minor",
+   "start": "2026-12-08T18:14:10.138Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc"
+  },
   {
    "id": "fastly-379025",
    "provider": "Fastly",

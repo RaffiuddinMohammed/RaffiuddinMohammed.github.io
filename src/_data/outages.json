@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T18:11:34.493Z",
+  "checked": "2026-12-08T18:41:36.586Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Unable to Change CNI Configuration",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -57,9 +57,9 @@
     },
     {
       "name": "Fastly",
-      "level": "major",
+      "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "Commit spend email sent in error"
+      "note": "20 data centres degraded"
     },
     {
       "name": "Figma",
@@ -82,7 +82,7 @@
     {
       "name": "Microsoft 365",
       "level": "minor",
-      "note": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
+      "note": "Some users may be unable to send email messages to intended recipients through Outlook.com",
       "url": "https://status.cloud.microsoft"
     },
     {
@@ -142,21 +142,29 @@
   ],
   "incidents": [
     {
+      "service": "Microsoft 365",
+      "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-08T18:41:36.586Z",
+      "end": null
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Unable to Change CNI Configuration",
+      "impact": "minor",
+      "start": "2026-12-08T18:14:10.138Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc"
+    },
+    {
       "service": "Dropbox",
       "title": "Dropbox is not working as expected for some users",
       "impact": "minor",
       "start": "2026-12-08T18:00:12.119Z",
       "end": null,
       "url": "https://stspg.io/3nkxmczlvvft"
-    },
-    {
-      "service": "Fastly",
-      "title": "Commit spend email sent in error",
-      "impact": "major",
-      "start": "2026-12-08T17:56:00.000Z",
-      "end": null,
-      "endUnknown": false,
-      "url": "https://www.fastlystatus.com/incident/379025"
     },
     {
       "service": "Cloudflare",
@@ -1311,14 +1319,6 @@
       "url": "https://stspg.io/d5wbprv122kh"
     },
     {
-      "service": "Cloudflare",
-      "title": "Issues with Email Routing in France",
-      "impact": "minor",
-      "start": "2026-11-24T13:38:40.144Z",
-      "end": "2026-11-24T22:42:43.265Z",
-      "url": "https://www.cloudflarestatus.com/incidents/x5ma22sji8wi"
-    },
-    {
       "service": "Vercel",
       "title": "Errors when starting Sandboxes from private Container Registry images",
       "impact": "major",
@@ -1900,6 +1900,15 @@
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-07T23:11:35.892Z",
+      "end": null
+    },
+    {
+      "service": "Microsoft 365",
+      "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
+      "impact": "minor",
+      "url": "https://status.cloud.microsoft",
+      "observed": true,
+      "start": "2026-12-08T18:41:36.586Z",
       "end": null
     }
   ]
