@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T06:11:36.473Z",
+ "checked": "2026-12-08T06:41:37.045Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -961,8 +961,8 @@
    "region": "North America",
    "lat": 35.88,
    "lon": -78.79,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MBA",
@@ -1312,8 +1312,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.02,
    "lon": -77.11,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LUX",
@@ -1492,8 +1492,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.07,
    "lon": -79.38,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MEX",
@@ -2158,8 +2158,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -18.88,
    "lon": -48.23,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BOM",

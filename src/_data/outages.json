@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T06:11:35.688Z",
+  "checked": "2026-12-08T06:41:36.011Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Bulk Messaging Lifecycle Event Issues",
+      "note": "SMS Delivery Failures from Twilio to Natcom Haiti",
       "url": "https://status.twilio.com"
     },
     {
@@ -229,7 +229,7 @@
       "title": "Voice Call Failures from Twilio Phone Numbers to Romania",
       "impact": "minor",
       "start": "2026-12-07T06:41:14.657-08:00",
-      "end": null,
+      "end": "2026-12-07T22:13:02.677-08:00",
       "url": "https://stspg.io/5jy8z2wghdkn"
     },
     {
