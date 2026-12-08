@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T22:11:36.350Z",
+  "checked": "2026-12-08T22:41:39.598Z",
   "services": [
     {
       "name": "Akamai",
@@ -111,8 +111,8 @@
     },
     {
       "name": "Slack",
-      "level": "ok",
-      "note": "All services operational",
+      "level": "minor",
+      "note": "Hybrid Post-Quantum Encryption Updates",
       "url": "https://slack-status.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia",
+      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
       "url": "https://status.twilio.com"
     },
     {
@@ -142,11 +142,20 @@
   ],
   "incidents": [
     {
+      "service": "Slack",
+      "title": "Hybrid Post-Quantum Encryption Updates",
+      "impact": "minor",
+      "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+      "observed": true,
+      "start": "2026-12-08T22:41:39.598Z",
+      "end": null
+    },
+    {
       "service": "Twilio",
       "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia",
       "impact": "minor",
       "start": "2026-12-08T11:43:04.998-08:00",
-      "end": null,
+      "end": "2026-12-08T14:34:27.822-08:00",
       "url": "https://stspg.io/mbqytgtd9w2p"
     },
     {
@@ -1909,6 +1918,15 @@
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-08T18:41:36.586Z",
+      "end": null
+    },
+    {
+      "service": "Slack",
+      "title": "Hybrid Post-Quantum Encryption Updates",
+      "impact": "minor",
+      "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+      "observed": true,
+      "start": "2026-12-08T22:41:39.598Z",
       "end": null
     }
   ]
