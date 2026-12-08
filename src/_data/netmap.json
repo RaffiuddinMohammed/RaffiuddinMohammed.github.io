@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T13:41:34.009Z",
+ "checked": "2026-12-08T14:11:39.605Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BLR",
