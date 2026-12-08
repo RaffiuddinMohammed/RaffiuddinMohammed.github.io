@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T16:57:13.390Z",
+ "checked": "2026-12-08T17:11:34.424Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CFC",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RAO",
@@ -2194,8 +2194,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.26,
    "lon": -40.28,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SJC",
@@ -2302,8 +2302,8 @@
    "region": "Asia",
    "lat": 34.43,
    "lon": 135.24,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "VNO",
@@ -2455,8 +2455,8 @@
    "region": "Asia",
    "lat": 37.47,
    "lon": 126.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ZRH",
@@ -2599,8 +2599,8 @@
    "region": "Asia",
    "lat": 35.77,
    "lon": 140.39,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ULN",
