@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T09:11:32.739Z",
+  "checked": "2026-12-08T09:41:34.286Z",
   "services": [
     {
       "name": "Akamai",
@@ -117,8 +117,8 @@
     },
     {
       "name": "Stripe",
-      "level": "minor",
-      "note": "Elevated PromptPay errors",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.stripestatus.com"
     },
     {
