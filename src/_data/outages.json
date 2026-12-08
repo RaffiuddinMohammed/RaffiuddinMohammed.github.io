@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T07:41:36.434Z",
+  "checked": "2026-12-08T08:41:37.094Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated latency and 5xx errors in Auckland",
+      "impact": "minor",
+      "start": "2026-12-08T08:37:21.189Z",
+      "end": "2026-12-08T07:43:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/s2g82n3biqra"
+    },
     {
       "service": "OpenAI",
       "title": "Elevated errors with ChatGPT conversations",
@@ -1838,14 +1846,6 @@
       "start": "2026-11-08T10:36:05.481Z",
       "end": "2026-11-08T12:32:35.611Z",
       "url": "https://stspg.io/5yt31mfmyc6p"
-    },
-    {
-      "service": "Claude",
-      "title": "Degraded performance for Claude Fable 5.1",
-      "impact": "minor",
-      "start": "2026-11-08T08:28:32.818Z",
-      "end": "2026-11-08T08:54:43.667Z",
-      "url": "https://stspg.io/3m3q1nwb142k"
     }
   ],
   "tracked": [
