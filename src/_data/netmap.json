@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T06:41:37.045Z",
+ "checked": "2026-12-08T07:11:37.235Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -106,8 +106,8 @@
    "region": "Europe",
    "lat": 43.35,
    "lon": 77.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LLK",
@@ -133,8 +133,8 @@
    "region": "North America",
    "lat": 38.94,
    "lon": -77.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BNE",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ASU",
@@ -187,8 +187,8 @@
    "region": "North America",
    "lat": 33.64,
    "lon": -84.43,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BEG",
@@ -1312,8 +1312,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.02,
    "lon": -77.11,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LUX",
@@ -1519,8 +1519,8 @@
    "region": "North America",
    "lat": 25.8,
    "lon": -80.29,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MXP",
@@ -1663,8 +1663,8 @@
    "region": "North America",
    "lat": 40.69,
    "lon": -74.17,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LCA",
@@ -2896,8 +2896,8 @@
    "region": "Europe",
    "lat": 50.25,
    "lon": 57.2,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "TEN",
@@ -3031,8 +3031,8 @@
    "region": "Asia",
    "lat": 51.03,
    "lon": 71.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BDQ",

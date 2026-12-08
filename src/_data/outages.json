@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T06:41:36.011Z",
+  "checked": "2026-12-08T07:11:36.371Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations",
+      "impact": "minor",
+      "start": "2026-12-08T07:00:16Z",
+      "end": "2026-12-08T07:04:31Z",
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Twilio",
       "title": "Bulk Messaging Lifecycle Event Issues",
