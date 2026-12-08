@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T04:41:37.344Z",
+ "checked": "2026-12-08T05:11:40.672Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AMM",
@@ -52,8 +52,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 72.63,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ABQ",
@@ -88,8 +88,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -18.35,
    "lon": -70.34,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ALG",
@@ -178,8 +178,8 @@
    "region": "Africa",
    "lat": 36.83,
    "lon": 7.81,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ATL",
@@ -232,8 +232,8 @@
    "region": "Oceania",
    "lat": -35.31,
    "lon": 149.2,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BEL",
@@ -277,8 +277,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -19.64,
    "lon": -43.97,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BSR",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -304,8 +304,8 @@
    "region": "North America",
    "lat": 30.2,
    "lon": -97.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BEY",
@@ -331,8 +331,8 @@
    "region": "Asia",
    "lat": 13.48,
    "lon": 144.8,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BGR",
@@ -430,8 +430,8 @@
    "region": "Africa",
    "lat": -6.87,
    "lon": 39.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BSB",
@@ -556,8 +556,8 @@
    "region": "Middle East",
    "lat": 36.24,
    "lon": 43.95,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "IXC",
@@ -583,8 +583,8 @@
    "region": "Oceania",
    "lat": -33.95,
    "lon": 151.18,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KIV",
@@ -628,8 +628,8 @@
    "region": "Africa",
    "lat": -24.56,
    "lon": 25.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CPH",
@@ -646,8 +646,8 @@
    "region": "Asia",
    "lat": 12.99,
    "lon": 80.17,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HRE",
@@ -655,8 +655,8 @@
    "region": "Africa",
    "lat": -17.93,
    "lon": 31.09,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "JED",
@@ -664,8 +664,8 @@
    "region": "Middle East",
    "lat": 21.68,
    "lon": 39.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PPT",
@@ -673,8 +673,8 @@
    "region": "Oceania",
    "lat": -17.55,
    "lon": -149.61,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CLE",
@@ -727,8 +727,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -31.31,
    "lon": -64.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SUV",
@@ -835,8 +835,8 @@
    "region": "Africa",
    "lat": 6.58,
    "lon": 3.32,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CWB",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DTW",
@@ -934,8 +934,8 @@
    "region": "Africa",
    "lat": -25.92,
    "lon": 32.57,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "FUO",
@@ -1096,8 +1096,8 @@
    "region": "North America",
    "lat": 14.58,
    "lon": -90.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HNL",
@@ -1132,8 +1132,8 @@
    "region": "Middle East",
    "lat": 32.01,
    "lon": 34.89,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "IAH",
@@ -1276,8 +1276,8 @@
    "region": "Asia",
    "lat": 10.82,
    "lon": 106.65,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TUN",
@@ -1339,8 +1339,8 @@
    "region": "Africa",
    "lat": -4.39,
    "lon": 15.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LAS",
@@ -1357,8 +1357,8 @@
    "region": "Asia",
    "lat": 17.23,
    "lon": 78.43,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MAO",
@@ -1402,8 +1402,8 @@
    "region": "Europe",
    "lat": 40.49,
    "lon": -3.57,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MDE",
@@ -1627,8 +1627,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -0.13,
    "lon": -78.35,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MUC",
@@ -1645,8 +1645,8 @@
    "region": "Asia",
    "lat": 26.4,
    "lon": 80.41,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BNA",
@@ -1690,8 +1690,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -8.13,
    "lon": -34.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OSL",
@@ -1708,8 +1708,8 @@
    "region": "North America",
    "lat": 36.9,
    "lon": -76.2,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KHI",
@@ -1762,8 +1762,8 @@
    "region": "North America",
    "lat": 35.39,
    "lon": -97.6,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CDG",
@@ -1798,8 +1798,8 @@
    "region": "Asia",
    "lat": 22.65,
    "lon": 88.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SJO",
@@ -1951,8 +1951,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.23,
    "lon": -45.86,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CZL",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "QRO",
@@ -2005,8 +2005,8 @@
    "region": "North America",
    "lat": 37.51,
    "lon": -77.32,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SOD",
@@ -2032,8 +2032,8 @@
    "region": "Africa",
    "lat": -13.79,
    "lon": 33.78,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SOF",
@@ -2041,8 +2041,8 @@
    "region": "Europe",
    "lat": 42.7,
    "lon": 23.42,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MFM",
@@ -2131,8 +2131,8 @@
    "region": "Asia",
    "lat": 14.51,
    "lon": 121.02,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SAN",
@@ -2167,8 +2167,8 @@
    "region": "Asia",
    "lat": 19.09,
    "lon": 72.87,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TBS",
@@ -2221,8 +2221,8 @@
    "region": "Asia",
    "lat": 21.09,
    "lon": 79.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "YXE",
@@ -2248,8 +2248,8 @@
    "region": "Europe",
    "lat": 41.41,
    "lon": 19.72,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CAW",
@@ -2257,8 +2257,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -21.7,
    "lon": -41.3,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SEA",
@@ -2284,8 +2284,8 @@
    "region": "Asia",
    "lat": 28.56,
    "lon": 77.1,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "XAP",
@@ -2356,8 +2356,8 @@
    "region": "Asia",
    "lat": 25.59,
    "lon": 85.09,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "GND",
@@ -2365,8 +2365,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 12,
    "lon": -61.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "PNH",
@@ -2374,8 +2374,8 @@
    "region": "Asia",
    "lat": 11.55,
    "lon": 104.84,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TLH",
@@ -2536,8 +2536,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -10.29,
    "lon": -48.36,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CVG",
@@ -2572,8 +2572,8 @@
    "region": "North America",
    "lat": 25.78,
    "lon": -100.11,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "POS",
@@ -2923,8 +2923,8 @@
    "region": "Asia",
    "lat": 42.87,
    "lon": 74.59,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MLG",
@@ -2986,8 +2986,8 @@
    "region": "Asia",
    "lat": 20.25,
    "lon": 85.81,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LYA",
@@ -3031,8 +3031,8 @@
    "region": "Asia",
    "lat": 51.03,
    "lon": 71.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BDQ",
@@ -3112,8 +3112,8 @@
    "region": "Asia",
    "lat": 26.71,
    "lon": 92.78,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   }
  ],
  "cloudflareStale": false,
