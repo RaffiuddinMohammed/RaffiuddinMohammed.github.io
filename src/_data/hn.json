@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-07T17:14:48.554Z",
+  "updated": "2026-12-08T15:27:14.358Z",
   "stories": [
     {
-      "title": "Hardware design rules, covering schematic, PCB, power, firmware, and enclosure",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "discuss": "https://news.ycombinator.com/item?id=50753954",
-      "points": 487,
-      "comments": 145,
-      "domain": "predictabledesigns.com"
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "discuss": "https://news.ycombinator.com/item?id=50787397",
-      "points": 442,
-      "comments": 449,
-      "domain": "reuters.com"
-    },
-    {
-      "title": "RCE Exploit in TeamViewer",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "discuss": "https://news.ycombinator.com/item?id=50793983",
-      "points": 392,
-      "comments": 106,
-      "domain": "teamviewer.com"
-    },
-    {
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "url": "https://www.materia-ui.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50795676",
-      "points": 382,
-      "comments": 81,
-      "domain": "materia-ui.com"
-    },
-    {
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "discuss": "https://news.ycombinator.com/item?id=50793627",
-      "points": 333,
-      "comments": 110,
-      "domain": "jakobmaier.at"
-    },
-    {
-      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-      "url": "https://news.ycombinator.com/item?id=50795410",
-      "discuss": "https://news.ycombinator.com/item?id=50795410",
-      "points": 313,
-      "comments": 87,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "discuss": "https://news.ycombinator.com/item?id=50798828",
+      "points": 1185,
+      "comments": 144,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "discuss": "https://news.ycombinator.com/item?id=50790663",
-      "points": 284,
-      "comments": 182,
-      "domain": "github.com"
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "discuss": "https://news.ycombinator.com/item?id=50805617",
+      "points": 937,
+      "comments": 158,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "url": "https://wasmdroid.dev/",
-      "discuss": "https://news.ycombinator.com/item?id=50792971",
-      "points": 225,
-      "comments": 46,
-      "domain": "wasmdroid.dev"
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "discuss": "https://news.ycombinator.com/item?id=50797973",
+      "points": 878,
+      "comments": 766,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "discuss": "https://news.ycombinator.com/item?id=50790598",
-      "points": 220,
-      "comments": 180,
-      "domain": "lesswrong.com"
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "discuss": "https://news.ycombinator.com/item?id=50800677",
+      "points": 704,
+      "comments": 160,
+      "domain": "openwall.com"
     },
     {
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "discuss": "https://news.ycombinator.com/item?id=50792109",
-      "points": 187,
-      "comments": 55,
-      "domain": "vitalik.eth.limo"
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "discuss": "https://news.ycombinator.com/item?id=50797510",
+      "points": 639,
+      "comments": 339,
+      "domain": "fig.blue"
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "discuss": "https://news.ycombinator.com/item?id=50802204",
+      "points": 515,
+      "comments": 487,
+      "domain": "twitter.com"
+    },
+    {
+      "title": "HashiCorp Has Been Breached",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "discuss": "https://news.ycombinator.com/item?id=50807594",
+      "points": 469,
+      "comments": 165,
+      "domain": "discuss.hashicorp.com"
+    },
+    {
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "discuss": "https://news.ycombinator.com/item?id=50799160",
+      "points": 455,
+      "comments": 98,
+      "domain": "defyallchallenges.com"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "discuss": "https://news.ycombinator.com/item?id=50796504",
+      "points": 438,
+      "comments": 390,
+      "domain": "news.ycombinator.com"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "discuss": "https://news.ycombinator.com/item?id=50799662",
+      "points": 401,
+      "comments": 115,
+      "domain": "cohere.com"
     }
   ],
   "totalPoints": null,

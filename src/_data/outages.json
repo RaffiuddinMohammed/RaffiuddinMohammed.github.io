@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T15:11:37.751Z",
+  "checked": "2026-12-08T15:32:24.638Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
+      "note": "Issues with Twilio Console Invitations and Organization Domain Listing Pages",
       "url": "https://status.twilio.com"
     },
     {

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T15:11:39.129Z",
+ "checked": "2026-12-08T15:32:25.833Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -52,8 +52,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 72.63,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ABQ",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -673,8 +673,8 @@
    "region": "Oceania",
    "lat": -17.55,
    "lon": -149.61,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CLE",
@@ -1915,8 +1915,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.82,
    "lon": -49.41,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PDX",
@@ -2248,8 +2248,8 @@
    "region": "Europe",
    "lat": 41.41,
    "lon": 19.72,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CAW",
@@ -2536,8 +2536,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -10.29,
    "lon": -48.36,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CVG",

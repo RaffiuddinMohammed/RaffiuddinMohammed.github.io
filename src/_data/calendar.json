@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-07T17:14:47.130Z",
+  "updated": "2026-12-08T15:27:12.633Z",
   "days": [
-    {
-      "date": "2026-12-07",
-      "label": "Mon 7 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "TOL",
-          "name": "Toll Brothers",
-          "cap": 13412917200,
-          "when": "after",
-          "eps": "$4.88",
-          "big": false,
-          "mag7": false,
-          "capText": "$13B"
-        }
-      ],
-      "events": []
-    },
     {
       "date": "2026-12-08",
       "label": "Tue 8 Dec",
@@ -90,7 +71,7 @@
           "symbol": "GME",
           "name": "GameStop",
           "cap": 12713424900,
-          "when": null,
+          "when": "before",
           "eps": "$0.20",
           "big": false,
           "mag7": false,
@@ -168,13 +149,30 @@
           "name": "Ciena",
           "cap": 39424188000,
           "when": "before",
-          "eps": "$1.77",
+          "eps": "$1.76",
           "big": false,
           "mag7": false,
           "capText": "$39B"
         }
       ],
-      "events": []
+      "events": [
+        {
+          "country": "US",
+          "what": "Inflation (CPI)",
+          "name": "Core CPI",
+          "time": "13:30",
+          "previous": "0.3%",
+          "consensus": "0.2%"
+        },
+        {
+          "country": "US",
+          "what": "Weekly jobless claims",
+          "name": "Initial Jobless Claims",
+          "time": "13:30",
+          "previous": "181K",
+          "consensus": "193K"
+        }
+      ]
     },
     {
       "date": "2026-12-11",
@@ -182,7 +180,16 @@
       "closed": null,
       "early": null,
       "earnings": [],
-      "events": []
+      "events": [
+        {
+          "country": "UK",
+          "what": "GDP (economic growth)",
+          "name": "GDP",
+          "time": "07:00",
+          "previous": "0.2%",
+          "consensus": "0.1%"
+        }
+      ]
     },
     {
       "date": "2026-12-14",
@@ -234,7 +241,87 @@
           "what": "Producer prices (PPI)",
           "name": "Core PPI",
           "time": "13:30",
-          "previous": "5.0%",
+          "previous": "0.3%",
+          "consensus": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Wed 16 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [
+        {
+          "symbol": "JBL",
+          "name": "Jabil",
+          "cap": 24348313600,
+          "when": "before",
+          "eps": "$3.54",
+          "big": false,
+          "mag7": false,
+          "capText": "$24B"
+        },
+        {
+          "symbol": "LEN",
+          "name": "Lennar",
+          "cap": 18691821600,
+          "when": "after",
+          "eps": "$1.44",
+          "big": false,
+          "mag7": false,
+          "capText": "$19B"
+        },
+        {
+          "symbol": "TTC",
+          "name": "The Toro Company",
+          "cap": 10098689000,
+          "when": "before",
+          "eps": "$0.97",
+          "big": false,
+          "mag7": false,
+          "capText": "$10B"
+        }
+      ],
+      "events": [
+        {
+          "country": "UK",
+          "what": "Inflation (CPI)",
+          "name": "Core CPI",
+          "time": "07:00",
+          "previous": "2.8%",
+          "consensus": null
+        },
+        {
+          "country": "UK",
+          "what": "Producer prices (PPI)",
+          "name": "Core PPI Output",
+          "time": "07:00",
+          "previous": "2.9%",
+          "consensus": null
+        },
+        {
+          "country": "UK",
+          "what": "Business activity (PMI)",
+          "name": "S&P Global Composite PMI",
+          "time": "09:30",
+          "previous": "53.4",
+          "consensus": null
+        },
+        {
+          "country": "US",
+          "what": "Retail sales",
+          "name": "Core Retail Sales",
+          "time": "13:30",
+          "previous": "0.6%",
+          "consensus": null
+        },
+        {
+          "country": "US",
+          "what": "Business activity (PMI)",
+          "name": "S&P Global Composite PMI",
+          "time": "14:45",
+          "previous": "53.7",
           "consensus": null
         }
       ]

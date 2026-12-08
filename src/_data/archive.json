@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:23:05.707Z",
+  "updated": "2026-12-08T15:32:24.565Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -14291,6 +14291,558 @@
           "title": "RCE Exploit in TeamViewer",
           "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
           "points": 392
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "totalStories": 247,
+      "sections": [
+        {
+          "name": "World",
+          "count": 20
+        },
+        {
+          "name": "UK",
+          "count": 20
+        },
+        {
+          "name": "Business",
+          "count": 15
+        },
+        {
+          "name": "Politics",
+          "count": 11
+        },
+        {
+          "name": "Science",
+          "count": 7
+        },
+        {
+          "name": "Technology",
+          "count": 5
+        },
+        {
+          "name": "Health",
+          "count": 3
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 15
+        },
+        {
+          "word": "health",
+          "count": 10
+        },
+        {
+          "word": "tech",
+          "count": 10
+        },
+        {
+          "word": "deal",
+          "count": 7
+        },
+        {
+          "word": "government",
+          "count": 6
+        },
+        {
+          "word": "media",
+          "count": 6
+        },
+        {
+          "word": "nhs",
+          "count": 6
+        },
+        {
+          "word": "science",
+          "count": 6
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 33,
+          "bySection": {
+            "UK": 5,
+            "World": 1,
+            "Science": 7,
+            "Health": 4,
+            "Politics": 14,
+            "Business": 2
+          },
+          "stories": [
+            {
+              "title": "TRNSMT organisers axe Scotland's biggest music festival",
+              "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-08T14:34:49.000Z"
+            },
+            {
+              "title": "Seven key questions about the UK's social media ban for under-16s",
+              "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-08T09:59:39.000Z"
+            },
+            {
+              "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+              "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T08:09:19.000Z"
+            },
+            {
+              "title": "Why are data centres such a big deal in Scotland?",
+              "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-08T06:08:56.000Z"
+            },
+            {
+              "title": "From Swansea to Sweden - the Cinderella story of a Welsh woman who became a Nordic princess",
+              "link": "https://www.bbc.co.uk/news/articles/cr0qj9p57ddwo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-08T06:07:50.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 8,
+          "bySection": {
+            "World": 4,
+            "Business": 1,
+            "Technology": 2,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+              "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T12:18:11.000Z"
+            },
+            {
+              "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+              "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T09:21:13.000Z"
+            },
+            {
+              "title": "White House uses $300m in settlement funds for Trump's DC projects",
+              "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-07T20:59:09.000Z"
+            },
+            {
+              "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+              "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-07T10:47:52.000Z"
+            },
+            {
+              "title": "Watch: Destruction as tornadoes hit southern US states",
+              "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-06T21:27:27.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 4,
+          "bySection": {
+            "Politics": 4
+          },
+          "stories": [
+            {
+              "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+              "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-05T12:57:42.000Z"
+            },
+            {
+              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+              "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-04T18:34:47.000Z"
+            },
+            {
+              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-03T18:48:17.000Z"
+            },
+            {
+              "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+              "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-01T16:25:14.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Australia",
+          "lat": -25,
+          "lon": 134,
+          "count": 4,
+          "bySection": {
+            "World": 4
+          },
+          "stories": [
+            {
+              "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+              "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T11:35:44.000Z"
+            },
+            {
+              "title": "Indigenous deaths in custody jump to record level in Australia",
+              "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T02:28:45.000Z"
+            },
+            {
+              "title": "What do Australian teenagers think of the social media ban one year on?",
+              "link": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-07T11:51:28.000Z"
+            },
+            {
+              "title": "One year on from Bondi Beach shooting, Australia remembers",
+              "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-06T13:04:25.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 3,
+          "bySection": {
+            "Business": 2,
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "India to release bulk whisky held in trade tariff row",
+              "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-08T11:13:22.000Z"
+            },
+            {
+              "title": "India wants to be a chip powerhouse. What's standing in its way?",
+              "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-07T00:28:13.000Z"
+            },
+            {
+              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-30T00:20:52.000Z"
+            }
+          ]
+        },
+        {
+          "name": "France",
+          "lat": 46,
+          "lon": 2,
+          "count": 2,
+          "bySection": {
+            "Business": 1,
+            "Politics": 1
+          },
+          "stories": [
+            {
+              "title": "Moment French billionaire is slapped in the face as he arrives at court",
+              "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-08T02:05:35.000Z"
+            },
+            {
+              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+              "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-04T18:34:47.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
+          "count": 2,
+          "bySection": {
+            "World": 1,
+            "Politics": 1
+          },
+          "stories": [
+            {
+              "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+              "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T12:18:11.000Z"
+            },
+            {
+              "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+              "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-07T17:46:32.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "lat": 31,
+          "lon": 35,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "Israel is on the verge of a new government. What next?",
+              "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-07T19:41:02.000Z"
+            },
+            {
+              "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+              "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-06T22:51:59.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nigeria",
+          "lat": 9,
+          "lon": 8,
+          "count": 2,
+          "bySection": {
+            "World": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+              "link": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T02:51:57.000Z"
+            },
+            {
+              "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+              "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-12-07T11:52:50.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Germany",
+          "lat": 51,
+          "lon": 10,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Far right takes power in German state for first time since World War Two",
+              "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T15:00:06.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Belgium",
+          "lat": 50.5,
+          "lon": 4.5,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Belgian murderer swaps clothes with daughter to escape prison",
+              "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-07T17:08:23.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Sweden",
+          "lat": 62,
+          "lon": 15,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "From Swansea to Sweden - the Cinderella story of a Welsh woman who became a Nordic princess",
+              "link": "https://www.bbc.co.uk/news/articles/cr0qj9p57ddwo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-08T06:07:50.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Syria",
+          "lat": 35,
+          "lon": 38,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Two years after Assad, optimism gives way to realism in Syria",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T05:53:15.000Z"
+            }
+          ]
+        },
+        {
+          "name": "UAE",
+          "lat": 24,
+          "lon": 54,
+          "count": 1,
+          "bySection": {
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "Two British men freed after 18 years in Dubai prison",
+              "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-06T11:04:08.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ethiopia",
+          "lat": 9,
+          "lon": 40,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+              "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T11:15:45.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Kenya",
+          "lat": 0,
+          "lon": 38,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+              "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T09:21:13.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+              "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-08T10:17:17.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Boy, 14, found guilty of murdering teenage girl stabbed multiple times",
+          "link": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Lauren Laverne to step down as Desert Island Discs host",
+          "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+          "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+          "section": "Business"
+        },
+        {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
+          "title": "TRNSMT organisers axe Scotland's biggest music festival",
+          "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828",
+          "points": 1185
+        },
+        {
+          "title": "Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "points": 937
+        },
+        {
+          "title": "Ask HN: Is learning a waste of time?",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "points": 878
         }
       ]
     }
