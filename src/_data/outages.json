@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T05:41:33.884Z",
+  "checked": "2026-12-08T06:11:35.688Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+      "note": "Bulk Messaging Lifecycle Event Issues",
       "url": "https://status.twilio.com"
     },
     {
@@ -237,7 +237,7 @@
       "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
       "impact": "minor",
       "start": "2026-12-07T05:28:34.430-08:00",
-      "end": null,
+      "end": "2026-12-07T21:51:42.380-08:00",
       "url": "https://stspg.io/b0jtf2vjtzkn"
     },
     {
