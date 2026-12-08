@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T17:41:35.535Z",
+  "checked": "2026-12-08T18:11:34.493Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Access Configuration Update Delays",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -51,15 +51,15 @@
     },
     {
       "name": "Dropbox",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Dropbox is not working as expected for some users",
       "url": "https://status.dropbox.com"
     },
     {
       "name": "Fastly",
-      "level": "minor",
+      "level": "major",
       "url": "https://www.fastlystatus.com",
-      "note": "20 data centres degraded"
+      "note": "Commit spend email sent in error"
     },
     {
       "name": "Figma",
@@ -142,11 +142,28 @@
   ],
   "incidents": [
     {
+      "service": "Dropbox",
+      "title": "Dropbox is not working as expected for some users",
+      "impact": "minor",
+      "start": "2026-12-08T18:00:12.119Z",
+      "end": null,
+      "url": "https://stspg.io/3nkxmczlvvft"
+    },
+    {
+      "service": "Fastly",
+      "title": "Commit spend email sent in error",
+      "impact": "major",
+      "start": "2026-12-08T17:56:00.000Z",
+      "end": null,
+      "endUnknown": false,
+      "url": "https://www.fastlystatus.com/incident/379025"
+    },
+    {
       "service": "Cloudflare",
       "title": "Access Configuration Update Delays",
       "impact": "minor",
       "start": "2026-12-08T17:20:54.240Z",
-      "end": null,
+      "end": "2026-12-08T17:57:24.055Z",
       "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"
     },
     {
@@ -1156,15 +1173,6 @@
       "start": "2026-11-26T14:19:51.141Z",
       "end": "2026-11-26T18:07:04.835Z",
       "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq"
-    },
-    {
-      "service": "Fastly",
-      "title": "Impacted Performance in Sofia (SOF)",
-      "impact": "minor",
-      "start": "2026-11-26T12:14:00.000Z",
-      "end": "2026-11-26T12:14:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/379006"
     },
     {
       "service": "Cloudflare",

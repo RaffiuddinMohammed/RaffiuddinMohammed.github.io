@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T17:41:55.966Z",
+ "checked": "2026-12-08T18:11:35.194Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -241,8 +241,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -1.38,
    "lon": -48.48,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TXL",
@@ -259,8 +259,8 @@
    "region": "Asia",
    "lat": 13.68,
    "lon": 100.75,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CPT",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LIM",
@@ -2194,8 +2194,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.26,
    "lon": -40.28,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SJC",
@@ -2500,8 +2500,8 @@
    "region": "Asia",
    "lat": 1.35,
    "lon": 103.99,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "YWG",
@@ -2887,8 +2887,8 @@
    "region": "Asia",
    "lat": 1.49,
    "lon": 110.35,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AKX",
@@ -2932,8 +2932,8 @@
    "region": "Asia",
    "lat": -7.93,
    "lon": 112.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LHE",
@@ -5077,6 +5077,17 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379025",
+   "provider": "Fastly",
+   "codes": [],
+   "title": "Commit spend email sent in error",
+   "impact": "major",
+   "start": "2026-12-08T17:56:00.000Z",
+   "end": null,
+   "endUnknown": false,
+   "url": "https://www.fastlystatus.com/incident/379025"
+  },
   {
    "id": "s2g82n3biqra",
    "provider": "Cloudflare",
