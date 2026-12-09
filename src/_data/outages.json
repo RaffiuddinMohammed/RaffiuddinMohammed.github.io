@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T20:41:43.509Z",
+  "checked": "2026-12-09T21:11:35.997Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Cloudflare Dashboard issues in EU region",
+      "note": "Consumer WARP Errors",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -142,6 +142,14 @@
   ],
   "incidents": [
     {
+      "service": "Cloudflare",
+      "title": "Consumer WARP Errors",
+      "impact": "minor",
+      "start": "2026-12-09T21:06:25.570Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"
+    },
+    {
       "service": "Twilio",
       "title": "Portability Check Errors for US Port-in Numbers",
       "impact": "minor",
@@ -154,7 +162,7 @@
       "title": "Cloudflare Dashboard issues in EU region",
       "impact": "minor",
       "start": "2026-12-09T19:24:26.729Z",
-      "end": null,
+      "end": "2026-12-09T20:43:01.787Z",
       "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
     },
     {
@@ -1276,14 +1284,6 @@
       "start": "2026-11-25T20:08:42.535Z",
       "end": "2026-11-26T00:11:05.494Z",
       "url": "https://www.cloudflarestatus.com/incidents/ef6928vi0mic"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated R2 errors for buckets in APAC region",
-      "impact": "minor",
-      "start": "2026-11-25T16:50:45.239Z",
-      "end": "2026-11-25T20:03:49.798Z",
-      "url": "https://www.cloudflarestatus.com/incidents/2quqh864hxdi"
     },
     {
       "service": "OpenAI",

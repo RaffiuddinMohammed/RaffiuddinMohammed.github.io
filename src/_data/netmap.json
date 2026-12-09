@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T20:41:44.273Z",
+ "checked": "2026-12-09T21:11:37.082Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -826,8 +826,8 @@
    "region": "Asia",
    "lat": 7.18,
    "lon": 79.88,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LOS",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LIM",
@@ -1924,8 +1924,8 @@
    "region": "North America",
    "lat": 45.59,
    "lon": -122.6,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LED",
