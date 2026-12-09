@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T14:41:37.180Z",
+ "checked": "2026-12-09T15:11:36.804Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DTW",
@@ -1195,8 +1195,8 @@
    "region": "Africa",
    "lat": -20.43,
    "lon": 57.68,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "IND",
@@ -5116,6 +5116,18 @@
    "start": "2026-12-09T13:22:00.000Z",
    "end": "2026-12-09T13:51:00.000Z",
    "url": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5"
+  },
+  {
+   "id": "t434k4xonhkg",
+   "provider": "Cloudflare",
+   "codes": [
+    "LAX"
+   ],
+   "title": "Increased HTTP Errors from Los Angeles, USA",
+   "impact": "minor",
+   "start": "2026-12-09T12:12:00.000Z",
+   "end": "2026-12-09T14:12:00.000Z",
+   "url": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg"
   },
   {
    "id": "nmqedpx9x5rc",

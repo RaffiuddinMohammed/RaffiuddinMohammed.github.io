@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T14:41:36.150Z",
+  "checked": "2026-12-09T15:11:35.611Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Increased HTTP Errors from Los Angeles, USA",
+      "impact": "minor",
+      "start": "2026-12-09T14:44:29.210Z",
+      "end": "2026-12-09T14:12:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg"
+    },
     {
       "service": "Cloudflare",
       "title": "Increased HTTP Errors from Karachi, Pakistan",
@@ -1332,14 +1340,6 @@
       "start": "2026-11-24T13:00:00.000Z",
       "end": "2026-11-24T13:00:00.000Z",
       "url": "https://stspg.io/txm5qwd8t2p0"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Magic Transit Degraded Performance",
-      "impact": "major",
-      "start": "2026-11-24T11:29:22.902Z",
-      "end": "2026-11-25T08:16:26.220Z",
-      "url": "https://www.cloudflarestatus.com/incidents/no721jcnlrbh"
     },
     {
       "service": "Claude",
