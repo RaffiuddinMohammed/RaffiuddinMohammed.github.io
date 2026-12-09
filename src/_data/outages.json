@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T18:11:37.750Z",
+  "checked": "2026-12-09T18:41:36.388Z",
   "services": [
     {
       "name": "Akamai",
@@ -135,12 +135,28 @@
     },
     {
       "name": "Zoom",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Service Degradation Affecting A Subset of Users with ZoomMate",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
+      "impact": "minor",
+      "start": "2026-12-09T10:34:39.940-08:00",
+      "end": null,
+      "url": "https://stspg.io/9d72b8zl0lyg"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Increased HTTP Errors in Oran, Algeria",
+      "impact": "minor",
+      "start": "2026-12-09T18:25:09.989Z",
+      "end": "2026-12-09T18:12:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8"
+    },
     {
       "service": "Twilio",
       "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Chile",
@@ -1302,14 +1318,6 @@
       "url": "https://stspg.io/0ksyj3jq48yb"
     },
     {
-      "service": "Cloudflare",
-      "title": "Firewall Configuration Delay",
-      "impact": "minor",
-      "start": "2026-11-25T07:24:35.866Z",
-      "end": "2026-11-25T09:11:39.926Z",
-      "url": "https://www.cloudflarestatus.com/incidents/xufkpdtfdglk"
-    },
-    {
       "service": "GitHub",
       "title": "Disruption with Code Completions and Next Edit Suggestions",
       "impact": "major",
@@ -1813,14 +1821,6 @@
       "start": "2026-11-09T23:16:32.233Z",
       "end": "2026-11-10T00:05:52.345Z",
       "url": "https://stspg.io/t5gqmprtrdf2"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Actions and Checks API",
-      "impact": "major",
-      "start": "2026-11-09T18:12:37.242Z",
-      "end": "2026-11-09T18:59:32.565Z",
-      "url": "https://stspg.io/7yw63xl9ztrv"
     }
   ],
   "tracked": [
