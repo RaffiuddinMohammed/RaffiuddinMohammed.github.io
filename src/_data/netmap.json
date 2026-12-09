@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T13:11:37.726Z",
+ "checked": "2026-12-09T14:11:36.503Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1195,8 +1195,8 @@
    "region": "Africa",
    "lat": -20.43,
    "lon": 57.68,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "IND",
@@ -1393,8 +1393,8 @@
    "region": "North America",
    "lat": 33.94,
    "lon": -118.41,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MAD",
@@ -1564,8 +1564,8 @@
    "region": "North America",
    "lat": 44.88,
    "lon": -93.22,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "POA",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "RAO",
@@ -2203,8 +2203,8 @@
    "region": "North America",
    "lat": 37.36,
    "lon": -121.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SKG",
@@ -5095,6 +5095,18 @@
   }
  ],
  "history": [
+  {
+   "id": "b5j7tkb3urz5",
+   "provider": "Cloudflare",
+   "codes": [
+    "KHI"
+   ],
+   "title": "Increased HTTP Errors from Karachi, Pakistan",
+   "impact": "minor",
+   "start": "2026-12-09T13:22:00.000Z",
+   "end": "2026-12-09T13:51:00.000Z",
+   "url": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5"
+  },
   {
    "id": "nmqedpx9x5rc",
    "provider": "Cloudflare",

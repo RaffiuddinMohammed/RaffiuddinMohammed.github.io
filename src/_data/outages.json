@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T13:11:36.813Z",
+  "checked": "2026-12-09T14:11:35.307Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Increased HTTP Errors from Karachi, Pakistan",
+      "impact": "minor",
+      "start": "2026-12-09T14:03:26.250Z",
+      "end": "2026-12-09T13:51:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5"
+    },
     {
       "service": "Twilio",
       "title": "Legacy Marketing Campaigns Contact Data Issues",
@@ -1301,14 +1309,6 @@
       "start": "2026-11-25T07:24:35.866Z",
       "end": "2026-11-25T09:11:39.926Z",
       "url": "https://www.cloudflarestatus.com/incidents/xufkpdtfdglk"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated number of 5xx errors in Frankfurt",
-      "impact": "minor",
-      "start": "2026-11-25T03:03:35.203Z",
-      "end": "2026-11-25T02:45:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/lqojvojhdcjv"
     },
     {
       "service": "GitHub",
