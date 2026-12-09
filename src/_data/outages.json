@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T21:11:35.997Z",
+  "checked": "2026-12-09T21:41:35.818Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Consumer WARP Errors",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+      "note": "Portability Check Errors for US Port-in Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,18 +135,34 @@
     },
     {
       "name": "Zoom",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
     {
+      "service": "Zoom",
+      "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+      "impact": "minor",
+      "start": "2026-12-09T13:31:14.331-08:00",
+      "end": null,
+      "url": "https://stspg.io/dcdbh3ms7rfc"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Increased errors with Cloudflare Workers and Pages Uploads",
+      "impact": "minor",
+      "start": "2026-12-09T21:13:19.268Z",
+      "end": "2026-12-09T21:29:43.041Z",
+      "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"
+    },
+    {
       "service": "Cloudflare",
       "title": "Consumer WARP Errors",
       "impact": "minor",
       "start": "2026-12-09T21:06:25.570Z",
-      "end": null,
+      "end": "2026-12-09T21:15:39.245Z",
       "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"
     },
     {
@@ -1276,14 +1292,6 @@
       "start": "2026-11-25T23:06:54.830Z",
       "end": "2026-11-26T00:43:01.069Z",
       "url": "https://stspg.io/ywpzwl4yl621"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated R2 Latency",
-      "impact": "minor",
-      "start": "2026-11-25T20:08:42.535Z",
-      "end": "2026-11-26T00:11:05.494Z",
-      "url": "https://www.cloudflarestatus.com/incidents/ef6928vi0mic"
     },
     {
       "service": "OpenAI",
