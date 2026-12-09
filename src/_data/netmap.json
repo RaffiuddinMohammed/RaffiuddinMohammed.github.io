@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T11:41:37.499Z",
+ "checked": "2026-12-09T12:11:39.186Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUS",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DTW",
