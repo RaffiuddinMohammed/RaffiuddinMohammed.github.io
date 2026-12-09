@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T04:11:37.371Z",
+  "checked": "2026-12-09T05:11:34.069Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+      "note": "SMS SMPP API Failures Receiving Inbound Messages",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS SMPP API Failures Receiving Inbound Messages",
+      "impact": "minor",
+      "start": "2026-12-08T20:50:56.209-08:00",
+      "end": null,
+      "url": "https://stspg.io/tlp9qdv7zhyw"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
@@ -1036,14 +1044,6 @@
       "start": "2026-11-30T10:35:37.382-08:00",
       "end": "2026-12-01T01:07:19.047-08:00",
       "url": "https://stspg.io/9nd2fns7kj1h"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
-      "impact": "minor",
-      "start": "2026-11-30T10:12:01.720-08:00",
-      "end": "2026-11-30T20:28:54.540-08:00",
-      "url": "https://stspg.io/v0xpv34hk838"
     },
     {
       "service": "Fastly",
