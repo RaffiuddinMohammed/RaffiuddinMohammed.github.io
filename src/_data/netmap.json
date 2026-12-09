@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T22:11:37.105Z",
+ "checked": "2026-12-09T22:41:37.651Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1294,8 +1294,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -7.22,
    "lon": -39.27,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HKG",
