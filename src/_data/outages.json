@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T08:41:35.280Z",
+  "checked": "2026-12-09T09:11:35.584Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Legacy Marketing Campaigns Issues",
+      "note": "Legacy Marketing Campaigns Contact Data Issues",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "Legacy Marketing Campaigns Issues",
+      "title": "Legacy Marketing Campaigns Contact Data Issues",
       "impact": "minor",
       "start": "2026-12-09T00:27:42.540-08:00",
       "end": null,
