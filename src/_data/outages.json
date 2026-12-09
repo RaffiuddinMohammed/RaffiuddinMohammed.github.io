@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T05:41:44.861Z",
+  "checked": "2026-12-09T06:11:34.461Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS SMPP API Inbound Message Failures",
+      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,10 +143,10 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS SMPP API Inbound Message Failures",
+      "title": "SMPP API Inbound Message Failures",
       "impact": "minor",
       "start": "2026-12-08T20:50:56.209-08:00",
-      "end": null,
+      "end": "2026-12-08T21:44:09.372-08:00",
       "url": "https://stspg.io/tlp9qdv7zhyw"
     },
     {
@@ -1846,14 +1846,6 @@
       "start": "2026-11-09T10:00:35.232Z",
       "end": "2026-11-09T11:50:35.774Z",
       "url": "https://stspg.io/4vdghm7tycm4"
-    },
-    {
-      "service": "GitHub",
-      "title": "Increased timeouts due to surge in anonymous users",
-      "impact": "minor",
-      "start": "2026-11-09T05:59:07.851Z",
-      "end": "2026-11-09T09:09:56.174Z",
-      "url": "https://stspg.io/jztczfplj6yb"
     }
   ],
   "tracked": [
