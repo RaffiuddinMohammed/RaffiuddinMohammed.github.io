@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T05:11:34.069Z",
+  "checked": "2026-12-09T05:41:44.861Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS SMPP API Failures Receiving Inbound Messages",
+      "note": "SMS SMPP API Inbound Message Failures",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS SMPP API Failures Receiving Inbound Messages",
+      "title": "SMS SMPP API Inbound Message Failures",
       "impact": "minor",
       "start": "2026-12-08T20:50:56.209-08:00",
       "end": null,
