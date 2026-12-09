@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T07:11:36.091Z",
+ "checked": "2026-12-09T07:57:13.728Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -286,8 +286,8 @@
    "region": "Middle East",
    "lat": 30.55,
    "lon": 47.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CHC",
@@ -952,8 +952,8 @@
    "region": "Middle East",
    "lat": 30.94,
    "lon": 46.09,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "RDU",
@@ -1627,8 +1627,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -0.13,
    "lon": -78.35,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MUC",
@@ -1735,8 +1735,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -22.81,
    "lon": -43.25,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KTM",
@@ -3076,8 +3076,8 @@
    "region": "Asia",
    "lat": 38.54,
    "lon": 68.82,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LUH",
