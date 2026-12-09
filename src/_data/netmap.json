@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T23:41:34.873Z",
+ "checked": "2026-12-09T00:11:38.342Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -520,8 +520,8 @@
    "region": "Europe",
    "lat": 47.43,
    "lon": 19.26,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DUR",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -1771,8 +1771,8 @@
    "region": "Europe",
    "lat": 49.01,
    "lon": 2.55,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OMA",
@@ -3499,8 +3499,8 @@
    "code": "ORD",
    "name": "Chicago",
    "region": "North America",
-   "level": "maint",
-   "word": "Maintenance",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 41.88,
    "lon": -87.63
@@ -4169,8 +4169,8 @@
    "code": "QAW",
    "name": "Asansol",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 23.68,
    "lon": 86.98
@@ -4199,8 +4199,8 @@
    "code": "QAJ",
    "name": "Berhampur",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 19.31,
    "lon": 84.79
@@ -4249,8 +4249,8 @@
    "code": "QAL",
    "name": "Chandigarh",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 30.73,
    "lon": 76.78
@@ -4279,8 +4279,8 @@
    "code": "QAG",
    "name": "Delhi",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 28.61,
    "lon": 77.21
@@ -4289,8 +4289,8 @@
    "code": "HDO",
    "name": "Delhi-Vikaspuri",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 28.71,
    "lon": 77.36
@@ -4299,8 +4299,8 @@
    "code": "QAM",
    "name": "Dhanbad",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 23.8,
    "lon": 86.43
@@ -4309,8 +4309,8 @@
    "code": "QAX",
    "name": "Guwahati",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 26.14,
    "lon": 91.74
@@ -4319,8 +4319,8 @@
    "code": "QAC",
    "name": "Howrah",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 22.59,
    "lon": 88.31
@@ -4379,8 +4379,8 @@
    "code": "KNU",
    "name": "Kanpur",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 26.4,
    "lon": 80.41
@@ -4409,8 +4409,8 @@
    "code": "QAR",
    "name": "Kolkata",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 22.57,
    "lon": 88.36
@@ -4439,8 +4439,8 @@
    "code": "QAZ",
    "name": "Lucknow",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 26.85,
    "lon": 80.95
@@ -4469,8 +4469,8 @@
    "code": "QAD",
    "name": "Meerut",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 28.98,
    "lon": 77.71
@@ -4529,8 +4529,8 @@
    "code": "QBD",
    "name": "Noida",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 28.54,
    "lon": 77.39
@@ -4539,8 +4539,8 @@
    "code": "QBE",
    "name": "Patna",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 25.59,
    "lon": 85.14
@@ -4549,8 +4549,8 @@
    "code": "IXD",
    "name": "Prayagraj",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 25.44,
    "lon": 81.73
@@ -4579,8 +4579,8 @@
    "code": "IXR",
    "name": "Ranchi",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 23.31,
    "lon": 85.32
@@ -4609,8 +4609,8 @@
    "code": "SHL",
    "name": "Shillong",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 25.7,
    "lon": 91.98
@@ -4619,8 +4619,8 @@
    "code": "QBF",
    "name": "Shimla",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 31.1,
    "lon": 77.17
@@ -4629,8 +4629,8 @@
    "code": "IXB",
    "name": "Siliguri",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 26.68,
    "lon": 88.33
@@ -4669,8 +4669,8 @@
    "code": "VNS",
    "name": "Varanasi",
    "region": "India",
-   "level": "minor",
-   "word": "monitoring",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 25.45,
    "lon": 82.86
@@ -5104,7 +5104,7 @@
    "title": "Unable to Change CNI Configuration",
    "impact": "minor",
    "start": "2026-12-08T18:14:10.138Z",
-   "end": null,
+   "end": "2026-12-09T00:07:10.954Z",
    "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc"
   },
   {
