@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T16:53:19.774Z",
-  "headlineCount": 76,
+  "updated": "2026-12-09T19:06:24.676Z",
+  "headlineCount": 79,
   "sources": [
     {
       "name": "CNBC",
-      "count": 7
+      "count": 11
     },
     {
       "name": "Yahoo Finance",
-      "count": 39
+      "count": 38
     },
     {
       "name": "MarketWatch",
@@ -21,28 +21,20 @@
   ],
   "themes": [
     {
-      "name": "AI and chips",
-      "count": 6
-    },
-    {
       "name": "Interest rates",
-      "count": 6
+      "count": 16
     },
     {
-      "name": "Crypto",
+      "name": "AI and chips",
+      "count": 10
+    },
+    {
+      "name": "Inflation",
       "count": 3
     },
     {
       "name": "Earnings",
-      "count": 2
-    },
-    {
-      "name": "Oil and energy",
-      "count": 2
-    },
-    {
-      "name": "Inflation",
-      "count": 1
+      "count": 3
     },
     {
       "name": "Trade and tariffs",
@@ -50,29 +42,37 @@
     },
     {
       "name": "Jobs",
-      "count": 0
+      "count": 1
+    },
+    {
+      "name": "Crypto",
+      "count": 1
     },
     {
       "name": "Housing",
+      "count": 1
+    },
+    {
+      "name": "Oil and energy",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 4
+      "count": 6
+    },
+    {
+      "name": "Alphabet",
+      "count": 3
     },
     {
       "name": "Microsoft",
       "count": 2
     },
     {
-      "name": "Alphabet",
-      "count": 1
-    },
-    {
       "name": "Amazon",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Apple",
@@ -89,153 +89,153 @@
   ],
   "latest": [
     {
-      "title": "UK Shares Edge Down Amid Retail Weakness; British American Tobacco Falls",
-      "link": "https://uk.finance.yahoo.com/news/uk-shares-edge-down-amid-164832157.html?.tsrc=rss",
-      "date": "2026-12-08T16:48:32.000Z",
+      "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
+      "link": "https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
+      "date": "2026-12-09T18:47:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "date": "2026-12-08T16:48:19.000Z",
-      "source": "CNBC"
-    },
-    {
-      "title": "UK Tax Concerns and Brazil Online Gaming Ban Pulled Back Inspired Entertainment (INSE) in Q3",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/uk-tax-concerns-brazil-online-163736563.html?.tsrc=rss",
-      "date": "2026-12-08T16:37:36.000Z",
+      "title": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
+      "date": "2026-12-09T18:46:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Do You Believe in the Growth Prospectus of Artesian Resources Corp. (ARTNA)?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/believe-growth-prospectus-artesian-resources-163550790.html?.tsrc=rss",
-      "date": "2026-12-08T16:35:50.000Z",
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "date": "2026-12-09T18:46:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Non-AI companies cashing in on AI productivity: 'We're already seeing it'",
+      "link": "https://finance.yahoo.com/video/non-ai-companies-cashing-in-on-ai-productivity-were-already-seeing-it-185046942.html?.tsrc=rss",
+      "date": "2026-12-09T18:44:04.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "GRAIL (GRAL): Positive FDA Advisory Committee Vote Brings GRAIL Galleri Test Closer to Approval",
-      "link": "https://finance.yahoo.com/healthcare/articles/grail-gral-positive-fda-advisory-163316612.html?.tsrc=rss",
-      "date": "2026-12-08T16:33:16.000Z",
+      "title": "Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)",
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "date": "2026-12-09T18:43:33.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Scott Galloway makes a grim prediction about Nvidia's leadership",
-      "link": "https://www.thestreet.com/investing/galloway-nvidia-jensen-huang-prediction?.tsrc=rss",
-      "date": "2026-12-08T16:33:00.000Z",
+      "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-fall-5-68-183528622.html?.tsrc=rss",
+      "date": "2026-12-09T18:35:28.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Jefferies cuts CSX, Canadian Pacific Kansas City to Hold, upgrades Landstar",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cuts-csx-canadian-pacific-163225678.html?.tsrc=rss",
-      "date": "2026-12-08T16:32:25.000Z",
+      "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
+      "date": "2026-12-09T18:35:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Here's What Pulled Back Anterix (ATEX) in Q3",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pulled-back-anterix-atex-q3-163105721.html?.tsrc=rss",
-      "date": "2026-12-08T16:31:05.000Z",
+      "title": "What investors are looking for from Broadcom's earnings today",
+      "link": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
+      "date": "2026-12-09T18:34:59.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Wall Street regulator charges 26 people and 8 entities in cross-border anti-fraud effort",
-      "link": "https://www.investing.com/news/stock-market-news/sec-charges-26-people-and-8-entities-in-crossborder-antifraud-effort-5074001",
-      "date": "2026-12-08T16:30:53.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Factbox-Here are the Republicans emerging as potential 2028 presidential candidates",
-      "link": "https://www.investing.com/news/stock-market-news/factboxhere-are-the-republicans-emerging-as-potential-2028-presidential-candidates-5074264",
-      "date": "2026-12-08T16:30:42.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Denmark stocks lower at close of trade; OMX Copenhagen 20 down 0.15%",
-      "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-015-5074267",
-      "date": "2026-12-08T16:30:03.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to “Block Several Super Micro Opportunities”",
-      "link": "https://www.tikr.com/blog/super-micro-sinks-7-as-nvidia-lawyer-testifies-it-was-able-to-block-several-super-micro-opportunities?ref=yahoofinance&tlnk=yf-261208-3pxxv6p7&.tsrc=rss",
-      "date": "2026-12-08T16:29:22.000Z",
+      "title": "Should You Buy Anthropic Stock Now, Or Wait?",
+      "link": "https://www.trefis.com/stock/ant/articles/632321/should-you-buy-anthropic-stock-now-or-wait/2026-12-09?.tsrc=rss",
+      "date": "2026-12-09T18:34:23.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "‘I don't want to be presiding over a Financial Collapse': Trump defends pushing for Huang reinstatement. Was he right?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/don-t-want-presiding-over-162500751.html?.tsrc=rss",
-      "date": "2026-12-08T16:25:00.000Z",
+      "title": "Samsung's $14.5 Billion Buyout Nearly Doubled Modexus in a Week. This AI Infrastructure ETF Owned It and Got About 2% Out of It",
+      "link": "https://247wallst.com/investing/etf/2026/12/09/samsungs-14-5-billion-buyout-nearly-doubled-modexus-in-a-week-this-ai-infrastructure-etf-owned-it-and-got-about-2-out-of-it/?.tsrc=rss",
+      "date": "2026-12-09T18:33:58.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Amazon, Microsoft ordered to comply with EU's Big Tech gatekeeper rules",
-      "link": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750",
-      "date": "2026-12-08T16:24:26.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why OpenAI could rebound after GPT-6.2",
-      "link": "https://finance.yahoo.com/video/why-openai-could-rebound-after-gpt-62-162403063.html?.tsrc=rss",
-      "date": "2026-12-08T16:24:03.000Z",
+      "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
+      "link": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html?.tsrc=rss",
+      "date": "2026-12-09T18:33:39.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel's. But There Is a Cheaper Route",
-      "link": "https://www.tikr.com/blog/a-trump-admin-stake-in-nvidia-would-cost-far-more-than-intels-but-there-is-a-cheaper-route?ref=yahoofinance&tlnk=yf-261208-63p344xp&.tsrc=rss",
-      "date": "2026-12-08T16:23:45.000Z",
+      "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+      "link": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
+      "date": "2026-12-09T18:33:32.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Sergey Brin's Alphabet Stake Has Lost $83 Billion Since May. Alphabet's Proxy Counts Only About Half of It",
-      "link": "https://www.tikr.com/blog/sergey-brins-alphabet-stake-has-lost-83-billion-since-may-alphabets-proxy-counts-only-about-half-of-it?ref=yahoofinance&tlnk=yf-261208-jvqv9p67&.tsrc=rss",
-      "date": "2026-12-08T16:23:40.000Z",
+      "title": "IBD Stock Of The Day Checks In To Buy Zone As Company Defies Inflation",
+      "link": "https://finance.yahoo.com/m/f8e57947-a16f-3680-83d8-900f664e9941/ibd-stock-of-the-day-checks.html?.tsrc=rss",
+      "date": "2026-12-09T18:30:50.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Europe Is Pulling the Kill Switch on Chinese Imports",
-      "link": "https://app.moby.co/home/news/news-europe-is-pulling-the-kill-switch-on-chinese-imports?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "date": "2026-12-08T16:23:12.000Z",
+      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "date": "2026-12-09T18:30:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Sector Update: Tech Stocks Rise Wednesday Afternoon",
+      "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-wednesday-182817820.html?.tsrc=rss",
+      "date": "2026-12-09T18:28:17.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Netflix's Forward P/E Is 16x, 48% Below Its 5-Year Average of 32x. Is the Discount Earned?",
-      "link": "https://www.tikr.com/blog/netflixs-forward-p-e-is-16x-48-below-its-5-year-average-of-32x-is-the-discount-earned?ref=yahoofinance&tlnk=yf-261208-wc562fg3&.tsrc=rss",
-      "date": "2026-12-08T16:21:53.000Z",
+      "title": "CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-rise-4-5-182722477.html?.tsrc=rss",
+      "date": "2026-12-09T18:27:22.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Opinion: 26x Earnings Would Put AMD Stock Back at $649. Its 5-Year Average Is 34x",
-      "link": "https://www.tikr.com/blog/opinion-26x-earnings-would-put-amd-stock-back-at-649-its-5-year-average-is-34x?ref=yahoofinance&tlnk=yf-261208-vrc6665v&.tsrc=rss",
-      "date": "2026-12-08T16:21:32.000Z",
+      "title": "Prediction: Nvidia Will Be Worth More Than $5 Trillion by 2028. Here's the Math.",
+      "link": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-will-be-worth-more-than-usd5-trillion-by-2028-here-s-the-math/?.tsrc=rss",
+      "date": "2026-12-09T18:25:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/09/palantir-billionaire-peter-thiel-just-bought-the-ishares-semiconductor-etf-soxx-is-it-a-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-09T18:25:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabets-stock-price-at-the-end-of-2027/?.tsrc=rss",
+      "date": "2026-12-09T18:25:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Why Did Lucid Stock Pop Today?",
+      "link": "https://www.fool.com/investing/2026/12/09/why-did-lucid-stock-pop-today/?.tsrc=rss",
+      "date": "2026-12-09T18:21:49.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "UK Shares Edge Down Amid Retail Weakness; British American Tobacco Falls",
-      "link": "https://uk.finance.yahoo.com/news/uk-shares-edge-down-amid-164832157.html?.tsrc=rss",
-      "date": "2026-12-08T16:48:32.000Z",
+      "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
+      "link": "https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
+      "date": "2026-12-09T18:47:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Wall Street regulator charges 26 people and 8 entities in cross-border anti-fraud effort",
-      "link": "https://www.investing.com/news/stock-market-news/sec-charges-26-people-and-8-entities-in-crossborder-antifraud-effort-5074001",
-      "date": "2026-12-08T16:30:53.000Z",
-      "source": "Investing.com"
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "date": "2026-12-09T18:46:00.000Z",
+      "source": "MarketWatch"
     },
     {
-      "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-      "date": "2026-12-08T16:18:00.000Z",
-      "source": "MarketWatch"
+      "title": "US existing home sales tumble to nearly 16-1/2-year low in November",
+      "link": "https://www.investing.com/news/economy-news/us-existing-home-sales-drop-to-nearly-1612year-low-in-november-5076878",
+      "date": "2026-12-09T18:13:24.000Z",
+      "source": "Investing.com"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "y3m": 4.37,
-      "y2": 4.79,
+      "y2": 4.83,
       "y10": 5.01,
-      "y30": 5.37
+      "y30": 5.38
     },
     "monthAgo": {
       "date": "2026-11-09",
@@ -246,13 +246,6 @@
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-08",
-        "y3m": 3.94,
-        "y2": 4.39,
-        "y10": 4.8,
-        "y30": 5.25
-      },
       {
         "date": "2026-09-09",
         "y3m": 3.95,
@@ -679,6 +672,13 @@
         "y2": 4.79,
         "y10": 5.01,
         "y30": 5.37
+      },
+      {
+        "date": "2026-12-08",
+        "y3m": 4.37,
+        "y2": 4.83,
+        "y10": 5.01,
+        "y30": 5.38
       }
     ]
   }

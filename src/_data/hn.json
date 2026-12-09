@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-08T16:53:21.790Z",
+  "updated": "2026-12-09T19:07:05.076Z",
   "stories": [
     {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "discuss": "https://news.ycombinator.com/item?id=50798828",
-      "points": 1214,
-      "comments": 146,
-      "domain": "news.ycombinator.com"
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "discuss": "https://news.ycombinator.com/item?id=50810966",
+      "points": 1260,
+      "comments": 575,
+      "domain": "blog.google"
     },
     {
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "discuss": "https://news.ycombinator.com/item?id=50805617",
-      "points": 1076,
-      "comments": 179,
-      "domain": "news.ycombinator.com"
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "discuss": "https://news.ycombinator.com/item?id=50809071",
+      "points": 1043,
+      "comments": 662,
+      "domain": "lesswrong.com"
     },
     {
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "discuss": "https://news.ycombinator.com/item?id=50797973",
-      "points": 917,
-      "comments": 793,
-      "domain": "news.ycombinator.com"
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "discuss": "https://news.ycombinator.com/item?id=50818064",
+      "points": 681,
+      "comments": 197,
+      "domain": "github.com"
     },
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "discuss": "https://news.ycombinator.com/item?id=50800677",
-      "points": 723,
-      "comments": 167,
-      "domain": "openwall.com"
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "discuss": "https://news.ycombinator.com/item?id=50810899",
+      "points": 584,
+      "comments": 192,
+      "domain": "openrouter.ai"
     },
     {
-      "title": "They are vibecoding in the field",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "discuss": "https://news.ycombinator.com/item?id=50797510",
-      "points": 656,
-      "comments": 349,
-      "domain": "fig.blue"
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "discuss": "https://news.ycombinator.com/item?id=50813095",
+      "points": 481,
+      "comments": 124,
+      "domain": "nianticspatial.com"
     },
     {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "discuss": "https://news.ycombinator.com/item?id=50807594",
-      "points": 603,
-      "comments": 228,
-      "domain": "discuss.hashicorp.com"
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "discuss": "https://news.ycombinator.com/item?id=50806994",
+      "points": 469,
+      "comments": 414,
+      "domain": "blog.klabbet.com"
     },
     {
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "discuss": "https://news.ycombinator.com/item?id=50802204",
-      "points": 577,
-      "comments": 552,
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "discuss": "https://news.ycombinator.com/item?id=50813672",
+      "points": 469,
+      "comments": 189,
+      "domain": "web.eecs.umich.edu"
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "discuss": "https://news.ycombinator.com/item?id=50812260",
+      "points": 436,
+      "comments": 1096,
       "domain": "twitter.com"
     },
     {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "discuss": "https://news.ycombinator.com/item?id=50796504",
-      "points": 456,
-      "comments": 411,
-      "domain": "news.ycombinator.com"
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "discuss": "https://news.ycombinator.com/item?id=50818663",
+      "points": 419,
+      "comments": 196,
+      "domain": "kodak.com"
     },
     {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "discuss": "https://news.ycombinator.com/item?id=50800830",
-      "points": 342,
-      "comments": 113,
-      "domain": "orca.security"
-    },
-    {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "discuss": "https://news.ycombinator.com/item?id=50803268",
-      "points": 332,
-      "comments": 195,
-      "domain": "techcrunch.com"
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "discuss": "https://news.ycombinator.com/item?id=50823377",
+      "points": 334,
+      "comments": 121,
+      "domain": "weightspacelabs.ai"
     }
   ],
-  "totalPoints": 8469,
-  "storyCount": 29
+  "totalPoints": 8275,
+  "storyCount": 30
 }

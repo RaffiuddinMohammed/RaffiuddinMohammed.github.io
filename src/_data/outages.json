@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T18:41:36.388Z",
+  "checked": "2026-12-09T19:14:21.576Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Chile",
+      "note": "SMS Delivery Delays from Twilio to MTN Ghana",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,12 +135,28 @@
     },
     {
       "name": "Zoom",
-      "level": "minor",
+      "level": "ok",
       "note": "Service Degradation Affecting A Subset of Users with ZoomMate",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+      "impact": "minor",
+      "start": "2026-12-09T11:05:13.331-08:00",
+      "end": null,
+      "url": "https://stspg.io/8dgjml24j9zj"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to MTN Ghana",
+      "impact": "minor",
+      "start": "2026-12-09T11:03:59.230-08:00",
+      "end": null,
+      "url": "https://stspg.io/ymqcqxzdnjgl"
+    },
     {
       "service": "Zoom",
       "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
@@ -1084,14 +1100,6 @@
       "start": "2026-11-30T18:04:58.354Z",
       "end": "2026-11-30T10:21:00.000Z",
       "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
-      "impact": "minor",
-      "start": "2026-11-30T09:59:37.246-08:00",
-      "end": "2026-12-01T01:24:33.205-08:00",
-      "url": "https://stspg.io/vdwr1j4yrd4n"
     },
     {
       "service": "Twilio",
