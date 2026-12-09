@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T14:11:35.307Z",
+  "checked": "2026-12-09T14:41:36.150Z",
   "services": [
     {
       "name": "Akamai",
@@ -1052,15 +1052,6 @@
       "start": "2026-11-30T10:35:37.382-08:00",
       "end": "2026-12-01T01:07:19.047-08:00",
       "url": "https://stspg.io/9nd2fns7kj1h"
-    },
-    {
-      "service": "Fastly",
-      "title": "Impacted Performance in Amsterdam (RTM)",
-      "impact": "minor",
-      "start": "2026-11-30T18:08:00.000Z",
-      "end": "2026-11-30T18:08:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/379013"
     },
     {
       "service": "Cloudflare",
