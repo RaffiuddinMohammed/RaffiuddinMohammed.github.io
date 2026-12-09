@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T23:11:37.064Z",
+  "checked": "2026-12-09T23:26:42.814Z",
   "services": [
     {
       "name": "Akamai",
@@ -202,7 +202,7 @@
       "title": "SMS Delivery Delays from Twilio to MTN Ghana",
       "impact": "minor",
       "start": "2026-12-09T11:03:59.230-08:00",
-      "end": null,
+      "end": "2026-12-09T15:14:13.786-08:00",
       "url": "https://stspg.io/ymqcqxzdnjgl"
     },
     {
@@ -1829,14 +1829,6 @@
       "start": "2026-11-10T16:10:52.174Z",
       "end": "2026-11-10T17:55:03.552Z",
       "url": "https://stspg.io/16nsnk2th3rv"
-    },
-    {
-      "service": "GitHub",
-      "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
-      "impact": "major",
-      "start": "2026-11-09T23:16:32.233Z",
-      "end": "2026-11-10T00:05:52.345Z",
-      "url": "https://stspg.io/t5gqmprtrdf2"
     }
   ],
   "tracked": [
