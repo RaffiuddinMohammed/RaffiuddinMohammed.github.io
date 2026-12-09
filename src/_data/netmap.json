@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T00:41:34.433Z",
+ "checked": "2026-12-09T01:11:37.241Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AMM",
@@ -520,8 +520,8 @@
    "region": "Europe",
    "lat": 47.43,
    "lon": 19.26,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DUR",
@@ -1420,8 +1420,8 @@
    "region": "Asia",
    "lat": 33.55,
    "lon": 72.83,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "WDH",
@@ -1483,8 +1483,8 @@
    "region": "Europe",
    "lat": 43.44,
    "lon": 5.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PTY",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RAO",
@@ -1744,8 +1744,8 @@
    "region": "Asia",
    "lat": 27.7,
    "lon": 85.36,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PMO",
