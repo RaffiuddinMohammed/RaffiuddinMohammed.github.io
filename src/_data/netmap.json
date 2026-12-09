@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T00:11:38.342Z",
+ "checked": "2026-12-09T00:41:34.433Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -520,8 +520,8 @@
    "region": "Europe",
    "lat": 47.43,
    "lon": 19.26,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUR",

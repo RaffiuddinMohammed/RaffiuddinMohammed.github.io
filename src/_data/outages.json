@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T00:11:37.200Z",
+  "checked": "2026-12-09T00:41:33.741Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -1293,14 +1293,6 @@
       "start": "2026-11-25T00:08:17.974Z",
       "end": "2026-11-25T01:15:18.733Z",
       "url": "https://stspg.io/bk5200jsb13k"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "R2 elevated errors and timeouts for requests from South America",
-      "impact": "minor",
-      "start": "2026-11-24T21:54:25.621Z",
-      "end": "2026-11-25T00:12:11.962Z",
-      "url": "https://www.cloudflarestatus.com/incidents/k8utv1c3ubf2"
     },
     {
       "service": "Claude",
