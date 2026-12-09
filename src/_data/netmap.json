@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T19:15:16.572Z",
+ "checked": "2026-12-09T19:41:36.836Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ASU",
@@ -952,8 +952,8 @@
    "region": "Middle East",
    "lat": 30.94,
    "lon": 46.09,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "RDU",
@@ -1474,8 +1474,8 @@
    "region": "Africa",
    "lat": 6.9,
    "lon": -5.37,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MRS",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MIA",

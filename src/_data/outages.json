@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T19:15:15.585Z",
+  "checked": "2026-12-09T19:41:36.100Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Cloudflare Dashboard issues",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,11 +136,19 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Degradation Affecting A Subset of Users with ZoomMate",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Dashboard issues",
+      "impact": "minor",
+      "start": "2026-12-09T19:24:26.729Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
@@ -162,7 +170,7 @@
       "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
       "impact": "minor",
       "start": "2026-12-09T10:34:39.940-08:00",
-      "end": null,
+      "end": "2026-12-09T11:16:02.792-08:00",
       "url": "https://stspg.io/9d72b8zl0lyg"
     },
     {
@@ -175,7 +183,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Chile",
+      "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
       "impact": "minor",
       "start": "2026-12-09T07:49:51.520-08:00",
       "end": null,
@@ -1276,14 +1284,6 @@
       "start": "2026-11-25T16:50:45.239Z",
       "end": "2026-11-25T20:03:49.798Z",
       "url": "https://www.cloudflarestatus.com/incidents/2quqh864hxdi"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Some customers cannot create monitors",
-      "impact": "minor",
-      "start": "2026-11-25T16:42:03.442Z",
-      "end": "2026-11-25T17:48:50.696Z",
-      "url": "https://www.cloudflarestatus.com/incidents/vk87u9j2g6if"
     },
     {
       "service": "OpenAI",
