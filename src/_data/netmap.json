@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T15:42:12.193Z",
+ "checked": "2026-12-09T16:11:41.175Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DTW",
@@ -907,8 +907,8 @@
    "region": "Middle East",
    "lat": 31.99,
    "lon": 44.41,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "FOR",
@@ -952,8 +952,8 @@
    "region": "Middle East",
    "lat": 30.94,
    "lon": 46.09,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "RDU",
@@ -1150,8 +1150,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -2.16,
    "lon": -79.88,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HAK",
@@ -2599,8 +2599,8 @@
    "region": "Asia",
    "lat": 35.77,
    "lon": 140.39,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ULN",
