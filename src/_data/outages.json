@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T16:41:36.868Z",
+  "checked": "2026-12-09T17:11:36.369Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Legacy Marketing Campaigns Issues",
+      "note": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Chile",
       "url": "https://status.twilio.com"
     },
     {
@@ -1821,14 +1821,6 @@
       "start": "2026-11-09T18:12:37.242Z",
       "end": "2026-11-09T18:59:32.565Z",
       "url": "https://stspg.io/7yw63xl9ztrv"
-    },
-    {
-      "service": "Discord",
-      "title": "Connectivity Issue w/ Discord's Homepage and Marketing Sites",
-      "impact": "major",
-      "start": "2026-11-09T09:05:03.041-08:00",
-      "end": "2026-11-09T09:05:03.172-08:00",
-      "url": "https://stspg.io/0yjb58zpq48y"
     }
   ],
   "tracked": [
