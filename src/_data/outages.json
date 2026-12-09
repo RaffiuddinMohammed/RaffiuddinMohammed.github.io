@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T22:41:36.755Z",
+  "checked": "2026-12-09T23:11:37.064Z",
   "services": [
     {
       "name": "Akamai",
@@ -81,8 +81,8 @@
     },
     {
       "name": "Microsoft 365",
-      "level": "minor",
-      "note": "Some users may be unable to send email messages to intended recipients through Outlook.com",
+      "level": "ok",
+      "note": "All services operational",
       "url": "https://status.cloud.microsoft"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
       "url": "https://status.twilio.com"
     },
     {
@@ -317,7 +317,7 @@
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-08T18:41:36.586Z",
-      "end": null
+      "end": "2026-12-09T23:11:37.064Z"
     },
     {
       "service": "Cloudflare",
@@ -1892,7 +1892,7 @@
       "url": "https://status.cloud.microsoft",
       "observed": true,
       "start": "2026-12-08T18:41:36.586Z",
-      "end": null
+      "end": "2026-12-09T23:11:37.064Z"
     },
     {
       "service": "Slack",
