@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T21:41:35.818Z",
+  "checked": "2026-12-09T22:11:36.018Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Temporary Audit logs ingestion issues",
+      "impact": "minor",
+      "start": "2026-12-09T21:58:34.416Z",
+      "end": "2026-12-09T18:45:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x"
+    },
     {
       "service": "Zoom",
       "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
@@ -1268,14 +1276,6 @@
       "start": "2026-11-26T14:19:51.141Z",
       "end": "2026-11-26T18:07:04.835Z",
       "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Billing Issues",
-      "impact": "minor",
-      "start": "2026-11-26T09:28:58.473Z",
-      "end": "2026-11-26T09:37:54.438Z",
-      "url": "https://www.cloudflarestatus.com/incidents/qlwszxx4667e"
     },
     {
       "service": "Cloudflare",
