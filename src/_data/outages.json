@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T02:41:37.807Z",
+  "checked": "2026-12-09T03:11:35.278Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Marketing Campaigns Console Errors",
+      "note": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,10 +143,10 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "Marketing Campaigns Console Errors",
+      "title": "Legacy Marketing Campaigns Unavailable",
       "impact": "minor",
       "start": "2026-12-08T18:25:03.305-08:00",
-      "end": null,
+      "end": "2026-12-08T18:54:07.827-08:00",
       "url": "https://stspg.io/kw0hrtyd87qz"
     },
     {
