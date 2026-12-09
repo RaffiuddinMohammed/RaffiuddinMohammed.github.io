@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T20:11:34.158Z",
+  "checked": "2026-12-09T20:41:43.509Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Cloudflare Dashboard issues",
+      "note": "Cloudflare Dashboard issues in EU region",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Portability Check Errors for US Port-in Numbers",
+      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
       "url": "https://status.twilio.com"
     },
     {
@@ -142,8 +142,16 @@
   ],
   "incidents": [
     {
+      "service": "Twilio",
+      "title": "Portability Check Errors for US Port-in Numbers",
+      "impact": "minor",
+      "start": "2026-12-09T12:09:14.645-08:00",
+      "end": null,
+      "url": "https://stspg.io/834smrz10bmd"
+    },
+    {
       "service": "Cloudflare",
-      "title": "Cloudflare Dashboard issues",
+      "title": "Cloudflare Dashboard issues in EU region",
       "impact": "minor",
       "start": "2026-12-09T19:24:26.729Z",
       "end": null,
