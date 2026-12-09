@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T01:11:36.307Z",
+  "checked": "2026-12-09T01:41:33.669Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Some users unable to make purchases in the Claude iOS app",
       "url": "https://status.claude.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Claude",
+      "title": "Some users unable to make purchases in the Claude iOS app",
+      "impact": "minor",
+      "start": "2026-12-09T01:17:10.351Z",
+      "end": null,
+      "url": "https://stspg.io/w8qh6bxhn3vr"
+    },
+    {
+      "service": "Cloudflare",
+      "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+      "impact": "minor",
+      "start": "2026-12-09T00:27:26.764Z",
+      "end": "2026-12-09T00:48:45.831Z",
+      "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz"
+    },
     {
       "service": "Slack",
       "title": "Hybrid Post-Quantum Encryption Updates",
