@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T10:11:37.339Z",
+  "checked": "2026-12-09T11:11:33.146Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Legacy Marketing Campaigns Issues",
+      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
       "url": "https://status.twilio.com"
     },
     {
