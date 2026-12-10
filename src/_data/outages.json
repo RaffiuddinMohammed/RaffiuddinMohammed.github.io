@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T13:11:35.317Z",
+  "checked": "2026-12-10T13:41:34.359Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
       "url": "https://status.twilio.com"
     },
     {
@@ -186,7 +186,7 @@
       "title": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
       "impact": "minor",
       "start": "2026-12-09T23:24:47.792-08:00",
-      "end": null,
+      "end": "2026-12-10T05:31:33.014-08:00",
       "url": "https://stspg.io/lt3cqspz53w4"
     },
     {
@@ -202,7 +202,7 @@
       "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia",
       "impact": "minor",
       "start": "2026-12-09T22:24:09.253-08:00",
-      "end": null,
+      "end": "2026-12-10T05:26:02.728-08:00",
       "url": "https://stspg.io/2z6mq6d5s8g5"
     },
     {
