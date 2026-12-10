@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T23:41:34.215Z",
+  "checked": "2026-12-10T00:11:51.427Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Portability Check Errors for US Port-in Numbers",
+      "note": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
       "url": "https://status.twilio.com"
     },
     {
