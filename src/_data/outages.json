@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T23:11:38.605Z",
+  "checked": "2026-12-10T23:41:38.100Z",
   "services": [
     {
       "name": "Akamai",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Docker",
-      "level": "major",
+      "level": "ok",
       "note": "hub.docker.com is having trouble loading",
       "url": "https://www.dockerstatus.com"
     },
