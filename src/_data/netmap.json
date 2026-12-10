@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T09:11:39.741Z",
+ "checked": "2026-12-10T09:41:37.918Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -1015,8 +1015,8 @@
    "region": "North America",
    "lat": 20.52,
    "lon": -103.31,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "HEL",
@@ -1312,8 +1312,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.02,
    "lon": -77.11,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LUX",
@@ -2077,8 +2077,8 @@
    "region": "North America",
    "lat": 40.79,
    "lon": -111.98,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MLE",
@@ -2518,8 +2518,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 10.89,
    "lon": -74.78,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "URT",
@@ -2725,8 +2725,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 15.45,
    "lon": -87.92,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SZX",
