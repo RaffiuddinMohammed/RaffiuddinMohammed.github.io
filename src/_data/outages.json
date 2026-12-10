@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-10T02:11:34.546Z",
+  "checked": "2026-12-10T02:41:37.225Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "Latency issues in Web Security Analytics",
+      "note": "Customer Security Advisory: CVE-2026-114938",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -57,9 +57,9 @@
     },
     {
       "name": "Fastly",
-      "level": "ok",
+      "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "Elevated Errors & Latency for Bogota (BOG)"
     },
     {
       "name": "Figma",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
+      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,15 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Fastly",
+      "title": "Elevated Errors & Latency for Bogota (BOG)",
+      "impact": "minor",
+      "start": "2026-12-10T02:19:00.000Z",
+      "end": null,
+      "endUnknown": false,
+      "url": "https://www.fastlystatus.com/incident/379030"
+    },
     {
       "service": "Cloudflare",
       "title": "Temporary Audit logs ingestion issues",
@@ -720,7 +729,7 @@
       "title": "Latency issues in Web Security Analytics",
       "impact": "minor",
       "start": "2026-12-04T04:19:12.961Z",
-      "end": null,
+      "end": "2026-12-10T02:23:30.859Z",
       "url": "https://stspg.io/hyj0x1v0vvgt"
     },
     {

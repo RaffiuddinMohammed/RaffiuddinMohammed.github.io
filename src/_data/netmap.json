@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T02:11:35.436Z",
+ "checked": "2026-12-10T02:41:37.938Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -376,8 +376,8 @@
    "region": "Africa",
    "lat": 14.74,
    "lon": -17.48,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DMM",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1042,8 +1042,8 @@
    "region": "Africa",
    "lat": -1.32,
    "lon": 36.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GYN",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MIA",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -2113,8 +2113,8 @@
    "region": "Europe",
    "lat": 48.69,
    "lon": 9.22,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SAT",
@@ -2572,8 +2572,8 @@
    "region": "North America",
    "lat": 25.78,
    "lon": -100.11,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "POS",
@@ -4909,8 +4909,8 @@
    "code": "BOG",
    "name": "Bogota",
    "region": "South America",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "Degraded",
    "notice": false,
    "lat": 4.7,
    "lon": -74.15
@@ -5105,6 +5105,19 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379030",
+   "provider": "Fastly",
+   "codes": [
+    "BOG"
+   ],
+   "title": "Elevated Errors & Latency for Bogota (BOG)",
+   "impact": "minor",
+   "start": "2026-12-10T02:19:00.000Z",
+   "end": null,
+   "endUnknown": false,
+   "url": "https://www.fastlystatus.com/incident/379030"
+  },
   {
    "id": "4x5x2l0xduu8",
    "provider": "Cloudflare",
