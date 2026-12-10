@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T17:41:35.194Z",
+  "checked": "2026-12-10T18:11:35.082Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "Bangkok (BKK), Singapore (SIN) with Possible Impact"
+      "note": "3 data centres degraded"
     },
     {
       "name": "Figma",
@@ -69,8 +69,8 @@
     },
     {
       "name": "GitHub",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Incident with Copilot",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -142,6 +142,14 @@
   ],
   "incidents": [
     {
+      "service": "GitHub",
+      "title": "Incident with Copilot",
+      "impact": "minor",
+      "start": "2026-12-10T18:01:50.840Z",
+      "end": null,
+      "url": "https://stspg.io/1c77lncpsvrs"
+    },
+    {
       "service": "Cloudflare",
       "title": "Temporary disruption in logpush delivery",
       "impact": "minor",
@@ -177,9 +185,9 @@
       "service": "Fastly",
       "title": "Bangkok (BKK), Singapore (SIN) with Possible Impact",
       "impact": "minor",
-      "start": "2026-12-10T14:43:00.000Z",
-      "end": null,
-      "endUnknown": false,
+      "start": "2026-12-10T13:43:00.000Z",
+      "end": "2026-12-10T13:43:00.000Z",
+      "endUnknown": true,
       "url": "https://www.fastlystatus.com/incident/379034"
     },
     {

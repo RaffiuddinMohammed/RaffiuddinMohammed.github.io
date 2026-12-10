@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T17:41:35.793Z",
+ "checked": "2026-12-10T18:11:35.775Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -214,8 +214,8 @@
    "region": "Asia",
    "lat": 13.2,
    "lon": 77.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TNR",
@@ -835,8 +835,8 @@
    "region": "Africa",
    "lat": 6.58,
    "lon": 3.32,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "CWB",
@@ -943,8 +943,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 113.07,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "XNH",
@@ -952,8 +952,8 @@
    "region": "Middle East",
    "lat": 30.94,
    "lon": 46.09,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RDU",
@@ -1060,8 +1060,8 @@
    "region": "Asia",
    "lat": 25.93,
    "lon": 119.67,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "YHZ",
@@ -1276,8 +1276,8 @@
    "region": "Asia",
    "lat": 10.82,
    "lon": 106.65,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TUN",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LIM",
@@ -1474,8 +1474,8 @@
    "region": "Africa",
    "lat": 6.9,
    "lon": -5.37,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MRS",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "MIA",
@@ -2500,8 +2500,8 @@
    "region": "Asia",
    "lat": 1.35,
    "lon": 103.99,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "YWG",
@@ -2608,8 +2608,8 @@
    "region": "Asia",
    "lat": 47.84,
    "lon": 106.77,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "VTE",
@@ -2860,8 +2860,8 @@
    "region": "Asia",
    "lat": 15.19,
    "lon": 120.56,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PBH",
@@ -5100,7 +5100,9 @@
    "provider": "Cloudflare",
    "codes": [
     "BEY",
-    "LAD"
+    "LOS",
+    "LAD",
+    "ABJ"
    ],
    "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
    "impact": "minor",
@@ -5117,9 +5119,9 @@
    ],
    "title": "Bangkok (BKK), Singapore (SIN) with Possible Impact",
    "impact": "minor",
-   "start": "2026-12-10T14:43:00.000Z",
-   "end": null,
-   "endUnknown": false,
+   "start": "2026-12-10T13:43:00.000Z",
+   "end": "2026-12-10T13:43:00.000Z",
+   "endUnknown": true,
    "url": "https://www.fastlystatus.com/incident/379034"
   },
   {
