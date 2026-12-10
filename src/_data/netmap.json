@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T08:11:35.786Z",
+ "checked": "2026-12-10T08:41:38.208Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -259,8 +259,8 @@
    "region": "Asia",
    "lat": 13.68,
    "lon": 100.75,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CPT",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CFC",
@@ -1204,8 +1204,8 @@
    "region": "North America",
    "lat": 39.72,
    "lon": -86.29,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HAN",
@@ -2518,8 +2518,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 10.89,
    "lon": -74.78,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "URT",
@@ -2725,8 +2725,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 15.45,
    "lon": -87.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SZX",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T08:11:35.183Z",
+  "checked": "2026-12-10T08:41:36.631Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Shelcomm United States",
+      "note": "SMS Delivery Delays from Twilio to Vodafone Ghana",
       "url": "https://status.twilio.com"
     },
     {
