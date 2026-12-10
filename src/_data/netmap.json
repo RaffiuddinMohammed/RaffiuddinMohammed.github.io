@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T16:41:38.064Z",
+ "checked": "2026-12-10T17:11:35.171Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1006,8 +1006,8 @@
    "region": "Asia",
    "lat": 33.59,
    "lon": 130.45,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GDL",
@@ -1060,8 +1060,8 @@
    "region": "Asia",
    "lat": 25.93,
    "lon": 119.67,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "YHZ",
@@ -1474,8 +1474,8 @@
    "region": "Africa",
    "lat": 6.9,
    "lon": -5.37,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MRS",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RAO",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PHX",
@@ -1924,8 +1924,8 @@
    "region": "North America",
    "lat": 45.59,
    "lon": -122.6,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LED",
@@ -2239,8 +2239,8 @@
    "region": "Asia",
    "lat": 26.19,
    "lon": 127.64,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TIA",
@@ -2302,8 +2302,8 @@
    "region": "Asia",
    "lat": 34.43,
    "lon": 135.24,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "VNO",
@@ -2860,8 +2860,8 @@
    "region": "Asia",
    "lat": 15.19,
    "lon": 120.56,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "PBH",
