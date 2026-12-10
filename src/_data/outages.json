@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T06:11:48.372Z",
+  "checked": "2026-12-10T06:41:34.021Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia",
+      "impact": "minor",
+      "start": "2026-12-09T22:24:09.253-08:00",
+      "end": null,
+      "url": "https://stspg.io/2z6mq6d5s8g5"
+    },
     {
       "service": "Fastly",
       "title": "Elevated Errors & Latency for Bogota (BOG)",
@@ -972,14 +980,6 @@
       "start": "2026-12-01T22:47:26.660-08:00",
       "end": "2026-12-02T08:19:38.398-08:00",
       "url": "https://stspg.io/wy365lhqj8y3"
-    },
-    {
-      "service": "Twilio",
-      "title": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
-      "impact": "minor",
-      "start": "2026-12-01T19:59:27.995-08:00",
-      "end": "2026-12-01T23:11:01.043-08:00",
-      "url": "https://stspg.io/bssf3b591842"
     },
     {
       "service": "Claude",

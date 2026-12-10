@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T06:11:49.303Z",
+ "checked": "2026-12-10T06:41:34.578Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CFC",
@@ -2563,8 +2563,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -21.14,
    "lon": -50.42,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MTY",
