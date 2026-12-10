@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T04:11:36.026Z",
+ "checked": "2026-12-10T04:41:35.746Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -394,8 +394,8 @@
    "region": "Europe",
    "lat": 48.17,
    "lon": 17.21,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MEL",
@@ -1600,8 +1600,8 @@
    "region": "Europe",
    "lat": 55.41,
    "lon": 37.91,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JHB",
@@ -1690,8 +1690,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -8.13,
    "lon": -34.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OSL",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KEF",
@@ -2194,8 +2194,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.26,
    "lon": -40.28,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SJC",
