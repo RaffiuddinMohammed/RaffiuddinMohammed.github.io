@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T00:41:36.194Z",
+  "checked": "2026-12-10T01:11:36.298Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Legacy Marketing Campaigns Contact List Issues",
+      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "minor",
-      "note": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+      "note": "Service Degradation Affecting Number Feature changes for a subset of North American telephone numbers",
       "url": "https://www.zoomstatus.com"
     }
   ],
