@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T02:41:37.938Z",
+ "checked": "2026-12-10T03:11:37.836Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -16,8 +16,8 @@
    "region": "Middle East",
    "lat": 31.72,
    "lon": 35.99,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ADL",
@@ -286,8 +286,8 @@
    "region": "Middle East",
    "lat": 30.55,
    "lon": 47.66,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CHC",
@@ -394,8 +394,8 @@
    "region": "Europe",
    "lat": 48.17,
    "lon": 17.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MEL",
@@ -619,8 +619,8 @@
    "region": "Middle East",
    "lat": 32.81,
    "lon": 35.04,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GBE",
@@ -835,8 +835,8 @@
    "region": "Africa",
    "lat": 6.58,
    "lon": 3.32,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CWB",
@@ -1123,8 +1123,8 @@
    "region": "Africa",
    "lat": 35.62,
    "lon": -0.62,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TLV",
@@ -1474,8 +1474,8 @@
    "region": "Africa",
    "lat": 6.9,
    "lon": -5.37,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MRS",
@@ -1753,8 +1753,8 @@
    "region": "Europe",
    "lat": 38.18,
    "lon": 13.09,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "OKC",
@@ -1843,8 +1843,8 @@
    "region": "Africa",
    "lat": -15.33,
    "lon": 28.45,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KUL",
@@ -1870,8 +1870,8 @@
    "region": "Europe",
    "lat": 56.92,
    "lon": 23.97,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SDQ",
@@ -1960,8 +1960,8 @@
    "region": "Africa",
    "lat": 36.28,
    "lon": 6.62,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "GRU",
@@ -5113,9 +5113,9 @@
    ],
    "title": "Elevated Errors & Latency for Bogota (BOG)",
    "impact": "minor",
-   "start": "2026-12-10T02:19:00.000Z",
-   "end": null,
-   "endUnknown": false,
+   "start": "2026-12-10T01:20:00.000Z",
+   "end": "2026-12-10T01:20:00.000Z",
+   "endUnknown": true,
    "url": "https://www.fastlystatus.com/incident/379030"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T02:41:37.225Z",
+  "checked": "2026-12-10T03:11:36.915Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "Elevated Errors & Latency for Bogota (BOG)"
+      "note": "1 data centre degraded"
     },
     {
       "name": "Figma",
@@ -145,9 +145,9 @@
       "service": "Fastly",
       "title": "Elevated Errors & Latency for Bogota (BOG)",
       "impact": "minor",
-      "start": "2026-12-10T02:19:00.000Z",
-      "end": null,
-      "endUnknown": false,
+      "start": "2026-12-10T01:20:00.000Z",
+      "end": "2026-12-10T01:20:00.000Z",
+      "endUnknown": true,
       "url": "https://www.fastlystatus.com/incident/379030"
     },
     {
@@ -256,10 +256,10 @@
     },
     {
       "service": "Twilio",
-      "title": "Legacy Marketing Campaigns Contact List Issues",
+      "title": "Legacy Marketing Campaigns Contact Visibility Issues",
       "impact": "minor",
       "start": "2026-12-09T00:27:42.540-08:00",
-      "end": null,
+      "end": "2026-12-09T18:48:26.516-08:00",
       "url": "https://stspg.io/q6qh9b976x3y"
     },
     {
