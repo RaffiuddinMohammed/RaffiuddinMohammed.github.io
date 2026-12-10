@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T11:11:35.121Z",
+ "checked": "2026-12-10T11:34:28.898Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -124,8 +124,8 @@
    "region": "North America",
    "lat": 61.18,
    "lon": -149.99,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "IAD",
@@ -655,8 +655,8 @@
    "region": "Africa",
    "lat": -17.93,
    "lon": 31.09,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JED",
@@ -853,8 +853,8 @@
    "region": "Oceania",
    "lat": -41.33,
    "lon": 174.81,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LAD",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NBO",
@@ -1384,8 +1384,8 @@
    "region": "Africa",
    "lat": 30.11,
    "lon": 31.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LAX",
@@ -2194,8 +2194,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.26,
    "lon": -40.28,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SJC",
