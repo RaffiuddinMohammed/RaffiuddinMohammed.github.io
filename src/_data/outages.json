@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T19:11:39.818Z",
+  "checked": "2026-12-10T19:41:38.513Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased HTTP Errors in a few locations in the Middle East and Africa",
+      "note": "Delayed Domain Registration",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+      "note": "SMS Delivery Delays From a Subset of Twilio Short Codes to Multiple Networks in United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Delayed Domain Registration",
+      "impact": "minor",
+      "start": "2026-12-10T19:39:36.127Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays From a Subset of Twilio Short Codes to Multiple Networks in United States",
+      "impact": "minor",
+      "start": "2026-12-10T11:28:35.034-08:00",
+      "end": null,
+      "url": "https://stspg.io/4md3jz0ydz48"
+    },
     {
       "service": "GitHub",
       "title": "Incident with Copilot",
@@ -1272,14 +1288,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3"
     },
     {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
-      "impact": "minor",
-      "start": "2026-11-28T07:30:21.011-08:00",
-      "end": "2026-12-02T16:41:49.589-08:00",
-      "url": "https://stspg.io/8gnhykvbr6sg"
-    },
-    {
       "service": "Cloudflare",
       "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
       "impact": "minor",
@@ -1326,14 +1334,6 @@
       "start": "2026-11-27T04:26:01.568Z",
       "end": null,
       "url": "https://stspg.io/38hb8kv3kqcy"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Dashboard and Cloudflare API service issues",
-      "impact": "major",
-      "start": "2026-11-26T16:03:50.006Z",
-      "end": "2026-11-26T18:17:04.572Z",
-      "url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm"
     },
     {
       "service": "GitHub",
