@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T15:41:41.190Z",
+ "checked": "2026-12-10T16:11:36.013Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -214,8 +214,8 @@
    "region": "Asia",
    "lat": 13.2,
    "lon": 77.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TNR",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "DTW",
@@ -1267,8 +1267,8 @@
    "region": "North America",
    "lat": 39.3,
    "lon": -94.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SGN",
@@ -1384,8 +1384,8 @@
    "region": "Africa",
    "lat": 30.11,
    "lon": 31.4,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LAX",
@@ -1474,8 +1474,8 @@
    "region": "Africa",
    "lat": 6.9,
    "lon": -5.37,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MRS",
@@ -1924,8 +1924,8 @@
    "region": "North America",
    "lat": 45.59,
    "lon": -122.6,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LED",
@@ -2239,8 +2239,8 @@
    "region": "Asia",
    "lat": 26.19,
    "lon": 127.64,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "TIA",
@@ -5099,9 +5099,10 @@
    "id": "fcxza02y1yhq",
    "provider": "Cloudflare",
    "codes": [
-    "BEY"
+    "BEY",
+    "LAD"
    ],
-   "title": "Increased HTTP Errors in Beirut, Lebanon",
+   "title": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
    "impact": "minor",
    "start": "2026-12-10T14:57:27.599Z",
    "end": null,

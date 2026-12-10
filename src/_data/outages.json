@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T15:41:40.213Z",
+  "checked": "2026-12-10T16:11:35.409Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,13 +28,13 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased HTTP Errors in Beirut, Lebanon",
+      "note": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
       "url": "https://www.cloudflarestatus.com"
     },
     {
       "name": "DigitalOcean",
       "level": "ok",
-      "note": "AMS3 Network Connectivity",
+      "note": "All Systems Operational",
       "url": "https://status.digitalocean.com"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "service": "Cloudflare",
-      "title": "Increased HTTP Errors in Beirut, Lebanon",
+      "title": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
       "impact": "minor",
       "start": "2026-12-10T14:57:27.599Z",
       "end": null,
@@ -195,7 +195,7 @@
       "title": "AMS3 Network Connectivity",
       "impact": "minor",
       "start": "2026-12-10T09:21:41.546Z",
-      "end": null,
+      "end": "2026-12-10T15:57:16.283Z",
       "url": "https://stspg.io/yzqznjf8kv5b"
     },
     {
@@ -1847,14 +1847,6 @@
       "start": "2026-11-10T12:25:54.798-08:00",
       "end": "2026-11-10T15:00:55.296-08:00",
       "url": "https://stspg.io/g78vk6sd3w42"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Git Operations and Pull Requests",
-      "impact": "major",
-      "start": "2026-11-10T16:10:52.174Z",
-      "end": "2026-11-10T17:55:03.552Z",
-      "url": "https://stspg.io/16nsnk2th3rv"
     }
   ],
   "tracked": [
