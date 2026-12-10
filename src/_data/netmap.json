@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T16:11:36.013Z",
+ "checked": "2026-12-10T16:41:38.064Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -943,8 +943,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 113.07,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "XNH",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LIM",
@@ -1474,8 +1474,8 @@
    "region": "Africa",
    "lat": 6.9,
    "lon": -5.37,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MRS",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MIA",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "RAO",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PHX",
@@ -2554,8 +2554,8 @@
    "region": "Asia",
    "lat": 25.08,
    "lon": 121.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ARU",
@@ -2887,8 +2887,8 @@
    "region": "Asia",
    "lat": 1.49,
    "lon": 110.35,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AKX",
@@ -2941,8 +2941,8 @@
    "region": "Asia",
    "lat": 31.52,
    "lon": 74.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CTU",
@@ -5102,7 +5102,7 @@
     "BEY",
     "LAD"
    ],
-   "title": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
+   "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
    "impact": "minor",
    "start": "2026-12-10T14:57:27.599Z",
    "end": null,

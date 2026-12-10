@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T16:11:35.409Z",
+  "checked": "2026-12-10T16:41:37.301Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
+      "note": "Increased HTTP Errors in a few locations in the Middle East and Africa",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "service": "Cloudflare",
-      "title": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
+      "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
       "impact": "minor",
       "start": "2026-12-10T14:57:27.599Z",
       "end": null,
@@ -171,7 +171,7 @@
       "title": "SSL Certificate Provisioning Delays",
       "impact": "minor",
       "start": "2026-12-10T11:53:04.238Z",
-      "end": null,
+      "end": "2026-12-10T16:33:45.421Z",
       "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi"
     },
     {
