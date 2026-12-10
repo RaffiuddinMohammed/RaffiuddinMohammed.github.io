@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T03:11:36.915Z",
+  "checked": "2026-12-10T03:41:38.420Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+      "note": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
       "url": "https://status.twilio.com"
     },
     {
