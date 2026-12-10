@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T03:41:38.420Z",
+  "checked": "2026-12-10T04:11:35.333Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
+      "note": "Portability Check Errors for US Port-in Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -357,7 +357,7 @@
       "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
       "impact": "minor",
       "start": "2026-12-08T05:49:06.047-08:00",
-      "end": null,
+      "end": "2026-12-09T19:57:12.640-08:00",
       "url": "https://stspg.io/qzrgmlrfn8fr"
     },
     {
