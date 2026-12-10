@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T22:41:35.244Z",
+ "checked": "2026-12-10T23:11:39.497Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -70,8 +70,8 @@
    "region": "Oceania",
    "lat": -37.01,
    "lon": 174.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ATH",
@@ -79,8 +79,8 @@
    "region": "Europe",
    "lat": 37.94,
    "lon": 23.94,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ARI",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1600,8 +1600,8 @@
    "region": "Europe",
    "lat": 55.41,
    "lon": 37.91,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JHB",
@@ -1672,8 +1672,8 @@
    "region": "Europe",
    "lat": 34.88,
    "lon": 33.62,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KHH",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "QRO",

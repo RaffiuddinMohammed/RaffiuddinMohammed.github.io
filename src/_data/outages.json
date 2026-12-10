@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T22:41:34.643Z",
+  "checked": "2026-12-10T23:11:38.605Z",
   "services": [
     {
       "name": "Akamai",
@@ -45,8 +45,8 @@
     },
     {
       "name": "Docker",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "major",
+      "note": "hub.docker.com is having trouble loading",
       "url": "https://www.dockerstatus.com"
     },
     {
@@ -142,6 +142,14 @@
   ],
   "incidents": [
     {
+      "service": "Docker",
+      "title": "hub.docker.com is having trouble loading",
+      "impact": "major",
+      "start": "2026-12-10T23:07:13Z",
+      "end": null,
+      "url": "https://www.dockerstatus.com"
+    },
+    {
       "service": "Cloudflare",
       "title": "Delayed Domain Registration",
       "impact": "minor",
@@ -154,7 +162,7 @@
       "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in United States",
       "impact": "minor",
       "start": "2026-12-10T11:28:35.034-08:00",
-      "end": null,
+      "end": "2026-12-10T14:49:06.471-08:00",
       "url": "https://stspg.io/4md3jz0ydz48"
     },
     {
@@ -332,7 +340,7 @@
       "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
       "impact": "minor",
       "start": "2026-12-09T11:05:13.331-08:00",
-      "end": null,
+      "end": "2026-12-10T14:50:18.542-08:00",
       "url": "https://stspg.io/8dgjml24j9zj"
     },
     {
