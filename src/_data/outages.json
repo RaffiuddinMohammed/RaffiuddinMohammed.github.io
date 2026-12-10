@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T10:11:37.342Z",
+  "checked": "2026-12-10T10:41:42.696Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Elevated errors with ChatGPT web and Codex Web",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Shelcomm United States",
+      "note": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,18 +135,26 @@
     },
     {
       "name": "Zoom",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
     {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+      "impact": "minor",
+      "start": "2026-12-10T02:40:41.079-08:00",
+      "end": null,
+      "url": "https://stspg.io/qt9645svhttv"
+    },
+    {
       "service": "OpenAI",
       "title": "Elevated errors with ChatGPT web and Codex Web",
       "impact": "minor",
       "start": "2026-12-10T09:32:04Z",
-      "end": null,
+      "end": "2026-12-10T10:40:41Z",
       "url": "https://status.openai.com"
     },
     {
