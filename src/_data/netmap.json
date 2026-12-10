@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T05:11:37.241Z",
+ "checked": "2026-12-10T05:41:37.315Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -34,8 +34,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -22.74,
    "lon": -47.33,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ACC",
@@ -43,8 +43,8 @@
    "region": "Africa",
    "lat": 5.61,
    "lon": -0.17,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMD",
@@ -169,8 +169,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.24,
    "lon": -57.52,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AAE",
@@ -664,8 +664,8 @@
    "region": "Middle East",
    "lat": 21.68,
    "lon": 39.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PPT",
@@ -844,8 +844,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.53,
    "lon": -49.18,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "WLG",
@@ -1411,8 +1411,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 6.16,
    "lon": -75.42,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ISB",
@@ -1690,8 +1690,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -8.13,
    "lon": -34.92,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OSL",
@@ -2590,8 +2590,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.91,
    "lon": -38.32,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NRT",
@@ -2608,8 +2608,8 @@
    "region": "Asia",
    "lat": 47.84,
    "lon": 106.77,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "VTE",
@@ -2689,8 +2689,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -15.65,
    "lon": -56.12,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DPS",

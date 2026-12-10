@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T05:11:36.555Z",
+  "checked": "2026-12-10T05:41:36.446Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Portability Check Errors for US Port-in Numbers",
+      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
       "url": "https://status.twilio.com"
     },
     {
@@ -187,7 +187,7 @@
       "title": "Portability Check Errors for US Port-in Numbers",
       "impact": "minor",
       "start": "2026-12-09T12:09:14.645-08:00",
-      "end": null,
+      "end": "2026-12-09T21:39:35.267-08:00",
       "url": "https://stspg.io/834smrz10bmd"
     },
     {
