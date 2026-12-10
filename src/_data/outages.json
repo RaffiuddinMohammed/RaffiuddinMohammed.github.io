@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T11:41:40.473Z",
+  "checked": "2026-12-10T12:11:38.149Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "SSL Certificate Provisioning Delays",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "SSL Certificate Provisioning Delays",
+      "impact": "minor",
+      "start": "2026-12-10T11:53:04.238Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi"
+    },
     {
       "service": "Zoom",
       "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
@@ -1301,14 +1309,6 @@
       "start": "2026-11-26T14:19:51.141Z",
       "end": "2026-11-26T18:07:04.835Z",
       "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "RealTimeKit Recording Delays",
-      "impact": "minor",
-      "start": "2026-11-26T09:26:11.090Z",
-      "end": "2026-11-26T10:05:20.593Z",
-      "url": "https://www.cloudflarestatus.com/incidents/mkudgr09g9ax"
     },
     {
       "service": "GitHub",

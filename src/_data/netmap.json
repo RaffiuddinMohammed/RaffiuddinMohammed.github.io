@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T11:41:41.172Z",
+ "checked": "2026-12-10T12:11:38.787Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -574,8 +574,8 @@
    "region": "North America",
    "lat": 41.98,
    "lon": -87.9,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SYD",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUS",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "NBO",
@@ -2194,8 +2194,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.26,
    "lon": -40.28,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SJC",
@@ -2500,8 +2500,8 @@
    "region": "Asia",
    "lat": 1.35,
    "lon": 103.99,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YWG",
