@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T05:41:37.315Z",
+ "checked": "2026-12-10T06:11:49.303Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -241,8 +241,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -1.38,
    "lon": -48.48,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TXL",
@@ -448,8 +448,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -34.82,
    "lon": -58.54,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OTP",
@@ -2068,8 +2068,8 @@
    "region": "Europe",
    "lat": 59.65,
    "lon": 17.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SLC",
@@ -2581,8 +2581,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 10.6,
    "lon": -61.34,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SSA",
@@ -5084,16 +5084,6 @@
     "MXP"
    ],
    "url": "https://www.fastlystatus.com/incident/378915"
-  },
-  {
-   "title": "Rome (FCO) Maintenance",
-   "kind": "Maintenance",
-   "when": "2026-12-09T22:00:00.000Z",
-   "upcoming": false,
-   "codes": [
-    "FCO"
-   ],
-   "url": "https://www.fastlystatus.com/incident/379027"
   },
   {
    "title": "Changes to Fastly IP Address Space",
