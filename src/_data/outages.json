@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T00:11:51.427Z",
+  "checked": "2026-12-10T00:41:36.194Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
+      "note": "Legacy Marketing Campaigns Contact List Issues",
       "url": "https://status.twilio.com"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "service": "Zoom",
-      "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+      "title": "Service Degradation Affecting Number Feature changes for a subset of North American telephone numbers",
       "impact": "minor",
       "start": "2026-12-09T13:31:14.331-08:00",
       "end": null,
@@ -247,7 +247,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Legacy Marketing Campaigns Issues",
+      "title": "Legacy Marketing Campaigns Contact List Issues",
       "impact": "minor",
       "start": "2026-12-09T00:27:42.540-08:00",
       "end": null,
