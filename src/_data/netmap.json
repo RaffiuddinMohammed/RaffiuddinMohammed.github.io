@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T18:41:34.729Z",
+ "checked": "2026-12-10T19:11:40.869Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1213,8 +1213,8 @@
    "region": "Asia",
    "lat": 21.22,
    "lon": 105.81,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LIS",
@@ -1276,8 +1276,8 @@
    "region": "Asia",
    "lat": 10.82,
    "lon": 106.65,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TUN",
@@ -2050,8 +2050,8 @@
    "region": "Asia",
    "lat": 22.15,
    "lon": 113.59,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SMF",
@@ -2302,8 +2302,8 @@
    "region": "Asia",
    "lat": 34.43,
    "lon": 135.24,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "VNO",
