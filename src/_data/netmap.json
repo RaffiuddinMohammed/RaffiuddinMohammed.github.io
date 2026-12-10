@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T22:11:41.665Z",
+ "checked": "2026-12-10T22:41:35.244Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ASU",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BLR",
@@ -466,8 +466,8 @@
    "region": "Middle East",
    "lat": 25.25,
    "lon": 55.37,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JIB",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "NBO",
@@ -1618,8 +1618,8 @@
    "region": "Africa",
    "lat": -20.89,
    "lon": 55.52,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "UIO",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RAO",
@@ -2176,8 +2176,8 @@
    "region": "Europe",
    "lat": 41.67,
    "lon": 44.95,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SFO",
@@ -2680,8 +2680,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CGB",
@@ -2941,8 +2941,8 @@
    "region": "Asia",
    "lat": 31.52,
    "lon": 74.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CTU",

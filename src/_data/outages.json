@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T22:11:40.683Z",
+  "checked": "2026-12-10T22:41:34.643Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
       "url": "https://status.twilio.com"
     },
     {
