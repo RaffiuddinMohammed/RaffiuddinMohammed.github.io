@@ -1,44 +1,6 @@
 {
-  "updated": "2026-12-09T19:07:02.847Z",
+  "updated": "2026-12-10T21:01:00.497Z",
   "days": [
-    {
-      "date": "2026-12-09",
-      "label": "Wed 9 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "AVGO",
-          "name": "Broadcom",
-          "cap": 1489563420000,
-          "when": "after",
-          "eps": "$3.45",
-          "big": true,
-          "mag7": false,
-          "capText": "$1.49T"
-        },
-        {
-          "symbol": "ADBE",
-          "name": "Adobe",
-          "cap": 85849735000,
-          "when": "after",
-          "eps": "$5.11",
-          "big": false,
-          "mag7": false,
-          "capText": "$86B"
-        }
-      ],
-      "events": [
-        {
-          "country": "US",
-          "what": "Interest rate decision",
-          "name": "Fed Interest Rate Decision",
-          "time": "19:00",
-          "previous": "4.00%",
-          "consensus": "4.25%"
-        }
-      ]
-    },
     {
       "date": "2026-12-10",
       "label": "Thu 10 Dec",
@@ -48,17 +10,17 @@
         {
           "symbol": "COST",
           "name": "Costco Wholesale",
-          "cap": 481176420000,
+          "cap": 479133598000,
           "when": "after",
-          "eps": "$4.90",
+          "eps": "$4.92",
           "big": true,
           "mag7": false,
-          "capText": "$481B"
+          "capText": "$479B"
         },
         {
           "symbol": "CIEN",
           "name": "Ciena",
-          "cap": 37400580000,
+          "cap": 37472903000,
           "when": "before",
           "eps": "$1.76",
           "big": false,
@@ -111,12 +73,12 @@
         {
           "symbol": "ORCL",
           "name": "Oracle",
-          "cap": 293846680000,
+          "cap": 300408177000,
           "when": "after",
           "eps": "$1.56",
           "big": true,
           "mag7": false,
-          "capText": "$294B"
+          "capText": "$300B"
         }
       ],
       "events": []
@@ -130,17 +92,17 @@
         {
           "symbol": "BHP",
           "name": "BHP Group",
-          "cap": 192486670000,
+          "cap": 194595160000,
           "when": null,
           "eps": null,
           "big": true,
           "mag7": false,
-          "capText": "$192B"
+          "capText": "$195B"
         },
         {
           "symbol": "HEI",
           "name": "Heico",
-          "cap": 49929732000,
+          "cap": 50251174000,
           "when": "after",
           "eps": "$1.62",
           "big": false,
@@ -150,7 +112,7 @@
         {
           "symbol": "NDSN",
           "name": "Nordson",
-          "cap": 18493859800,
+          "cap": 18462668800,
           "when": "after",
           "eps": "$3.46",
           "big": false,
@@ -161,42 +123,18 @@
       "events": [
         {
           "country": "UK",
-          "what": "Inflation (CPI)",
-          "name": "Core CPI",
+          "what": "Unemployment rate",
+          "name": "Unemployment Rate",
           "time": "07:00",
-          "previous": "2.8%",
+          "previous": "4.6%",
           "consensus": null
         },
         {
-          "country": "UK",
+          "country": "US",
           "what": "Producer prices (PPI)",
-          "name": "Core PPI Output",
-          "time": "07:00",
-          "previous": "0.1%",
-          "consensus": null
-        },
-        {
-          "country": "UK",
-          "what": "Business activity (PMI)",
-          "name": "S&P Global Composite PMI",
-          "time": "09:30",
-          "previous": "53.4",
-          "consensus": null
-        },
-        {
-          "country": "US",
-          "what": "Retail sales",
-          "name": "Core Retail Sales",
+          "name": "Core PPI",
           "time": "13:30",
-          "previous": "0.6%",
-          "consensus": null
-        },
-        {
-          "country": "US",
-          "what": "Business activity (PMI)",
-          "name": "S&P Global Composite PMI",
-          "time": "14:45",
-          "previous": "53.7",
+          "previous": "5.0%",
           "consensus": null
         }
       ]
@@ -210,27 +148,27 @@
         {
           "symbol": "JBL",
           "name": "Jabil",
-          "cap": 24291678200,
+          "cap": 24733438000,
           "when": "before",
           "eps": "$3.54",
           "big": false,
           "mag7": false,
-          "capText": "$24B"
+          "capText": "$25B"
         },
         {
           "symbol": "LEN",
           "name": "Lennar",
-          "cap": 18156546000,
+          "cap": 18846457900,
           "when": "after",
           "eps": "$1.44",
           "big": false,
           "mag7": false,
-          "capText": "$18B"
+          "capText": "$19B"
         },
         {
           "symbol": "TTC",
           "name": "The Toro Company",
-          "cap": 10011598800,
+          "cap": 10034318300,
           "when": "before",
           "eps": "$0.97",
           "big": false,
@@ -290,47 +228,47 @@
         {
           "symbol": "MU",
           "name": "Micron Technology",
-          "cap": 753447990000,
+          "cap": 837192120000,
           "when": "after",
           "eps": "$37.95",
           "big": true,
           "mag7": false,
-          "capText": "$753B"
+          "capText": "$837B"
         },
         {
           "symbol": "ACN",
           "name": "Accenture",
-          "cap": 169031156000,
+          "cap": 163496313000,
           "when": "before",
           "eps": "$3.90",
           "big": true,
           "mag7": false,
-          "capText": "$169B"
+          "capText": "$163B"
         },
         {
           "symbol": "CTAS",
           "name": "Cintas",
-          "cap": 88051401000,
+          "cap": 88952758000,
           "when": "before",
           "eps": "$1.36",
           "big": false,
           "mag7": false,
-          "capText": "$88B"
+          "capText": "$89B"
         },
         {
           "symbol": "NKE",
           "name": "Nike",
-          "cap": 51064918000,
+          "cap": 52357136000,
           "when": "after",
           "eps": "$0.36",
           "big": false,
           "mag7": false,
-          "capText": "$51B"
+          "capText": "$52B"
         },
         {
           "symbol": "GIS",
           "name": "General Mills",
-          "cap": 17494964200,
+          "cap": 17136722900,
           "when": "before",
           "eps": "$0.96",
           "big": false,
@@ -340,7 +278,7 @@
         {
           "symbol": "KEP",
           "name": "Korea Electric Power",
-          "cap": 12839281700,
+          "cap": 13160263700,
           "when": null,
           "eps": "$1.17",
           "big": false,
@@ -350,7 +288,7 @@
         {
           "symbol": "FDS",
           "name": "FactSet Research Systems",
-          "cap": 11921568800,
+          "cap": 11655281700,
           "when": "before",
           "eps": "$5.03",
           "big": false,
@@ -374,6 +312,52 @@
           "time": "13:30",
           "previous": null,
           "consensus": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Fri 18 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [
+        {
+          "symbol": "CCL",
+          "name": "Carnival",
+          "cap": 40069382000,
+          "when": "before",
+          "eps": "$0.23",
+          "big": false,
+          "mag7": false,
+          "capText": "$40B"
+        },
+        {
+          "symbol": "DRI",
+          "name": "Darden Restaurants",
+          "cap": 26463068200,
+          "when": "before",
+          "eps": "$2.28",
+          "big": false,
+          "mag7": false,
+          "capText": "$26B"
+        }
+      ],
+      "events": [
+        {
+          "country": "UK",
+          "what": "Retail sales",
+          "name": "Core Retail Sales",
+          "time": "07:00",
+          "previous": "2.5%",
+          "consensus": null
+        },
+        {
+          "country": "US",
+          "what": "Consumer sentiment (Michigan)",
+          "name": "Michigan Consumer Sentiment",
+          "time": "15:00",
+          "previous": "51.5",
+          "consensus": "55.7"
         }
       ]
     }

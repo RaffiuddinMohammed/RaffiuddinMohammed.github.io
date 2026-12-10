@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T20:41:40.251Z",
+  "checked": "2026-12-10T21:09:04.985Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Delayed Domain Registration",
+      "note": "Increased HTTP Errors in a few locations in the Middle East and Africa",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays From a Subset of Twilio Short Codes to Multiple Networks in United States",
+      "note": "SMS Delivery Delays from Twilio to Tigo Paraguay",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,12 +146,12 @@
       "title": "Delayed Domain Registration",
       "impact": "minor",
       "start": "2026-12-10T19:39:36.127Z",
-      "end": null,
+      "end": "2026-12-10T21:06:30.450Z",
       "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3"
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays From a Subset of Twilio Short Codes to Multiple Networks in United States",
+      "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in United States",
       "impact": "minor",
       "start": "2026-12-10T11:28:35.034-08:00",
       "end": null,
@@ -1847,14 +1847,6 @@
       "start": "2026-11-11T20:22:20.729Z",
       "end": "2026-11-11T20:26:23.897Z",
       "url": "https://stspg.io/r0jrtx03yvll"
-    },
-    {
-      "service": "Vercel",
-      "title": "Elevated Sandbox and Blob request latency and errors",
-      "impact": "minor",
-      "start": "2026-11-10T21:04:28.549Z",
-      "end": "2026-11-10T21:04:28.649Z",
-      "url": "https://stspg.io/16064cy91gh1"
     }
   ],
   "tracked": [

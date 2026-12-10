@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09T19:06:24.676Z",
-  "headlineCount": 79,
+  "updated": "2026-12-10T21:00:20.818Z",
+  "headlineCount": 85,
   "sources": [
     {
       "name": "CNBC",
-      "count": 11
+      "count": 19
     },
     {
       "name": "Yahoo Finance",
-      "count": 38
+      "count": 36
     },
     {
       "name": "MarketWatch",
@@ -22,23 +22,19 @@
   "themes": [
     {
       "name": "Interest rates",
-      "count": 16
+      "count": 20
     },
     {
       "name": "AI and chips",
-      "count": 10
+      "count": 17
     },
     {
       "name": "Inflation",
-      "count": 3
+      "count": 5
     },
     {
       "name": "Earnings",
-      "count": 3
-    },
-    {
-      "name": "Trade and tariffs",
-      "count": 1
+      "count": 4
     },
     {
       "name": "Jobs",
@@ -49,33 +45,37 @@
       "count": 1
     },
     {
-      "name": "Housing",
-      "count": 1
+      "name": "Trade and tariffs",
+      "count": 0
     },
     {
       "name": "Oil and energy",
+      "count": 0
+    },
+    {
+      "name": "Housing",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 6
-    },
-    {
-      "name": "Alphabet",
-      "count": 3
+      "count": 10
     },
     {
       "name": "Microsoft",
       "count": 2
     },
     {
-      "name": "Amazon",
-      "count": 2
+      "name": "Apple",
+      "count": 1
     },
     {
-      "name": "Apple",
+      "name": "Amazon",
+      "count": 1
+    },
+    {
+      "name": "Alphabet",
       "count": 0
     },
     {
@@ -89,170 +89,163 @@
   ],
   "latest": [
     {
-      "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
-      "link": "https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
-      "date": "2026-12-09T18:47:00.000Z",
+      "title": "Exclusive-Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275",
+      "date": "2026-12-10T20:55:15.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
+      "link": "https://www.investing.com/news/economy-news/us-racks-up-587-billion-deficit-for-first-two-months-of-fiscal-2027-5080167",
+      "date": "2026-12-10T20:54:46.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
+      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
+      "date": "2026-12-10T20:49:03.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
-      "link": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
-      "date": "2026-12-09T18:46:00.000Z",
+      "title": "Trump's efforts to influence the Fed were almost all in vain",
+      "link": "https://www.investing.com/news/economy-news/trumps-efforts-to-influence-the-fed-were-almost-all-in-vain-5080239",
+      "date": "2026-12-10T20:48:32.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed's Warsh doesn't want to take on his board, Trump says",
+      "link": "https://www.investing.com/news/economy-news/feds-warsh-doesnt-want-to-take-on-his-board-trump-says-5079963",
+      "date": "2026-12-10T20:42:38.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sector Update: Tech Stocks Drop Late Afternoon",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-drop-afternoon-204039302.html?.tsrc=rss",
+      "date": "2026-12-10T20:40:39.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-      "date": "2026-12-09T18:46:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Non-AI companies cashing in on AI productivity: 'We're already seeing it'",
-      "link": "https://finance.yahoo.com/video/non-ai-companies-cashing-in-on-ai-productivity-were-already-seeing-it-185046942.html?.tsrc=rss",
-      "date": "2026-12-09T18:44:04.000Z",
+      "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
+      "link": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9&.tsrc=rss",
+      "date": "2026-12-10T20:40:39.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "date": "2026-12-09T18:43:33.000Z",
+      "title": "Altria Is One of the Highest-Yielding Dividend Kings. Here's What $5000 Invested 10 Years Ago Is Worth Now.",
+      "link": "https://247wallst.com/investing/2026/12/10/altria-is-one-of-the-highest-yielding-dividend-kings-heres-what-5000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
+      "date": "2026-12-10T20:37:57.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-fall-5-68-183528622.html?.tsrc=rss",
-      "date": "2026-12-09T18:35:28.000Z",
+      "title": "US inflation remains high, but lower gasoline prices offer some relief",
+      "link": "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522",
+      "date": "2026-12-10T20:37:52.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "link": "https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278",
+      "date": "2026-12-10T20:37:32.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
+      "link": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-nvidias-and-anthropics-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+      "date": "2026-12-10T20:37:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
-      "link": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
-      "date": "2026-12-09T18:35:00.000Z",
+      "title": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss",
+      "date": "2026-12-10T20:35:27.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "What investors are looking for from Broadcom's earnings today",
-      "link": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
-      "date": "2026-12-09T18:34:59.000Z",
+      "title": "Jensen Huang Says Nvidia Plans to Rent Rather Than Sell AI Systems to Combat China Smuggling",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64058720/nvidia-ai-chip-rental-china-smuggling?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "date": "2026-12-10T20:34:35.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Should You Buy Anthropic Stock Now, Or Wait?",
-      "link": "https://www.trefis.com/stock/ant/articles/632321/should-you-buy-anthropic-stock-now-or-wait/2026-12-09?.tsrc=rss",
-      "date": "2026-12-09T18:34:23.000Z",
+      "title": "The Walton Family's Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+      "link": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/?.tsrc=rss",
+      "date": "2026-12-10T20:33:07.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Samsung's $14.5 Billion Buyout Nearly Doubled Modexus in a Week. This AI Infrastructure ETF Owned It and Got About 2% Out of It",
-      "link": "https://247wallst.com/investing/etf/2026/12/09/samsungs-14-5-billion-buyout-nearly-doubled-modexus-in-a-week-this-ai-infrastructure-etf-owned-it-and-got-about-2-out-of-it/?.tsrc=rss",
-      "date": "2026-12-09T18:33:58.000Z",
+      "title": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/un-to-delay-poll-on-next-leader-as-britain-holds-firm-against-uae-candidate-sources-say-5080098",
+      "date": "2026-12-10T20:30:59.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia Warns Customer Financing Struggles Could Hurt Growth: What Do Prediction Markets Say About the AI Bubble?",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64058481/nvidia-nscale-anthropic-financing-risk?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "date": "2026-12-10T20:30:13.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
-      "link": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html?.tsrc=rss",
-      "date": "2026-12-09T18:33:39.000Z",
+      "title": "Brazil stocks lower at close of trade; Bovespa down 1.72%",
+      "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-172-5080268",
+      "date": "2026-12-10T20:30:03.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "How the Fed just crushed the stock market",
+      "link": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
+      "date": "2026-12-10T20:29:30.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
-      "link": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
-      "date": "2026-12-09T18:33:32.000Z",
+      "title": "Nvidia vows tighter control of AI chips after China smuggling scandal",
+      "link": "https://uk.finance.yahoo.com/news/nvidia-vows-tighter-control-ai-202807159.html?.tsrc=rss",
+      "date": "2026-12-10T20:28:07.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "IBD Stock Of The Day Checks In To Buy Zone As Company Defies Inflation",
-      "link": "https://finance.yahoo.com/m/f8e57947-a16f-3680-83d8-900f664e9941/ibd-stock-of-the-day-checks.html?.tsrc=rss",
-      "date": "2026-12-09T18:30:50.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-      "date": "2026-12-09T18:30:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Sector Update: Tech Stocks Rise Wednesday Afternoon",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-wednesday-182817820.html?.tsrc=rss",
-      "date": "2026-12-09T18:28:17.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-rise-4-5-182722477.html?.tsrc=rss",
-      "date": "2026-12-09T18:27:22.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Prediction: Nvidia Will Be Worth More Than $5 Trillion by 2028. Here's the Math.",
-      "link": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-will-be-worth-more-than-usd5-trillion-by-2028-here-s-the-math/?.tsrc=rss",
-      "date": "2026-12-09T18:25:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
-      "link": "https://www.fool.com/investing/2026/12/09/palantir-billionaire-peter-thiel-just-bought-the-ishares-semiconductor-etf-soxx-is-it-a-buy-for-2027/?.tsrc=rss",
-      "date": "2026-12-09T18:25:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabets-stock-price-at-the-end-of-2027/?.tsrc=rss",
-      "date": "2026-12-09T18:25:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why Did Lucid Stock Pop Today?",
-      "link": "https://www.fool.com/investing/2026/12/09/why-did-lucid-stock-pop-today/?.tsrc=rss",
-      "date": "2026-12-09T18:21:49.000Z",
-      "source": "Yahoo Finance"
+      "title": "Long V2X vs. short VIX: UBS's 2027 French election volatility trade",
+      "link": "https://www.investing.com/news/stock-market-news/long-v2x-vs-short-vix-ubss-2027-french-election-volatility-trade-93CH-5080263",
+      "date": "2026-12-10T20:25:50.000Z",
+      "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
-      "link": "https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
-      "date": "2026-12-09T18:47:00.000Z",
+      "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
+      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
+      "date": "2026-12-10T20:49:03.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-      "date": "2026-12-09T18:46:00.000Z",
-      "source": "MarketWatch"
+      "title": "Trump's efforts to influence the Fed were almost all in vain",
+      "link": "https://www.investing.com/news/economy-news/trumps-efforts-to-influence-the-fed-were-almost-all-in-vain-5080239",
+      "date": "2026-12-10T20:48:32.000Z",
+      "source": "Investing.com"
     },
     {
-      "title": "US existing home sales tumble to nearly 16-1/2-year low in November",
-      "link": "https://www.investing.com/news/economy-news/us-existing-home-sales-drop-to-nearly-1612year-low-in-november-5076878",
-      "date": "2026-12-09T18:13:24.000Z",
-      "source": "Investing.com"
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+      "date": "2026-12-10T20:19:00.000Z",
+      "source": "MarketWatch"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-08",
-      "y3m": 4.37,
-      "y2": 4.83,
-      "y10": 5.01,
-      "y30": 5.38
+      "date": "2026-12-10",
+      "y3m": 4.36,
+      "y2": 4.78,
+      "y10": 4.93,
+      "y30": 5.3
     },
     "monthAgo": {
-      "date": "2026-11-09",
-      "y3m": 4.24,
-      "y2": 4.56,
-      "y10": 4.88,
-      "y30": 5.26
+      "date": "2026-11-10",
+      "y3m": 4.3,
+      "y2": 4.73,
+      "y10": 4.98,
+      "y30": 5.35
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-09",
-        "y3m": 3.95,
-        "y2": 4.43,
-        "y10": 4.83,
-        "y30": 5.28
-      },
       {
         "date": "2026-09-10",
         "y3m": 4,
@@ -679,6 +672,20 @@
         "y2": 4.83,
         "y10": 5.01,
         "y30": 5.38
+      },
+      {
+        "date": "2026-12-09",
+        "y3m": 4.38,
+        "y2": 4.78,
+        "y10": 4.92,
+        "y30": 5.31
+      },
+      {
+        "date": "2026-12-10",
+        "y3m": 4.36,
+        "y2": 4.78,
+        "y10": 4.93,
+        "y30": 5.3
       }
     ]
   }

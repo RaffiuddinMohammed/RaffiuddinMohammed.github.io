@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-09T19:07:05.076Z",
+  "updated": "2026-12-10T21:01:05.840Z",
   "stories": [
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "discuss": "https://news.ycombinator.com/item?id=50810966",
-      "points": 1260,
-      "comments": 575,
-      "domain": "blog.google"
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "discuss": "https://news.ycombinator.com/item?id=50837118",
+      "points": 2697,
+      "comments": 732,
+      "domain": "hyperknot.com"
     },
     {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "discuss": "https://news.ycombinator.com/item?id=50809071",
-      "points": 1043,
-      "comments": 662,
-      "domain": "lesswrong.com"
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "discuss": "https://news.ycombinator.com/item?id=50836021",
+      "points": 973,
+      "comments": 595,
+      "domain": "blog.cloudflare.com"
     },
     {
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "discuss": "https://news.ycombinator.com/item?id=50818064",
-      "points": 681,
-      "comments": 197,
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "discuss": "https://news.ycombinator.com/item?id=50836606",
+      "points": 806,
+      "comments": 359,
+      "domain": "maccus.fr"
+    },
+    {
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "discuss": "https://news.ycombinator.com/item?id=50837516",
+      "points": 543,
+      "comments": 80,
       "domain": "github.com"
     },
     {
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "discuss": "https://news.ycombinator.com/item?id=50810899",
-      "points": 584,
-      "comments": 192,
-      "domain": "openrouter.ai"
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "discuss": "https://news.ycombinator.com/item?id=50833569",
+      "points": 494,
+      "comments": 169,
+      "domain": "github.com"
     },
     {
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "discuss": "https://news.ycombinator.com/item?id=50813095",
-      "points": 481,
-      "comments": 124,
-      "domain": "nianticspatial.com"
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "discuss": "https://news.ycombinator.com/item?id=50841026",
+      "points": 282,
+      "comments": 175,
+      "domain": "blog.google"
     },
     {
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "discuss": "https://news.ycombinator.com/item?id=50806994",
-      "points": 469,
-      "comments": 414,
-      "domain": "blog.klabbet.com"
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "discuss": "https://news.ycombinator.com/item?id=50842707",
+      "points": 238,
+      "comments": 127,
+      "domain": "maccus.fr"
     },
     {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "discuss": "https://news.ycombinator.com/item?id=50813672",
-      "points": 469,
-      "comments": 189,
-      "domain": "web.eecs.umich.edu"
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "discuss": "https://news.ycombinator.com/item?id=50838361",
+      "points": 225,
+      "comments": 32,
+      "domain": "deepmind.google"
     },
     {
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "discuss": "https://news.ycombinator.com/item?id=50812260",
-      "points": 436,
-      "comments": 1096,
-      "domain": "twitter.com"
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "discuss": "https://news.ycombinator.com/item?id=50798046",
+      "points": 220,
+      "comments": 86,
+      "domain": "blog.adafruit.com"
     },
     {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "discuss": "https://news.ycombinator.com/item?id=50818663",
-      "points": 419,
-      "comments": 196,
-      "domain": "kodak.com"
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "discuss": "https://news.ycombinator.com/item?id=50823377",
-      "points": 334,
-      "comments": 121,
-      "domain": "weightspacelabs.ai"
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "discuss": "https://news.ycombinator.com/item?id=50821619",
+      "points": 198,
+      "comments": 86,
+      "domain": "latimes.com"
     }
   ],
-  "totalPoints": 8275,
+  "totalPoints": 7572,
   "storyCount": 30
 }
