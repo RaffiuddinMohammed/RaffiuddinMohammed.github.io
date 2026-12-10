@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T12:11:38.787Z",
+ "checked": "2026-12-10T12:41:35.407Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -736,8 +736,8 @@
    "region": "Oceania",
    "lat": -18.04,
    "lon": 178.56,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DFW",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NBO",

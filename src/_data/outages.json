@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T12:11:38.149Z",
+  "checked": "2026-12-10T12:41:34.770Z",
   "services": [
     {
       "name": "Akamai",
@@ -33,7 +33,7 @@
     },
     {
       "name": "DigitalOcean",
-      "level": "ok",
+      "level": "minor",
       "note": "AMS3 Network Connectivity",
       "url": "https://status.digitalocean.com"
     },
