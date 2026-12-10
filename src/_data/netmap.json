@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T21:11:37.102Z",
+ "checked": "2026-12-10T21:41:36.926Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -16,8 +16,8 @@
    "region": "Middle East",
    "lat": 31.72,
    "lon": 35.99,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ADL",
@@ -106,8 +106,8 @@
    "region": "Europe",
    "lat": 43.35,
    "lon": 77.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LLK",
@@ -1222,8 +1222,8 @@
    "region": "Europe",
    "lat": 38.78,
    "lon": -9.14,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JAX",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -2086,8 +2086,8 @@
    "region": "Asia",
    "lat": 4.19,
    "lon": 73.53,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TGU",
@@ -2680,8 +2680,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CGB",
