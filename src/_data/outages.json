@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T14:41:36.300Z",
+  "checked": "2026-12-10T15:11:37.288Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "SSL Certificate Provisioning Delays",
+      "note": "Increased HTTP Errors in Beirut, Lebanon",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -59,7 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "1 data centre degraded"
+      "note": "Singapore (SIN) with Possible Impact"
     },
     {
       "name": "Figma",
@@ -141,6 +141,23 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Increased HTTP Errors in Beirut, Lebanon",
+      "impact": "minor",
+      "start": "2026-12-10T14:57:27.599Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
+    },
+    {
+      "service": "Fastly",
+      "title": "Singapore (SIN) with Possible Impact",
+      "impact": "minor",
+      "start": "2026-12-10T14:43:00.000Z",
+      "end": null,
+      "endUnknown": false,
+      "url": "https://www.fastlystatus.com/incident/379034"
+    },
     {
       "service": "Cloudflare",
       "title": "SSL Certificate Provisioning Delays",
@@ -1293,14 +1310,6 @@
       "start": "2026-11-26T16:03:50.006Z",
       "end": "2026-11-26T18:17:04.572Z",
       "url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Workers AI - Deepseek Flash increased errors",
-      "impact": "minor",
-      "start": "2026-11-26T14:41:21.826Z",
-      "end": "2026-11-26T14:42:37.764Z",
-      "url": "https://www.cloudflarestatus.com/incidents/6crqy1zulybd"
     },
     {
       "service": "Cloudflare",
