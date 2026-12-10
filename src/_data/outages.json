@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T09:41:37.000Z",
+  "checked": "2026-12-10T10:11:37.342Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "minor",
-      "note": "Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work",
+      "note": "Elevated errors with ChatGPT web and Codex Web",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia",
+      "note": "SMS Delivery Delays from Twilio to Shelcomm United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "OpenAI",
-      "title": "Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work",
+      "title": "Elevated errors with ChatGPT web and Codex Web",
       "impact": "minor",
       "start": "2026-12-10T09:32:04Z",
       "end": null,
