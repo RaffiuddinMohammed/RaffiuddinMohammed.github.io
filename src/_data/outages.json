@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T14:11:38.074Z",
+  "checked": "2026-12-10T14:41:36.300Z",
   "services": [
     {
       "name": "Akamai",
@@ -33,7 +33,7 @@
     },
     {
       "name": "DigitalOcean",
-      "level": "minor",
+      "level": "ok",
       "note": "AMS3 Network Connectivity",
       "url": "https://status.digitalocean.com"
     },
@@ -194,7 +194,7 @@
       "title": "SMS Delivery Delays from Twilio to Vodafone Ghana",
       "impact": "minor",
       "start": "2026-12-09T23:22:02.776-08:00",
-      "end": null,
+      "end": "2026-12-10T06:36:34.006-08:00",
       "url": "https://stspg.io/nfslph22y1b4"
     },
     {
