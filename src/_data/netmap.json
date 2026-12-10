@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T17:11:35.171Z",
+ "checked": "2026-12-10T17:41:35.793Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LIM",
@@ -1456,8 +1456,8 @@
    "region": "Asia",
    "lat": -6.13,
    "lon": 106.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "NQN",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PHX",
@@ -2554,8 +2554,8 @@
    "region": "Asia",
    "lat": 25.08,
    "lon": 121.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ARU",
@@ -2932,8 +2932,8 @@
    "region": "Asia",
    "lat": -7.93,
    "lon": 112.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LHE",

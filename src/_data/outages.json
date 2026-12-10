@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T17:11:34.566Z",
+  "checked": "2026-12-10T17:41:35.194Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Temporary disruption in logpush delivery",
+      "impact": "minor",
+      "start": "2026-12-10T17:22:31.139Z",
+      "end": "2026-12-09T21:20:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88"
+    },
+    {
+      "service": "GitHub",
+      "title": "Disruption with some GitHub services",
+      "impact": "major",
+      "start": "2026-12-10T17:16:56.537Z",
+      "end": "2026-12-10T17:32:26.784Z",
+      "url": "https://stspg.io/63dlnl09zxzw"
+    },
     {
       "service": "Twilio",
       "title": "Portability Check Errors for US Port-in Numbers",
@@ -1310,14 +1326,6 @@
       "start": "2026-11-26T16:03:50.006Z",
       "end": "2026-11-26T18:17:04.572Z",
       "url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "AI Gateway – Elevated errors for Gemini 4 models using Unified Billing",
-      "impact": "minor",
-      "start": "2026-11-26T14:19:51.141Z",
-      "end": "2026-11-26T18:07:04.835Z",
-      "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq"
     },
     {
       "service": "GitHub",
