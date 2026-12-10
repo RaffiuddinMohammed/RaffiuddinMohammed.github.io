@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-10T15:11:37.288Z",
+  "checked": "2026-12-10T15:41:40.213Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "Customer Security Advisory: CVE-2026-114938",
+      "note": "Microsoft IIS/ASP.NET Vulnerability (CVE-2026-142748 - NemesIIS)",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -59,7 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "Singapore (SIN) with Possible Impact"
+      "note": "Bangkok (BKK), Singapore (SIN) with Possible Impact"
     },
     {
       "name": "Figma",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+      "note": "Portability Check Errors for US Port-in Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,12 +135,20 @@
     },
     {
       "name": "Zoom",
-      "level": "minor",
-      "note": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Portability Check Errors for US Port-in Numbers",
+      "impact": "minor",
+      "start": "2026-12-10T07:24:59.590-08:00",
+      "end": null,
+      "url": "https://stspg.io/7swhy388dnhm"
+    },
     {
       "service": "Cloudflare",
       "title": "Increased HTTP Errors in Beirut, Lebanon",
@@ -151,7 +159,7 @@
     },
     {
       "service": "Fastly",
-      "title": "Singapore (SIN) with Possible Impact",
+      "title": "Bangkok (BKK), Singapore (SIN) with Possible Impact",
       "impact": "minor",
       "start": "2026-12-10T14:43:00.000Z",
       "end": null,
@@ -171,7 +179,7 @@
       "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
       "impact": "minor",
       "start": "2026-12-10T02:40:41.079-08:00",
-      "end": null,
+      "end": "2026-12-10T07:23:37.258-08:00",
       "url": "https://stspg.io/qt9645svhttv"
     },
     {
@@ -972,14 +980,6 @@
       "start": "2026-12-02T22:24:24.874Z",
       "end": "2026-12-02T23:06:36.421Z",
       "url": "https://stspg.io/y9p49lzj0f3f"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam",
-      "impact": "minor",
-      "start": "2026-12-02T11:02:45.803-08:00",
-      "end": "2026-12-02T13:55:04.571-08:00",
-      "url": "https://stspg.io/fp7gy6dmzbck"
     },
     {
       "service": "Cloudflare",

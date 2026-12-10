@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T15:11:38.204Z",
+ "checked": "2026-12-10T15:41:41.190Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -214,8 +214,8 @@
    "region": "Asia",
    "lat": 13.2,
    "lon": 77.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TNR",
@@ -1006,8 +1006,8 @@
    "region": "Asia",
    "lat": 33.59,
    "lon": 130.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "GDL",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MIA",
@@ -2599,8 +2599,8 @@
    "region": "Asia",
    "lat": 35.77,
    "lon": 140.39,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ULN",
@@ -4709,8 +4709,8 @@
    "code": "BKK",
    "name": "Bangkok",
    "region": "Asia",
-   "level": "ok",
-   "word": "Operational",
+   "level": "minor",
+   "word": "Degraded",
    "notice": false,
    "lat": 13.68,
    "lon": 100.75
@@ -5111,9 +5111,10 @@
    "id": "fastly-379034",
    "provider": "Fastly",
    "codes": [
+    "BKK",
     "SIN"
    ],
-   "title": "Singapore (SIN) with Possible Impact",
+   "title": "Bangkok (BKK), Singapore (SIN) with Possible Impact",
    "impact": "minor",
    "start": "2026-12-10T14:43:00.000Z",
    "end": null,
