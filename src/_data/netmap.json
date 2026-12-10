@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T07:11:37.035Z",
+ "checked": "2026-12-10T07:41:35.619Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -448,8 +448,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -34.82,
    "lon": -58.54,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OTP",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CFC",
@@ -844,8 +844,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.53,
    "lon": -49.18,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "WLG",
@@ -1204,8 +1204,8 @@
    "region": "North America",
    "lat": 39.72,
    "lon": -86.29,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "HAN",
@@ -1501,8 +1501,8 @@
    "region": "North America",
    "lat": 19.44,
    "lon": -99.07,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ABJ",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -1807,8 +1807,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.99,
    "lon": -84.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SCL",
@@ -2095,8 +2095,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 14.06,
    "lon": -87.22,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "NVT",
@@ -2563,8 +2563,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -21.14,
    "lon": -50.42,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MTY",
