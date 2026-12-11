@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:09:04.939Z",
+  "updated": "2026-12-11T22:15:16.715Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -16037,6 +16037,536 @@
           "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
           "url": "https://maccus.fr/en/theta-danish-social-network/",
           "points": 806
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "totalStories": 242,
+      "sections": [
+        {
+          "name": "UK",
+          "count": 33
+        },
+        {
+          "name": "World",
+          "count": 21
+        },
+        {
+          "name": "Business",
+          "count": 16
+        },
+        {
+          "name": "Politics",
+          "count": 14
+        },
+        {
+          "name": "Health",
+          "count": 14
+        },
+        {
+          "name": "Technology",
+          "count": 9
+        },
+        {
+          "name": "Science",
+          "count": 4
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 18
+        },
+        {
+          "word": "tech",
+          "count": 11
+        },
+        {
+          "word": "deal",
+          "count": 9
+        },
+        {
+          "word": "health",
+          "count": 9
+        },
+        {
+          "word": "christmas",
+          "count": 6
+        },
+        {
+          "word": "doctors",
+          "count": 6
+        },
+        {
+          "word": "strike",
+          "count": 5
+        },
+        {
+          "word": "fight",
+          "count": 5
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 25,
+          "bySection": {
+            "UK": 4,
+            "Politics": 10,
+            "Health": 4,
+            "Business": 2,
+            "Science": 5
+          },
+          "stories": [
+            {
+              "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+              "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-11T19:32:10.000Z"
+            },
+            {
+              "title": "Harry and Meghan surprise Invictus UK team",
+              "link": "https://www.bbc.co.uk/news/articles/cm15eywp4yx8o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-11T15:32:07.000Z"
+            },
+            {
+              "title": "Reform UK council would fight 'tooth and nail' against 'BBC tax'",
+              "link": "https://www.bbc.co.uk/news/articles/cmy5xvz6yzp6o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-11T14:44:36.000Z"
+            },
+            {
+              "title": "UK economy stalls in October but overall growth robust",
+              "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-11T10:07:51.000Z"
+            },
+            {
+              "title": "Women waiting months in Scotland for contraception appointments",
+              "link": "https://www.bbc.co.uk/news/articles/cw20x8851mpeo?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-12-11T06:15:26.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 11,
+          "bySection": {
+            "World": 5,
+            "UK": 1,
+            "Politics": 1,
+            "Business": 3,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "What to know about the new US ban on popular hemp products",
+              "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T16:54:17.000Z"
+            },
+            {
+              "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+              "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T14:55:06.000Z"
+            },
+            {
+              "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+              "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-11T13:53:36.000Z"
+            },
+            {
+              "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T11:15:53.000Z"
+            },
+            {
+              "title": "Cubans' mental health at breaking point as US blockade bites",
+              "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T06:03:06.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 4,
+          "bySection": {
+            "World": 1,
+            "Science": 1,
+            "Health": 1,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+              "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T00:42:04.000Z"
+            },
+            {
+              "title": "Elephants join search for Indian tiger on the loose for six days",
+              "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-10T09:53:36.000Z"
+            },
+            {
+              "title": "Indian state races to fight spread of deadly Nipah virus",
+              "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-12-10T07:08:53.000Z"
+            },
+            {
+              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-30T00:20:52.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
+          "count": 3,
+          "bySection": {
+            "World": 3
+          },
+          "stories": [
+            {
+              "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T21:09:39.000Z"
+            },
+            {
+              "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+              "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T16:43:48.000Z"
+            },
+            {
+              "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+              "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-10T21:37:53.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 3,
+          "bySection": {
+            "World": 1,
+            "Politics": 2
+          },
+          "stories": [
+            {
+              "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T21:09:39.000Z"
+            },
+            {
+              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-03T18:48:17.000Z"
+            },
+            {
+              "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+              "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-01T16:25:14.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "lat": 31,
+          "lon": 35,
+          "count": 3,
+          "bySection": {
+            "World": 3
+          },
+          "stories": [
+            {
+              "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+              "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T11:40:39.000Z"
+            },
+            {
+              "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+              "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T00:12:22.000Z"
+            },
+            {
+              "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+              "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-10T22:12:55.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 3,
+          "bySection": {
+            "World": 1,
+            "Business": 2
+          },
+          "stories": [
+            {
+              "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+              "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-10T23:43:05.000Z"
+            },
+            {
+              "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+              "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-10T10:10:25.000Z"
+            },
+            {
+              "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+              "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-09T23:05:22.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Canada",
+          "lat": 56,
+          "lon": -106,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+              "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-10T18:01:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Germany",
+          "lat": 51,
+          "lon": 10,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+              "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T15:11:21.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Iran",
+          "lat": 32,
+          "lon": 53,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+              "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-11T13:53:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nigeria",
+          "lat": 9,
+          "lon": 8,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+              "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-12-07T11:52:50.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Pakistan",
+          "lat": 30,
+          "lon": 70,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+              "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-10T22:23:13.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Bangladesh",
+          "lat": 24,
+          "lon": 90,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+              "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T00:42:04.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Japan",
+          "lat": 36,
+          "lon": 138,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+              "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-11T12:32:25.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Thailand",
+          "lat": 15,
+          "lon": 101,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
+              "link": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-11T18:34:27.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Australia",
+          "lat": -25,
+          "lon": 134,
+          "count": 1,
+          "bySection": {
+            "Technology": 1
+          },
+          "stories": [
+            {
+              "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+              "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-10T19:28:58.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Driving tests facing disruption from strike action next week",
+          "link": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
+        },
+        {
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "section": "Business"
+        },
+        {
+          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
+        },
+        {
+          "title": "Ryanair reports data breach, affecting half a million passengers",
+          "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "section": "Business"
+        },
+        {
+          "title": "Blind BBC News correspondent has surgery to remove both eyes",
+          "link": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "points": 1661
+        },
+        {
+          "title": "Is your son an open source AI hacker?",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "points": 1063
+        },
+        {
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "url": "https://openface.co/",
+          "points": 794
         }
       ]
     }

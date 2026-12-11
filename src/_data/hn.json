@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-10T21:01:05.840Z",
+  "updated": "2026-12-11T22:08:42.045Z",
   "stories": [
     {
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "discuss": "https://news.ycombinator.com/item?id=50837118",
-      "points": 2697,
-      "comments": 732,
-      "domain": "hyperknot.com"
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "discuss": "https://news.ycombinator.com/item?id=50852005",
+      "points": 1661,
+      "comments": 827,
+      "domain": "impidev.substack.com"
     },
     {
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "discuss": "https://news.ycombinator.com/item?id=50836021",
-      "points": 973,
-      "comments": 595,
-      "domain": "blog.cloudflare.com"
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "discuss": "https://news.ycombinator.com/item?id=50848787",
+      "points": 1063,
+      "comments": 184,
+      "domain": "trustmebrocertificateauthority.com"
     },
     {
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "discuss": "https://news.ycombinator.com/item?id=50836606",
-      "points": 806,
-      "comments": 359,
-      "domain": "maccus.fr"
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "discuss": "https://news.ycombinator.com/item?id=50850418",
+      "points": 794,
+      "comments": 160,
+      "domain": "openface.co"
     },
     {
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "discuss": "https://news.ycombinator.com/item?id=50837516",
-      "points": 543,
-      "comments": 80,
-      "domain": "github.com"
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "discuss": "https://news.ycombinator.com/item?id=50857431",
+      "points": 771,
+      "comments": 439,
+      "domain": "openai.com"
     },
     {
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
-      "discuss": "https://news.ycombinator.com/item?id=50833569",
-      "points": 494,
-      "comments": 169,
-      "domain": "github.com"
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "discuss": "https://news.ycombinator.com/item?id=50854703",
+      "points": 708,
+      "comments": 226,
+      "domain": "blog.cryptographyengineering.com"
     },
     {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "discuss": "https://news.ycombinator.com/item?id=50841026",
-      "points": 282,
-      "comments": 175,
-      "domain": "blog.google"
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "discuss": "https://news.ycombinator.com/item?id=50836838",
+      "points": 435,
+      "comments": 431,
+      "domain": "reuters.com"
     },
     {
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "discuss": "https://news.ycombinator.com/item?id=50842707",
-      "points": 238,
-      "comments": 127,
-      "domain": "maccus.fr"
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "discuss": "https://news.ycombinator.com/item?id=50850084",
+      "points": 432,
+      "comments": 158,
+      "domain": "eaton-works.com"
     },
     {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "discuss": "https://news.ycombinator.com/item?id=50838361",
-      "points": 225,
-      "comments": 32,
-      "domain": "deepmind.google"
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
+      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "discuss": "https://news.ycombinator.com/item?id=50852885",
+      "points": 338,
+      "comments": 128,
+      "domain": "twitter.com"
     },
     {
-      "title": "Raspberry Pi 5 sees suspend to RAM support",
-      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-      "discuss": "https://news.ycombinator.com/item?id=50798046",
-      "points": 220,
-      "comments": 86,
-      "domain": "blog.adafruit.com"
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "discuss": "https://news.ycombinator.com/item?id=50856761",
+      "points": 321,
+      "comments": 136,
+      "domain": "blog.projectnightcrawler.dev"
     },
     {
-      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "discuss": "https://news.ycombinator.com/item?id=50821619",
-      "points": 198,
-      "comments": 86,
-      "domain": "latimes.com"
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "discuss": "https://news.ycombinator.com/item?id=50852427",
+      "points": 271,
+      "comments": 75,
+      "domain": "cryptography-letter.ai"
     }
   ],
-  "totalPoints": 7572,
+  "totalPoints": 8326,
   "storyCount": 30
 }

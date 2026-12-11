@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:09:04.935Z",
+  "updated": "2026-12-11T22:15:16.710Z",
   "months": [
     {
       "month": "2026-01",
@@ -102,7 +102,7 @@
         {
           "title": "Git commands I run before reading any code",
           "points": 2338,
-          "comments": 509,
+          "comments": 508,
           "date": "2026-04-08",
           "url": "https://piechowski.io/post/git-commands-before-reading-code/",
           "discuss": "https://news.ycombinator.com/item?id=47687273"
@@ -324,20 +324,20 @@
       "month": "2026-12",
       "stories": [
         {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "points": 3079,
+          "comments": 882,
+          "date": "2026-12-10",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "discuss": "https://news.ycombinator.com/item?id=50837118"
+        },
+        {
           "title": "NSA advises immediate transition to post-quantum cryptography",
-          "points": 2783,
+          "points": 2785,
           "comments": 1301,
           "date": "2026-12-02",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
           "discuss": "https://news.ycombinator.com/item?id=50730738"
-        },
-        {
-          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "points": 2708,
-          "comments": 733,
-          "date": "2026-12-10",
-          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-          "discuss": "https://news.ycombinator.com/item?id=50837118"
         },
         {
           "title": "Warren Buffett has died",

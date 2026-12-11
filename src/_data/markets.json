@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-10T21:00:20.818Z",
-  "headlineCount": 85,
+  "updated": "2026-12-11T22:06:43.390Z",
+  "headlineCount": 82,
   "sources": [
     {
       "name": "CNBC",
-      "count": 19
+      "count": 13
     },
     {
       "name": "Yahoo Finance",
-      "count": 36
+      "count": 39
     },
     {
       "name": "MarketWatch",
@@ -22,11 +22,11 @@
   "themes": [
     {
       "name": "Interest rates",
-      "count": 20
+      "count": 14
     },
     {
       "name": "AI and chips",
-      "count": 17
+      "count": 13
     },
     {
       "name": "Inflation",
@@ -37,11 +37,11 @@
       "count": 4
     },
     {
-      "name": "Jobs",
-      "count": 1
+      "name": "Oil and energy",
+      "count": 4
     },
     {
-      "name": "Crypto",
+      "name": "Jobs",
       "count": 1
     },
     {
@@ -49,7 +49,7 @@
       "count": 0
     },
     {
-      "name": "Oil and energy",
+      "name": "Crypto",
       "count": 0
     },
     {
@@ -60,199 +60,192 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 10
+      "count": 3
     },
     {
-      "name": "Microsoft",
+      "name": "Tesla",
       "count": 2
     },
     {
-      "name": "Apple",
+      "name": "Meta",
       "count": 1
     },
     {
-      "name": "Amazon",
-      "count": 1
+      "name": "Apple",
+      "count": 0
+    },
+    {
+      "name": "Microsoft",
+      "count": 0
     },
     {
       "name": "Alphabet",
       "count": 0
     },
     {
-      "name": "Meta",
-      "count": 0
-    },
-    {
-      "name": "Tesla",
+      "name": "Amazon",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Exclusive-Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275",
-      "date": "2026-12-10T20:55:15.000Z",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:00:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+      "date": "2026-12-11T21:48:55.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
-      "link": "https://www.investing.com/news/economy-news/us-racks-up-587-billion-deficit-for-first-two-months-of-fiscal-2027-5080167",
-      "date": "2026-12-10T20:54:46.000Z",
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+      "date": "2026-12-11T21:48:40.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
-      "date": "2026-12-10T20:49:03.000Z",
+      "title": "Update: Wall Street Logs Weekly Losses Despite Nasdaq, S&P 500 Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-logs-weekly-losses-214644781.html?.tsrc=rss",
+      "date": "2026-12-11T21:46:44.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Trump's efforts to influence the Fed were almost all in vain",
-      "link": "https://www.investing.com/news/economy-news/trumps-efforts-to-influence-the-fed-were-almost-all-in-vain-5080239",
-      "date": "2026-12-10T20:48:32.000Z",
+      "title": "Johnson Outdoors Inc. Q4 2026 Earnings Call Summary",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-johnson-outdoors-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "date": "2026-12-11T21:45:05.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "US Equity Indexes Drop This Week as Datacenter Financing Issues Crop Up Amid Fed's Hawkish Pivot, Elevated Core Inflation",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-week-214439976.html?.tsrc=rss",
+      "date": "2026-12-11T21:44:39.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "date": "2026-12-11T21:41:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "S&P 500 Posts Broad Weekly Drop Amid Inflation, AI Worries",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-broad-weekly-213943239.html?.tsrc=rss",
+      "date": "2026-12-11T21:39:43.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Wall Street stocks stage partial rebound after AI-led rout",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
+      "date": "2026-12-11T21:38:20.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Shopify Soars 10% on JPMorgan's Top 2027 Pick as Meta's Muse Tops EU App Charts",
+      "link": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
+      "date": "2026-12-11T21:35:39.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Tesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?",
+      "link": "https://www.fool.com/investing/2026/12/11/tesla-stock-just-lost-its-upside-can-robotaxis-fill-the-gap/?.tsrc=rss",
+      "date": "2026-12-11T21:35:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
+      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "date": "2026-12-11T21:32:50.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Snowflake named TD Cowen's top software pick for 2027 as AI demand drives growth",
+      "link": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716",
+      "date": "2026-12-11T21:31:39.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Fed's Warsh doesn't want to take on his board, Trump says",
-      "link": "https://www.investing.com/news/economy-news/feds-warsh-doesnt-want-to-take-on-his-board-trump-says-5079963",
-      "date": "2026-12-10T20:42:38.000Z",
+      "title": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
+      "date": "2026-12-11T21:30:58.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Sector Update: Tech Stocks Drop Late Afternoon",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-drop-afternoon-204039302.html?.tsrc=rss",
-      "date": "2026-12-10T20:40:39.000Z",
+      "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+      "link": "https://finance.yahoo.com/m/f06a4ddf-2c7a-3ad3-89b8-ab424fe29aa0/nvidia-makes-changes-to-block.html?.tsrc=rss",
+      "date": "2026-12-11T21:30:42.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
-      "link": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9&.tsrc=rss",
-      "date": "2026-12-10T20:40:39.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Altria Is One of the Highest-Yielding Dividend Kings. Here's What $5000 Invested 10 Years Ago Is Worth Now.",
-      "link": "https://247wallst.com/investing/2026/12/10/altria-is-one-of-the-highest-yielding-dividend-kings-heres-what-5000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
-      "date": "2026-12-10T20:37:57.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "US inflation remains high, but lower gasoline prices offer some relief",
-      "link": "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522",
-      "date": "2026-12-10T20:37:52.000Z",
+      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.54%",
+      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-054-5082701",
+      "date": "2026-12-11T21:30:31.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Microsoft issues emergency fix for critical flaw under active attack",
-      "link": "https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278",
-      "date": "2026-12-10T20:37:32.000Z",
+      "title": "Investors seek balm in tech earnings after bruising week",
+      "link": "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456",
+      "date": "2026-12-11T21:30:27.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
-      "link": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-nvidias-and-anthropics-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
-      "date": "2026-12-10T20:37:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
-      "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss",
-      "date": "2026-12-10T20:35:27.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Jensen Huang Says Nvidia Plans to Rent Rather Than Sell AI Systems to Combat China Smuggling",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64058720/nvidia-ai-chip-rental-china-smuggling?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "date": "2026-12-10T20:34:35.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "The Walton Family's Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
-      "link": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/?.tsrc=rss",
-      "date": "2026-12-10T20:33:07.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say",
-      "link": "https://www.investing.com/news/stock-market-news/un-to-delay-poll-on-next-leader-as-britain-holds-firm-against-uae-candidate-sources-say-5080098",
-      "date": "2026-12-10T20:30:59.000Z",
+      "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.38%",
+      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-038-5082690",
+      "date": "2026-12-11T21:30:04.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Nvidia Warns Customer Financing Struggles Could Hurt Growth: What Do Prediction Markets Say About the AI Bubble?",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64058481/nvidia-nscale-anthropic-financing-risk?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "date": "2026-12-10T20:30:13.000Z",
+      "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+      "date": "2026-12-11T21:29:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "US Equity Markets Mixed Amid Drop in Crude Oil Prices",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-amid-212621404.html?.tsrc=rss",
+      "date": "2026-12-11T21:26:21.000Z",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "Brazil stocks lower at close of trade; Bovespa down 1.72%",
-      "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-172-5080268",
-      "date": "2026-12-10T20:30:03.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "How the Fed just crushed the stock market",
-      "link": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
-      "date": "2026-12-10T20:29:30.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia vows tighter control of AI chips after China smuggling scandal",
-      "link": "https://uk.finance.yahoo.com/news/nvidia-vows-tighter-control-ai-202807159.html?.tsrc=rss",
-      "date": "2026-12-10T20:28:07.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Long V2X vs. short VIX: UBS's 2027 French election volatility trade",
-      "link": "https://www.investing.com/news/stock-market-news/long-v2x-vs-short-vix-ubss-2027-french-election-volatility-trade-93CH-5080263",
-      "date": "2026-12-10T20:25:50.000Z",
-      "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
-      "date": "2026-12-10T20:49:03.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Trump's efforts to influence the Fed were almost all in vain",
-      "link": "https://www.investing.com/news/economy-news/trumps-efforts-to-influence-the-fed-were-almost-all-in-vain-5080239",
-      "date": "2026-12-10T20:48:32.000Z",
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+      "date": "2026-12-11T21:48:55.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-      "date": "2026-12-10T20:19:00.000Z",
+      "title": "Update: Wall Street Logs Weekly Losses Despite Nasdaq, S&P 500 Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-logs-weekly-losses-214644781.html?.tsrc=rss",
+      "date": "2026-12-11T21:46:44.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "date": "2026-12-11T21:41:00.000Z",
       "source": "MarketWatch"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-10",
-      "y3m": 4.36,
-      "y2": 4.78,
-      "y10": 4.93,
-      "y30": 5.3
+      "date": "2026-12-11",
+      "y3m": 4.37,
+      "y2": 4.74,
+      "y10": 4.88,
+      "y30": 5.26
     },
     "monthAgo": {
-      "date": "2026-11-10",
-      "y3m": 4.3,
-      "y2": 4.73,
-      "y10": 4.98,
-      "y30": 5.35
+      "date": "2026-11-12",
+      "y3m": 4.32,
+      "y2": 4.86,
+      "y10": 5.1,
+      "y30": 5.43
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-10",
-        "y3m": 4,
-        "y2": 4.56,
-        "y10": 4.95,
-        "y30": 5.37
-      },
       {
         "date": "2026-09-11",
         "y3m": 4.07,
@@ -686,6 +679,13 @@
         "y2": 4.78,
         "y10": 4.93,
         "y30": 5.3
+      },
+      {
+        "date": "2026-12-11",
+        "y3m": 4.37,
+        "y2": 4.74,
+        "y10": 4.88,
+        "y30": 5.26
       }
     ]
   }
