@@ -60,8 +60,8 @@ jobs:
           echo "::warning::Could not save outages.json/netmap.json back to the repo; the site still deploys with it"
       # After the save step on purpose: an uncommitted markets.json would make its `git pull --rebase` fail.
       # Not committed here (the daily refresh commits it); this run only builds with fresh headlines.
-      - name: Refresh market headlines and yields
-        run: ONLY=markets,calendar node scripts/fetch-data.mjs || true
+      - name: Refresh market headlines, yields and big-move alerts
+        run: ONLY=markets,calendar,moves node scripts/fetch-data.mjs || true
       - name: Refresh flash news (ticker bar)
         run: node scripts/fetch-flash.mjs || true
       - name: Build site

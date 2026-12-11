@@ -1,0 +1,231 @@
+{
+  "updated": "2026-12-11T22:14:11.220Z",
+  "day": "2026-12-11",
+  "label": "Fri 11 Dec",
+  "open": false,
+  "levels": [
+    3,
+    5
+  ],
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "group": "Mag 7",
+      "day": "2026-12-11",
+      "move": -0.87,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "group": "Mag 7",
+      "day": "2026-12-11",
+      "move": -0.39,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "group": "Mag 7",
+      "day": "2026-12-11",
+      "move": 1.47,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "group": "Mag 7",
+      "day": "2026-12-11",
+      "move": -1.18,
+      "closed": true,
+      "flags": [
+        {
+          "level": 3,
+          "dir": "down",
+          "et": "09:58",
+          "at": "14:58"
+        }
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "group": "Mag 7",
+      "day": "2026-12-11",
+      "move": 0.93,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "group": "Mag 7",
+      "day": "2026-12-11",
+      "move": 5.9,
+      "closed": true,
+      "flags": [
+        {
+          "level": 3,
+          "dir": "up",
+          "et": "09:30",
+          "at": "14:30"
+        },
+        {
+          "level": 5,
+          "dir": "up",
+          "et": "11:22",
+          "at": "16:22"
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "group": "Mag 7",
+      "day": "2026-12-11",
+      "move": 0.35,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "AZN",
+      "name": "AstraZeneca",
+      "group": "UK",
+      "day": "2026-12-11",
+      "move": 0.52,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "SHEL",
+      "name": "Shell",
+      "group": "UK",
+      "day": "2026-12-11",
+      "move": -5.43,
+      "closed": true,
+      "flags": [
+        {
+          "level": 3,
+          "dir": "down",
+          "et": "09:30",
+          "at": "14:30"
+        },
+        {
+          "level": 5,
+          "dir": "down",
+          "et": "09:57",
+          "at": "14:57"
+        }
+      ]
+    },
+    {
+      "symbol": "HSBC",
+      "name": "HSBC",
+      "group": "UK",
+      "day": "2026-12-11",
+      "move": -1.43,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "UL",
+      "name": "Unilever",
+      "group": "UK",
+      "day": "2026-12-11",
+      "move": 0.6,
+      "closed": true,
+      "flags": []
+    },
+    {
+      "symbol": "BP",
+      "name": "BP",
+      "group": "UK",
+      "day": "2026-12-11",
+      "move": -5.59,
+      "closed": true,
+      "flags": [
+        {
+          "level": 3,
+          "dir": "down",
+          "et": "09:30",
+          "at": "14:30"
+        },
+        {
+          "level": 5,
+          "dir": "down",
+          "et": "09:32",
+          "at": "14:32"
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "group": "Mag 7",
+      "level": 5,
+      "dir": "up",
+      "et": "11:22",
+      "at": "16:22"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "group": "Mag 7",
+      "level": 3,
+      "dir": "down",
+      "et": "09:58",
+      "at": "14:58"
+    },
+    {
+      "symbol": "SHEL",
+      "name": "Shell",
+      "group": "UK",
+      "level": 5,
+      "dir": "down",
+      "et": "09:57",
+      "at": "14:57"
+    },
+    {
+      "symbol": "BP",
+      "name": "BP",
+      "group": "UK",
+      "level": 5,
+      "dir": "down",
+      "et": "09:32",
+      "at": "14:32"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "group": "Mag 7",
+      "level": 3,
+      "dir": "up",
+      "et": "09:30",
+      "at": "14:30"
+    },
+    {
+      "symbol": "SHEL",
+      "name": "Shell",
+      "group": "UK",
+      "level": 3,
+      "dir": "down",
+      "et": "09:30",
+      "at": "14:30"
+    },
+    {
+      "symbol": "BP",
+      "name": "BP",
+      "group": "UK",
+      "level": 3,
+      "dir": "down",
+      "et": "09:30",
+      "at": "14:30"
+    }
+  ]
+}
