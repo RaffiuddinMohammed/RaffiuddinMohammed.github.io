@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T22:43:18.782Z",
+  "checked": "2026-12-11T23:11:36.009Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay From Twilio Phone Numbers to Egypt",
+      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+      "impact": "minor",
+      "start": "2026-12-11T15:01:08.957-08:00",
+      "end": null,
+      "url": "https://stspg.io/w4rjn5dkzy70"
+    },
     {
       "service": "Docker",
       "title": "Authentication is degraded",
@@ -1070,14 +1078,6 @@
       "start": "2026-12-03T11:08:56.223Z",
       "end": "2026-12-03T12:02:50.782Z",
       "url": "https://stspg.io/k424fs40znsz"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Failures from Twilio to A1 Austria",
-      "impact": "minor",
-      "start": "2026-12-03T00:09:47.923-08:00",
-      "end": "2026-12-03T04:00:02.010-08:00",
-      "url": "https://stspg.io/wryc5tyxm74r"
     },
     {
       "service": "Cloudflare",
