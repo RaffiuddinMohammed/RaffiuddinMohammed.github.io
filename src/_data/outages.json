@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T21:41:38.979Z",
+  "checked": "2026-12-11T21:56:33.855Z",
   "services": [
     {
       "name": "Akamai",
@@ -46,7 +46,7 @@
     {
       "name": "Docker",
       "level": "ok",
-      "note": "Authentication is degraded",
+      "note": "All Systems Operational",
       "url": "https://www.dockerstatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Authentication is degraded",
       "impact": "minor",
       "start": "2026-12-11T20:17:31Z",
-      "end": null,
+      "end": "2026-12-11T21:53:37Z",
       "url": "https://www.dockerstatus.com"
     },
     {
