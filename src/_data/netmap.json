@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T02:11:40.860Z",
+ "checked": "2026-12-11T02:41:36.567Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMM",
@@ -313,8 +313,8 @@
    "region": "Middle East",
    "lat": 33.82,
    "lon": 35.49,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BWN",
@@ -475,8 +475,8 @@
    "region": "Africa",
    "lat": 11.55,
    "lon": 43.16,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YYC",
@@ -592,8 +592,8 @@
    "region": "Europe",
    "lat": 47.01,
    "lon": 28.86,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "VCP",
@@ -925,8 +925,8 @@
    "region": "Europe",
    "lat": 57.66,
    "lon": 12.28,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MPM",
@@ -988,8 +988,8 @@
    "region": "Middle East",
    "lat": 31.91,
    "lon": 35.21,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GEO",
@@ -2932,8 +2932,8 @@
    "region": "Asia",
    "lat": -7.93,
    "lon": 112.71,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LHE",
@@ -3791,7 +3791,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 52.31,
    "lon": 4.76
   },
@@ -3801,7 +3801,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 51.96,
    "lon": 4.44
   },
@@ -3811,7 +3811,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 52.36,
    "lon": 13.5
   },
@@ -3851,7 +3851,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 51.29,
    "lon": 6.77
   },
@@ -3861,7 +3861,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 50.03,
    "lon": 8.56
   },
@@ -3891,7 +3891,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 51.51,
    "lon": -0.13
   },
@@ -3901,7 +3901,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 51.51,
    "lon": -0.13
   },
@@ -4031,7 +4031,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 48.35,
    "lon": 11.79
   },
@@ -4041,7 +4041,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 48.86,
    "lon": 2.35
   },
@@ -4741,7 +4741,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 22.31,
    "lon": 113.91
   },
@@ -4801,7 +4801,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 35.68,
    "lon": 139.69
   },
@@ -5095,6 +5095,30 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379037",
+   "provider": "Fastly",
+   "codes": [
+    "AMS",
+    "RTM",
+    "BER",
+    "HKG",
+    "DUS",
+    "FRA",
+    "LCY",
+    "LHR",
+    "NRT",
+    "MUC",
+    "PAR",
+    "FCO"
+   ],
+   "title": "Impacted Performance in Amsterdam (AMS), Frankfurt (FRA), London (LCY), London (LHR), Munich (MUC), Rome (FCO), Hong Kong (HKG), Tokyo (NRT), Paris (PAR), Amsterdam (RTM), Berlin (BER), Dusseldorf (DUS)",
+   "impact": "minor",
+   "start": "2026-12-10T19:12:00.000Z",
+   "end": "2026-12-10T19:12:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379037"
+  },
   {
    "id": "fcxza02y1yhq",
    "provider": "Cloudflare",
