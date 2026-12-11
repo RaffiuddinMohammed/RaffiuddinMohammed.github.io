@@ -1,75 +1,67 @@
 {
-  "updated": "2026-12-11T22:21:59.448Z",
+  "updated": "2026-12-11T22:38:39.507Z",
   "stories": [
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "discuss": "https://news.ycombinator.com/item?id=50852005",
-      "points": 1670,
-      "comments": 833,
+      "points": 1698,
+      "comments": 837,
       "domain": "impidev.substack.com"
     },
     {
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "discuss": "https://news.ycombinator.com/item?id=50848787",
-      "points": 1064,
-      "comments": 185,
+      "points": 1068,
+      "comments": 186,
       "domain": "trustmebrocertificateauthority.com"
-    },
-    {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "discuss": "https://news.ycombinator.com/item?id=50850418",
-      "points": 797,
-      "comments": 162,
-      "domain": "openface.co"
     },
     {
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "discuss": "https://news.ycombinator.com/item?id=50857431",
-      "points": 786,
-      "comments": 451,
+      "points": 833,
+      "comments": 475,
       "domain": "openai.com"
     },
     {
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "discuss": "https://news.ycombinator.com/item?id=50854703",
-      "points": 710,
-      "comments": 228,
-      "domain": "blog.cryptographyengineering.com"
-    },
-    {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "discuss": "https://news.ycombinator.com/item?id=50836838",
-      "points": 436,
-      "comments": 432,
-      "domain": "reuters.com"
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "discuss": "https://news.ycombinator.com/item?id=50850418",
+      "points": 811,
+      "comments": 162,
+      "domain": "openface.co"
     },
     {
       "title": "Compromising Global Passport, Visa and Immigration Systems",
       "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
       "discuss": "https://news.ycombinator.com/item?id=50850084",
-      "points": 434,
-      "comments": 159,
+      "points": 440,
+      "comments": 160,
       "domain": "eaton-works.com"
+    },
+    {
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "discuss": "https://news.ycombinator.com/item?id=50836838",
+      "points": 439,
+      "comments": 433,
+      "domain": "reuters.com"
     },
     {
       "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
       "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
       "discuss": "https://news.ycombinator.com/item?id=50856761",
-      "points": 336,
-      "comments": 142,
+      "points": 360,
+      "comments": 171,
       "domain": "blog.projectnightcrawler.dev"
     },
     {
       "title": "A Statement from Cryptography Researchers",
       "url": "https://cryptography-letter.ai",
       "discuss": "https://news.ycombinator.com/item?id=50852427",
-      "points": 271,
+      "points": 285,
       "comments": 75,
       "domain": "cryptography-letter.ai"
     },
@@ -77,11 +69,19 @@
       "title": "Jank is being renamed to ClojureNative",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "discuss": "https://news.ycombinator.com/item?id=50857365",
-      "points": 190,
-      "comments": 37,
+      "points": 205,
+      "comments": 38,
       "domain": "jank-lang.org"
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "discuss": "https://news.ycombinator.com/item?id=50858627",
+      "points": 177,
+      "comments": 50,
+      "domain": "twitter.com"
     }
   ],
-  "totalPoints": 7942,
+  "totalPoints": 7479,
   "storyCount": 30
 }

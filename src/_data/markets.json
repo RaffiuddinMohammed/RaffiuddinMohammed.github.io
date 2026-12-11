@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T22:21:24.551Z",
-  "headlineCount": 81,
+  "updated": "2026-12-11T22:38:06.804Z",
+  "headlineCount": 80,
   "sources": [
     {
       "name": "CNBC",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Yahoo Finance",
@@ -26,14 +26,14 @@
     },
     {
       "name": "Interest rates",
-      "count": 13
-    },
-    {
-      "name": "Inflation",
-      "count": 5
+      "count": 12
     },
     {
       "name": "Earnings",
+      "count": 6
+    },
+    {
+      "name": "Inflation",
       "count": 5
     },
     {
@@ -45,11 +45,11 @@
       "count": 1
     },
     {
-      "name": "Trade and tariffs",
-      "count": 0
+      "name": "Crypto",
+      "count": 1
     },
     {
-      "name": "Crypto",
+      "name": "Trade and tariffs",
       "count": 0
     },
     {
@@ -63,11 +63,11 @@
       "count": 3
     },
     {
-      "name": "Meta",
-      "count": 2
+      "name": "Tesla",
+      "count": 3
     },
     {
-      "name": "Tesla",
+      "name": "Meta",
       "count": 2
     },
     {
@@ -89,6 +89,60 @@
   ],
   "latest": [
     {
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:33:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:27:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Keo Energy eyes Nasdaq IPO to fund Venezuela oil revival - Bloomberg",
+      "link": "https://www.investing.com/news/stock-market-news/keo-energy-eyes-nasdaq-ipo-to-fund-venezuela-oil-revival--bloomberg-93CH-5082841",
+      "date": "2026-12-11T22:25:34.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules",
+      "link": "https://www.investing.com/news/stock-market-news/wall-street-regulator-rolls-out-changes-to-postgamestop-shortselling-disclosure-rules-5082823",
+      "date": "2026-12-11T22:24:32.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Hoyne Bancorp stock rises on $15M share buyback approval",
+      "link": "https://www.investing.com/news/stock-market-news/hoyne-bancorp-stock-rises-on-15m-share-buyback-approval-5082839",
+      "date": "2026-12-11T22:24:30.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:23:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Weekly Wrap: Bitcoin's Struggles Continue As Stock Market Sinks",
+      "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
+      "date": "2026-12-11T22:17:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing “Project Delays”",
+      "link": "https://www.tikr.com/blog/coreweave-sinks-7-as-wells-fargo-warns-neocloud-credit-risk-is-causing-project-delays?ref=yahoofinance&tlnk=yf-261211-qq357575&.tsrc=rss",
+      "date": "2026-12-11T22:15:54.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-shopify-jumps-on-strong-holiday-sales-momentum-and-broadening-growth/?.tsrc=rss",
+      "date": "2026-12-11T22:13:42.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
       "link": "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581",
       "date": "2026-12-11T22:12:40.000Z",
@@ -99,6 +153,12 @@
       "link": "https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617",
       "date": "2026-12-11T22:12:23.000Z",
       "source": "Investing.com"
+    },
+    {
+      "title": "Why Tesla Bears Were Right Before The Drop",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-bears-were-drop-221044166.html?.tsrc=rss",
+      "date": "2026-12-11T22:10:44.000Z",
+      "source": "Yahoo Finance"
     },
     {
       "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
@@ -147,85 +207,25 @@
       "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
       "date": "2026-12-11T21:51:14.000Z",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
-      "date": "2026-12-11T21:48:55.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-      "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-      "date": "2026-12-11T21:48:40.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Update: Wall Street Logs Weekly Losses Despite Nasdaq, S&P 500 Rebound",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-logs-weekly-losses-214644781.html?.tsrc=rss",
-      "date": "2026-12-11T21:46:44.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Johnson Outdoors Inc. Q4 2026 Earnings Call Summary",
-      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-johnson-outdoors-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "date": "2026-12-11T21:45:05.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "US Equity Indexes Drop This Week as Datacenter Financing Issues Crop Up Amid Fed's Hawkish Pivot, Elevated Core Inflation",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-week-214439976.html?.tsrc=rss",
-      "date": "2026-12-11T21:44:39.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "date": "2026-12-11T21:41:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "S&P 500 Posts Broad Weekly Drop Amid Inflation, AI Worries",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-broad-weekly-213943239.html?.tsrc=rss",
-      "date": "2026-12-11T21:39:43.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Wall Street stocks stage partial rebound after AI-led rout",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
-      "date": "2026-12-11T21:38:20.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
-      "link": "https://finance.yahoo.com/m/19a59a98-90db-32f2-88e4-f5f134dce21a/the-ai-race-needs-cash%2C-and.html?.tsrc=rss",
-      "date": "2026-12-11T21:38:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Shopify Soars 10% on JPMorgan's Top 2027 Pick as Meta's Muse Tops EU App Charts",
-      "link": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
-      "date": "2026-12-11T21:35:39.000Z",
-      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
-      "link": "https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617",
-      "date": "2026-12-11T22:12:23.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "date": "2026-12-11T22:08:00.000Z",
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:33:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
-      "date": "2026-12-11T22:03:15.000Z",
+      "title": "Keo Energy eyes Nasdaq IPO to fund Venezuela oil revival - Bloomberg",
+      "link": "https://www.investing.com/news/stock-market-news/keo-energy-eyes-nasdaq-ipo-to-fund-venezuela-oil-revival--bloomberg-93CH-5082841",
+      "date": "2026-12-11T22:25:34.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Weekly Wrap: Bitcoin's Struggles Continue As Stock Market Sinks",
+      "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
+      "date": "2026-12-11T22:17:00.000Z",
       "source": "Yahoo Finance"
     }
   ],

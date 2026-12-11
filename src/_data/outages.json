@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T22:28:49.332Z",
+  "checked": "2026-12-11T22:42:25.579Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "Voice Call Post Dial Delay From Twilio Phone Numbers to Egypt",
       "url": "https://status.twilio.com"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:21:59.176Z",
+  "updated": "2026-12-11T22:38:39.181Z",
   "totalStories": 242,
   "sections": [
     {
@@ -8,7 +8,7 @@
     },
     {
       "name": "World",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Business",
@@ -50,7 +50,7 @@
     },
     {
       "word": "christmas",
-      "count": 6
+      "count": 7
     },
     {
       "word": "doctors",
@@ -209,6 +209,77 @@
       ]
     },
     {
+      "name": "Ukraine",
+      "lat": 49,
+      "lon": 32,
+      "count": 4,
+      "bySection": {
+        "World": 4
+      },
+      "stories": [
+        {
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-11T22:21:56.000Z"
+        },
+        {
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-11T22:08:16.000Z"
+        },
+        {
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-11T16:43:48.000Z"
+        },
+        {
+          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-10T21:37:53.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Russia",
+      "lat": 60,
+      "lon": 90,
+      "count": 4,
+      "bySection": {
+        "World": 2,
+        "Politics": 2
+      },
+      "stories": [
+        {
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-11T22:21:56.000Z"
+        },
+        {
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-11T22:08:16.000Z"
+        },
+        {
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics",
+          "date": "2026-12-03T18:48:17.000Z"
+        },
+        {
+          "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+          "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics",
+          "date": "2026-12-01T16:25:14.000Z"
+        }
+      ]
+    },
+    {
       "name": "India",
       "lat": 22,
       "lon": 79,
@@ -243,65 +314,6 @@
           "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
           "section": "Business",
           "date": "2026-11-30T00:20:52.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Ukraine",
-      "lat": 49,
-      "lon": 32,
-      "count": 3,
-      "bySection": {
-        "World": 3
-      },
-      "stories": [
-        {
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-11T21:09:39.000Z"
-        },
-        {
-          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-          "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-11T16:43:48.000Z"
-        },
-        {
-          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-          "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-10T21:37:53.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Russia",
-      "lat": 60,
-      "lon": 90,
-      "count": 3,
-      "bySection": {
-        "World": 1,
-        "Politics": 2
-      },
-      "stories": [
-        {
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-11T21:09:39.000Z"
-        },
-        {
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-03T18:48:17.000Z"
-        },
-        {
-          "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
-          "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-01T16:25:14.000Z"
         }
       ]
     },
@@ -537,6 +549,18 @@
   ],
   "latest": [
     {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11T22:21:56.000Z",
+      "section": "World"
+    },
+    {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11T22:08:16.000Z",
+      "section": "World"
+    },
+    {
       "title": "Driving tests facing disruption from strike action next week",
       "link": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11T22:00:53.000Z",
@@ -552,7 +576,7 @@
       "title": "Burnham releases list of 54 events showing dealings with Manchester City",
       "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11T21:30:04.000Z",
-      "section": "Politics"
+      "section": "UK"
     },
     {
       "title": "Ryanair reports data breach, affecting half a million passengers",
@@ -567,27 +591,15 @@
       "section": "UK"
     },
     {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11T21:09:39.000Z",
-      "section": "World"
-    },
-    {
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11T20:56:01.000Z",
-      "section": "UK"
+      "section": "World"
     },
     {
       "title": "World's oldest person dies aged 117",
       "link": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11T20:27:20.000Z",
-      "section": "UK"
-    },
-    {
-      "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-      "link": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11T20:05:04.000Z",
       "section": "UK"
     },
     {
