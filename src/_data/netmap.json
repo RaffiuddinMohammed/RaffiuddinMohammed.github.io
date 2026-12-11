@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T09:11:44.566Z",
+ "checked": "2026-12-11T09:41:38.688Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -367,8 +367,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 4.7,
    "lon": -74.15,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DKR",
@@ -1312,8 +1312,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.02,
    "lon": -77.11,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LUX",
@@ -1330,8 +1330,8 @@
    "region": "North America",
    "lat": 17.94,
    "lon": -76.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "FIH",
@@ -1879,8 +1879,8 @@
    "region": "North America",
    "lat": 18.43,
    "lon": -69.67,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ADD",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "QRO",
@@ -2437,8 +2437,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -16.51,
    "lon": -68.19,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YYZ",
@@ -2716,8 +2716,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 3.54,
    "lon": -76.38,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SAP",
