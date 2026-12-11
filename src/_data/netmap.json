@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T17:11:45.507Z",
+ "checked": "2026-12-11T17:41:34.320Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -313,8 +313,8 @@
    "region": "Middle East",
    "lat": 33.82,
    "lon": 35.49,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BWN",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1312,8 +1312,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.02,
    "lon": -77.11,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LUX",
@@ -2527,8 +2527,8 @@
    "region": "Asia",
    "lat": 9.13,
    "lon": 99.14,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "PMW",
@@ -2617,8 +2617,8 @@
    "region": "Asia",
    "lat": 17.99,
    "lon": 102.57,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KHN",
@@ -2842,8 +2842,8 @@
    "region": "Asia",
    "lat": 16.04,
    "lon": 108.2,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "JXG",
