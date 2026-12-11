@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T19:41:45.418Z",
+ "checked": "2026-12-11T20:11:40.155Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -259,8 +259,8 @@
    "region": "Asia",
    "lat": 13.68,
    "lon": 100.75,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CPT",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -2086,8 +2086,8 @@
    "region": "Asia",
    "lat": 4.19,
    "lon": 73.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TGU",
