@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T05:11:37.718Z",
+ "checked": "2026-12-11T05:41:38.496Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -1987,8 +1987,8 @@
    "region": "Europe",
    "lat": 35.85,
    "lon": 14.49,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DLA",
