@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:15:16.715Z",
+  "updated": "2026-12-11T22:28:49.258Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -16046,11 +16046,11 @@
       "sections": [
         {
           "name": "UK",
-          "count": 33
+          "count": 34
         },
         {
           "name": "World",
-          "count": 21
+          "count": 20
         },
         {
           "name": "Business",
@@ -16529,7 +16529,7 @@
         {
           "title": "Driving tests facing disruption from strike action next week",
           "link": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
-          "section": "Politics"
+          "section": "UK"
         },
         {
           "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -16556,17 +16556,17 @@
         {
           "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
           "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "points": 1661
+          "points": 1670
         },
         {
           "title": "Is your son an open source AI hacker?",
           "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-          "points": 1063
+          "points": 1064
         },
         {
           "title": "OpenFace – A permanent archive for open-source AI models",
           "url": "https://openface.co/",
-          "points": 794
+          "points": 797
         }
       ]
     }

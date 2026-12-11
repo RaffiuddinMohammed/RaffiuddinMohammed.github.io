@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T22:06:43.390Z",
-  "headlineCount": 82,
+  "updated": "2026-12-11T22:21:24.551Z",
+  "headlineCount": 81,
   "sources": [
     {
       "name": "CNBC",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Yahoo Finance",
@@ -21,11 +21,11 @@
   ],
   "themes": [
     {
-      "name": "Interest rates",
+      "name": "AI and chips",
       "count": 14
     },
     {
-      "name": "AI and chips",
+      "name": "Interest rates",
       "count": 13
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "Earnings",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Oil and energy",
@@ -63,12 +63,12 @@
       "count": 3
     },
     {
-      "name": "Tesla",
+      "name": "Meta",
       "count": 2
     },
     {
-      "name": "Meta",
-      "count": 1
+      "name": "Tesla",
+      "count": 2
     },
     {
       "name": "Apple",
@@ -89,10 +89,64 @@
   ],
   "latest": [
     {
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
+      "link": "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581",
+      "date": "2026-12-11T22:12:40.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+      "link": "https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617",
+      "date": "2026-12-11T22:12:23.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:08:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Investors seek balm in tech earnings after bruising week",
+      "link": "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456",
+      "date": "2026-12-11T22:06:44.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
+      "date": "2026-12-11T22:03:15.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
       "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
       "date": "2026-12-11T22:00:00.000Z",
       "source": "MarketWatch"
+    },
+    {
+      "title": "Why Chewy Stock Surged This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2026/12/11/why-chewy-stock-surged-this-week/?.tsrc=rss",
+      "date": "2026-12-11T21:58:36.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "2 Outstanding Dividend Stocks to Load Up On",
+      "link": "https://www.fool.com/investing/2026/12/11/2-outstanding-dividend-stocks-to-load-up-on/?.tsrc=rss",
+      "date": "2026-12-11T21:58:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
+      "link": "https://www.fool.com/investing/2026/12/11/nike-is-the-dow-s-biggest-loser-of-2026-is-it-a-buy-before-2027/?.tsrc=rss",
+      "date": "2026-12-11T21:58:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+      "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "date": "2026-12-11T21:51:14.000Z",
+      "source": "Yahoo Finance"
     },
     {
       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
@@ -143,90 +197,36 @@
       "source": "Yahoo Finance"
     },
     {
+      "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
+      "link": "https://finance.yahoo.com/m/19a59a98-90db-32f2-88e4-f5f134dce21a/the-ai-race-needs-cash%2C-and.html?.tsrc=rss",
+      "date": "2026-12-11T21:38:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
       "title": "Shopify Soars 10% on JPMorgan's Top 2027 Pick as Meta's Muse Tops EU App Charts",
       "link": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
       "date": "2026-12-11T21:35:39.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Tesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?",
-      "link": "https://www.fool.com/investing/2026/12/11/tesla-stock-just-lost-its-upside-can-robotaxis-fill-the-gap/?.tsrc=rss",
-      "date": "2026-12-11T21:35:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
-      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "date": "2026-12-11T21:32:50.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Snowflake named TD Cowen's top software pick for 2027 as AI demand drives growth",
-      "link": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716",
-      "date": "2026-12-11T21:31:39.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32%",
-      "link": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
-      "date": "2026-12-11T21:30:58.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-      "link": "https://finance.yahoo.com/m/f06a4ddf-2c7a-3ad3-89b8-ab424fe29aa0/nvidia-makes-changes-to-block.html?.tsrc=rss",
-      "date": "2026-12-11T21:30:42.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.54%",
-      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-054-5082701",
-      "date": "2026-12-11T21:30:31.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Investors seek balm in tech earnings after bruising week",
-      "link": "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456",
-      "date": "2026-12-11T21:30:27.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.38%",
-      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-038-5082690",
-      "date": "2026-12-11T21:30:04.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-      "date": "2026-12-11T21:29:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "US Equity Markets Mixed Amid Drop in Crude Oil Prices",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-amid-212621404.html?.tsrc=rss",
-      "date": "2026-12-11T21:26:21.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
-      "date": "2026-12-11T21:48:55.000Z",
+      "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+      "link": "https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617",
+      "date": "2026-12-11T22:12:23.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Update: Wall Street Logs Weekly Losses Despite Nasdaq, S&P 500 Rebound",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-logs-weekly-losses-214644781.html?.tsrc=rss",
-      "date": "2026-12-11T21:46:44.000Z",
-      "source": "Yahoo Finance"
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:08:00.000Z",
+      "source": "MarketWatch"
     },
     {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "date": "2026-12-11T21:41:00.000Z",
-      "source": "MarketWatch"
+      "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
+      "date": "2026-12-11T22:03:15.000Z",
+      "source": "Yahoo Finance"
     }
   ],
   "yields": {

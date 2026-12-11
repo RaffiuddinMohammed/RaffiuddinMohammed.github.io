@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-11T22:15:17.948Z",
+  "updated": "2026-12-11T22:28:50.335Z",
   "breaking": [
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+      "date": "2026-12-11T22:21:56.000Z",
+      "source": "BBC"
+    },
     {
       "source": "Independent",
       "title": "Zarah Sultana leaves Your Party as she hits out at ‘vindictive and harassing treatment’",
@@ -14,16 +20,10 @@
       "source": "BBC"
     },
     {
-      "title": "Driving tests facing disruption from strike action next week",
-      "link": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po",
-      "date": "2026-12-11T22:00:53.000Z",
+      "title": "Northampton seize victory at Stade in Champions Cup",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo",
+      "date": "2026-12-11T22:01:45.000Z",
       "source": "BBC"
-    },
-    {
-      "source": "Independent",
-      "title": "Federal ban on hemp THC gummies, seltzers and other products comes into force",
-      "link": "https://www.independent.co.uk/news/world/americas/hemp-ban-thc-gummies-congress-seltzers-cbd-b3101450.html",
-      "date": "2026-12-11T21:59:27.000Z"
     }
   ],
   "latest": [
@@ -61,23 +61,23 @@
   "business": [
     {
       "source": "MarketWatch",
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "date": "2026-12-11T22:08:00.000Z",
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:23:00.000Z",
       "breaking": true
+    },
+    {
+      "source": "Investing.com",
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
+      "link": "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581",
+      "date": "2026-12-11T22:12:40.000Z",
+      "breaking": false
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-11T21:57:21.000Z",
-      "breaking": false
-    },
-    {
-      "source": "Investing.com",
-      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-      "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-      "date": "2026-12-11T21:48:40.000Z",
       "breaking": false
     },
     {
@@ -96,9 +96,9 @@
     },
     {
       "source": "MarketWatch",
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "date": "2026-12-11T22:00:00.000Z",
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:08:00.000Z",
       "breaking": false
     },
     {
@@ -110,9 +110,9 @@
     },
     {
       "source": "Investing.com",
-      "title": "Snowflake named TD Cowen’s top software pick for 2027 as AI demand drives growth",
-      "link": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716",
-      "date": "2026-12-11T21:31:39.000Z",
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+      "date": "2026-12-11T21:48:40.000Z",
       "breaking": false
     },
     {
@@ -131,9 +131,9 @@
     },
     {
       "source": "MarketWatch",
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "date": "2026-12-11T21:41:00.000Z",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "date": "2026-12-11T22:00:00.000Z",
       "breaking": false
     },
     {
@@ -153,20 +153,6 @@
       "source": "The Independent"
     },
     {
-      "term": "Pedro Pascal",
-      "traffic": "2000+",
-      "title": "What did Ron Howard, Sean Astin and Jeremy Renner tell US lawmakers at federal incentive hearing?",
-      "link": "https://www.screendaily.com/news/what-did-ron-howard-sean-astin-and-jeremy-renner-tell-us-lawmakers-at-federal-incentive-hearing/5223289.article",
-      "source": "Screen Daily"
-    },
-    {
-      "term": "Martin Clunes",
-      "traffic": "2000+",
-      "title": "'Best Medicine' Sneak Peek: Martin Introduces Louisa as His Girlfriend to His Father (Exclusive)",
-      "link": "https://www.tvinsider.com/1307756/best-medicine-martin-louisa-girlfriend-robert-martin-clunes-sneak-peek/",
-      "source": "TV Insider"
-    },
-    {
       "term": "Jeffrey De Graaf",
       "traffic": "200+",
       "title": "Titelhouder Littler laat Kist kansloos op openingsavond WK darts",
@@ -176,9 +162,23 @@
     {
       "term": "Katherine Parkinson",
       "traffic": "200+",
-      "title": "Harry Potter director teases appearance of iconic book character who was missing from the movies",
-      "link": "https://www.radiotimes.com/tv/fantasy/harry-potter-tv-show-peeves-exclusive-newsupdate/",
-      "source": "Radio Times"
+      "title": "Harry Potter star teases beloved book moments left out of films in new TV series",
+      "link": "https://www.thesun.co.uk/tv/41349477/harry-potter-star-teases-cut-book-scenes-tv-show/",
+      "source": "The Sun"
+    },
+    {
+      "term": "Nick Cannon",
+      "traffic": "200+",
+      "title": "Nick Cannon's Kids Moroccan and Monroe Reveal Mom Mariah Carey's Approach to His Other Kids' Moms",
+      "link": "https://www.eonline.com/news/1438763/mariah-carey-nick-cannons-kids-share-her-reaction-to-his-other-kids-moms",
+      "source": "E! News"
+    },
+    {
+      "term": "Pedro Pascal",
+      "traffic": "200+",
+      "title": "Pedro Pascal Says Margot Robbie Accidentally Insulted His ‘Behemoth!’ Cello Practice: “It Sounds So Awful!”",
+      "link": "https://deadline.com/2026/12/pedro-pascal-margot-robbie-insulted-behemoth-cello-practice-1237240255/",
+      "source": "Deadline"
     }
   ]
 }
