@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-11T15:41:33.968Z",
+  "checked": "2026-12-11T16:11:34.843Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "Microsoft IIS/ASP.NET Vulnerability (CVE-2026-142748 - NemesIIS)",
+      "note": "Microsoft IIS/ASP.NET Vulnerabilities (CVE-2026-142748 - CVE-2026-145705 and CVE-2026-105519)",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -88,7 +88,7 @@
     {
       "name": "npm",
       "level": "ok",
-      "note": "Delays in package publish with provenance",
+      "note": "All Systems Operational",
       "url": "https://status.npmjs.org"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Delays in package publish with provenance",
       "impact": "minor",
       "start": "2026-12-11T09:04:59.929Z",
-      "end": null,
+      "end": "2026-12-11T15:47:44.884Z",
       "url": "https://stspg.io/f171ft06yffh"
     },
     {
