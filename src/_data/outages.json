@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T12:11:34.661Z",
+  "checked": "2026-12-11T12:41:38.322Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
       "url": "https://status.openai.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+      "impact": "minor",
+      "start": "2026-12-11T12:19:44Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "npm",
       "title": "Delays in package publish with provenance",
@@ -1840,14 +1848,6 @@
       "start": "2026-11-12T17:52:44.934Z",
       "end": "2026-11-13T21:49:44.029Z",
       "url": "https://stspg.io/m0rbx38nmy1c"
-    },
-    {
-      "service": "OpenAI",
-      "title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
-      "impact": "minor",
-      "start": "2026-11-12T08:52:35Z",
-      "end": "2026-11-12T09:25:12Z",
-      "url": "https://status.openai.com"
     },
     {
       "service": "Zoom",
