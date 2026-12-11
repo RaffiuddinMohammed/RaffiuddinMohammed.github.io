@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T05:41:38.496Z",
+ "checked": "2026-12-11T06:11:34.368Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -169,8 +169,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.24,
    "lon": -57.52,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AAE",
@@ -340,8 +340,8 @@
    "region": "North America",
    "lat": 44.81,
    "lon": -68.83,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BOD",
@@ -439,8 +439,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -15.87,
    "lon": -47.92,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "EZE",
@@ -1051,8 +1051,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -16.63,
    "lon": -49.22,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "FOC",
@@ -1681,8 +1681,8 @@
    "region": "Asia",
    "lat": 22.58,
    "lon": 120.35,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "REC",
@@ -2158,8 +2158,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -18.88,
    "lon": -48.23,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BOM",
@@ -2680,8 +2680,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CGB",
