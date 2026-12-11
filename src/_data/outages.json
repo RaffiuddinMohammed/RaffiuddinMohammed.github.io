@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T16:11:34.843Z",
+  "checked": "2026-12-11T16:41:36.803Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated R2 error rates in Eastern North America region",
+      "impact": "minor",
+      "start": "2026-12-11T16:15:03.308Z",
+      "end": "2026-12-11T16:30:12.366Z",
+      "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm"
+    },
     {
       "service": "OpenAI",
       "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
@@ -1351,14 +1359,6 @@
       "start": "2026-11-28T04:45:43.228Z",
       "end": "2026-11-28T05:38:42.819Z",
       "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare University website unavailable",
-      "impact": "minor",
-      "start": "2026-11-27T14:49:03.546Z",
-      "end": "2026-11-27T15:05:32.622Z",
-      "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca"
     },
     {
       "service": "Claude",
