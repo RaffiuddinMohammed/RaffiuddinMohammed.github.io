@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T08:41:34.228Z",
+  "checked": "2026-12-11T09:11:43.888Z",
   "services": [
     {
       "name": "Akamai",
@@ -87,8 +87,8 @@
     },
     {
       "name": "npm",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Delays in package publish with provenance",
       "url": "https://status.npmjs.org"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "npm",
+      "title": "Delays in package publish with provenance",
+      "impact": "minor",
+      "start": "2026-12-11T09:04:59.929Z",
+      "end": null,
+      "url": "https://stspg.io/f171ft06yffh"
+    },
     {
       "service": "Fastly",
       "title": "Impacted Performance in Fujairah (FJR)",
