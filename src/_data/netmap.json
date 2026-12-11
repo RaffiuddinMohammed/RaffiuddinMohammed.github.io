@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T18:41:40.228Z",
+ "checked": "2026-12-11T19:11:51.641Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -259,8 +259,8 @@
    "region": "Asia",
    "lat": 13.68,
    "lon": 100.75,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CPT",
@@ -826,8 +826,8 @@
    "region": "Asia",
    "lat": 7.18,
    "lon": 79.88,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LOS",
@@ -1213,8 +1213,8 @@
    "region": "Asia",
    "lat": 21.22,
    "lon": 105.81,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LIS",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KEF",
@@ -2059,8 +2059,8 @@
    "region": "North America",
    "lat": 38.7,
    "lon": -121.59,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ARN",
@@ -2527,8 +2527,8 @@
    "region": "Asia",
    "lat": 9.13,
    "lon": 99.14,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PMW",
@@ -2599,8 +2599,8 @@
    "region": "Asia",
    "lat": 35.77,
    "lon": 140.39,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ULN",
@@ -2617,8 +2617,8 @@
    "region": "Asia",
    "lat": 17.99,
    "lon": 102.57,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KHN",
@@ -2644,8 +2644,8 @@
    "region": "Asia",
    "lat": -7.79,
    "lon": 110.43,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CGY",
@@ -2842,8 +2842,8 @@
    "region": "Asia",
    "lat": 16.04,
    "lon": 108.2,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JXG",
