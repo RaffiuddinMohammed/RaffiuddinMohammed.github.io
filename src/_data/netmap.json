@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T08:11:35.665Z",
+ "checked": "2026-12-11T08:41:34.841Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -79,8 +79,8 @@
    "region": "Europe",
    "lat": 37.94,
    "lon": 23.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ARI",
@@ -304,8 +304,8 @@
    "region": "North America",
    "lat": 30.2,
    "lon": -97.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BEY",
@@ -412,8 +412,8 @@
    "region": "Middle East",
    "lat": 25.27,
    "lon": 51.61,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BRU",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NBO",
@@ -1411,8 +1411,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 6.16,
    "lon": -75.42,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ISB",
@@ -1492,8 +1492,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.07,
    "lon": -79.38,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MEX",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -1627,8 +1627,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -0.13,
    "lon": -78.35,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MUC",
@@ -1879,8 +1879,8 @@
    "region": "North America",
    "lat": 18.43,
    "lon": -69.67,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ADD",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "QRO",
@@ -2437,8 +2437,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -16.51,
    "lon": -68.19,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "YYZ",
@@ -4721,7 +4721,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 25.11,
    "lon": 56.33
   },
@@ -5095,6 +5095,19 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379040",
+   "provider": "Fastly",
+   "codes": [
+    "FJR"
+   ],
+   "title": "Impacted Performance in Fujairah (FJR)",
+   "impact": "minor",
+   "start": "2026-12-11T07:47:00.000Z",
+   "end": "2026-12-11T07:47:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379040"
+  },
   {
    "id": "fastly-379037",
    "provider": "Fastly",

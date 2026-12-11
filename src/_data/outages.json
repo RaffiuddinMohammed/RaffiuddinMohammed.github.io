@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T08:11:34.920Z",
+  "checked": "2026-12-11T08:41:34.228Z",
   "services": [
     {
       "name": "Akamai",
@@ -46,7 +46,7 @@
     {
       "name": "Docker",
       "level": "ok",
-      "note": "hub.docker.com is having trouble loading",
+      "note": "All Systems Operational",
       "url": "https://www.dockerstatus.com"
     },
     {
@@ -142,6 +142,15 @@
   ],
   "incidents": [
     {
+      "service": "Fastly",
+      "title": "Impacted Performance in Fujairah (FJR)",
+      "impact": "minor",
+      "start": "2026-12-11T07:47:00.000Z",
+      "end": "2026-12-11T07:47:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379040"
+    },
+    {
       "service": "Twilio",
       "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
       "impact": "minor",
@@ -162,7 +171,7 @@
       "title": "hub.docker.com is having trouble loading",
       "impact": "major",
       "start": "2026-12-10T23:07:13Z",
-      "end": null,
+      "end": "2026-12-11T08:18:01Z",
       "url": "https://www.dockerstatus.com"
     },
     {
