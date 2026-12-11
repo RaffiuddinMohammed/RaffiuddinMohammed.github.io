@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T20:41:39.029Z",
+ "checked": "2026-12-11T21:11:35.087Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASU",
@@ -214,8 +214,8 @@
    "region": "Asia",
    "lat": 13.2,
    "lon": 77.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TNR",
@@ -1573,8 +1573,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -29.99,
    "lon": -51.17,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSQ",
@@ -1735,8 +1735,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -22.81,
    "lon": -43.25,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KTM",
@@ -2086,8 +2086,8 @@
    "region": "Asia",
    "lat": 4.19,
    "lon": 73.53,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TGU",
@@ -2680,8 +2680,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CGB",
@@ -2707,8 +2707,8 @@
    "region": "Asia",
    "lat": 11.92,
    "lon": 75.54,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CLO",
