@@ -48,6 +48,38 @@
     });
   });
 
+  // Stock lookup: one ticker re-points all four lookup widgets. The choice lives only in this page's
+  // address (?stock=), so a link can be shared; nothing is saved and there is no "recent searches" list.
+  const form = document.querySelector('.lookup-form');
+  if (form) {
+    const input = form.querySelector('input');
+    const msg = document.querySelector('.lookup-msg');
+    const widgets = [...document.querySelectorAll('.lookup-w')];
+    // A bare ticker can match several exchanges (VOD is Vodafone in London and New York) and each widget
+    // may pick a different one, so tickers in the suggestion list get their exchange added
+    const known = new Map([...document.querySelectorAll('#lookup-list option')].map((o) => [o.value.split(':')[1], o.value]));
+    const clean = (v) => { const t = v.trim().toUpperCase().replace(/\s+/g, ''); return known.get(t) || t; };
+    const valid = (v) => /^(?:[A-Z]{1,12}:)?[A-Z0-9][A-Z0-9.\-_!]{0,11}$/.test(v);
+    const show = (sym, first) => {
+      widgets.forEach((box) => {
+        box.dataset.override = JSON.stringify({ symbol: sym });
+        if (box.querySelector('.tradingview-widget-container')) mount(box);
+      });
+      if (!first) msg.textContent = `Showing ${sym}.`;
+    };
+    const fromUrl = clean(new URLSearchParams(location.search).get('stock') || '');
+    if (fromUrl && valid(fromUrl)) { input.value = fromUrl; show(fromUrl, true); }
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const sym = clean(input.value);
+      if (!valid(sym)) { msg.textContent = 'That doesn\'t look like a ticker. Try AAPL, or VOD for Vodafone.'; input.focus(); return; }
+      if (/^LSE:|^LON:|\.L$/.test(sym)) { msg.textContent = 'London prices aren\'t available here. Try the company\'s US listing instead, such as VOD for Vodafone.'; input.focus(); return; }
+      show(sym);
+      const url = new URL(location.href); url.searchParams.set('stock', sym); url.hash = 'lookup';
+      history.replaceState(null, '', url);
+    });
+  }
+
   const boxes = document.querySelectorAll('.tv-widget[data-widget]');
   if (!('IntersectionObserver' in window)) return boxes.forEach(mount);
   const io = new IntersectionObserver((entries) => {

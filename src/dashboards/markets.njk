@@ -2,7 +2,7 @@
 layout: base.njk
 title: Markets today
 permalink: /dashboards/markets/
-description: "A US-led market dashboard: the Magnificent 7 and top US and UK stocks, today's movers, what market news is talking about, Treasury yields and the week's big economic events."
+description: "A US-led market dashboard: the Magnificent 7 and top US and UK stocks, today's movers, automated big-move alerts, a stock lookup, what market news is talking about, Treasury yields and the week's big economic events."
 ---
 <div class="page-head has-photo" style="--photo: url(/assets/img/markets-hero.webp)">
   <div class="eyebrow">Dashboard · Markets</div>
@@ -51,6 +51,42 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
   </div>
 </section>
 
+{# ---------- Big-move alerts: moves.json, rebuilt by the 30-minute run. Moves only: no prices, no buy/sell labels ---------- #}
+{% if moves.stocks and moves.stocks.length %}
+{% set mvMax = 6 %}{% for st in moves.stocks %}{% if (st.move | abs) > mvMax %}{% set mvMax = st.move | abs %}{% endif %}{% endfor %}
+<section id="big-moves">
+  <div class="card moves">
+    <div class="eyebrow">Live demo · automated monitoring</div>
+    <h2>Big-move alerts</h2>
+    <p class="muted">Every 30 minutes, a scheduled check looks at {{ moves.stocks.length }} large public companies (the Magnificent 7 and the UK leaders' US-listed shares). It flags any that has moved <b>{{ moves.levels[0] }}%</b> from the previous close, and flags it again at <b>{{ moves.levels[1] }}%</b>, with the time it first crossed each level.</p>
+    <p class="mv-status"><span class="mv-dot{{ ' live' if moves.open }}" aria-hidden="true"></span>{% if moves.open %}US market open · checked <time datetime="{{ moves.updated }}" data-ago>{{ moves.updated | ago }}</time>, prices about 15 minutes behind{% else %}US market closed · showing the last session, {{ moves.label }}{% endif %}</p>
+    <div class="grid two mv-grid">
+      <div>
+        <h3>Alert log</h3>
+        {% if moves.alerts.length %}
+        <ol class="mv-log">
+          {% for a in moves.alerts %}<li class="{{ a.dir }}"><span class="mv-time">{{ a.at }}<small> UK</small></span><span class="mv-badge {{ a.dir }} l{{ a.level }}">{{ '▲' if a.dir == 'up' else '▼' }} {{ a.level }}%</span><b>{{ a.name }}</b> <span class="muted">{{ 'rose' if a.dir == 'up' else 'fell' }} {{ a.level }}% from the previous close</span></li>{% endfor %}
+        </ol>
+        {% else %}<p class="mv-quiet">No big moves {{ 'so far today' if moves.open else 'that session' }}. All {{ moves.stocks.length }} stocks stayed within {{ moves.levels[0] }}% of the previous close.</p>{% endif %}
+      </div>
+      <div>
+        <h3>Move from previous close</h3>
+        <ul class="mv-bars" style="--max: {{ mvMax }}; --lvl: {{ moves.levels[0] }}">
+          {% for st in moves.stocks | sort(true, false, 'move') %}
+          <li class="{{ 'up' if st.move >= 0 else 'down' }}{{ ' hit' if (st.move | abs) >= moves.levels[0] }}">
+            <span class="mv-name">{{ st.name }}{% if st.group == 'UK' %} <span class="muted">UK</span>{% endif %}</span>
+            <span class="mv-track" aria-hidden="true"><span class="mv-bar" style="--v: {{ st.move | abs }}"></span></span>
+            <span class="mv-val">{{ '+' if st.move > 0 }}{{ st.move.toFixed(1) }}%</span>
+          </li>{% endfor %}
+        </ul>
+        <p class="muted mv-key">Dashed lines mark ±{{ moves.levels[0] }}%, the first alert level.</p>
+      </div>
+    </div>
+    <p class="muted credit">Moves are measured on the US listing during US market hours, 14:30 to 21:00 UK time. UK companies' London shares can move differently. Source: <a href="https://www.nasdaq.com/" rel="noopener">Nasdaq</a> one-minute prices. This is a demonstration of automated monitoring, not a signal to buy or sell.</p>
+  </div>
+</section>
+{% endif %}
+
 <section>
   <div class="card">
     <h2>Market movers</h2>
@@ -69,6 +105,32 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
     </div>
     <div class="tv-widget tv-heatmap" id="movers-map" data-widget="stock-heatmap" data-config-src="tv-heatmap" data-height="520"></div>
     <p class="muted credit">UK, Japan, Hong Kong and China indexes aren't offered by TradingView's free widgets, so they're left out rather than shown wrong.</p>
+  </div>
+</section>
+
+{# ---------- Stock lookup: TradingView widgets, re-pointed at whatever ticker the visitor types. Nothing is stored. ---------- #}
+<section id="lookup">
+  <div class="card lookup">
+    <h2>Look up a stock</h2>
+    <p class="muted">Type a US ticker for its price, key numbers, a year's chart and the latest headlines. Many UK companies have a US listing too: VOD for Vodafone, AZN for AstraZeneca, BP for BP.</p>
+    <form class="lookup-form" role="search" novalidate>
+      <label for="lookup-input" class="visually-hidden">Ticker</label>
+      <input id="lookup-input" name="stock" list="lookup-list" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="Ticker, e.g. AAPL or VOD" maxlength="24">
+      <button type="submit" class="btn primary">Look up</button>
+      <datalist id="lookup-list">
+        {% for t in [['NASDAQ:AAPL','Apple'],['NASDAQ:MSFT','Microsoft'],['NASDAQ:NVDA','Nvidia'],['NASDAQ:GOOGL','Alphabet'],['NASDAQ:AMZN','Amazon'],['NASDAQ:META','Meta'],['NASDAQ:TSLA','Tesla'],
+          ['NYSE:JPM','JPMorgan Chase'],['NYSE:V','Visa'],['NYSE:WMT','Walmart'],['NASDAQ:NFLX','Netflix'],['NYSE:KO','Coca-Cola'],['NYSE:DIS','Disney'],
+          ['NASDAQ:AZN','AstraZeneca (UK, US listing)'],['NYSE:SHEL','Shell (UK, US listing)'],['NYSE:HSBC','HSBC (UK, US listing)'],['NYSE:UL','Unilever (UK, US listing)'],['NYSE:BP','BP (UK, US listing)'],['NASDAQ:VOD','Vodafone (UK, US listing)'],['NYSE:GSK','GSK (UK, US listing)'],['NYSE:BCS','Barclays (UK, US listing)'],['NYSE:LYG','Lloyds (UK, US listing)']] %}
+        <option value="{{ t[0] }}">{{ t[1] }}</option>{% endfor %}
+      </datalist>
+    </form>
+    <p class="lookup-msg muted" role="status" aria-live="polite"></p>
+    <div class="tv-widget lookup-w" data-widget="symbol-info" data-config-src="tv-lk-info"></div>
+    <div class="grid two lookup-grid">
+      <div class="tv-widget lookup-w" data-widget="advanced-chart" data-config-src="tv-lk-chart" data-height="460"></div>
+      <div class="tv-widget lookup-w" data-widget="timeline" data-config-src="tv-lk-news" data-height="460"></div>
+    </div>
+    <p class="muted credit">Charts, numbers and headlines come from TradingView. Prices are delayed. Your searches aren't saved or shown to anyone else.</p>
   </div>
 </section>
 
@@ -238,4 +300,7 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
 <script type="application/json" id="tv-movers">{"exchange":"US","showChart":true,"showSymbolLogo":true,"showFloatingTooltip":false}</script>
 <script type="application/json" id="tv-heatmap">{"exchanges":[],"dataSource":"SPX500","grouping":"sector","blockSize":"market_cap_basic","blockColor":"change","hasTopBar":false,"isDataSetEnabled":false,"isZoomEnabled":true,"hasSymbolTooltip":true,"isMonoSize":false}</script>
 <script type="application/json" id="tv-events">{"importanceFilter":"0,1","countryFilter":"us,gb"}</script>
+<script type="application/json" id="tv-lk-info">{"symbol":"NASDAQ:AAPL"}</script>
+<script type="application/json" id="tv-lk-chart">{"symbol":"NASDAQ:AAPL","interval":"D","range":"12M","timezone":"Europe/London","style":"3","allow_symbol_change":false,"hide_side_toolbar":true,"hide_volume":true,"save_image":false,"calendar":false,"support_host":"https://www.tradingview.com"}</script>
+<script type="application/json" id="tv-lk-news">{"feedMode":"symbol","symbol":"NASDAQ:AAPL","displayMode":"regular"}</script>
 <script src="/assets/markets.js" defer></script>

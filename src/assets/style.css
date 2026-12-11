@@ -1294,3 +1294,48 @@ b, strong, th { font-weight: 600; }
 .globe-panel { border-top-color: var(--c1); }
 .demo-mini { background: var(--surface); }
 .fs-opt b::after { color: var(--text-2); background: transparent; border-color: var(--border); }
+
+/* ---------- Markets: big-move alerts + stock lookup ---------- */
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.moves { --mv-up: #1baf7a; --mv-down: #d6453d; }
+.moves h3 { font-size: var(--fs-0); margin: 0 0 10px; }
+.mv-status { display: flex; align-items: center; gap: 8px; font-size: var(--fs-sm); font-weight: 600; color: var(--text-2); margin: 4px 0 18px; }
+.mv-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); flex: none; }
+.mv-dot.live { background: var(--mv-up); animation: mv-pulse 1.6s ease-in-out infinite; }
+@keyframes mv-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .mv-dot.live { animation: none; } }
+.mv-grid { align-items: start; }
+.mv-log { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.mv-log li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; padding: 9px 12px; border: 1px solid var(--border); border-left: 3px solid var(--mv-up); border-radius: 10px; background: var(--bg); }
+.mv-log li.down { border-left-color: var(--mv-down); }
+.mv-time { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 4.6em; }
+.mv-time small { font-weight: 500; color: var(--muted); }
+.mv-badge { font-size: var(--fs-sm); font-weight: 700; padding: 1px 8px; border-radius: 999px; color: var(--mv-up); background: color-mix(in oklch, var(--mv-up) 14%, transparent); font-variant-numeric: tabular-nums; }
+.mv-badge.down { color: var(--mv-down); background: color-mix(in oklch, var(--mv-down) 14%, transparent); }
+.mv-badge.l5.up { color: #fff; background: var(--mv-up); }
+.mv-badge.l5.down { color: #fff; background: var(--mv-down); }
+.mv-quiet { padding: 14px; border: 1px dashed var(--border); border-radius: 10px; color: var(--text-2); margin: 0; }
+.mv-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.mv-bars li { display: grid; grid-template-columns: 8.5em 1fr 4em; align-items: center; gap: 10px; font-size: var(--fs-sm); }
+.mv-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mv-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--text-2); }
+.mv-bars li.hit .mv-val { color: var(--mv-up); }
+.mv-bars li.hit.down .mv-val { color: var(--mv-down); }
+/* centre line at 0, dashed guides at ±lvl; bars grow left (down) or right (up) on a shared scale of ±max */
+.mv-track { position: relative; height: 14px;
+  background:
+    linear-gradient(var(--border), var(--border)) 50% 0 / 1px 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--muted) 0 3px, transparent 3px 6px) calc(50% + 50% * var(--lvl) / var(--max)) 0 / 1px 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--muted) 0 3px, transparent 3px 6px) calc(50% - 50% * var(--lvl) / var(--max)) 0 / 1px 100% no-repeat; }
+.mv-bar { position: absolute; top: 2px; bottom: 2px; left: 50%; width: calc(50% * var(--v) / var(--max)); border-radius: 0 4px 4px 0; background: color-mix(in oklch, var(--mv-up) 45%, transparent); }
+.down .mv-bar { left: auto; right: 50%; border-radius: 4px 0 0 4px; background: color-mix(in oklch, var(--mv-down) 45%, transparent); }
+.hit .mv-bar { background: var(--mv-up); }
+.hit.down .mv-bar { background: var(--mv-down); }
+.mv-key { margin: 10px 0 0; font-size: var(--fs-sm); }
+.lookup-form { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 4px; }
+.lookup-form input { flex: 1 1 220px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-transform: uppercase; }
+.lookup-form input::placeholder { text-transform: none; }
+.lookup-form input:focus { outline: none; border-color: var(--c1); box-shadow: 0 0 0 3px color-mix(in oklch, var(--c1) 22%, transparent); }
+.lookup-form .btn { cursor: pointer; font: inherit; font-weight: 600; }
+.lookup-msg { min-height: 1.4em; margin: 0 0 8px; font-size: var(--fs-sm); }
+.lookup-grid { margin: 14px 0 0; }

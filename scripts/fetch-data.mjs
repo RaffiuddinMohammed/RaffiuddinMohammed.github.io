@@ -414,6 +414,60 @@ async function calendar() {
 }
 
 await save('calendar', calendar);
+
+// ---------- 8. Big-move alerts: a public demo of a scheduled price check ----------
+// A fixed list of public large caps (the Magnificent 7 and the UK leaders' US listings). Flags any that has
+// moved 3% from the previous close, then again at 5%, with the first minute it crossed. Moves only, no prices
+// and no buy/sell labels. Nasdaq's intraday chart has one point a minute; `x` is US Eastern clock time
+// written as if it were UTC, so 9:30-15:59 on the latest date is the regular session.
+const MOVE_WATCH = [
+  ['AAPL', 'Apple', 'Mag 7'], ['MSFT', 'Microsoft', 'Mag 7'], ['NVDA', 'Nvidia', 'Mag 7'], ['GOOGL', 'Alphabet', 'Mag 7'],
+  ['AMZN', 'Amazon', 'Mag 7'], ['META', 'Meta', 'Mag 7'], ['TSLA', 'Tesla', 'Mag 7'],
+  ['AZN', 'AstraZeneca', 'UK'], ['SHEL', 'Shell', 'UK'], ['HSBC', 'HSBC', 'UK'], ['UL', 'Unilever', 'UK'], ['BP', 'BP', 'UK'],
+];
+const MOVE_LEVELS = [3, 5];
+
+async function moves() {
+  let prev = {};
+  try { prev = JSON.parse(await readFile(new URL('moves.json', DATA))); } catch {}
+  const stocks = [];
+  let failed = 0;
+  for (const [symbol, name, group] of MOVE_WATCH) {
+    try {
+      const c = (await get(`https://api.nasdaq.com/api/quote/${symbol}/chart?assetclass=stocks`, 'json', 2, 30)).data;
+      const base = money(c?.previousClose);
+      const pts = c?.chart ?? [];
+      const day = pts.length ? new Date(pts.at(-1).x).toISOString().slice(0, 10) : null;
+      const session = pts.filter((p) => { const d = new Date(p.x); const m = d.getUTCHours() * 60 + d.getUTCMinutes();
+        return d.toISOString().slice(0, 10) === day && m >= 570 && m < 960; });
+      if (!base || !session.length) throw new Error('no regular-session prices yet');
+      const pct = (y) => (y / base - 1) * 100;
+      const flags = [];
+      for (const level of MOVE_LEVELS) {
+        const hit = session.find((p) => Math.abs(pct(p.y)) >= level);
+        if (hit) flags.push({ level, dir: pct(hit.y) > 0 ? 'up' : 'down', et: new Date(hit.x).toISOString().slice(11, 16) });
+      }
+      const lastMin = new Date(session.at(-1).x).toISOString().slice(11, 16);
+      stocks.push({ symbol, name, group, day, move: Math.round(pct(session.at(-1).y) * 100) / 100, closed: lastMin === '15:59',
+        flags: flags.map((f) => ({ ...f, at: etToUk(day, f.et) })) });
+    } catch (e) {
+      failed++;
+      console.warn(`  moves ${symbol}: ${e.message} — keeping previous`);
+      const old = prev.stocks?.find((s) => s.symbol === symbol);
+      if (old) stocks.push(old);
+    }
+    await wait(500);
+  }
+  if (failed === MOVE_WATCH.length && !stocks.length) throw new Error('no prices for any stock');
+  const day = stocks.map((s) => s.day).sort().at(-1);
+  const today = stocks.filter((s) => s.day === day);
+  const alerts = today.flatMap((s) => s.flags.map((f) => ({ symbol: s.symbol, name: s.name, group: s.group, ...f })))
+    .sort((a, b) => b.et.localeCompare(a.et) || b.level - a.level);
+  const label = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(`${day}T12:00:00Z`));
+  return { day, label, open: today.some((s) => !s.closed), levels: MOVE_LEVELS, stocks: today, alerts };
+}
+
+await save('moves', moves);
 await save('bbc', bbc);
 await save('hn', hn);
 await save('gdelt', gdelt);
