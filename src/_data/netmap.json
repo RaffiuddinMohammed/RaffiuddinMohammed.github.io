@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T01:41:36.446Z",
+ "checked": "2026-12-11T02:11:40.860Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -79,8 +79,8 @@
    "region": "Europe",
    "lat": 37.94,
    "lon": 23.94,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ARI",
@@ -1258,8 +1258,8 @@
    "region": "Europe",
    "lat": 51.47,
    "lon": -0.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MCI",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PHX",
