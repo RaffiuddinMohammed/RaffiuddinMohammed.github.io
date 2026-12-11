@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T09:41:38.688Z",
+ "checked": "2026-12-11T10:11:42.334Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -520,8 +520,8 @@
    "region": "Europe",
    "lat": 47.43,
    "lon": 19.26,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUR",
@@ -844,8 +844,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.53,
    "lon": -49.18,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "WLG",
@@ -1042,8 +1042,8 @@
    "region": "Africa",
    "lat": -1.32,
    "lon": 36.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GYN",
@@ -1411,8 +1411,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 6.16,
    "lon": -75.42,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ISB",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MNL",
@@ -2203,8 +2203,8 @@
    "region": "North America",
    "lat": 37.36,
    "lon": -121.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SKG",
@@ -2878,8 +2878,8 @@
    "region": "Asia",
    "lat": 34.44,
    "lon": 108.76,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KCH",
