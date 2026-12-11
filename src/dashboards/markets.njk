@@ -53,28 +53,60 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
 
 {# ---------- Big-move alerts: moves.json, rebuilt by the 30-minute run. Moves only: no prices, no buy/sell labels ---------- #}
 {% if moves.stocks and moves.stocks.length %}
-{% set mvMax = 6 %}{% for st in moves.stocks %}{% if (st.move | abs) > mvMax %}{% set mvMax = st.move | abs %}{% endif %}{% endfor %}
+{% macro logo(sym, name, cls='') %}<span class="logo-tile {{ cls }}" aria-hidden="true"><span class="logo-letter">{{ name[0] }}</span><img src="https://financialmodelingprep.com/image-stock/{{ sym | urlencode }}.png" alt="" loading="lazy" decoding="async" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.remove()"></span>{% endmacro %}
+{% set tops = [] %}{% for st in moves.stocks %}{% if st.symbol == moves.top %}{% set _ = tops.push(st) %}{% endif %}{% endfor %}{% set top = tops[0] %}
 <section id="big-moves">
   <div class="card moves">
     <div class="eyebrow">Live demo · automated monitoring</div>
     <h2>Big-move alerts</h2>
-    <p class="muted">Every 30 minutes, a scheduled check looks at {{ moves.stocks.length }} large public companies (the Magnificent 7 and the UK leaders' US-listed shares). It flags any that has moved <b>{{ moves.levels[0] }}%</b> from the previous close, and flags it again at <b>{{ moves.levels[1] }}%</b>, with the time it first crossed each level.</p>
+    <p class="mv-lede">{{ moves.stocks.length }} big stocks, checked every 30 minutes. A flag goes up when one moves {{ moves.levels[0] }}% from the previous close, and again at {{ moves.levels[1] }}%.</p>
     <p class="mv-status"><span class="mv-dot{{ ' live' if moves.open }}" aria-hidden="true"></span>{% if moves.open %}US market open · checked <time datetime="{{ moves.updated }}" data-ago>{{ moves.updated | ago }}</time>, prices about 15 minutes behind{% else %}US market closed · showing the last session, {{ moves.label }}{% endif %}</p>
+    <details class="mv-how">
+      <summary>How it works</summary>
+      <p>A scheduled job pulls one-minute prices from <a href="https://www.nasdaq.com/" rel="noopener">Nasdaq</a> for the Magnificent 7 and the US-listed shares of five UK leaders (AstraZeneca, Shell, HSBC, Unilever and BP). It compares each with the previous close and logs the first minute a stock crosses {{ moves.levels[0] }}% and {{ moves.levels[1] }}%, up or down. The page rebuilds with the result. If a check fails, the last good reading stays up rather than a gap.</p>
+      <p>Moves are measured on the US listing during US market hours (14:30 to 21:00 UK time), so UK companies' London shares can move differently.</p>
+    </details>
+
+    {% if top and top.spark %}
+    {% set hi = top.range[1] %}{% set lo = top.range[0] %}{% set span = hi - lo %}
+    {% set hit = (top.move | abs) >= moves.levels[0] %}
+    <div class="mv-top {{ 'up' if top.move >= 0 else 'down' }}{{ ' hit' if hit }}">
+      <div class="mv-top-head">
+        <div class="mv-top-id">{{ logo(top.symbol, top.name, 'lg') }}<div><div class="mv-top-label">Biggest move {{ 'today' if moves.open else moves.label }}</div><b>{{ top.name }}</b> <span class="muted">{{ top.symbol }}{% if top.group == 'UK' %} · UK company, US listing{% endif %}</span></div></div>
+        <div class="mv-top-num">{{ '+' if top.move > 0 }}{{ top.move.toFixed(1) }}%</div>
+        <p class="mv-top-note">{% if top.flags.length %}Crossed {% for f in top.flags %}{{ f.level }}% at {{ f.at }}{{ ' and ' if not loop.last }}{% endfor %} UK time.{% else %}The biggest move of the {{ moves.stocks.length }}, but still inside the {{ moves.levels[0] }}% alert level.{% endif %}</p>
+      </div>
+      <figure class="mv-spark"><div class="mv-plot">
+        <svg viewBox="0 0 390 132" preserveAspectRatio="none" role="img" aria-label="{{ top.name }} through the session, as a percentage of the previous close: ended {{ '+' if top.move > 0 }}{{ top.move.toFixed(1) }}%">
+          {% for lv in [moves.levels[1], moves.levels[0], 0, -moves.levels[0], -moves.levels[1]] %}{% if lv > lo and lv < hi %}{% set y = 6 + (hi - lv) / span * 120 %}
+          <line x1="0" x2="390" y1="{{ y | round(1) }}" y2="{{ y | round(1) }}" class="{{ 'zero' if lv == 0 else 'lvl' }}" vector-effect="non-scaling-stroke"/>{% endif %}{% endfor %}
+          {% set pts = [] %}{% for p in top.spark %}{% set pts = (pts.push(p[0] + ',' + ((6 + (hi - p[1]) / span * 120) | round(1))), pts) %}{% endfor %}
+          <polygon class="area" points="{{ top.spark[0][0] }},{{ (6 + hi / span * 120) | round(1) }} {{ pts | join(' ') }} {{ top.spark[top.spark.length - 1][0] }},{{ (6 + hi / span * 120) | round(1) }}"/>
+          <polyline class="line" points="{{ pts | join(' ') }}" vector-effect="non-scaling-stroke"/>
+        </svg>
+        {% for f in top.flags %}<span class="mv-pin l{{ f.level }}" style="left: {{ (f.min / 390 * 100) | round(2) }}%; top: {{ ((6 + (hi - (f.level if f.dir == 'up' else -f.level)) / span * 120) / 132 * 100) | round(2) }}%" title="Crossed {{ f.level }}% at {{ f.at }} UK"></span>{% endfor %}
+        {% for lv in [moves.levels[1], moves.levels[0], 0, -moves.levels[0], -moves.levels[1]] %}{% if lv > lo and lv < hi %}<span class="mv-lvl" style="top: {{ ((6 + (hi - lv) / span * 120) / 132 * 100) | round(2) }}%">{{ '+' if lv > 0 }}{{ lv }}%</span>{% endif %}{% endfor %}
+        </div><figcaption><span>US open</span><span>0% = previous close</span><span>US close</span></figcaption>
+      </figure>
+    </div>
+    {% endif %}
+
     <div class="grid two mv-grid">
       <div>
         <h3>Alert log</h3>
         {% if moves.alerts.length %}
         <ol class="mv-log">
-          {% for a in moves.alerts %}<li class="{{ a.dir }}"><span class="mv-time">{{ a.at }}<small> UK</small></span><span class="mv-badge {{ a.dir }} l{{ a.level }}">{{ '▲' if a.dir == 'up' else '▼' }} {{ a.level }}%</span><b>{{ a.name }}</b> <span class="muted">{{ 'rose' if a.dir == 'up' else 'fell' }} {{ a.level }}% from the previous close</span></li>{% endfor %}
+          {% for a in moves.alerts %}<li class="{{ a.dir }}"><span class="mv-time">{{ a.at }}<small> UK</small></span><span class="mv-badge {{ a.dir }} l{{ a.level }}">{{ '▲' if a.dir == 'up' else '▼' }} {{ a.level }}%</span><span class="mv-who">{{ logo(a.symbol, a.name) }}<b>{{ a.name }}</b></span> <span class="muted">{{ 'rose' if a.dir == 'up' else 'fell' }} {{ a.level }}% from the previous close</span></li>{% endfor %}
         </ol>
         {% else %}<p class="mv-quiet">No big moves {{ 'so far today' if moves.open else 'that session' }}. All {{ moves.stocks.length }} stocks stayed within {{ moves.levels[0] }}% of the previous close.</p>{% endif %}
       </div>
       <div>
         <h3>Move from previous close</h3>
+        {% set mm = [6] %}{% for st in moves.stocks %}{% set _ = mm.push(st.move | abs) %}{% endfor %}{% set mvMax = mm | sort | last %}
         <ul class="mv-bars" style="--max: {{ mvMax }}; --lvl: {{ moves.levels[0] }}">
           {% for st in moves.stocks | sort(true, false, 'move') %}
           <li class="{{ 'up' if st.move >= 0 else 'down' }}{{ ' hit' if (st.move | abs) >= moves.levels[0] }}">
-            <span class="mv-name">{{ st.name }}{% if st.group == 'UK' %} <span class="muted">UK</span>{% endif %}</span>
+            <span class="mv-name">{{ logo(st.symbol, st.name, 'sm') }}{{ st.name }}{% if st.group == 'UK' %}<span class="muted mv-uk">UK</span>{% endif %}</span>
             <span class="mv-track" aria-hidden="true"><span class="mv-bar" style="--v: {{ st.move | abs }}"></span></span>
             <span class="mv-val">{{ '+' if st.move > 0 }}{{ st.move.toFixed(1) }}%</span>
           </li>{% endfor %}
@@ -82,7 +114,7 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
         <p class="muted mv-key">Dashed lines mark ±{{ moves.levels[0] }}%, the first alert level.</p>
       </div>
     </div>
-    <p class="muted credit">Moves are measured on the US listing during US market hours, 14:30 to 21:00 UK time. UK companies' London shares can move differently. Source: <a href="https://www.nasdaq.com/" rel="noopener">Nasdaq</a> one-minute prices. This is a demonstration of automated monitoring, not a signal to buy or sell.</p>
+    <p class="muted credit">A demonstration of automated monitoring, not a signal to buy or sell. Logos via <a href="https://financialmodelingprep.com/" rel="noopener">Financial Modeling Prep</a>.</p>
   </div>
 </section>
 {% endif %}

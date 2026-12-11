@@ -445,10 +445,15 @@ async function moves() {
       const flags = [];
       for (const level of MOVE_LEVELS) {
         const hit = session.find((p) => Math.abs(pct(p.y)) >= level);
-        if (hit) flags.push({ level, dir: pct(hit.y) > 0 ? 'up' : 'down', et: new Date(hit.x).toISOString().slice(11, 16) });
+        if (hit) flags.push({ level, dir: pct(hit.y) > 0 ? 'up' : 'down', et: new Date(hit.x).toISOString().slice(11, 16),
+          min: (new Date(hit.x).getUTCHours() * 60 + new Date(hit.x).getUTCMinutes()) - 570 });
       }
       const lastMin = new Date(session.at(-1).x).toISOString().slice(11, 16);
-      stocks.push({ symbol, name, group, day, move: Math.round(pct(session.at(-1).y) * 100) / 100, closed: lastMin === '15:59',
+      // The day's path for the "biggest mover" card: one point every 5 minutes, as % from the previous close,
+      // each with its minutes since the open so a half-finished day draws as half a line
+      const spark = session.filter((p, i) => i % 5 === 0 || i === session.length - 1).map((p) => {
+        const d = new Date(p.x); return [d.getUTCHours() * 60 + d.getUTCMinutes() - 570, Math.round(pct(p.y) * 100) / 100]; });
+      stocks.push({ symbol, name, group, day, move: Math.round(pct(session.at(-1).y) * 100) / 100, closed: lastMin === '15:59', spark,
         flags: flags.map((f) => ({ ...f, at: etToUk(day, f.et) })) });
     } catch (e) {
       failed++;
@@ -464,7 +469,17 @@ async function moves() {
   const alerts = today.flatMap((s) => s.flags.map((f) => ({ symbol: s.symbol, name: s.name, group: s.group, ...f })))
     .sort((a, b) => b.et.localeCompare(a.et) || b.level - a.level);
   const label = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(`${day}T12:00:00Z`));
-  return { day, label, open: today.some((s) => !s.closed), levels: MOVE_LEVELS, stocks: today, alerts };
+  const top = [...today].sort((a, b) => Math.abs(b.move) - Math.abs(a.move))[0] ?? null;
+  return { day, label, open: today.some((s) => !s.closed), levels: MOVE_LEVELS, top: top?.symbol ?? null,
+    stocks: today.map(({ spark, ...s }) => (s.symbol === top?.symbol ? { ...s, spark, range: sparkRange(spark, s.move) } : s)), alerts };
+}
+// Chart range for the day's path: always includes 0 (the previous close) and the first alert level on the
+// side the stock moved, with a little headroom, so the line fills the box instead of half of it
+function sparkRange(spark, move) {
+  const ys = spark.map(([, y]) => y);
+  const side = move >= 0 ? MOVE_LEVELS[0] : -MOVE_LEVELS[0];
+  const lo = Math.min(0, side, ...ys), hi = Math.max(0, side, ...ys), pad = (hi - lo) * 0.12 || 1;
+  return [Math.round((lo - pad) * 100) / 100, Math.round((hi + pad) * 100) / 100];
 }
 
 await save('moves', moves);
