@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T14:41:38.582Z",
+  "checked": "2026-12-11T15:11:35.030Z",
   "services": [
     {
       "name": "Akamai",
@@ -87,7 +87,7 @@
     },
     {
       "name": "npm",
-      "level": "minor",
+      "level": "ok",
       "note": "Delays in package publish with provenance",
       "url": "https://status.npmjs.org"
     },
