@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T20:11:39.059Z",
+  "checked": "2026-12-11T20:41:38.517Z",
   "services": [
     {
       "name": "Akamai",
@@ -45,8 +45,8 @@
     },
     {
       "name": "Docker",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Authentication is degraded",
       "url": "https://www.dockerstatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Docker",
+      "title": "Authentication is degraded",
+      "impact": "minor",
+      "start": "2026-12-11T20:17:31Z",
+      "end": null,
+      "url": "https://www.dockerstatus.com"
+    },
+    {
+      "service": "Twilio",
+      "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "impact": "minor",
+      "start": "2026-12-11T12:17:08.785-08:00",
+      "end": null,
+      "url": "https://stspg.io/ft960bmqwg8g"
+    },
     {
       "service": "Cloudflare",
       "title": "Elevated R2 error rates in Eastern North America region",
@@ -1064,14 +1080,6 @@
       "url": "https://stspg.io/wryc5tyxm74r"
     },
     {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
-      "impact": "minor",
-      "start": "2026-12-02T23:41:03.301-08:00",
-      "end": "2026-12-03T02:04:17.504-08:00",
-      "url": "https://stspg.io/5w95ylfjfpys"
-    },
-    {
       "service": "Cloudflare",
       "title": "Cloudflare Pages and Workers Builds Outage",
       "impact": "minor",
@@ -1864,14 +1872,6 @@
       "start": "2026-11-11T20:48:12.265Z",
       "end": "2026-11-11T21:21:39.473Z",
       "url": "https://stspg.io/jdjlq5zjyl48"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Webhooks",
-      "impact": "minor",
-      "start": "2026-11-11T20:22:20.729Z",
-      "end": "2026-11-11T20:26:23.897Z",
-      "url": "https://stspg.io/r0jrtx03yvll"
     }
   ],
   "tracked": [
