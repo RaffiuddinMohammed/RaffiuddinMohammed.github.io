@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T10:41:35.538Z",
+ "checked": "2026-12-11T11:11:34.179Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -133,8 +133,8 @@
    "region": "North America",
    "lat": 38.94,
    "lon": -77.46,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BNE",
@@ -187,8 +187,8 @@
    "region": "North America",
    "lat": 33.64,
    "lon": -84.43,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BEG",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -1519,8 +1519,8 @@
    "region": "North America",
    "lat": 25.8,
    "lon": -80.29,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MXP",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RAO",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MNL",
