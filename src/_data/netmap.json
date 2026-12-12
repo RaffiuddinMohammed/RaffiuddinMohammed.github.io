@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T00:11:34.297Z",
+ "checked": "2026-12-12T00:41:36.188Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -304,8 +304,8 @@
    "region": "North America",
    "lat": 30.2,
    "lon": -97.66,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BEY",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PHX",
@@ -2059,8 +2059,8 @@
    "region": "North America",
    "lat": 38.7,
    "lon": -121.59,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ARN",
