@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T13:11:33.010Z",
+  "checked": "2026-12-12T13:41:45.655Z",
   "services": [
     {
       "name": "Akamai",
@@ -117,14 +117,14 @@
     },
     {
       "name": "Stripe",
-      "level": "minor",
-      "note": "Elevated MobilePay errors",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.stripestatus.com"
     },
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
+      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
       "url": "https://status.twilio.com"
     },
     {
