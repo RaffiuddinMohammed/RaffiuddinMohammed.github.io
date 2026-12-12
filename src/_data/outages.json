@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T11:11:34.555Z",
+  "checked": "2026-12-12T11:41:34.326Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
       "url": "https://status.twilio.com"
     },
     {
