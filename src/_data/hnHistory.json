@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:42:25.528Z",
+  "updated": "2026-12-12T21:03:06.374Z",
   "months": [
     {
       "month": "2026-01",
@@ -325,8 +325,8 @@
       "stories": [
         {
           "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "points": 3079,
-          "comments": 882,
+          "points": 3100,
+          "comments": 890,
           "date": "2026-12-10",
           "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
           "discuss": "https://news.ycombinator.com/item?id=50837118"
@@ -334,7 +334,7 @@
         {
           "title": "NSA advises immediate transition to post-quantum cryptography",
           "points": 2785,
-          "comments": 1301,
+          "comments": 1302,
           "date": "2026-12-02",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
           "discuss": "https://news.ycombinator.com/item?id=50730738"

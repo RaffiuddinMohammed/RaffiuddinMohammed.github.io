@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T20:41:37.241Z",
+  "checked": "2026-12-12T21:03:06.435Z",
   "services": [
     {
       "name": "Akamai",
@@ -1824,14 +1824,6 @@
       "start": "2026-11-12T22:20:40.476Z",
       "end": "2026-11-12T22:33:51.692Z",
       "url": "https://stspg.io/hghgm9x3735x"
-    },
-    {
-      "service": "Akamai",
-      "title": "Email Systems Widespread Outage",
-      "impact": "minor",
-      "start": "2026-11-12T20:53:57.000Z",
-      "end": "2026-11-13T19:06:36.043Z",
-      "url": "https://stspg.io/kc1vk6kf3wlj"
     }
   ],
   "tracked": [

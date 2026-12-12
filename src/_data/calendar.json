@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-11T22:38:06.806Z",
+  "updated": "2026-12-12T20:54:26.801Z",
   "days": [
-    {
-      "date": "2026-12-11",
-      "label": "Fri 11 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [],
-      "events": [
-        {
-          "country": "UK",
-          "what": "GDP (economic growth)",
-          "name": "GDP",
-          "time": "07:00",
-          "previous": "0.2%",
-          "consensus": "0.1%"
-        }
-      ]
-    },
     {
       "date": "2026-12-14",
       "label": "Mon 14 Dec",
@@ -81,7 +64,7 @@
           "name": "Unemployment Rate",
           "time": "07:00",
           "previous": "4.6%",
-          "consensus": null
+          "consensus": "4.6%"
         },
         {
           "country": "US",
@@ -89,7 +72,7 @@
           "name": "Core PPI",
           "time": "13:30",
           "previous": "0.3%",
-          "consensus": null
+          "consensus": "0.2%"
         }
       ]
     },
@@ -151,7 +134,7 @@
           "name": "Core Retail Sales",
           "time": "13:30",
           "previous": "0.6%",
-          "consensus": null
+          "consensus": "-0.1%"
         },
         {
           "country": "US",
@@ -247,7 +230,7 @@
           "name": "BoE Interest Rate Decision",
           "time": "12:00",
           "previous": "4.00%",
-          "consensus": "4.00%"
+          "consensus": "4.25%"
         },
         {
           "country": "US",
@@ -255,7 +238,7 @@
           "name": "Initial Jobless Claims",
           "time": "13:30",
           "previous": "193K",
-          "consensus": null
+          "consensus": "195K"
         }
       ]
     },
@@ -300,7 +283,7 @@
           "what": "Consumer sentiment (Michigan)",
           "name": "Michigan Consumer Sentiment",
           "time": "15:00",
-          "previous": "51.5",
+          "previous": "55.7",
           "consensus": "55.7"
         }
       ]
