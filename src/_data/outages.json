@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T03:41:37.310Z",
+  "checked": "2026-12-12T04:41:33.637Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Avea Turkey",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Under Maintenance",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
