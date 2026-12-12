@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T18:11:38.982Z",
+  "checked": "2026-12-12T18:41:35.661Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+      "note": "Yahoo Spam Report Delays",
       "url": "https://status.twilio.com"
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Yahoo Spam Reports Not Being Received",
+      "title": "Yahoo Spam Report Delays",
       "impact": "minor",
       "start": "2026-12-11T15:43:44.328-08:00",
       "end": null,
@@ -1856,14 +1856,6 @@
       "start": "2026-11-12T18:43:13.817Z",
       "end": "2026-11-12T19:33:54.248Z",
       "url": "https://stspg.io/ns57pv7lmynl"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated errors affecting the Microsoft 365 connector",
-      "impact": "minor",
-      "start": "2026-11-12T18:29:14Z",
-      "end": "2026-11-14T00:18:13Z",
-      "url": "https://status.openai.com"
     }
   ],
   "tracked": [
