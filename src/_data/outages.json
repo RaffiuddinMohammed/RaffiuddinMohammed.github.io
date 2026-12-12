@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T22:41:35.385Z",
+  "checked": "2026-12-12T23:11:33.199Z",
   "services": [
     {
       "name": "Akamai",
@@ -175,10 +175,10 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange Israel",
       "impact": "minor",
       "start": "2026-12-11T15:01:08.957-08:00",
-      "end": null,
+      "end": "2026-12-12T14:46:42.252-08:00",
       "url": "https://stspg.io/w4rjn5dkzy70"
     },
     {
