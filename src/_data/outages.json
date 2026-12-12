@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T23:11:33.199Z",
+  "checked": "2026-12-12T23:41:33.489Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "ok",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
+      "note": "Voice Call Failures From Twilio Phone Numbers to Telenor Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
+      "title": "Voice Call Failures From Twilio Phone Numbers to Telenor Bulgaria",
       "impact": "minor",
       "start": "2026-12-11T12:17:08.785-08:00",
       "end": null,
