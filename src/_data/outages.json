@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T12:41:34.356Z",
+  "checked": "2026-12-12T13:11:33.010Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to Multiple Networks in India",
+      "title": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
       "impact": "minor",
       "start": "2026-12-11T21:40:44.331-08:00",
       "end": null,
