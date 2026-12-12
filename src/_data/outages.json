@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T00:41:35.460Z",
+  "checked": "2026-12-12T01:11:43.335Z",
   "services": [
     {
       "name": "Akamai",
@@ -135,8 +135,8 @@
     },
     {
       "name": "Zoom",
-      "level": "minor",
-      "note": "Service Degradation Affecting Zoom Clinical Notes in United States",
+      "level": "ok",
+      "note": "Service Under Maintenance",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -146,7 +146,7 @@
       "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
       "impact": "minor",
       "start": "2026-12-11T16:01:00.279-08:00",
-      "end": null,
+      "end": "2026-12-11T17:01:42.970-08:00",
       "url": "https://stspg.io/msv0jnr2p56g"
     },
     {

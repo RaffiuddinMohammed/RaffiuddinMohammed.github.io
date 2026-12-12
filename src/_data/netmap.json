@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T00:41:36.188Z",
+ "checked": "2026-12-12T01:11:43.761Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PHX",
