@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T17:11:33.648Z",
+  "checked": "2026-12-12T17:41:33.778Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to Multiple Networks in India",
+      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
       "url": "https://status.twilio.com"
     },
     {
