@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T10:11:46.461Z",
+ "checked": "2026-12-12T10:41:36.022Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -367,8 +367,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 4.7,
    "lon": -74.15,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DKR",
@@ -1420,8 +1420,8 @@
    "region": "Asia",
    "lat": 33.55,
    "lon": 72.83,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "WDH",
