@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T11:51:26.237Z",
+  "checked": "2026-12-12T12:11:35.606Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Under Maintenance",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
