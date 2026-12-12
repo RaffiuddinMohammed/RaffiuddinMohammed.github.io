@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T19:11:46.562Z",
+  "checked": "2026-12-12T19:41:34.766Z",
   "services": [
     {
       "name": "Akamai",
@@ -1832,22 +1832,6 @@
       "start": "2026-11-12T20:53:57.000Z",
       "end": "2026-11-13T19:06:36.043Z",
       "url": "https://stspg.io/kc1vk6kf3wlj"
-    },
-    {
-      "service": "GitHub",
-      "title": "Disruption with Email Delivery",
-      "impact": "minor",
-      "start": "2026-11-12T19:36:45.563Z",
-      "end": "2026-11-12T21:43:56.551Z",
-      "url": "https://stspg.io/lr8v4v8t7gs2"
-    },
-    {
-      "service": "Zoom",
-      "title": "Service Degradation Affecting Microsoft Integrations due to an underlying vendor issue.",
-      "impact": "minor",
-      "start": "2026-11-12T11:24:50.506-08:00",
-      "end": "2026-11-14T01:12:49.327-08:00",
-      "url": "https://stspg.io/jth16cll1kcf"
     }
   ],
   "tracked": [
