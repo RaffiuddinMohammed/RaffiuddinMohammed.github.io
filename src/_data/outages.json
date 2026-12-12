@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T01:41:36.014Z",
+  "checked": "2026-12-12T02:11:36.784Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+      "impact": "minor",
+      "start": "2026-12-11T18:05:09.029-08:00",
+      "end": null,
+      "url": "https://stspg.io/94kcsk4ylxpj"
+    },
     {
       "service": "Zoom",
       "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
@@ -1030,14 +1038,6 @@
       "start": "2026-12-03T08:01:27.241-08:00",
       "end": "2026-12-03T19:32:16.009-08:00",
       "url": "https://stspg.io/ygwpgqbh92sw"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
-      "impact": "minor",
-      "start": "2026-12-03T06:34:48.832-08:00",
-      "end": "2026-12-03T09:42:30.663-08:00",
-      "url": "https://stspg.io/y4t028zdbpr4"
     },
     {
       "service": "Zoom",
