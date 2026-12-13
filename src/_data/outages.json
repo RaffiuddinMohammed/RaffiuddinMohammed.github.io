@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T21:41:39.785Z",
+  "checked": "2026-12-13T22:11:34.104Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "3 data centres degraded",
-      "stale": true
+      "note": "3 data centres degraded"
     },
     {
       "name": "Figma",
@@ -94,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Elevated error rates in ChatGPT, Codex",
       "url": "https://status.openai.com"
     },
     {
@@ -142,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated error rates in ChatGPT, Codex",
+      "impact": "minor",
+      "start": "2026-12-13T21:43:07Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Twilio",
       "title": "Voice Call Failures from Twilio Phone Numbers to A1 Bulgaria",

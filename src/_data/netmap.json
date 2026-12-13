@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T21:41:40.218Z",
+ "checked": "2026-12-13T22:11:34.755Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -106,8 +106,8 @@
    "region": "Europe",
    "lat": 43.35,
    "lon": 77.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LLK",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -1087,8 +1087,8 @@
    "region": "Europe",
    "lat": 41.27,
    "lon": 28.73,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GUA",
@@ -1123,8 +1123,8 @@
    "region": "Africa",
    "lat": 35.62,
    "lon": -0.62,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TLV",
@@ -1672,8 +1672,8 @@
    "region": "Europe",
    "lat": 34.88,
    "lon": 33.62,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KHH",
@@ -3031,8 +3031,8 @@
    "region": "Asia",
    "lat": 51.03,
    "lon": 71.47,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BDQ",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Rescheduled: Upcoming change to geolocation metro code values",
