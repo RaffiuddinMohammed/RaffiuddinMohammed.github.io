@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T12:41:42.689Z",
+  "checked": "2026-12-13T13:11:38.598Z",
   "services": [
     {
       "name": "Akamai",
@@ -1767,14 +1767,6 @@
       "start": "2026-11-13T15:47:12.290Z",
       "end": "2026-11-13T18:29:31.624Z",
       "url": "https://stspg.io/qzj7qjdcr8jc"
-    },
-    {
-      "service": "Claude",
-      "title": "Elevated errors on claude.ai, the Claude API, and Claude Code",
-      "impact": "major",
-      "start": "2026-11-13T13:09:50.199Z",
-      "end": "2026-11-13T15:38:49.356Z",
-      "url": "https://stspg.io/264r547qtkky"
     },
     {
       "service": "Microsoft 365",
