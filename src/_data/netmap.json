@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T17:41:36.908Z",
+ "checked": "2026-12-13T18:11:39.147Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -5084,14 +5084,6 @@
     "MXP"
    ],
    "url": "https://www.fastlystatus.com/incident/378915"
-  },
-  {
-   "title": "Changes to Fastly IP Address Space",
-   "kind": "Maintenance",
-   "when": "2026-09-14T17:56:00.000Z",
-   "upcoming": false,
-   "codes": [],
-   "url": "https://www.fastlystatus.com/incident/378836"
   }
  ],
  "history": [
