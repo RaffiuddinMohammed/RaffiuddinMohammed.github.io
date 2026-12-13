@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T20:41:34.160Z",
+  "checked": "2026-12-13T21:11:36.531Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "Incident with Webhooks",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures From Twilio Phone Numbers to A1 Bulgaria",
+      "note": "Voice Call Failures from Network Subscribers to a Subset of Twilio Israel Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Incident with Webhooks",
       "impact": "minor",
       "start": "2026-12-13T19:13:26.121Z",
-      "end": null,
+      "end": "2026-12-13T21:00:32.457Z",
       "url": "https://stspg.io/33nzwkgs8tkx"
     },
     {
