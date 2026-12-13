@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T09:11:34.174Z",
+  "checked": "2026-12-13T09:41:39.012Z",
   "services": [
     {
       "name": "Akamai",
@@ -52,7 +52,7 @@
     {
       "name": "Dropbox",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
       "url": "https://status.dropbox.com"
     },
     {
@@ -1800,14 +1800,6 @@
       "start": "2026-11-13T01:45:37.000-08:00",
       "end": "2026-11-13T08:53:35.722-08:00",
       "url": "https://stspg.io/7s0ygj0dbwms"
-    },
-    {
-      "service": "Akamai",
-      "title": "Customer Security Advisory: Remote code execution vulnerability in the Apache HTTP Server's HTTP/2 module",
-      "impact": "minor",
-      "start": "2026-11-13T09:13:17.669Z",
-      "end": "2026-11-28T08:11:26.970Z",
-      "url": "https://stspg.io/922154lrzy5x"
     }
   ],
   "tracked": [
