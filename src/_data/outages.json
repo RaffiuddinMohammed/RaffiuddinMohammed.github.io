@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T20:12:31.942Z",
+  "checked": "2026-12-13T20:18:18.460Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to A1 Bulgaria",
+      "note": "SMS Delivery Delays from Twilio to Cellcom Israel",
       "url": "https://status.twilio.com"
     },
     {
@@ -1751,14 +1751,6 @@
       "start": "2026-11-14T02:54:33.309Z",
       "end": "2026-11-14T04:23:05.193Z",
       "url": "https://stspg.io/qqf00d9r7pm4"
-    },
-    {
-      "service": "GitHub",
-      "title": "Copilot experiencing degraded model availability for some GPT models",
-      "impact": "minor",
-      "start": "2026-11-13T20:13:51.325Z",
-      "end": "2026-11-13T21:27:59.028Z",
-      "url": "https://stspg.io/cppzsh0j19vy"
     },
     {
       "service": "Microsoft 365",
