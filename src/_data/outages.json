@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T19:31:50.893Z",
+  "checked": "2026-12-13T19:43:35.016Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Cellcom Israel",
+      "note": "Voice Call Failures from Twilio Phone Numbers to A1 Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Voice Call Failures from Twilio Phone Numbers to A1 Bulgaria",
+      "impact": "minor",
+      "start": "2026-12-13T11:31:41.955-08:00",
+      "end": null,
+      "url": "https://stspg.io/frgcyn6n9tww"
+    },
     {
       "service": "GitHub",
       "title": "Incident with Webhooks",
@@ -1070,14 +1078,6 @@
       "start": "2026-12-03T06:06:39.416-08:00",
       "end": "2026-12-03T07:47:34.919-08:00",
       "url": "https://stspg.io/1p78yn3v4n4q"
-    },
-    {
-      "service": "Twilio",
-      "title": "Routing Issues with Emergency Calls in the US and Canada",
-      "impact": "minor",
-      "start": "2026-12-03T05:26:44.476-08:00",
-      "end": "2026-12-03T20:45:26.536-08:00",
-      "url": "https://stspg.io/zr93qdpxsrng"
     },
     {
       "service": "DigitalOcean",
