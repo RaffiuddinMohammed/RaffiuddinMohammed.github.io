@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T17:11:34.513Z",
+  "checked": "2026-12-13T17:41:36.121Z",
   "services": [
     {
       "name": "Akamai",
@@ -123,8 +123,8 @@
     },
     {
       "name": "Twilio",
-      "level": "ok",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "level": "minor",
+      "note": "Inbound Voice Call Failures for Israeli Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Inbound Voice Call Failures for Israeli Numbers",
+      "impact": "minor",
+      "start": "2026-12-13T09:30:52.355-08:00",
+      "end": null,
+      "url": "https://stspg.io/f04wm0qrtx3n"
+    },
     {
       "service": "Cloudflare",
       "title": "Network Performance Issues in Paris, France",
@@ -1054,14 +1062,6 @@
       "start": "2026-12-03T06:06:39.416-08:00",
       "end": "2026-12-03T07:47:34.919-08:00",
       "url": "https://stspg.io/1p78yn3v4n4q"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
-      "impact": "minor",
-      "start": "2026-12-03T05:41:46.033-08:00",
-      "end": "2026-12-03T17:46:57.410-08:00",
-      "url": "https://stspg.io/cxc79lxyrz0s"
     },
     {
       "service": "Twilio",

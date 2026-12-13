@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T17:11:35.192Z",
+ "checked": "2026-12-13T17:41:36.908Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CFC",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1798,8 +1798,8 @@
    "region": "Asia",
    "lat": 22.65,
    "lon": 88.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SJO",
