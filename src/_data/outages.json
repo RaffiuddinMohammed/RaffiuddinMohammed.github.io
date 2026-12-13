@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T11:11:39.182Z",
+  "checked": "2026-12-13T11:41:34.695Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "ok",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Paris, France",
+      "impact": "minor",
+      "start": "2026-12-13T11:16:20.391Z",
+      "end": "2026-12-13T11:00:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
@@ -1375,14 +1383,6 @@
       "start": "2026-11-28T07:21:21.338Z",
       "end": "2026-11-28T09:23:38.704Z",
       "url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated Errors for Cloudflare Workers Subrequests",
-      "impact": "minor",
-      "start": "2026-11-28T04:45:43.228Z",
-      "end": "2026-11-28T05:38:42.819Z",
-      "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb"
     },
     {
       "service": "Claude",
