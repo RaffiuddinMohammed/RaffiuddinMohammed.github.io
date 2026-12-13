@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T03:41:43.938Z",
+  "checked": "2026-12-13T04:11:34.484Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Service Under Maintenance",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -1808,14 +1808,6 @@
       "start": "2026-11-13T09:13:17.669Z",
       "end": "2026-11-28T08:11:26.970Z",
       "url": "https://stspg.io/922154lrzy5x"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Sites: Publishing failing",
-      "impact": "minor",
-      "start": "2026-11-13T03:59:08Z",
-      "end": "2026-11-13T05:55:44Z",
-      "url": "https://status.openai.com"
     }
   ],
   "tracked": [
