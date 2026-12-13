@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-12T20:52:46.378Z",
-  "headlineCount": 75,
+  "updated": "2026-12-13T20:03:45.745Z",
+  "headlineCount": 59,
   "sources": [
     {
       "name": "CNBC",
-      "count": 8
+      "count": 4
     },
     {
       "name": "Yahoo Finance",
-      "count": 37
+      "count": 25
     },
     {
       "name": "MarketWatch",
@@ -22,211 +22,211 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Interest rates",
-      "count": 4
-    },
-    {
-      "name": "Inflation",
-      "count": 2
-    },
-    {
-      "name": "Oil and energy",
-      "count": 2
+      "count": 5
     },
     {
       "name": "Earnings",
-      "count": 1
+      "count": 4
     },
     {
       "name": "Trade and tariffs",
+      "count": 2
+    },
+    {
+      "name": "Inflation",
       "count": 1
     },
     {
       "name": "Jobs",
-      "count": 0
+      "count": 1
     },
     {
-      "name": "Crypto",
-      "count": 0
+      "name": "Oil and energy",
+      "count": 1
     },
     {
       "name": "Housing",
+      "count": 1
+    },
+    {
+      "name": "Crypto",
       "count": 0
     }
   ],
   "mag7": [
     {
+      "name": "Microsoft",
+      "count": 5
+    },
+    {
       "name": "Nvidia",
-      "count": 8
+      "count": 5
     },
     {
       "name": "Tesla",
       "count": 3
     },
     {
-      "name": "Microsoft",
+      "name": "Alphabet",
+      "count": 2
+    },
+    {
+      "name": "Amazon",
       "count": 2
     },
     {
       "name": "Meta",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Apple",
-      "count": 0
-    },
-    {
-      "name": "Alphabet",
-      "count": 0
-    },
-    {
-      "name": "Amazon",
-      "count": 0
+      "count": 1
     }
   ],
   "latest": [
     {
-      "title": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
-      "link": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675",
-      "date": "2026-12-12T20:42:21.000Z",
+      "title": "Tesla's FSD V15 holiday gift skips owners who paid $15,000",
+      "link": "https://www.thestreet.com/automotive/teslas-fsd-v15-holiday-gift-skips-owners-who-paid-15000?.tsrc=rss",
+      "date": "2026-12-13T19:17:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ibm-stock-2-ai-software-190545243.html?.tsrc=rss",
+      "date": "2026-12-13T19:05:45.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here's the Better Buy for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/13/usd10-000-invested-in-costco-stock-5-years-ago-beat-amazon-here-s-the-better-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-13T19:05:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Boeing signs deals with Vietnamese carriers, Bloomberg News reports",
+      "link": "https://www.investing.com/news/stock-market-news/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-5084064",
+      "date": "2026-12-13T18:54:22.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
-      "link": "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net?ref=yahoofinance&tlnk=yf-261212-7qxq6733&.tsrc=rss",
-      "date": "2026-12-12T20:36:19.000Z",
+      "title": "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don't Show It",
+      "link": "https://www.tikr.com/blog/opinion-china-alone-means-a-40-to-50-decline-in-nvidia-profitability-per-george-noble-estimates-dont-show-it?ref=yahoofinance&tlnk=yf-261213-q39p6pgh&.tsrc=rss",
+      "date": "2026-12-13T18:50:53.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "US VP Vance to tell top CEOs 'era of globalism is over' ahead of Miami G20",
-      "link": "https://www.investing.com/news/economy-news/us-vp-vance-to-tell-top-ceos-era-of-globalism-is-over-ahead-of-miami-g20-5083665",
-      "date": "2026-12-12T20:24:45.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
-      "link": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
-      "date": "2026-12-12T20:21:31.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.",
-      "link": "https://www.fool.com/investing/2026/12/12/dan-ives-odds-spacex-tesla-merger-90-percent-why-prediction-come-true/?.tsrc=rss",
-      "date": "2026-12-12T20:20:02.000Z",
+      "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
+      "link": "https://www.fool.com/investing/2026/12/13/want-to-make-a-fortune-in-artificial-intelligence-start-with-these-3-stocks/?.tsrc=rss",
+      "date": "2026-12-13T18:50:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Wedbush sends a blunt signal to Nvidia stock investors",
-      "link": "https://www.thestreet.com/investing/stocks/wedbush-sends-a-blunt-signal-to-nvidia-stock-investors?.tsrc=rss",
-      "date": "2026-12-12T20:13:00.000Z",
+      "title": "Here's what £3k put into the FTSE 100 at the start of 2026 is worth already…",
+      "link": "https://www.twelfthmagpie.com/2026/12/13/heres-what-3k-put-into-the-ftse-100-at-the-start-of-2026-is-worth-already/?.tsrc=rss",
+      "date": "2026-12-13T18:39:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
-      "link": "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html?.tsrc=rss",
-      "date": "2026-12-12T20:05:43.000Z",
+      "title": "Nscale's Pause Shows “the Era of Cheap Money Is Over,” Says Steve Eisman. Microsoft's Nscale Deals Look Shakier",
+      "link": "https://www.tikr.com/blog/nscales-pause-shows-the-era-of-cheap-money-is-over-says-steve-eisman-microsofts-nscale-deals-look-shakier?ref=yahoofinance&tlnk=yf-261213-f39v9294&.tsrc=rss",
+      "date": "2026-12-13T18:36:29.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today's Estimates?",
-      "link": "https://www.tikr.com/blog/tesla-was-going-to-make-8-in-2025-per-george-noble-and-made-1-66-why-trust-todays-estimates?ref=yahoofinance&tlnk=yf-261212-f96cpv7j&.tsrc=rss",
-      "date": "2026-12-12T19:50:45.000Z",
+      "title": "Microsoft vs. Amazon: Which Cloud Computing Stock Will Outperform in 2027?",
+      "link": "https://www.fool.com/investing/2026/12/13/microsoft-vs-amazon-which-cloud-computing-stock-will-outperform-in-2027/?.tsrc=rss",
+      "date": "2026-12-13T18:20:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?",
-      "link": "https://www.fool.com/investing/2026/12/12/is-spacex-stock-buy-now-that-merger-tesla-is-off-the-table/?.tsrc=rss",
-      "date": "2026-12-12T19:50:02.000Z",
+      "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/13/can-you-exchange-xrp-for-tokenized-nvidia-and-tesla-shares/?.tsrc=rss",
+      "date": "2026-12-13T18:19:31.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "date": "2026-12-12T19:50:00.000Z",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "date": "2026-12-13T18:15:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here's what $5,000 Invested Then is Worth",
-      "link": "https://247wallst.com/investing/2026/12/12/warren-buffett-first-bought-chevron-when-oil-fell-below-zero-heres-what-5000-invested-then-is-worth/?.tsrc=rss",
-      "date": "2026-12-12T19:49:13.000Z",
+      "title": "Vanguard's Tech ETF Is More Than 20% Below Its Record. History Says How Long Its Other Bear Markets Lasted.",
+      "link": "https://www.fool.com/investing/2026/12/13/vanguard-s-tech-etf-is-more-than-20-below-its-record-history-says-how-long-its-other-bear-markets-lasted/?.tsrc=rss",
+      "date": "2026-12-13T18:13:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
-      "link": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
-      "date": "2026-12-12T19:48:36.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Soccer-Netflix's reported World Cup deal latest test of sport's love affair with streaming",
-      "link": "https://www.investing.com/news/stock-market-news/soccernetflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming-5083649",
-      "date": "2026-12-12T19:48:21.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
-      "link": "https://www.tikr.com/blog/almost-80-or-more-of-the-cuts-came-from-gpu-volumes-per-bloomberg-intelligence-nvidia-absorbs-most-of-the-downgrade?ref=yahoofinance&tlnk=yf-261212-79cww82w&.tsrc=rss",
-      "date": "2026-12-12T19:44:18.000Z",
+      "title": "The 5 Best Stocks to Buy for 2027",
+      "link": "https://www.fool.com/investing/2026/12/13/the-5-best-stocks-to-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-13T18:05:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM's Gary Cohn",
-      "link": "https://www.tikr.com/blog/opinion-demand-goes-to-oversupply-when-one-more-gpu-is-built-than-we-need-per-ibms-gary-cohn?ref=yahoofinance&tlnk=yf-261212-9mmfmxqq&.tsrc=rss",
-      "date": "2026-12-12T19:36:36.000Z",
+      "title": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss",
+      "date": "2026-12-13T18:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "You Can Now Trade Stocks at 3 a.m. Please Don't.",
-      "link": "https://www.fool.com/investing/2026/12/12/you-can-now-trade-stocks-at-3-a-m-please-dont/?.tsrc=rss",
-      "date": "2026-12-12T19:35:02.000Z",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "date": "2026-12-13T18:00:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
+      "link": "https://www.tikr.com/blog/opinion-alphabet-will-do-a-much-better-job-to-monetize-per-michael-nathanson-meta-holders-take-note?ref=yahoofinance&tlnk=yf-261213-x2j9gqqr&.tsrc=rss",
+      "date": "2026-12-13T17:52:45.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Why Roblox Stock Could Be a Big Winner in 2027",
-      "link": "https://www.fool.com/investing/2026/12/12/why-roblox-stock-could-be-a-big-winner-in-2027/?.tsrc=rss",
-      "date": "2026-12-12T19:35:02.000Z",
+      "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
+      "link": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
+      "date": "2026-12-13T17:47:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks",
-      "link": "https://www.fool.com/investing/2026/12/12/nvidia-s-cautionary-tale-or-why-you-should-sometimes-sell-great-stocks/?.tsrc=rss",
-      "date": "2026-12-12T19:25:02.000Z",
+      "title": "Pinterest Slides After Wells Fargo Downgrade as ChatGPT Ads Double to $2 Billion",
+      "link": "https://www.tikr.com/blog/pinterest-slides-after-wells-fargo-downgrade-as-chatgpt-ads-double-to-2-billion?ref=yahoofinance&tlnk=yf-261213-p9496p8v&.tsrc=rss",
+      "date": "2026-12-13T17:44:49.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That's a Big Problem for Microsoft",
-      "link": "https://www.tikr.com/blog/openai-looks-more-and-more-like-the-wework-of-ai-says-gary-marcus-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261212-x3mh85x2&.tsrc=rss",
-      "date": "2026-12-12T19:21:00.000Z",
+      "title": "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft's AI CEO. Azure's Margins Should Follow",
+      "link": "https://www.tikr.com/blog/companies-delivered-10x-or-even-50x-savings-in-the-cost-per-token-says-microsofts-ai-ceo-azures-margins-should-follow?ref=yahoofinance&tlnk=yf-261213-r8cr22pc&.tsrc=rss",
+      "date": "2026-12-13T17:35:35.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Losing Control of AI Is “No Longer a Theoretical Risk,” Says Microsoft's Brad Smith. Rules Are Coming for Microsoft Too",
-      "link": "https://www.tikr.com/blog/losing-control-of-ai-is-no-longer-a-theoretical-risk-says-microsofts-brad-smith-rules-are-coming-for-microsoft-too?ref=yahoofinance&tlnk=yf-261212-2f3xjf76&.tsrc=rss",
-      "date": "2026-12-12T19:20:43.000Z",
-      "source": "Yahoo Finance"
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "date": "2026-12-13T17:30:00.000Z",
+      "source": "MarketWatch"
     }
   ],
   "featured": [
     {
-      "title": "“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
-      "link": "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net?ref=yahoofinance&tlnk=yf-261212-7qxq6733&.tsrc=rss",
-      "date": "2026-12-12T20:36:19.000Z",
+      "title": "Tesla's FSD V15 holiday gift skips owners who paid $15,000",
+      "link": "https://www.thestreet.com/automotive/teslas-fsd-v15-holiday-gift-skips-owners-who-paid-15000?.tsrc=rss",
+      "date": "2026-12-13T19:17:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "date": "2026-12-12T19:50:00.000Z",
-      "source": "MarketWatch"
+      "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+      "link": "https://www.investing.com/news/economy-news/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble-5084027",
+      "date": "2026-12-13T16:48:22.000Z",
+      "source": "Investing.com"
     },
     {
-      "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
-      "link": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
-      "date": "2026-12-12T19:48:36.000Z",
-      "source": "Investing.com"
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "date": "2026-12-13T15:56:00.000Z",
+      "source": "MarketWatch"
     }
   ],
   "yields": {

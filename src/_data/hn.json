@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-12T20:55:04.933Z",
+  "updated": "2026-12-13T20:06:17.762Z",
   "stories": [
     {
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "discuss": "https://news.ycombinator.com/item?id=50854703",
-      "points": 800,
-      "comments": 255,
-      "domain": "blog.cryptographyengineering.com"
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "discuss": "https://news.ycombinator.com/item?id=50863065",
-      "points": 625,
-      "comments": 182,
-      "domain": "danshapiro.com"
-    },
-    {
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "discuss": "https://news.ycombinator.com/item?id=50861500",
-      "points": 557,
-      "comments": 141,
-      "domain": "asteriskmag.com"
-    },
-    {
-      "title": "Apple Store subscription trial sign-ups",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "discuss": "https://news.ycombinator.com/item?id=50864336",
-      "points": 450,
-      "comments": 261,
-      "domain": "consumerrights.wiki"
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "discuss": "https://news.ycombinator.com/item?id=50870018",
+      "points": 677,
+      "comments": 310,
+      "domain": "science.caseyhandmer.com"
     },
     {
       "title": "The abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "discuss": "https://news.ycombinator.com/item?id=50867875",
-      "points": 332,
-      "comments": 322,
+      "points": 607,
+      "comments": 567,
       "domain": "github.com"
     },
     {
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "discuss": "https://news.ycombinator.com/item?id=50862859",
-      "points": 319,
-      "comments": 134,
-      "domain": "neilmacintyre.com"
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "discuss": "https://news.ycombinator.com/item?id=50872798",
+      "points": 518,
+      "comments": 997,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "discuss": "https://news.ycombinator.com/item?id=50864434",
-      "points": 172,
-      "comments": 102,
-      "domain": "github.com"
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "discuss": "https://news.ycombinator.com/item?id=50869171",
+      "points": 476,
+      "comments": 143,
+      "domain": "pet-the-cat.pages.dev"
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "discuss": "https://news.ycombinator.com/item?id=50867196",
-      "points": 160,
-      "comments": 29,
-      "domain": "github.com"
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "discuss": "https://news.ycombinator.com/item?id=50870672",
+      "points": 457,
+      "comments": 269,
+      "domain": "math.mit.edu"
     },
     {
-      "title": "Southern Ocean nears shell-dissolving threshold",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-      "discuss": "https://news.ycombinator.com/item?id=50866496",
-      "points": 155,
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "discuss": "https://news.ycombinator.com/item?id=50875702",
+      "points": 335,
+      "comments": 185,
+      "domain": "iforgot.apple.com"
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "discuss": "https://news.ycombinator.com/item?id=50874752",
+      "points": 315,
       "comments": 176,
-      "domain": "science.org"
+      "domain": "adriankrebs.ch"
     },
     {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "discuss": "https://news.ycombinator.com/item?id=50867581",
-      "points": 155,
-      "comments": 25,
-      "domain": "openwall.com"
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "discuss": "https://news.ycombinator.com/item?id=50873078",
+      "points": 313,
+      "comments": 214,
+      "domain": "safe-c-project.github.io"
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "discuss": "https://news.ycombinator.com/item?id=50871407",
+      "points": 298,
+      "comments": 157,
+      "domain": "blogs.windows.com"
+    },
+    {
+      "title": "First Steps on a New Server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "discuss": "https://news.ycombinator.com/item?id=50876802",
+      "points": 249,
+      "comments": 128,
+      "domain": "david.alvarezrosa.com"
     }
   ],
-  "totalPoints": 4520,
-  "storyCount": 29
+  "totalPoints": 5901,
+  "storyCount": 30
 }

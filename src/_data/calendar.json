@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:54:26.801Z",
+  "updated": "2026-12-13T20:05:41.401Z",
   "days": [
     {
       "date": "2026-12-14",
@@ -110,7 +110,7 @@
           "name": "Core CPI",
           "time": "07:00",
           "previous": "2.8%",
-          "consensus": null
+          "consensus": "2.9%"
         },
         {
           "country": "UK",
@@ -287,6 +287,14 @@
           "consensus": "55.7"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Mon 21 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [],
+      "events": []
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:03:06.374Z",
+  "updated": "2026-12-13T20:12:31.888Z",
   "months": [
     {
       "month": "2026-01",
@@ -297,7 +297,7 @@
         {
           "title": "Jensen Huang resigns",
           "points": 4060,
-          "comments": 3493,
+          "comments": 3492,
           "date": "2026-11-12",
           "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
           "discuss": "https://news.ycombinator.com/item?id=50467087"
@@ -325,8 +325,8 @@
       "stories": [
         {
           "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "points": 3100,
-          "comments": 890,
+          "points": 3107,
+          "comments": 891,
           "date": "2026-12-10",
           "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
           "discuss": "https://news.ycombinator.com/item?id=50837118"
