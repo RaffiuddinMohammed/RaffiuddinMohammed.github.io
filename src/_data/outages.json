@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T04:41:35.891Z",
+  "checked": "2026-12-13T05:11:35.203Z",
   "services": [
     {
       "name": "Akamai",
@@ -64,7 +64,7 @@
     {
       "name": "Figma",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Service Under Maintenance",
       "url": "https://status.figma.com"
     },
     {
