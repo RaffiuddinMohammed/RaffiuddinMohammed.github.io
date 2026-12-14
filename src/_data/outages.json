@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T09:41:35.819Z",
+  "checked": "2026-12-14T10:11:38.792Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
+      "note": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
+      "impact": "minor",
+      "start": "2026-12-14T01:48:47.174-08:00",
+      "end": null,
+      "url": "https://stspg.io/v15xmlmvsq2z"
+    },
     {
       "service": "Cloudflare",
       "title": "Network Performance Issues in Luoyang Beijiao, China",
@@ -1086,14 +1094,6 @@
       "start": "2026-12-03T18:25:29.023Z",
       "end": "2026-12-04T01:56:17.680Z",
       "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Lebara Germany",
-      "impact": "minor",
-      "start": "2026-12-03T10:14:48.737-08:00",
-      "end": "2026-12-04T04:52:08.722-08:00",
-      "url": "https://stspg.io/8lzqflgz0vgm"
     },
     {
       "service": "Twilio",

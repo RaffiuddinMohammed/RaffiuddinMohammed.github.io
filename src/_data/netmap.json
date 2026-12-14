@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T09:41:36.611Z",
+ "checked": "2026-12-14T10:11:39.841Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -475,8 +475,8 @@
    "region": "Africa",
    "lat": 11.55,
    "lon": 43.16,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YYC",
@@ -1348,8 +1348,8 @@
    "region": "North America",
    "lat": 36.08,
    "lon": -115.15,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "HYD",
@@ -2266,8 +2266,8 @@
    "region": "North America",
    "lat": 47.45,
    "lon": -122.31,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "VIE",
