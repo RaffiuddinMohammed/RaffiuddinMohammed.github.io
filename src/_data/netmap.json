@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T15:41:38.512Z",
+ "checked": "2026-12-14T16:11:37.944Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -133,8 +133,8 @@
    "region": "North America",
    "lat": 38.94,
    "lon": -77.46,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BNE",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -1087,8 +1087,8 @@
    "region": "Europe",
    "lat": 41.27,
    "lon": 28.73,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GUA",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KEF",

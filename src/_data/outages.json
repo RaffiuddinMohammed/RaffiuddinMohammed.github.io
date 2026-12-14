@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T15:41:37.391Z",
+  "checked": "2026-12-14T16:11:36.746Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Network Subscribers to Twilio Colombia Phone Numbers",
+      "note": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
+      "impact": "minor",
+      "start": "2026-12-14T07:55:16.016-08:00",
+      "end": null,
+      "url": "https://stspg.io/3s1tp7g4vbjc"
+    },
     {
       "service": "Twilio",
       "title": "Voice Call Audio Quality Degradation from Network Subscribers to Twilio Colombia Phone Numbers",
@@ -290,7 +298,7 @@
       "title": "Yahoo Spam Report Delays for Email",
       "impact": "minor",
       "start": "2026-12-11T15:43:44.328-08:00",
-      "end": null,
+      "end": "2026-12-14T07:54:42.235-08:00",
       "url": "https://stspg.io/trstbj1ln1d7"
     },
     {
@@ -1013,14 +1021,6 @@
       "start": "2026-12-04T15:36:29.188Z",
       "end": "2026-12-04T19:54:18.077Z",
       "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
-      "impact": "minor",
-      "start": "2026-12-04T06:30:40.469-08:00",
-      "end": "2026-12-04T14:03:30.701-08:00",
-      "url": "https://stspg.io/32l2pd73fvbx"
     },
     {
       "service": "Twilio",
