@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:05:41.401Z",
+  "updated": "2026-12-14T22:56:45.046Z",
   "days": [
     {
       "date": "2026-12-14",
@@ -10,12 +10,12 @@
         {
           "symbol": "ORCL",
           "name": "Oracle",
-          "cap": 292576690000,
+          "cap": 293846680000,
           "when": "after",
           "eps": "$1.56",
           "big": true,
           "mag7": false,
-          "capText": "$293B"
+          "capText": "$294B"
         }
       ],
       "events": []
@@ -29,27 +29,27 @@
         {
           "symbol": "BHP",
           "name": "BHP Group",
-          "cap": 190301733000,
+          "cap": 188662039000,
           "when": null,
           "eps": null,
           "big": true,
           "mag7": false,
-          "capText": "$190B"
+          "capText": "$189B"
         },
         {
           "symbol": "HEI",
           "name": "Heico",
-          "cap": 49460146000,
+          "cap": 50863309000,
           "when": "after",
           "eps": "$1.62",
           "big": false,
           "mag7": false,
-          "capText": "$49B"
+          "capText": "$51B"
         },
         {
           "symbol": "NDSN",
           "name": "Nordson",
-          "cap": 17672851500,
+          "cap": 18157436900,
           "when": "after",
           "eps": "$3.46",
           "big": false,
@@ -85,7 +85,7 @@
         {
           "symbol": "JBL",
           "name": "Jabil",
-          "cap": 23793281000,
+          "cap": 23916556300,
           "when": "before",
           "eps": "$3.54",
           "big": false,
@@ -95,7 +95,7 @@
         {
           "symbol": "LEN",
           "name": "Lennar",
-          "cap": 18042353700,
+          "cap": 18059008000,
           "when": "after",
           "eps": "$1.44",
           "big": false,
@@ -155,37 +155,37 @@
         {
           "symbol": "MU",
           "name": "Micron Technology",
-          "cap": 803991260000,
+          "cap": 857207800000,
           "when": "after",
           "eps": "$38.01",
           "big": true,
           "mag7": false,
-          "capText": "$804B"
+          "capText": "$857B"
         },
         {
           "symbol": "ACN",
           "name": "Accenture",
-          "cap": 161047544000,
+          "cap": 160296157000,
           "when": "before",
           "eps": "$3.90",
           "big": true,
           "mag7": false,
-          "capText": "$161B"
+          "capText": "$160B"
         },
         {
           "symbol": "CTAS",
           "name": "Cintas",
-          "cap": 87475642000,
+          "cap": 88583479000,
           "when": "before",
           "eps": "$1.36",
           "big": false,
           "mag7": false,
-          "capText": "$87B"
+          "capText": "$89B"
         },
         {
           "symbol": "NKE",
           "name": "Nike",
-          "cap": 50634179000,
+          "cap": 50738151000,
           "when": "after",
           "eps": "$0.36",
           "big": false,
@@ -195,9 +195,9 @@
         {
           "symbol": "GIS",
           "name": "General Mills",
-          "cap": 17061866500,
+          "cap": 16864032800,
           "when": "before",
-          "eps": "$0.96",
+          "eps": "$0.95",
           "big": false,
           "mag7": false,
           "capText": "$17B"
@@ -205,7 +205,7 @@
         {
           "symbol": "KEP",
           "name": "Korea Electric Power",
-          "cap": 12800763900,
+          "cap": 12813602800,
           "when": null,
           "eps": "$1.17",
           "big": false,
@@ -215,7 +215,7 @@
         {
           "symbol": "FDS",
           "name": "FactSet Research Systems",
-          "cap": 11130465300,
+          "cap": 10868058100,
           "when": "before",
           "eps": "$5.03",
           "big": false,
@@ -251,17 +251,17 @@
         {
           "symbol": "CCL",
           "name": "Carnival",
-          "cap": 39141601000,
+          "cap": 39612215000,
           "when": "before",
           "eps": "$0.23",
           "big": false,
           "mag7": false,
-          "capText": "$39B"
+          "capText": "$40B"
         },
         {
           "symbol": "DRI",
           "name": "Darden Restaurants",
-          "cap": 26377080800,
+          "cap": 26240176100,
           "when": "before",
           "eps": "$2.26",
           "big": false,
@@ -295,6 +295,42 @@
       "early": null,
       "earnings": [],
       "events": []
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Tue 22 Dec",
+      "closed": null,
+      "early": null,
+      "earnings": [
+        {
+          "symbol": "PAYX",
+          "name": "Paychex",
+          "cap": 39378559000,
+          "when": "before",
+          "eps": "$1.29",
+          "big": false,
+          "mag7": false,
+          "capText": "$39B"
+        }
+      ],
+      "events": [
+        {
+          "country": "UK",
+          "what": "GDP (economic growth)",
+          "name": "GDP",
+          "time": "07:00",
+          "previous": "0.7%",
+          "consensus": null
+        },
+        {
+          "country": "US",
+          "what": "Consumer confidence (Conference Board)",
+          "name": "CB Consumer Confidence",
+          "time": "15:00",
+          "previous": "103.3",
+          "consensus": null
+        }
+      ]
     }
   ]
 }

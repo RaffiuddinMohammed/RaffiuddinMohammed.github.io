@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:12:31.895Z",
+  "updated": "2026-12-14T23:04:57.185Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -17621,6 +17621,500 @@
           "title": "Ask HN: What are you optimistic about?",
           "url": "https://news.ycombinator.com/item?id=50872798",
           "points": 518
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "totalStories": 239,
+      "sections": [
+        {
+          "name": "UK",
+          "count": 24
+        },
+        {
+          "name": "World",
+          "count": 21
+        },
+        {
+          "name": "Business",
+          "count": 15
+        },
+        {
+          "name": "Politics",
+          "count": 10
+        },
+        {
+          "name": "Science",
+          "count": 8
+        },
+        {
+          "name": "Technology",
+          "count": 4
+        },
+        {
+          "name": "Health",
+          "count": 2
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 21
+        },
+        {
+          "word": "christmas",
+          "count": 9
+        },
+        {
+          "word": "tech",
+          "count": 8
+        },
+        {
+          "word": "should",
+          "count": 7
+        },
+        {
+          "word": "pay",
+          "count": 6
+        },
+        {
+          "word": "doctors",
+          "count": 6
+        },
+        {
+          "word": "health",
+          "count": 6
+        },
+        {
+          "word": "face",
+          "count": 5
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 27,
+          "bySection": {
+            "UK": 4,
+            "World": 1,
+            "Politics": 9,
+            "Science": 4,
+            "Business": 5,
+            "Health": 4
+          },
+          "stories": [
+            {
+              "title": "UK electric vehicle sales target to be cut by government",
+              "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-14T22:02:39.000Z"
+            },
+            {
+              "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
+              "link": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-14T20:21:18.000Z"
+            },
+            {
+              "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+              "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T19:37:42.000Z"
+            },
+            {
+              "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+              "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-14T16:49:10.000Z"
+            },
+            {
+              "title": "UK must build more data centres to support AI, says ex-PM Blair",
+              "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-14T15:57:56.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 7,
+          "bySection": {
+            "World": 3,
+            "Science": 2,
+            "Health": 1,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+              "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T07:54:07.000Z"
+            },
+            {
+              "title": "Race to find survivors as dozens feared trapped in India coal mine",
+              "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T06:57:45.000Z"
+            },
+            {
+              "title": "Should India's bank customers be worried about their money?",
+              "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-13T23:34:11.000Z"
+            },
+            {
+              "title": "Escaped tiger recaptured alive in India after a week on loose",
+              "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-13T02:25:54.000Z"
+            },
+            {
+              "title": "Elephants join search for Indian tiger on the loose for six days",
+              "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-10T09:53:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
+          "count": 4,
+          "bySection": {
+            "World": 3,
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+              "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T19:35:45.000Z"
+            },
+            {
+              "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+              "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T18:06:30.000Z"
+            },
+            {
+              "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+              "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-14T16:49:10.000Z"
+            },
+            {
+              "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T16:23:19.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 4,
+          "bySection": {
+            "World": 1,
+            "Politics": 3
+          },
+          "stories": [
+            {
+              "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T16:23:19.000Z"
+            },
+            {
+              "title": "Burnham in Miami: the PM's strategy with Russia",
+              "link": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-14T10:25:59.000Z"
+            },
+            {
+              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-03T18:48:17.000Z"
+            },
+            {
+              "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+              "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-01T16:25:14.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 3,
+          "bySection": {
+            "Business": 2,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+              "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-11T13:53:36.000Z"
+            },
+            {
+              "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-11T11:15:53.000Z"
+            },
+            {
+              "title": "Why a US-funded vaccine trial on babies was cancelled in Guinea-Bissau",
+              "link": "https://www.bbc.co.uk/news/articles/cm0rlxq08ejko?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-05T00:30:37.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "lat": 31,
+          "lon": 35,
+          "count": 3,
+          "bySection": {
+            "World": 3
+          },
+          "stories": [
+            {
+              "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+              "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T22:17:46.000Z"
+            },
+            {
+              "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+              "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T16:03:02.000Z"
+            },
+            {
+              "title": "Trump to host new Israeli PM in Florida next week",
+              "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T05:17:58.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+              "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T15:03:43.000Z"
+            },
+            {
+              "title": "Scores killed as earthquake strikes mountainous Chinese region",
+              "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T09:19:52.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Mexico",
+          "lat": 23,
+          "lon": -102,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Thousands dress up as Santa for annual Mexico City race",
+              "link": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T19:31:20.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Colombia",
+          "lat": 4,
+          "lon": -73,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "At least 13 killed in armed attack in Colombia, president says",
+              "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T18:16:02.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 1,
+          "bySection": {
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Iran",
+          "lat": 32,
+          "lon": 53,
+          "count": 1,
+          "bySection": {
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+              "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-11T13:53:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nigeria",
+          "lat": 9,
+          "lon": 8,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+              "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T18:06:30.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Japan",
+          "lat": 36,
+          "lon": 138,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Japanese choose 'storm' as nation's word of the year",
+              "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-14T17:17:00.000Z"
+            }
+          ]
+        },
+        {
+          "name": "North Korea",
+          "lat": 40,
+          "lon": 127,
+          "count": 1,
+          "bySection": {
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "Palace warning over Andrew bankers' North Korea links",
+              "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-13T06:01:25.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Australia",
+          "lat": -25,
+          "lon": 134,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+              "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-13T19:02:42.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+          "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
+          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+          "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
+          "title": "UK electric vehicle sales target to be cut by government",
+          "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
+          "link": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Ex-MP's face 'turned evil' before alleged groping",
+          "link": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "points": 1742
+        },
+        {
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "points": 1614
+        },
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "points": 805
         }
       ]
     }

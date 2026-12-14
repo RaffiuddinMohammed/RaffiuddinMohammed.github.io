@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-13T20:06:17.762Z",
+  "updated": "2026-12-14T22:57:15.251Z",
   "stories": [
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "discuss": "https://news.ycombinator.com/item?id=50870018",
-      "points": 677,
-      "comments": 310,
-      "domain": "science.caseyhandmer.com"
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "discuss": "https://news.ycombinator.com/item?id=50889013",
+      "points": 1742,
+      "comments": 755,
+      "domain": "api-docs.deepseek.com"
     },
     {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "discuss": "https://news.ycombinator.com/item?id=50867875",
-      "points": 607,
-      "comments": 567,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "discuss": "https://news.ycombinator.com/item?id=50888574",
+      "points": 1614,
+      "comments": 251,
+      "domain": "tadhglewis.dev"
+    },
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "discuss": "https://news.ycombinator.com/item?id=50895017",
+      "points": 805,
+      "comments": 776,
+      "domain": "openai.com"
+    },
+    {
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "discuss": "https://news.ycombinator.com/item?id=50894458",
+      "points": 595,
+      "comments": 76,
+      "domain": "arm.jonpalmisc.com"
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "discuss": "https://news.ycombinator.com/item?id=50889233",
+      "points": 508,
+      "comments": 320,
+      "domain": "status.hashicorp.com"
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "discuss": "https://news.ycombinator.com/item?id=50888073",
+      "points": 458,
+      "comments": 187,
       "domain": "github.com"
     },
     {
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "discuss": "https://news.ycombinator.com/item?id=50872798",
-      "points": 518,
-      "comments": 997,
-      "domain": "news.ycombinator.com"
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "discuss": "https://news.ycombinator.com/item?id=50892409",
+      "points": 361,
+      "comments": 68,
+      "domain": "osaidefense.org"
     },
     {
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
-      "discuss": "https://news.ycombinator.com/item?id=50869171",
-      "points": 476,
-      "comments": 143,
-      "domain": "pet-the-cat.pages.dev"
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "discuss": "https://news.ycombinator.com/item?id=50893169",
+      "points": 339,
+      "comments": 178,
+      "domain": "gemini.google"
     },
     {
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "discuss": "https://news.ycombinator.com/item?id=50870672",
-      "points": 457,
-      "comments": 269,
-      "domain": "math.mit.edu"
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "discuss": "https://news.ycombinator.com/item?id=50894248",
+      "points": 248,
+      "comments": 87,
+      "domain": "ethanmarcotte.com"
     },
     {
-      "title": "Apple's password reset is offline with error 503",
-      "url": "https://iforgot.apple.com/",
-      "discuss": "https://news.ycombinator.com/item?id=50875702",
-      "points": 335,
-      "comments": 185,
-      "domain": "iforgot.apple.com"
-    },
-    {
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "discuss": "https://news.ycombinator.com/item?id=50874752",
-      "points": 315,
-      "comments": 176,
-      "domain": "adriankrebs.ch"
-    },
-    {
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "discuss": "https://news.ycombinator.com/item?id=50873078",
-      "points": 313,
-      "comments": 214,
-      "domain": "safe-c-project.github.io"
-    },
-    {
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "discuss": "https://news.ycombinator.com/item?id=50871407",
-      "points": 298,
-      "comments": 157,
-      "domain": "blogs.windows.com"
-    },
-    {
-      "title": "First Steps on a New Server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "discuss": "https://news.ycombinator.com/item?id=50876802",
-      "points": 249,
-      "comments": 128,
-      "domain": "david.alvarezrosa.com"
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "discuss": "https://news.ycombinator.com/item?id=50891222",
+      "points": 238,
+      "comments": 100,
+      "domain": "status.cloud.microsoft"
     }
   ],
-  "totalPoints": 5901,
+  "totalPoints": 8730,
   "storyCount": 30
 }
