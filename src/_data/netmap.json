@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T14:41:34.753Z",
+ "checked": "2026-12-14T15:11:39.225Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1420,8 +1420,8 @@
    "region": "Asia",
    "lat": 33.55,
    "lon": 72.83,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "WDH",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "RAO",
@@ -1744,8 +1744,8 @@
    "region": "Asia",
    "lat": 27.7,
    "lon": 85.36,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PMO",

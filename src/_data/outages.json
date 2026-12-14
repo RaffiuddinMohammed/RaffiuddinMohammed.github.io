@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T14:41:34.232Z",
+  "checked": "2026-12-14T15:11:38.065Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Degradation Affecting Zoom billing & payments pages.",
+      "note": "Subset of users may have experienced issues with Zoom Phone Voicemail and Recording",
       "url": "https://www.zoomstatus.com"
     }
   ],
