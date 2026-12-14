@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T07:11:34.694Z",
+  "checked": "2026-12-14T07:41:34.707Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Netherlands",
+      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "name": "Zoom",
-      "level": "minor",
+      "level": "ok",
       "note": "Partial Outage Affecting WhatsApp Integration",
       "url": "https://www.zoomstatus.com"
     }
@@ -154,7 +154,7 @@
       "title": "WhatsApp Business API Message Delays",
       "impact": "minor",
       "start": "2026-12-13T20:33:22.663-08:00",
-      "end": null,
+      "end": "2026-12-13T23:17:01.973-08:00",
       "url": "https://stspg.io/2kr4md2yn1vs"
     },
     {
@@ -1759,14 +1759,6 @@
       "start": "2026-11-14T19:36:28.223-08:00",
       "end": "2026-11-14T22:26:18.879-08:00",
       "url": "https://stspg.io/ykwyrzn57ydz"
-    },
-    {
-      "service": "Claude",
-      "title": "Some users unable to sign up with Apple on the Claude iOS app",
-      "impact": "major",
-      "start": "2026-11-14T07:11:36.117Z",
-      "end": "2026-11-16T19:52:36.590Z",
-      "url": "https://stspg.io/4858wf40dx89"
     },
     {
       "service": "Microsoft 365",
