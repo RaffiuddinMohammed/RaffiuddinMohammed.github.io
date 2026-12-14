@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T11:11:48.822Z",
+ "checked": "2026-12-14T11:41:40.183Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -16,8 +16,8 @@
    "region": "Middle East",
    "lat": 31.72,
    "lon": 35.99,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ADL",
@@ -1042,8 +1042,8 @@
    "region": "Africa",
    "lat": -1.32,
    "lon": 36.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GYN",
@@ -1843,8 +1843,8 @@
    "region": "Africa",
    "lat": -15.33,
    "lon": 28.45,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KUL",
