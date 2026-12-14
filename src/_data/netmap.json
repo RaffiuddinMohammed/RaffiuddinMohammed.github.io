@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T17:11:35.007Z",
+ "checked": "2026-12-14T17:41:37.136Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1276,8 +1276,8 @@
    "region": "Asia",
    "lat": 10.82,
    "lon": 106.65,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TUN",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PHX",
@@ -2086,8 +2086,8 @@
    "region": "Asia",
    "lat": 4.19,
    "lon": 73.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TGU",

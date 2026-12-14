@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-14T17:11:34.512Z",
+  "checked": "2026-12-14T17:41:35.498Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "Bot Manager Telemetry Issues",
+      "note": "Bot Manager Premier Telemetry Issues",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Elevated error rates in ChatGPT, Codex",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Akamai",
-      "title": "Bot Manager Telemetry Issues",
+      "title": "Bot Manager Premier Telemetry Issues",
       "impact": "minor",
       "start": "2026-12-14T17:04:11.023Z",
       "end": null,
@@ -242,7 +242,7 @@
       "title": "Elevated error rates in ChatGPT, Codex",
       "impact": "minor",
       "start": "2026-12-13T21:43:07Z",
-      "end": null,
+      "end": "2026-12-14T17:27:34Z",
       "url": "https://status.openai.com"
     },
     {
