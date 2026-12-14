@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T16:41:37.402Z",
+ "checked": "2026-12-14T17:11:35.007Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -313,8 +313,8 @@
    "region": "Middle East",
    "lat": 33.82,
    "lon": 35.49,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BWN",
@@ -799,8 +799,8 @@
    "region": "Europe",
    "lat": 50.03,
    "lon": 8.56,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MCT",
@@ -2599,8 +2599,8 @@
    "region": "Asia",
    "lat": 35.77,
    "lon": 140.39,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ULN",
@@ -3439,6 +3439,11 @@
   "issues": [
    {
     "name": "Edge Delivery",
+    "level": "minor",
+    "word": "Degraded"
+   },
+   {
+    "name": "Bot Management",
     "level": "minor",
     "word": "Degraded"
    }
