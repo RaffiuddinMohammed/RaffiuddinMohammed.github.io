@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T01:11:36.154Z",
+ "checked": "2026-12-14T01:41:36.219Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -97,8 +97,8 @@
    "region": "Africa",
    "lat": 36.69,
    "lon": 3.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ALA",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASU",
@@ -268,8 +268,8 @@
    "region": "Africa",
    "lat": -33.97,
    "lon": 18.6,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CNF",
@@ -367,8 +367,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 4.7,
    "lon": -74.15,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DKR",
@@ -556,8 +556,8 @@
    "region": "Middle East",
    "lat": 36.24,
    "lon": 43.95,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "IXC",
@@ -628,8 +628,8 @@
    "region": "Africa",
    "lat": -24.56,
    "lon": 25.92,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CPH",
@@ -700,8 +700,8 @@
    "region": "Middle East",
    "lat": 29.22,
    "lon": 47.97,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUB",
@@ -772,8 +772,8 @@
    "region": "Africa",
    "lat": -1.97,
    "lon": 30.14,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CGP",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DTW",
@@ -1114,8 +1114,8 @@
    "region": "Middle East",
    "lat": 35.56,
    "lon": 45.32,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ORN",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MIA",
@@ -1672,8 +1672,8 @@
    "region": "Europe",
    "lat": 34.88,
    "lon": 33.62,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KHH",
@@ -1996,8 +1996,8 @@
    "region": "Africa",
    "lat": 4.01,
    "lon": 9.72,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "RIC",
@@ -2023,8 +2023,8 @@
    "region": "Europe",
    "lat": 41.96,
    "lon": 21.62,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LLW",
@@ -2311,8 +2311,8 @@
    "region": "Europe",
    "lat": 54.63,
    "lon": 25.29,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "FSD",
