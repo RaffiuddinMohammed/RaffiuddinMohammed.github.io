@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T10:41:34.589Z",
+  "checked": "2026-12-14T11:11:47.710Z",
   "services": [
     {
       "name": "Akamai",
@@ -39,8 +39,8 @@
     },
     {
       "name": "Discord",
-      "level": "minor",
-      "note": "Partially Degraded Service",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://discordstatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay From Twilio Phone Numbers to Egypt",
+      "note": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
       "url": "https://status.twilio.com"
     },
     {
