@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T12:11:49.541Z",
+  "checked": "2026-12-14T12:41:37.805Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
+      "note": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "name": "Zoom",
-      "level": "minor",
+      "level": "ok",
       "note": "Service Degradation Affecting Zoom billing & payments pages.",
       "url": "https://www.zoomstatus.com"
     }
@@ -154,7 +154,7 @@
       "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
       "impact": "minor",
       "start": "2026-12-14T02:14:51.145-08:00",
-      "end": null,
+      "end": "2026-12-14T04:33:34.119-08:00",
       "url": "https://stspg.io/1r2s3401c8z8"
     },
     {
