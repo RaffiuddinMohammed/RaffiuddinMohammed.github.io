@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T05:11:35.780Z",
+ "checked": "2026-12-14T05:41:49.691Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -241,8 +241,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -1.38,
    "lon": -48.48,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TXL",
@@ -1231,8 +1231,8 @@
    "region": "North America",
    "lat": 30.49,
    "lon": -81.69,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SJW",
@@ -1465,8 +1465,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -38.95,
    "lon": -68.16,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASK",
@@ -2329,8 +2329,8 @@
    "region": "North America",
    "lat": 13.07,
    "lon": -59.49,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "WAW",
@@ -5084,6 +5084,14 @@
     "MXP"
    ],
    "url": "https://www.fastlystatus.com/incident/378915"
+  },
+  {
+   "title": "Changes to Fastly IP Address Space",
+   "kind": "Maintenance",
+   "when": "2026-10-13T00:00:00.000Z",
+   "upcoming": false,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/378836"
   }
  ],
  "history": [
