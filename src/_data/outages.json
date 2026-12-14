@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T23:11:34.189Z",
+  "checked": "2026-12-14T23:41:35.578Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Delays opening and sharing files in ChatGPT",
       "url": "https://status.openai.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Delays opening and sharing files in ChatGPT",
+      "impact": "minor",
+      "start": "2026-12-14T23:26:17Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "OpenAI",
       "title": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
