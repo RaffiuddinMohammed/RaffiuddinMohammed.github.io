@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T19:11:34.878Z",
+  "checked": "2026-12-14T19:41:37.553Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Colombia",
+      "note": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
       "url": "https://status.twilio.com"
     },
     {
