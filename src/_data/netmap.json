@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T05:41:49.691Z",
+ "checked": "2026-12-14T06:11:36.377Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -448,8 +448,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -34.82,
    "lon": -58.54,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OTP",
@@ -898,8 +898,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -27.67,
    "lon": -48.55,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "NJF",
@@ -997,8 +997,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 6.5,
    "lon": -58.25,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FUK",
@@ -1150,8 +1150,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -2.16,
    "lon": -79.88,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HAK",
@@ -1366,8 +1366,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.04,
    "lon": -60.05,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LYS",
@@ -1492,8 +1492,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 9.07,
    "lon": -79.38,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MEX",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MIA",
@@ -1915,8 +1915,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.82,
    "lon": -49.41,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PDX",
@@ -2104,8 +2104,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -26.88,
    "lon": -48.65,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "STR",
@@ -2491,8 +2491,8 @@
    "region": "North America",
    "lat": 18.44,
    "lon": -66,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SIN",

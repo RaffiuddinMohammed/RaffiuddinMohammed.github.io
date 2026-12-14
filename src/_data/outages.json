@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T05:41:48.743Z",
+  "checked": "2026-12-14T06:11:35.504Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "WhatsApp Business API Message Send Failures",
+      "note": "WhatsApp Message Delivery Delays",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,15 +135,23 @@
     },
     {
       "name": "Zoom",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Partial Outage Affecting WhatsApp Integration",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
     {
+      "service": "Zoom",
+      "title": "Partial Outage Affecting WhatsApp Integration",
+      "impact": "minor",
+      "start": "2026-12-13T22:10:18.642-08:00",
+      "end": null,
+      "url": "https://stspg.io/pwb8y3v54gsk"
+    },
+    {
       "service": "Twilio",
-      "title": "WhatsApp Business API Message Send Failures",
+      "title": "WhatsApp Message Delivery Delays",
       "impact": "minor",
       "start": "2026-12-13T20:33:22.663-08:00",
       "end": null,
