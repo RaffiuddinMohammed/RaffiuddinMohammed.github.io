@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T08:11:35.268Z",
+  "checked": "2026-12-14T08:41:36.736Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Network Performance Issues in Luoyang Beijiao, China",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Luoyang Beijiao, China",
+      "impact": "minor",
+      "start": "2026-12-14T08:15:41.577Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg"
+    },
     {
       "service": "Zoom",
       "title": "Partial Outage Affecting WhatsApp Integration",
@@ -1407,14 +1415,6 @@
       "start": "2026-11-28T14:33:43.305Z",
       "end": "2026-11-28T15:07:10.809Z",
       "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Email Delivery Delays",
-      "impact": "major",
-      "start": "2026-11-28T07:21:21.338Z",
-      "end": "2026-11-28T09:23:38.704Z",
-      "url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j"
     },
     {
       "service": "Claude",
