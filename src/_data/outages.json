@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T23:41:33.102Z",
+  "checked": "2026-12-14T00:11:33.956Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to A1 Bulgaria",
+      "note": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
+      "impact": "minor",
+      "start": "2026-12-13T15:57:20.930-08:00",
+      "end": null,
+      "url": "https://stspg.io/yjzvvpy9fjfb"
+    },
     {
       "service": "OpenAI",
       "title": "Elevated error rates in ChatGPT, Codex",
