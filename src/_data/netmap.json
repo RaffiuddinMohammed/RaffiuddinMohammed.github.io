@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T08:45:48.986Z",
+ "checked": "2026-12-14T09:11:34.892Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
@@ -2392,8 +2392,8 @@
    "region": "North America",
    "lat": 19.4,
    "lon": -70.6,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "WRO",
@@ -2509,8 +2509,8 @@
    "region": "North America",
    "lat": 49.91,
    "lon": -97.24,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BAQ",
@@ -2581,8 +2581,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 10.6,
    "lon": -61.34,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SSA",
@@ -3442,8 +3442,7 @@
     "level": "minor",
     "word": "Degraded"
    }
-  ],
-  "stale": true
+  ]
  },
  "fastly": [
   {

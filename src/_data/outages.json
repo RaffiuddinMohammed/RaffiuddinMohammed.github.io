@@ -1,19 +1,17 @@
 {
-  "checked": "2026-12-14T08:45:48.405Z",
+  "checked": "2026-12-14T09:11:34.291Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
       "note": "Microsoft IIS/ASP.NET Vulnerabilities (CVE-2026-142748 - CVE-2026-145705 and CVE-2026-105519)",
-      "url": "https://www.akamaistatus.com",
-      "stale": true
+      "url": "https://www.akamaistatus.com"
     },
     {
       "name": "Atlassian",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://status.atlassian.com",
-      "stale": true
+      "url": "https://status.atlassian.com"
     },
     {
       "name": "AWS",
@@ -25,13 +23,12 @@
       "name": "Claude",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://status.claude.com",
-      "stale": true
+      "url": "https://status.claude.com"
     },
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Network Performance Issues in Luoyang Beijiao, China",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -44,8 +41,7 @@
       "name": "Discord",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://discordstatus.com",
-      "stale": true
+      "url": "https://discordstatus.com"
     },
     {
       "name": "Docker",
@@ -69,15 +65,13 @@
       "name": "Figma",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://status.figma.com",
-      "stale": true
+      "url": "https://status.figma.com"
     },
     {
       "name": "GitHub",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.githubstatus.com",
-      "stale": true
+      "url": "https://www.githubstatus.com"
     },
     {
       "name": "Google Cloud",
@@ -95,8 +89,7 @@
       "name": "npm",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://status.npmjs.org",
-      "stale": true
+      "url": "https://status.npmjs.org"
     },
     {
       "name": "OpenAI",
@@ -108,15 +101,13 @@
       "name": "Reddit",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.redditstatus.com",
-      "stale": true
+      "url": "https://www.redditstatus.com"
     },
     {
       "name": "Shopify",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.shopifystatus.com",
-      "stale": true
+      "url": "https://www.shopifystatus.com"
     },
     {
       "name": "Slack",
@@ -128,29 +119,25 @@
       "name": "Stripe",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.stripestatus.com",
-      "stale": true
+      "url": "https://www.stripestatus.com"
     },
     {
       "name": "Twilio",
       "level": "minor",
       "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
-      "url": "https://status.twilio.com",
-      "stale": true
+      "url": "https://status.twilio.com"
     },
     {
       "name": "Vercel",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.vercel-status.com",
-      "stale": true
+      "url": "https://www.vercel-status.com"
     },
     {
       "name": "Zoom",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.zoomstatus.com",
-      "stale": true
+      "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
@@ -159,7 +146,7 @@
       "title": "Network Performance Issues in Luoyang Beijiao, China",
       "impact": "minor",
       "start": "2026-12-14T08:15:41.577Z",
-      "end": null,
+      "end": "2026-12-14T08:50:14.794Z",
       "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg"
     },
     {
