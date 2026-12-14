@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T02:41:34.731Z",
+  "checked": "2026-12-14T03:11:33.755Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Cellcom Israel",
+      "note": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
       "url": "https://status.twilio.com"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Netherlands",
+      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
       "impact": "minor",
       "start": "2026-12-13T15:57:20.930-08:00",
       "end": null,
@@ -1759,14 +1759,6 @@
       "start": "2026-11-14T07:11:36.117Z",
       "end": "2026-11-16T19:52:36.590Z",
       "url": "https://stspg.io/4858wf40dx89"
-    },
-    {
-      "service": "Claude",
-      "title": "Elevated purchasing errors on claude.ai",
-      "impact": "major",
-      "start": "2026-11-14T02:54:33.309Z",
-      "end": "2026-11-14T04:23:05.193Z",
-      "url": "https://stspg.io/qqf00d9r7pm4"
     },
     {
       "service": "Microsoft 365",

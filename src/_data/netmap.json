@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T02:41:35.564Z",
+ "checked": "2026-12-14T03:11:34.368Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -97,8 +97,8 @@
    "region": "Africa",
    "lat": 36.69,
    "lon": 3.21,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ALA",
@@ -556,8 +556,8 @@
    "region": "Middle East",
    "lat": 36.24,
    "lon": 43.95,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "IXC",
@@ -592,8 +592,8 @@
    "region": "Europe",
    "lat": 47.01,
    "lon": 28.86,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "VCP",
@@ -763,8 +763,8 @@
    "region": "Middle East",
    "lat": 26.27,
    "lon": 50.64,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KGL",
@@ -1285,8 +1285,8 @@
    "region": "Africa",
    "lat": 36.85,
    "lon": 10.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JDO",
@@ -1771,8 +1771,8 @@
    "region": "Europe",
    "lat": 49.01,
    "lon": 2.55,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OMA",
@@ -1996,8 +1996,8 @@
    "region": "Africa",
    "lat": 4.01,
    "lon": 9.72,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RIC",
@@ -2248,8 +2248,8 @@
    "region": "Europe",
    "lat": 41.41,
    "lon": 19.72,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CAW",
@@ -2410,8 +2410,8 @@
    "region": "Europe",
    "lat": 45.74,
    "lon": 16.07,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TAO",
@@ -2671,8 +2671,8 @@
    "region": "Europe",
    "lat": 42.57,
    "lon": 21.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "COK",
