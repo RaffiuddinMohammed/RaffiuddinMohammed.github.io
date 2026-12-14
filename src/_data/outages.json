@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T09:11:34.291Z",
+  "checked": "2026-12-14T09:41:35.819Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "note": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -215,7 +215,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Incoming Voice Call Failures for a Subset of Israel Phone Numbers",
+      "title": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
       "impact": "minor",
       "start": "2026-12-13T09:30:52.355-08:00",
       "end": null,
