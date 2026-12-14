@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T07:41:35.480Z",
+ "checked": "2026-12-14T08:11:35.909Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ASU",
@@ -574,8 +574,8 @@
    "region": "North America",
    "lat": 41.98,
    "lon": -87.9,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SYD",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DUS",
@@ -1690,8 +1690,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -8.13,
    "lon": -34.92,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OSL",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "QRO",
@@ -2014,8 +2014,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.48,
    "lon": -47.49,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SKP",
@@ -2392,8 +2392,8 @@
    "region": "North America",
    "lat": 19.4,
    "lon": -70.6,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "WRO",
@@ -2581,8 +2581,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 10.6,
    "lon": -61.34,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SSA",
