@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T00:41:34.002Z",
+  "checked": "2026-12-14T01:11:35.229Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to CleverENABLE Netherlands",
+      "note": "Incoming Voice Call Failures for a Subset of Israel Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,12 +146,12 @@
       "title": "SMS Delivery Delays from Twilio to CleverENABLE Netherlands",
       "impact": "minor",
       "start": "2026-12-13T16:26:10.132-08:00",
-      "end": null,
+      "end": "2026-12-13T16:42:19.389-08:00",
       "url": "https://stspg.io/8tclvh3ky5rg"
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
+      "title": "SMS Delivery Delays from Twilio to Netherlands",
       "impact": "minor",
       "start": "2026-12-13T15:57:20.930-08:00",
       "end": null,
@@ -167,10 +167,10 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from Twilio Phone Numbers to A1 Bulgaria",
+      "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
       "impact": "minor",
       "start": "2026-12-13T11:31:41.955-08:00",
-      "end": null,
+      "end": "2026-12-13T17:08:42.177-08:00",
       "url": "https://stspg.io/frgcyn6n9tww"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from Network Subscribers to a Subset of Twilio Israel Phone Numbers",
+      "title": "Incoming Voice Call Failures for a Subset of Israel Phone Numbers",
       "impact": "minor",
       "start": "2026-12-13T09:30:52.355-08:00",
       "end": null,
