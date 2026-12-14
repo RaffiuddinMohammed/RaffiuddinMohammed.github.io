@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T08:41:37.592Z",
+ "checked": "2026-12-14T08:45:48.986Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -3442,7 +3442,8 @@
     "level": "minor",
     "word": "Degraded"
    }
-  ]
+  ],
+  "stale": true
  },
  "fastly": [
   {
