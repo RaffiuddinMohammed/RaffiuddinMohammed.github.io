@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T20:11:48.393Z",
+ "checked": "2026-12-14T20:41:35.185Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -97,8 +97,8 @@
    "region": "Africa",
    "lat": 36.69,
    "lon": 3.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ALA",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -1366,8 +1366,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.04,
    "lon": -60.05,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LYS",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "QRO",
