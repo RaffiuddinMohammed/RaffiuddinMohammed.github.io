@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T20:41:35.185Z",
+ "checked": "2026-12-14T21:11:38.625Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -241,8 +241,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -1.38,
    "lon": -48.48,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TXL",
@@ -259,8 +259,8 @@
    "region": "Asia",
    "lat": 13.68,
    "lon": 100.75,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CPT",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -943,8 +943,8 @@
    "region": "Asia",
    "lat": 23.08,
    "lon": 113.07,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "XNH",
@@ -1060,8 +1060,8 @@
    "region": "Asia",
    "lat": 25.93,
    "lon": 119.67,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "YHZ",
@@ -1573,8 +1573,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -29.99,
    "lon": -51.17,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MSQ",
@@ -1582,8 +1582,8 @@
    "region": "Europe",
    "lat": 53.89,
    "lon": 28.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "YUL",
