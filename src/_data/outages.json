@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T06:11:35.504Z",
+  "checked": "2026-12-14T06:41:36.225Z",
   "services": [
     {
       "name": "Akamai",
@@ -52,7 +52,7 @@
     {
       "name": "Dropbox",
       "level": "ok",
-      "note": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
+      "note": "All Systems Operational",
       "url": "https://status.dropbox.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "WhatsApp Message Delivery Delays",
+      "note": "WhatsApp Business API Message Delays",
       "url": "https://status.twilio.com"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "service": "Twilio",
-      "title": "WhatsApp Message Delivery Delays",
+      "title": "WhatsApp Business API Message Delays",
       "impact": "minor",
       "start": "2026-12-13T20:33:22.663-08:00",
       "end": null,

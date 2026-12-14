@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T06:11:36.377Z",
+ "checked": "2026-12-14T06:41:37.146Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1312,8 +1312,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -12.02,
    "lon": -77.11,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LUX",
@@ -1366,8 +1366,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -3.04,
    "lon": -60.05,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LYS",
@@ -2014,8 +2014,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.48,
    "lon": -47.49,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "SKP",
@@ -2194,8 +2194,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.26,
    "lon": -40.28,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SJC",
@@ -2293,8 +2293,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -27.13,
    "lon": -52.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KIX",
@@ -2329,8 +2329,8 @@
    "region": "North America",
    "lat": 13.07,
    "lon": -59.49,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "WAW",
