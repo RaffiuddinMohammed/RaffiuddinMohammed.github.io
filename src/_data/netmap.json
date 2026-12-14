@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T02:11:34.714Z",
+ "checked": "2026-12-14T02:41:35.564Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMM",
@@ -763,8 +763,8 @@
    "region": "Middle East",
    "lat": 26.27,
    "lon": 50.64,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KGL",
@@ -772,8 +772,8 @@
    "region": "Africa",
    "lat": -1.97,
    "lon": 30.14,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CGP",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DTW",
@@ -1321,8 +1321,8 @@
    "region": "Europe",
    "lat": 49.63,
    "lon": 6.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KIN",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MIA",
@@ -1672,8 +1672,8 @@
    "region": "Europe",
    "lat": 34.88,
    "lon": 33.62,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KHH",
@@ -1825,8 +1825,8 @@
    "region": "Europe",
    "lat": 63.99,
    "lon": -22.61,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "PHL",
@@ -2023,8 +2023,8 @@
    "region": "Europe",
    "lat": 41.96,
    "lon": 21.62,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LLW",
@@ -2311,8 +2311,8 @@
    "region": "Europe",
    "lat": 54.63,
    "lon": 25.29,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FSD",
@@ -2401,8 +2401,8 @@
    "region": "Europe",
    "lat": 51.1,
    "lon": 16.88,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ZAG",
@@ -2635,8 +2635,8 @@
    "region": "Middle East",
    "lat": 40.15,
    "lon": 44.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JOG",
@@ -2662,8 +2662,8 @@
    "region": "Europe",
    "lat": 46.22,
    "lon": 14.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "PRN",
