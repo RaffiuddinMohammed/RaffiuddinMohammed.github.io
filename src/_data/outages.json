@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T01:41:35.488Z",
+  "checked": "2026-12-14T02:11:33.956Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Incoming Voice Call Failures for a Subset of Israel Phone Numbers",
+      "note": "SMS Delivery Delays from Twilio to Cellcom Israel",
       "url": "https://status.twilio.com"
     },
     {
