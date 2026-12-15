@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T01:41:34.108Z",
+  "checked": "2026-12-15T02:11:36.510Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
+      "note": "Event Webhook Delays or Expired",
       "url": "https://status.twilio.com"
     },
     {
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Degradation Affecting Zoom billing & payments pages.",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -154,7 +154,7 @@
       "title": "Elevated error rates across ChatGPT, Codex",
       "impact": "minor",
       "start": "2026-12-15T00:49:33Z",
-      "end": null,
+      "end": "2026-12-15T01:43:59Z",
       "url": "https://status.openai.com"
     },
     {
@@ -226,7 +226,7 @@
       "title": "Service Degradation Affecting Zoom billing & payments pages.",
       "impact": "minor",
       "start": "2026-12-14T02:39:26.220-08:00",
-      "end": null,
+      "end": "2026-12-14T17:51:56.223-08:00",
       "url": "https://stspg.io/zsvtzkmr1575"
     },
     {
