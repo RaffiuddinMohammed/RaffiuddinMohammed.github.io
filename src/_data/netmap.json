@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T11:11:45.545Z",
+ "checked": "2026-12-15T11:41:46.115Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2257,8 +2257,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -21.7,
    "lon": -41.3,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SEA",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Rescheduled: Upcoming change to geolocation metro code values",
