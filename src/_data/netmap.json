@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T15:41:37.369Z",
+ "checked": "2026-12-15T16:11:37.461Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1105,8 +1105,8 @@
    "region": "North America",
    "lat": 21.32,
    "lon": -157.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "ISU",
