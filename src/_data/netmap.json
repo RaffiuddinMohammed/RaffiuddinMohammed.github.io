@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T13:11:38.352Z",
+ "checked": "2026-12-15T13:41:43.148Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -691,8 +691,8 @@
    "region": "Africa",
    "lat": -26.14,
    "lon": 28.25,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KWI",
@@ -952,8 +952,8 @@
    "region": "Middle East",
    "lat": 30.94,
    "lon": 46.09,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RDU",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PHX",
