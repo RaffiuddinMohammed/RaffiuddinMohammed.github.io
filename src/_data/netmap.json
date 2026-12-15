@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T21:41:38.955Z",
+ "checked": "2026-12-15T22:11:35.410Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -313,8 +313,8 @@
    "region": "Middle East",
    "lat": 33.82,
    "lon": 35.49,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BWN",
@@ -430,8 +430,8 @@
    "region": "Africa",
    "lat": -6.87,
    "lon": 39.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BSB",
@@ -466,8 +466,8 @@
    "region": "Middle East",
    "lat": 25.25,
    "lon": 55.37,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JIB",
@@ -826,8 +826,8 @@
    "region": "Asia",
    "lat": 7.18,
    "lon": 79.88,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LOS",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "RAO",
@@ -1726,8 +1726,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -21.13,
    "lon": -47.77,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GIG",
@@ -1960,8 +1960,8 @@
    "region": "Africa",
    "lat": 36.28,
    "lon": 6.62,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GRU",
@@ -2500,8 +2500,8 @@
    "region": "Asia",
    "lat": 1.35,
    "lon": 103.99,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YWG",
@@ -2635,8 +2635,8 @@
    "region": "Middle East",
    "lat": 40.15,
    "lon": 44.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JOG",
@@ -2707,8 +2707,8 @@
    "region": "Asia",
    "lat": 11.92,
    "lon": 75.54,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CLO",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Rescheduled: Upcoming change to geolocation metro code values",
