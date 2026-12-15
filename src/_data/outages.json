@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T16:11:36.844Z",
+  "checked": "2026-12-15T16:41:36.880Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "AI Gateway Meta models returning 503 errors",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "name": "Stripe",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Card payment failures in Mexico",
       "url": "https://www.stripestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "AI Gateway Meta models returning 503 errors",
+      "impact": "minor",
+      "start": "2026-12-15T16:23:22.216Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6"
+    },
     {
       "service": "OpenAI",
       "title": "Elevated errors with Responses API background mode",
@@ -1463,14 +1471,6 @@
       "start": "2026-11-28T22:23:57.940Z",
       "end": "2026-11-28T23:08:07.096Z",
       "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
-      "impact": "minor",
-      "start": "2026-11-28T14:33:43.305Z",
-      "end": "2026-11-28T15:07:10.809Z",
-      "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t"
     },
     {
       "service": "Claude",
