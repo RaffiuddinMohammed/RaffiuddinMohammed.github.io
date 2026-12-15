@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T09:41:34.318Z",
+  "checked": "2026-12-15T10:11:35.241Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "minor",
-      "note": "Delays opening and sharing files in ChatGPT",
+      "note": "Elevated errors with Responses API background mode",
       "url": "https://status.openai.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors with Responses API background mode",
+      "impact": "minor",
+      "start": "2026-12-15T09:46:00Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Claro Chile",
@@ -1705,14 +1713,6 @@
       "url": "https://stspg.io/3tl6h35nnzwm"
     },
     {
-      "service": "OpenAI",
-      "title": "Costs API data is delayed",
-      "impact": "minor",
-      "start": "2026-11-17T17:46:15Z",
-      "end": "2026-11-18T17:15:46Z",
-      "url": "https://status.openai.com"
-    },
-    {
       "service": "Akamai",
       "title": "Edge Delivery Issues in Singapore and Japan Regions",
       "impact": "minor",
@@ -1791,27 +1791,9 @@
       "start": "2026-11-16T03:49:00.200Z",
       "end": "2026-11-16T14:36:40.529Z",
       "url": "https://stspg.io/5lvsz4syndn9"
-    },
-    {
-      "service": "Microsoft 365",
-      "title": "Users may be unable to access or perform several actions in Microsoft 365 services",
-      "impact": "minor",
-      "url": "https://status.cloud.microsoft",
-      "observed": true,
-      "start": "2026-11-13T10:56:00.670Z",
-      "end": "2026-11-15T09:56:37.997Z"
     }
   ],
   "tracked": [
-    {
-      "service": "Microsoft 365",
-      "title": "Users may be unable to access or perform several actions in Microsoft 365 services",
-      "impact": "minor",
-      "url": "https://status.cloud.microsoft",
-      "observed": true,
-      "start": "2026-11-13T10:56:00.670Z",
-      "end": "2026-11-15T09:56:37.997Z"
-    },
     {
       "service": "Microsoft 365",
       "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
