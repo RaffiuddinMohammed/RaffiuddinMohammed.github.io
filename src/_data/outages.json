@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T20:41:36.009Z",
+  "checked": "2026-12-15T21:11:35.414Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Telenor Pakistan",
+      "note": "Event Webhook Delays or Expired",
       "url": "https://status.twilio.com"
     },
     {
@@ -266,7 +266,7 @@
       "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
       "impact": "minor",
       "start": "2026-12-14T11:55:48.857-08:00",
-      "end": null,
+      "end": "2026-12-15T13:08:35.779-08:00",
       "url": "https://stspg.io/h98bx5mqnszz"
     },
     {
