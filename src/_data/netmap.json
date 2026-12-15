@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T22:41:35.096Z",
+ "checked": "2026-12-15T23:11:36.984Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -79,8 +79,8 @@
    "region": "Europe",
    "lat": 37.94,
    "lon": 23.94,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ARI",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASU",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BLR",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AUS",
@@ -385,8 +385,8 @@
    "region": "Middle East",
    "lat": 26.47,
    "lon": 49.8,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BTS",
@@ -412,8 +412,8 @@
    "region": "Middle East",
    "lat": 25.27,
    "lon": 51.61,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BRU",
@@ -430,8 +430,8 @@
    "region": "Africa",
    "lat": -6.87,
    "lon": 39.21,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BSB",
@@ -466,8 +466,8 @@
    "region": "Middle East",
    "lat": 25.25,
    "lon": 55.37,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JIB",
@@ -691,8 +691,8 @@
    "region": "Africa",
    "lat": -26.14,
    "lon": 28.25,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KWI",
@@ -700,8 +700,8 @@
    "region": "Middle East",
    "lat": 29.22,
    "lon": 47.97,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DUB",
@@ -763,8 +763,8 @@
    "region": "Middle East",
    "lat": 26.27,
    "lon": 50.64,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KGL",
@@ -970,8 +970,8 @@
    "region": "Africa",
    "lat": -4.03,
    "lon": 39.59,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HAM",
@@ -1042,8 +1042,8 @@
    "region": "Africa",
    "lat": -1.32,
    "lon": 36.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GYN",
@@ -2041,8 +2041,8 @@
    "region": "Europe",
    "lat": 42.7,
    "lon": 23.42,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MFM",
