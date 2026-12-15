@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T17:11:38.855Z",
+  "checked": "2026-12-15T17:41:35.085Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,13 +124,13 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Network Subscribers to a Subset of Twilio Portugal Phone Numbers",
+      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
       "name": "Vercel",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Errors sending notifications",
       "url": "https://www.vercel-status.com"
     },
     {
@@ -142,8 +142,16 @@
   ],
   "incidents": [
     {
+      "service": "Vercel",
+      "title": "Errors sending notifications",
+      "impact": "major",
+      "start": "2026-12-15T17:20:04.326Z",
+      "end": null,
+      "url": "https://stspg.io/zmk08z76blrl"
+    },
+    {
       "service": "Twilio",
-      "title": "Voice Call Audio Quality Degradation from Network Subscribers to a Subset of Twilio Portugal Phone Numbers",
+      "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
       "impact": "minor",
       "start": "2026-12-15T09:03:11.979-08:00",
       "end": null,
