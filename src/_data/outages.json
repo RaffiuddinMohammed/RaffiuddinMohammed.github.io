@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T00:11:38.701Z",
+  "checked": "2026-12-15T00:41:47.368Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Event Notifications Delays",
+      "note": "Event Webhook Delays or Expired",
       "url": "https://status.twilio.com"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Event Notifications Delays",
+      "title": "Event Webhook Delays or Expired",
       "impact": "minor",
       "start": "2026-12-14T14:26:27.716-08:00",
       "end": null,
@@ -186,7 +186,7 @@
       "title": "SMS Delivery Delays from Twilio to Orange Burkina Faso",
       "impact": "minor",
       "start": "2026-12-14T09:00:58.550-08:00",
-      "end": null,
+      "end": "2026-12-14T16:36:38.286-08:00",
       "url": "https://stspg.io/nl3ksxd3t7zn"
     },
     {
