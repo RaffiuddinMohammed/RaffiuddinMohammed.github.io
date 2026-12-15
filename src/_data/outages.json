@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T01:11:34.510Z",
+  "checked": "2026-12-15T01:41:34.108Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "minor",
-      "note": "Elevated error rates across ChatGPT, Codex",
+      "note": "Delays opening and sharing files in ChatGPT",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Avea Turkey",
+      "note": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
       "url": "https://status.twilio.com"
     },
     {
