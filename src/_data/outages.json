@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T20:11:36.617Z",
+  "checked": "2026-12-15T20:41:36.009Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "minor",
-      "note": "Delays opening and sharing files in ChatGPT",
+      "note": "Some private plugin skills may not load in ChatGPT",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "note": "SMS Delivery Delays from Twilio to Telenor Pakistan",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Some private plugin skills may not load in ChatGPT",
+      "impact": "minor",
+      "start": "2026-12-15T20:25:28Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Cloudflare",
       "title": "Cloudflare Workers API Error",
@@ -1687,14 +1695,6 @@
       "start": "2026-11-18T13:08:00.277Z",
       "end": "2026-11-18T22:37:19.094Z",
       "url": "https://stspg.io/28z0jdht2mtx"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated conversation errors for Free and Go users",
-      "impact": "minor",
-      "start": "2026-11-18T12:15:02Z",
-      "end": "2026-11-18T14:13:46Z",
-      "url": "https://status.openai.com"
     },
     {
       "service": "GitHub",
