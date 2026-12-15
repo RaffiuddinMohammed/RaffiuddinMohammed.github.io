@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T10:41:39.331Z",
+ "checked": "2026-12-15T11:11:45.545Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -799,8 +799,8 @@
    "region": "Europe",
    "lat": 50.03,
    "lon": 8.56,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MCT",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "QRO",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Rescheduled: Upcoming change to geolocation metro code values",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T10:41:38.486Z",
+  "checked": "2026-12-15T11:11:44.522Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "3 data centres degraded"
+      "note": "3 data centres degraded",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -154,7 +155,7 @@
       "title": "SMS Delivery Delays from Twilio to Claro Chile",
       "impact": "minor",
       "start": "2026-12-14T19:55:33.732-08:00",
-      "end": null,
+      "end": "2026-12-15T02:58:54.277-08:00",
       "url": "https://stspg.io/p40kq14vw8hs"
     },
     {
