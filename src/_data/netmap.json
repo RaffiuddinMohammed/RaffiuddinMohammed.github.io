@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T11:41:46.115Z",
+ "checked": "2026-12-15T12:11:41.565Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BLR",
@@ -295,8 +295,8 @@
    "region": "Oceania",
    "lat": -43.49,
    "lon": 172.53,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "AUS",
@@ -574,8 +574,8 @@
    "region": "North America",
    "lat": 41.98,
    "lon": -87.9,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SYD",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUS",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "QRO",
