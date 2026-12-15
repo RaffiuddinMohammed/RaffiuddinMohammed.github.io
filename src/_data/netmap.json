@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T04:41:34.882Z",
+ "checked": "2026-12-15T05:11:37.222Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1159,8 +1159,8 @@
    "region": "Asia",
    "lat": 19.93,
    "lon": 110.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OUA",
@@ -1915,8 +1915,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -20.82,
    "lon": -49.41,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "PDX",
