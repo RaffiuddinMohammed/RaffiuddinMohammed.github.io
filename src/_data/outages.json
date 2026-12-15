@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T03:11:38.541Z",
+  "checked": "2026-12-15T03:41:43.162Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "3 data centres degraded"
+      "note": "3 data centres degraded",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -124,7 +125,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Telenor Pakistan",
+      "note": "SMS Delivery Receipt Delays from a Subset of Twilio Alphanumeric Sender Type to SoftBank Mobile Japan",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +142,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Receipt Delays from a Subset of Twilio Alphanumeric Sender Type to SoftBank Mobile Japan",
+      "impact": "minor",
+      "start": "2026-12-14T19:37:01.825-08:00",
+      "end": null,
+      "url": "https://stspg.io/jvyjk9zwnzrx"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Telenor Pakistan",
@@ -1032,14 +1041,6 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
-      "impact": "minor",
-      "start": "2026-12-05T05:24:51.176-08:00",
-      "end": "2026-12-05T08:52:49.859-08:00",
-      "url": "https://stspg.io/yl0jw8bnkpqj"
-    },
-    {
-      "service": "Twilio",
       "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
       "impact": "minor",
       "start": "2026-12-04T19:51:41.487-08:00",
@@ -1799,14 +1800,6 @@
       "start": "2026-11-15T01:34:15.530-08:00",
       "end": "2026-11-15T01:57:46.006-08:00",
       "url": "https://stspg.io/47krtvpb5txr"
-    },
-    {
-      "service": "Zoom",
-      "title": "Service Degradation Affecting Zoom Workflow Service",
-      "impact": "minor",
-      "start": "2026-11-14T19:36:28.223-08:00",
-      "end": "2026-11-14T22:26:18.879-08:00",
-      "url": "https://stspg.io/ykwyrzn57ydz"
     },
     {
       "service": "Microsoft 365",
