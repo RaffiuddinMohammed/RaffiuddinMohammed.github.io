@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T23:41:35.578Z",
+  "checked": "2026-12-15T00:11:38.701Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+      "note": "Event Notifications Delays",
       "url": "https://status.twilio.com"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Event Notifications Delays or Loss",
+      "title": "Event Notifications Delays",
       "impact": "minor",
       "start": "2026-12-14T14:26:27.716-08:00",
       "end": null,
@@ -167,7 +167,7 @@
     },
     {
       "service": "Twilio",
-      "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Small Networks in United States",
+      "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
       "impact": "minor",
       "start": "2026-12-14T11:55:48.857-08:00",
       "end": null,
@@ -306,7 +306,7 @@
       "title": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
       "impact": "minor",
       "start": "2026-12-13T09:30:52.355-08:00",
-      "end": null,
+      "end": "2026-12-14T15:47:49.914-08:00",
       "url": "https://stspg.io/f04wm0qrtx3n"
     },
     {
