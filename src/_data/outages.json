@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T05:41:33.901Z",
+  "checked": "2026-12-15T06:11:39.425Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Avea Turkey",
+      "note": "SMS Delivery Delays from Twilio to Claro Chile",
       "url": "https://status.twilio.com"
     },
     {
