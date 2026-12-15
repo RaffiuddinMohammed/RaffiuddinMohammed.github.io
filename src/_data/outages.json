@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T19:11:49.016Z",
+  "checked": "2026-12-15T19:41:35.783Z",
   "services": [
     {
       "name": "Akamai",
@@ -117,20 +117,20 @@
     },
     {
       "name": "Stripe",
-      "level": "minor",
-      "note": "Card payment failures in Mexico",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.stripestatus.com"
     },
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
       "url": "https://status.twilio.com"
     },
     {
       "name": "Vercel",
-      "level": "minor",
-      "note": "Errors sending notifications",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.vercel-status.com"
     },
     {
@@ -162,7 +162,7 @@
       "title": "Errors sending notifications",
       "impact": "major",
       "start": "2026-12-15T17:20:04.326Z",
-      "end": null,
+      "end": "2026-12-15T19:30:15.557Z",
       "url": "https://stspg.io/zmk08z76blrl"
     },
     {
