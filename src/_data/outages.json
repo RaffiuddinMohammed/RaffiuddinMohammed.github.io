@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T04:11:37.843Z",
+  "checked": "2026-12-15T04:41:34.263Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Claro Chile",
+      "note": "SMS Delivery Receipt Delays from a Domestic Pre-Registered Subset of Twilio Numbers to SoftBank Japan",
       "url": "https://status.twilio.com"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Receipt Delays from a Subset of Twilio Alphanumeric Sender Type to SoftBank Mobile Japan",
+      "title": "SMS Delivery Receipt Delays from a Domestic Pre-Registered Subset of Twilio Numbers to SoftBank Japan",
       "impact": "minor",
       "start": "2026-12-14T19:37:01.825-08:00",
       "end": null,
