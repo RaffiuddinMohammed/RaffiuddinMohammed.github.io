@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T09:11:37.594Z",
+  "checked": "2026-12-15T09:41:34.318Z",
   "services": [
     {
       "name": "Akamai",
@@ -1791,14 +1791,6 @@
       "start": "2026-11-16T03:49:00.200Z",
       "end": "2026-11-16T14:36:40.529Z",
       "url": "https://stspg.io/5lvsz4syndn9"
-    },
-    {
-      "service": "Zoom",
-      "title": "Service Degradation Affecting Zoom Events custom domain",
-      "impact": "minor",
-      "start": "2026-11-15T01:34:15.530-08:00",
-      "end": "2026-11-15T01:57:46.006-08:00",
-      "url": "https://stspg.io/47krtvpb5txr"
     },
     {
       "service": "Microsoft 365",
