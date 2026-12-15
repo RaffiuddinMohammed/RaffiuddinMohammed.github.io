@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T18:41:34.354Z",
+  "checked": "2026-12-15T19:11:49.016Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Cloudflare Workers API Error",
+      "note": "AI Gateway Meta models returning 503 errors",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "minor",
-      "note": "Service Degradation Affecting Inbound Calls for Zoom Contact Center",
+      "note": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -146,12 +146,12 @@
       "title": "Cloudflare Workers API Error",
       "impact": "minor",
       "start": "2026-12-15T18:34:23.270Z",
-      "end": null,
+      "end": "2026-12-15T18:47:31.880Z",
       "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5"
     },
     {
       "service": "Zoom",
-      "title": "Service Degradation Affecting Inbound Calls for Zoom Contact Center",
+      "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
       "impact": "minor",
       "start": "2026-12-15T09:48:05.993-08:00",
       "end": null,
