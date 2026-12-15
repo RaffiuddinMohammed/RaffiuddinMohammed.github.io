@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T00:41:48.433Z",
+ "checked": "2026-12-15T01:11:35.400Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AMM",
@@ -1150,8 +1150,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -2.16,
    "lon": -79.88,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HAK",
@@ -1420,8 +1420,8 @@
    "region": "Asia",
    "lat": 33.55,
    "lon": 72.83,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "WDH",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -1771,8 +1771,8 @@
    "region": "Europe",
    "lat": 49.01,
    "lon": 2.55,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OMA",
@@ -2932,8 +2932,8 @@
    "region": "Asia",
    "lat": -7.93,
    "lon": 112.71,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LHE",

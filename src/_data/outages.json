@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T00:41:47.368Z",
+  "checked": "2026-12-15T01:11:34.510Z",
   "services": [
     {
       "name": "Akamai",
@@ -94,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "minor",
-      "note": "Delays opening and sharing files in ChatGPT",
+      "note": "Elevated error rates across ChatGPT, Codex",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Event Webhook Delays or Expired",
+      "note": "SMS Delivery Delays from Twilio to Avea Turkey",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+      "impact": "minor",
+      "start": "2026-12-14T16:52:03.198-08:00",
+      "end": null,
+      "url": "https://stspg.io/8wvrcsj1jy09"
+    },
+    {
+      "service": "OpenAI",
+      "title": "Elevated error rates across ChatGPT, Codex",
+      "impact": "minor",
+      "start": "2026-12-15T00:49:33Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "OpenAI",
       "title": "Delays opening and sharing files in ChatGPT",
@@ -1037,14 +1053,6 @@
       "start": "2026-12-04T22:39:46.603Z",
       "end": "2026-12-04T23:39:46.574Z",
       "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j"
-    },
-    {
-      "service": "Twilio",
-      "title": "Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania",
-      "impact": "minor",
-      "start": "2026-12-04T13:57:28.057-08:00",
-      "end": "2026-12-04T18:09:32.927-08:00",
-      "url": "https://stspg.io/zc4pqvvgk91v"
     },
     {
       "service": "Cloudflare",
