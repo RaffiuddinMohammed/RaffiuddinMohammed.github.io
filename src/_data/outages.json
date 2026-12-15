@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T05:11:36.345Z",
+  "checked": "2026-12-15T05:41:33.901Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from a Domestic Pre-Registered Subset of Twilio Numbers to SoftBank Japan",
+      "note": "SMS Delivery Delays from Twilio to Avea Turkey",
       "url": "https://status.twilio.com"
     },
     {
