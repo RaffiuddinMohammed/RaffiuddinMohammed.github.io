@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T08:11:40.672Z",
+ "checked": "2026-12-15T09:11:38.081Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1294,8 +1294,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -7.22,
    "lon": -39.27,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "HKG",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "QRO",
@@ -2662,8 +2662,8 @@
    "region": "Europe",
    "lat": 46.22,
    "lon": 14.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "PRN",
@@ -2689,8 +2689,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -15.65,
    "lon": -56.12,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DPS",
@@ -5052,7 +5052,7 @@
    "title": "Rescheduled: Upcoming change to geolocation metro code values",
    "kind": "Notice",
    "when": "2026-12-15T09:00:00.000Z",
-   "upcoming": true,
+   "upcoming": false,
    "codes": [],
    "url": "https://www.fastlystatus.com/incident/379022"
   },
