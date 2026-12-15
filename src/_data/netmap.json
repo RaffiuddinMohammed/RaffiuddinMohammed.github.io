@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T07:11:47.236Z",
+ "checked": "2026-12-15T07:41:37.795Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "FLN",
@@ -1159,8 +1159,8 @@
    "region": "Asia",
    "lat": 19.93,
    "lon": 110.46,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "OUA",
@@ -1330,8 +1330,8 @@
    "region": "North America",
    "lat": 17.94,
    "lon": -76.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FIH",
@@ -1465,8 +1465,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -38.95,
    "lon": -68.16,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ASK",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MNL",
@@ -2725,8 +2725,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 15.45,
    "lon": -87.92,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SZX",
@@ -5084,6 +5084,16 @@
     "MXP"
    ],
    "url": "https://www.fastlystatus.com/incident/378915"
+  },
+  {
+   "title": "Data Center Capacity Expansion for Sao Paulo (GRU)",
+   "kind": "Maintenance",
+   "when": "2026-12-17T02:00:00.000Z",
+   "upcoming": true,
+   "codes": [
+    "GRU"
+   ],
+   "url": "https://www.fastlystatus.com/incident/379043"
   },
   {
    "title": "Changes to Fastly IP Address Space",
