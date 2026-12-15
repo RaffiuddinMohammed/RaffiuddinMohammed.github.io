@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T14:41:35.428Z",
+  "checked": "2026-12-15T15:11:36.353Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
+      "note": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -247,7 +247,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+      "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "impact": "minor",
       "start": "2026-12-14T07:34:11.907-08:00",
       "end": null,
