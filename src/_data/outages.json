@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T16:41:36.880Z",
+  "checked": "2026-12-15T17:11:38.855Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "note": "Voice Call Audio Quality Degradation from Network Subscribers to a Subset of Twilio Portugal Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Voice Call Audio Quality Degradation from Network Subscribers to a Subset of Twilio Portugal Phone Numbers",
+      "impact": "minor",
+      "start": "2026-12-15T09:03:11.979-08:00",
+      "end": null,
+      "url": "https://stspg.io/p4l802tp50rk"
+    },
     {
       "service": "Cloudflare",
       "title": "AI Gateway Meta models returning 503 errors",
@@ -1013,14 +1021,6 @@
       "start": "2026-12-06T19:09:01.874Z",
       "end": "2026-12-06T19:25:05.074Z",
       "url": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi"
-    },
-    {
-      "service": "Twilio",
-      "title": "Issue Preventing Account-Related Emails",
-      "impact": "minor",
-      "start": "2026-12-05T22:14:04.000-08:00",
-      "end": "2026-12-05T23:50:54.000-08:00",
-      "url": "https://stspg.io/wjy8zzlkhn04"
     },
     {
       "service": "OpenAI",
