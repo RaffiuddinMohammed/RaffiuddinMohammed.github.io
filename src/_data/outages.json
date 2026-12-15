@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T17:41:35.085Z",
+  "checked": "2026-12-15T18:11:39.193Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "note": "SMS Delivery Delays from Twilio to Telenor Pakistan",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,12 +135,20 @@
     },
     {
       "name": "Zoom",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Zoom",
+      "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region",
+      "impact": "minor",
+      "start": "2026-12-15T09:48:05.993-08:00",
+      "end": null,
+      "url": "https://stspg.io/4tpr1q19vhv8"
+    },
     {
       "service": "Vercel",
       "title": "Errors sending notifications",
