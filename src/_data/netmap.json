@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T06:36:32.598Z",
+ "checked": "2026-12-15T06:41:35.572Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2680,8 +2680,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "CGB",
