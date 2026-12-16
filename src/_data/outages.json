@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T05:41:34.417Z",
+  "checked": "2026-12-16T06:11:38.641Z",
   "services": [
     {
       "name": "Akamai",
@@ -258,7 +258,7 @@
       "title": "Delays opening and sharing files in ChatGPT",
       "impact": "minor",
       "start": "2026-12-14T23:26:17Z",
-      "end": null,
+      "end": "2026-12-16T05:50:02Z",
       "url": "https://status.openai.com"
     },
     {
