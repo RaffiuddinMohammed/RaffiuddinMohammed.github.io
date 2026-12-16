@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T21:41:36.647Z",
+  "checked": "2026-12-16T22:11:25.218Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "Disruption with some GitHub services due to Docker outage",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Disruption with some GitHub services due to Docker outage",
       "impact": "minor",
       "start": "2026-12-16T21:05:45.256Z",
-      "end": null,
+      "end": "2026-12-16T21:48:33.892Z",
       "url": "https://stspg.io/hg6l0hwynzn8"
     },
     {
