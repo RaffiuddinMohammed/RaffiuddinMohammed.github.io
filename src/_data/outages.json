@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-16T20:41:47.184Z",
+  "checked": "2026-12-16T21:11:34.627Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "Bot Manager Premier Telemetry Issues",
+      "note": "CPS Issues for DV certificates",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Disruption with some GitHub services due to Docker outage",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -141,6 +141,22 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Disruption with some GitHub services due to Docker outage",
+      "impact": "minor",
+      "start": "2026-12-16T21:05:45.256Z",
+      "end": null,
+      "url": "https://stspg.io/hg6l0hwynzn8"
+    },
+    {
+      "service": "Akamai",
+      "title": "CPS Issues for DV certificates",
+      "impact": "minor",
+      "start": "2026-12-16T21:03:00.284Z",
+      "end": null,
+      "url": "https://stspg.io/nfrntrxdb6ry"
+    },
     {
       "service": "Cloudflare",
       "title": "Elevated write errors for R2 Object Storage",
