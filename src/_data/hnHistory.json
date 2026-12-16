@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:04:57.178Z",
+  "updated": "2026-12-16T01:31:08.056Z",
   "months": [
     {
       "month": "2026-01",
@@ -325,8 +325,8 @@
       "stories": [
         {
           "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "points": 3113,
-          "comments": 894,
+          "points": 3114,
+          "comments": 897,
           "date": "2026-12-10",
           "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
           "discuss": "https://news.ycombinator.com/item?id=50837118"
@@ -340,12 +340,12 @@
           "discuss": "https://news.ycombinator.com/item?id=50730738"
         },
         {
-          "title": "Warren Buffett has died",
-          "points": 2121,
-          "comments": 884,
-          "date": "2026-12-01",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "discuss": "https://news.ycombinator.com/item?id=50722317"
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "points": 2326,
+          "comments": 997,
+          "date": "2026-12-14",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "discuss": "https://news.ycombinator.com/item?id=50889013"
         }
       ]
     }

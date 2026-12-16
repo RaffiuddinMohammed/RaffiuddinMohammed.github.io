@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-14T22:55:57.240Z",
-  "headlineCount": 74,
+  "updated": "2026-12-16T01:21:54.202Z",
+  "headlineCount": 82,
   "sources": [
     {
       "name": "CNBC",
-      "count": 5
+      "count": 14
     },
     {
       "name": "Yahoo Finance",
-      "count": 39
+      "count": 38
     },
     {
       "name": "MarketWatch",
@@ -22,22 +22,18 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 15
-    },
-    {
-      "name": "Earnings",
-      "count": 7
+      "count": 13
     },
     {
       "name": "Interest rates",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Inflation",
       "count": 2
     },
     {
-      "name": "Trade and tariffs",
+      "name": "Earnings",
       "count": 2
     },
     {
@@ -45,38 +41,34 @@
       "count": 2
     },
     {
+      "name": "Crypto",
+      "count": 1
+    },
+    {
       "name": "Housing",
       "count": 1
     },
     {
-      "name": "Jobs",
+      "name": "Trade and tariffs",
       "count": 0
     },
     {
-      "name": "Crypto",
+      "name": "Jobs",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 6
-    },
-    {
-      "name": "Meta",
-      "count": 2
-    },
-    {
-      "name": "Apple",
-      "count": 1
+      "count": 8
     },
     {
       "name": "Alphabet",
-      "count": 1
+      "count": 3
     },
     {
-      "name": "Tesla",
-      "count": 1
+      "name": "Apple",
+      "count": 2
     },
     {
       "name": "Microsoft",
@@ -85,156 +77,164 @@
     {
       "name": "Amazon",
       "count": 0
+    },
+    {
+      "name": "Meta",
+      "count": 0
+    },
+    {
+      "name": "Tesla",
+      "count": 0
     }
   ],
   "latest": [
     {
-      "title": "3 High-Yield Energy Stocks to Buy and Hold Forever",
-      "link": "https://www.fool.com/investing/2026/12/14/3-high-yield-energy-stocks-to-buy-and-hold-forever/?.tsrc=rss",
-      "date": "2026-12-14T22:50:02.000Z",
+      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "date": "2026-12-16T01:09:27.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Meta's $1M Investment the First of $120M Commitment to the Power To Care, Supporting Entergy Louisiana Customers in Need",
-      "link": "https://finance.yahoo.com/energy/articles/metas-1m-investment-first-120m-224500278.html?.tsrc=rss",
-      "date": "2026-12-14T22:45:00.000Z",
-      "source": "Yahoo Finance"
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "date": "2026-12-16T01:02:27.000Z",
+      "source": "CNBC"
     },
     {
-      "title": "Michael Burry Says US Firms ‘Very Much In Bed' With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss",
-      "date": "2026-12-14T22:44:53.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why Netflix Stock Got Rocked Today",
-      "link": "https://www.fool.com/investing/2026/12/14/why-netflix-stock-got-rocked-today/?.tsrc=rss",
-      "date": "2026-12-14T22:44:44.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says",
-      "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-must-keep-whatsapp-223951911.html?.tsrc=rss",
-      "date": "2026-12-14T22:39:51.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "If a Bear Market Arrives in 2027, History Says Investors Who Do This 1 Thing Can Still Win Out",
-      "link": "https://www.fool.com/investing/2026/12/14/if-a-bear-market-arrives-in-2027-history-says-investors-who-do-this-1-thing-can-still-win-out/?.tsrc=rss",
-      "date": "2026-12-14T22:35:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "The stock market is pricing in an earnings collapse that may never come",
-      "link": "https://finance.yahoo.com/markets/article/the-stock-market-is-pricing-in-an-earnings-collapse-that-may-never-come-223047403.html?.tsrc=rss",
-      "date": "2026-12-14T22:30:47.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Warren Buffett leaves money for family, longtime Berkshire employees at HQ, AP reports",
-      "link": "https://www.investing.com/news/stock-market-news/warren-buffett-leaves-money-for-family-longtime-berkshire-employees-at-hq-ap-reports-5086038",
-      "date": "2026-12-14T22:30:43.000Z",
+      "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
+      "date": "2026-12-16T01:00:37.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Congress approves legislation to lift US ban on supersonic airplanes",
-      "link": "https://www.investing.com/news/stock-market-news/congress-approves-legislation-to-lift-us-ban-on-supersonic-airplanes-5085842",
-      "date": "2026-12-14T22:30:26.000Z",
+      "title": "Oracle jumps but US stocks close down as energy shares weigh",
+      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+      "date": "2026-12-16T01:00:25.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Sportsman's Warehouse shares rocket on buyout deal from Bass Pro Shops parent",
-      "link": "https://www.investing.com/news/stock-market-news/sportsmans-warehouse-shares-rocket-on-buyout-deal-from-bass-pro-shops-parent-5086028",
-      "date": "2026-12-14T22:26:45.000Z",
+      "title": "Market Chatter: US Exports of Computer Equipment to Malaysia Surge Amid AI Boom",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-us-exports-computer-005745599.html?.tsrc=rss",
+      "date": "2026-12-16T00:57:45.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+      "link": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html?.tsrc=rss",
+      "date": "2026-12-16T00:57:41.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Nvidia CEO Huang admitted to more extramarital affairs in Congress testimony- NYT",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-admitted-to-more-extramarital-affairs-in-congress-testimony-nyt-5088667",
+      "date": "2026-12-16T00:50:10.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Wall Street indexes fall 1% as AI concerns persist",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
-      "date": "2026-12-14T22:18:52.000Z",
+      "title": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
+      "link": "https://finance.yahoo.com/technology/ai/articles/bsh-home-appliances-hong-kong-004800000.html?.tsrc=rss",
+      "date": "2026-12-16T00:48:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”",
+      "link": "https://247wallst.com/investing/2026/12/15/an-unusual-market-signal-recently-flashed-for-just-the-3rd-time-since-2020-per-tom-lee-the-last-two-times-you-wanted-to-be-buying-the-market-hand-over-fist/?.tsrc=rss",
+      "date": "2026-12-16T00:37:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+      "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
+      "date": "2026-12-16T00:31:54.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "LIS Technologies prices IPO at $6 per share on Nasdaq",
+      "link": "https://www.investing.com/news/stock-market-news/lis-technologies-prices-ipo-at-6-per-share-on-nasdaq-432SI-5088635",
+      "date": "2026-12-16T00:31:01.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why Nvidia Stock Will Be Nursing Its Scandal Hangover for a Long Time",
-      "link": "https://finance.yahoo.com/m/c9230e4a-4786-39ea-8598-71402ecbd24b/why-nvidia-stock-will-be.html?.tsrc=rss",
-      "date": "2026-12-14T22:18:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "AI cloud firm Nscale weighed Ionic Digital merger before talks collapsed - Reuters",
-      "link": "https://www.investing.com/news/stock-market-news/ai-cloud-firm-nscale-weighed-ionic-digital-merger-before-talks-collapsed--reuters-5086014",
-      "date": "2026-12-14T22:17:01.000Z",
+      "title": "Lynx Software hires Goldman to explore sale, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/lynx-software-hires-goldman-to-explore-sale-sources-say-5088638",
+      "date": "2026-12-16T00:25:15.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Stock Market Today, Dec. 14: Netflix Falls on Analyst Price Target Cut and Heavy Sports Rights Spending",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/?.tsrc=rss",
-      "date": "2026-12-14T22:15:55.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?.tsrc=rss",
-      "date": "2026-12-14T22:14:23.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia erases Huang comeback rally—and then some",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-erases-huang-comeback-rally-221415017.html?.tsrc=rss",
-      "date": "2026-12-14T22:14:15.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today, Dec. 14: Stellantis Slides After Production Cuts and Analyst Downgrades",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-stellantis-slides-after-production-cuts-and-analyst-downgrades/?.tsrc=rss",
-      "date": "2026-12-14T22:13:08.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
-      "link": "https://www.investing.com/news/stock-market-news/apple-indefinitely-delays-launch-of-some-aipowered-smartwatch-features-bloomberg-news-reports-5085877",
-      "date": "2026-12-14T22:12:38.000Z",
+      "title": "IMF clears $900 million for Argentina",
+      "link": "https://www.investing.com/news/economy-news/imf-clears-900-million-for-argentina-5088614",
+      "date": "2026-12-16T00:24:57.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-      "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-      "date": "2026-12-14T22:12:00.000Z",
+      "title": "Japan's exports rise in November, but surging imports weigh on trade balance",
+      "link": "https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
+      "date": "2026-12-16T00:24:45.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Explainer-What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+      "link": "https://www.investing.com/news/stock-market-news/explainerwhat-is-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer-5088532",
+      "date": "2026-12-16T00:18:39.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html?.tsrc=rss",
+      "date": "2026-12-16T00:16:32.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "3 AI Stocks With Revenue Growth Up To 35%",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html?.tsrc=rss",
+      "date": "2026-12-16T00:15:47.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "date": "2026-12-16T00:15:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
-      "link": "https://finance.yahoo.com/video/everything-has-a-trade-off--quiet-data-centers-may-come-at-a-cost-to-communities-221018594.html?.tsrc=rss",
-      "date": "2026-12-14T22:10:18.000Z",
-      "source": "Yahoo Finance"
+      "title": "Why is Westpac stock falling today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-westpac-stock-falling-today-93CH-5088615",
+      "date": "2026-12-16T00:11:22.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan exports rise 11.5% year/year in November",
+      "link": "https://www.investing.com/news/economy-news/japan-exports-rise-115-yearyear-in-november-5088613",
+      "date": "2026-12-16T00:07:13.000Z",
+      "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "3 High-Yield Energy Stocks to Buy and Hold Forever",
-      "link": "https://www.fool.com/investing/2026/12/14/3-high-yield-energy-stocks-to-buy-and-hold-forever/?.tsrc=rss",
-      "date": "2026-12-14T22:50:02.000Z",
+      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "date": "2026-12-16T01:09:27.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Sportsman's Warehouse shares rocket on buyout deal from Bass Pro Shops parent",
-      "link": "https://www.investing.com/news/stock-market-news/sportsmans-warehouse-shares-rocket-on-buyout-deal-from-bass-pro-shops-parent-5086028",
-      "date": "2026-12-14T22:26:45.000Z",
+      "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
+      "date": "2026-12-16T01:00:37.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why this stock-market correction still hasn’t hit bottom",
-      "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-      "date": "2026-12-14T21:59:00.000Z",
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "date": "2026-12-15T23:07:00.000Z",
       "source": "MarketWatch"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "y3m": 4.39,
-      "y2": 4.72,
-      "y10": 4.86,
+      "y2": 4.67,
+      "y10": 4.84,
       "y30": 5.24
     },
     "monthAgo": {
@@ -246,20 +246,6 @@
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-14",
-        "y3m": 4.11,
-        "y2": 4.65,
-        "y10": 4.97,
-        "y30": 5.34
-      },
-      {
-        "date": "2026-09-15",
-        "y3m": 4.11,
-        "y2": 4.67,
-        "y10": 5,
-        "y30": 5.36
-      },
       {
         "date": "2026-09-16",
         "y3m": 4.14,
@@ -685,6 +671,13 @@
         "y3m": 4.39,
         "y2": 4.72,
         "y10": 4.86,
+        "y30": 5.24
+      },
+      {
+        "date": "2026-12-15",
+        "y3m": 4.39,
+        "y2": 4.67,
+        "y10": 4.84,
         "y30": 5.24
       }
     ]
