@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T02:39:40.929Z",
+ "checked": "2026-12-16T03:11:35.509Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -952,8 +952,8 @@
    "region": "Middle East",
    "lat": 30.94,
    "lon": 46.09,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "RDU",
@@ -970,8 +970,8 @@
    "region": "Africa",
    "lat": -4.03,
    "lon": 39.59,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HAM",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NBO",
@@ -2338,8 +2338,8 @@
    "region": "Europe",
    "lat": 52.17,
    "lon": 20.97,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "STL",
@@ -5048,16 +5048,6 @@
  ],
  "fastlyStale": false,
  "fastlyNotices": [
-  {
-   "title": "Riyadh (RUH) Rerouted Traffic",
-   "kind": "Notice",
-   "when": "2026-12-16T00:39:00.000Z",
-   "upcoming": false,
-   "codes": [
-    "RUH"
-   ],
-   "url": "https://www.fastlystatus.com/incident/379053"
-  },
   {
    "title": "Rescheduled: Upcoming change to geolocation metro code values",
    "kind": "Notice",
