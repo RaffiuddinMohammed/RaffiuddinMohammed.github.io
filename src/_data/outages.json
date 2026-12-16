@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T03:41:34.352Z",
+  "checked": "2026-12-16T04:11:34.117Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
+      "note": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -311,7 +311,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
       "impact": "minor",
       "start": "2026-12-14T07:34:11.907-08:00",
       "end": null,
@@ -1782,14 +1782,6 @@
       "start": "2026-11-16T07:49:55.066Z",
       "end": "2026-11-16T09:04:39.778Z",
       "url": "https://stspg.io/n18qjkd7dt4q"
-    },
-    {
-      "service": "Akamai",
-      "title": "Application Load Balancer reporting availability issues",
-      "impact": "minor",
-      "start": "2026-11-16T03:49:00.200Z",
-      "end": "2026-11-16T14:36:40.529Z",
-      "url": "https://stspg.io/5lvsz4syndn9"
     }
   ],
   "tracked": [
