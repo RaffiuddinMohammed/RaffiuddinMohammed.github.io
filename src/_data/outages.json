@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T14:41:35.669Z",
+  "checked": "2026-12-16T15:11:38.992Z",
   "services": [
     {
       "name": "Akamai",
@@ -1759,14 +1759,6 @@
       "start": "2026-11-16T09:17:35.617-08:00",
       "end": "2026-11-16T09:39:24.125-08:00",
       "url": "https://stspg.io/p42dltc9b7ny"
-    },
-    {
-      "service": "Claude",
-      "title": "Claude Meetings auto-join limited on the Team plan",
-      "impact": "minor",
-      "start": "2026-11-16T15:10:15.167Z",
-      "end": "2026-11-19T02:15:05.834Z",
-      "url": "https://stspg.io/01qq3kzyyqzl"
     }
   ],
   "tracked": [
