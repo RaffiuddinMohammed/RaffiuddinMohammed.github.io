@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T00:41:35.482Z",
+ "checked": "2026-12-16T01:11:36.778Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -169,8 +169,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.24,
    "lon": -57.52,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AAE",
@@ -349,8 +349,8 @@
    "region": "Europe",
    "lat": 44.83,
    "lon": -0.72,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BOS",
@@ -700,8 +700,8 @@
    "region": "Middle East",
    "lat": 29.22,
    "lon": 47.97,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DUB",
@@ -799,8 +799,8 @@
    "region": "Europe",
    "lat": 50.03,
    "lon": 8.56,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MCT",
@@ -1033,8 +1033,8 @@
    "region": "Middle East",
    "lat": 24.96,
    "lon": 46.7,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "NBO",
@@ -1600,8 +1600,8 @@
    "region": "Europe",
    "lat": 55.41,
    "lon": 37.91,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JHB",
@@ -1771,8 +1771,8 @@
    "region": "Europe",
    "lat": 49.01,
    "lon": 2.55,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OMA",
@@ -2635,8 +2635,8 @@
    "region": "Middle East",
    "lat": 40.15,
    "lon": 44.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JOG",
@@ -4111,7 +4111,7 @@
    "region": "Saudi Arabia",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 24.96,
    "lon": 46.7
   },
@@ -5048,6 +5048,16 @@
  ],
  "fastlyStale": false,
  "fastlyNotices": [
+  {
+   "title": "Riyadh (RUH) Rerouted Traffic",
+   "kind": "Notice",
+   "when": "2026-12-16T00:39:00.000Z",
+   "upcoming": false,
+   "codes": [
+    "RUH"
+   ],
+   "url": "https://www.fastlystatus.com/incident/379053"
+  },
   {
    "title": "Rescheduled: Upcoming change to geolocation metro code values",
    "kind": "Notice",
