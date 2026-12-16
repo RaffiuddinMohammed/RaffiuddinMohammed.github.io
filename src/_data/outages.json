@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T09:11:37.799Z",
+  "checked": "2026-12-16T09:41:36.047Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "R2 performance issues in Chicago, Illinois",
+      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "R2 performance issues in Chicago, Illinois",
       "impact": "minor",
       "start": "2026-12-16T08:09:20.991Z",
-      "end": null,
+      "end": "2026-12-16T09:29:30.092Z",
       "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
     },
     {

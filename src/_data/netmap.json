@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T09:11:38.586Z",
+ "checked": "2026-12-16T09:41:36.693Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KEF",
@@ -2680,8 +2680,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CGB",
@@ -5106,7 +5106,7 @@
    "title": "R2 performance issues in Chicago, Illinois",
    "impact": "minor",
    "start": "2026-12-16T08:09:20.991Z",
-   "end": null,
+   "end": "2026-12-16T09:29:30.092Z",
    "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
   },
   {
