@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T21:11:35.207Z",
+ "checked": "2026-12-16T21:41:37.438Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -970,8 +970,8 @@
    "region": "Africa",
    "lat": -4.03,
    "lon": 39.59,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "HAM",
@@ -1042,8 +1042,8 @@
    "region": "Africa",
    "lat": -1.32,
    "lon": 36.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GYN",
