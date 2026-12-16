@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T14:11:37.886Z",
+  "checked": "2026-12-16T14:41:35.669Z",
   "services": [
     {
       "name": "Akamai",
@@ -154,7 +154,7 @@
       "title": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
       "impact": "minor",
       "start": "2026-12-15T15:38:33.854-08:00",
-      "end": null,
+      "end": "2026-12-16T06:15:12.876-08:00",
       "url": "https://stspg.io/zcy1880828x3"
     },
     {
