@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T06:41:36.218Z",
+ "checked": "2026-12-16T07:11:44.631Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMM",
@@ -133,8 +133,8 @@
    "region": "North America",
    "lat": 38.94,
    "lon": -77.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BNE",
@@ -1663,8 +1663,8 @@
    "region": "North America",
    "lat": 40.69,
    "lon": -74.17,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LCA",
@@ -2635,8 +2635,8 @@
    "region": "Middle East",
    "lat": 40.15,
    "lon": 44.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JOG",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Rescheduled: Upcoming change to geolocation metro code values",

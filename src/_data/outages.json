@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T06:41:35.477Z",
+  "checked": "2026-12-16T07:11:44.087Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "3 data centres degraded"
+      "note": "3 data centres degraded",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -93,8 +94,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Some private plugin skills may not load in ChatGPT",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -124,7 +125,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay From a Subset of Twilio Phone Numbers to Mexico",
+      "note": "Event Webhook Delays and Expires",
       "url": "https://status.twilio.com"
     },
     {
@@ -162,7 +163,7 @@
       "title": "Some private plugin skills may not load in ChatGPT",
       "impact": "minor",
       "start": "2026-12-15T20:25:28Z",
-      "end": null,
+      "end": "2026-12-16T06:57:32Z",
       "url": "https://status.openai.com"
     },
     {
@@ -271,7 +272,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Event Webhook Delays or Expires",
+      "title": "Event Webhook Delays and Expires",
       "impact": "minor",
       "start": "2026-12-14T14:26:27.716-08:00",
       "end": null,
