@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T07:41:35.303Z",
+ "checked": "2026-12-16T08:11:36.213Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -79,8 +79,8 @@
    "region": "Europe",
    "lat": 37.94,
    "lon": 23.94,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ARI",
@@ -430,8 +430,8 @@
    "region": "Africa",
    "lat": -6.87,
    "lon": 39.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BSB",
@@ -574,8 +574,8 @@
    "region": "North America",
    "lat": 41.98,
    "lon": -87.9,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SYD",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DUS",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "FLN",
@@ -1204,8 +1204,8 @@
    "region": "North America",
    "lat": 39.72,
    "lon": -86.29,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "HAN",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
@@ -5097,6 +5097,18 @@
   }
  ],
  "history": [
+  {
+   "id": "6owxhywx68cl",
+   "provider": "Cloudflare",
+   "codes": [
+    "ORD"
+   ],
+   "title": "R2 performance issues in Chicago, Illinois",
+   "impact": "minor",
+   "start": "2026-12-16T08:09:20.991Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
+  },
   {
    "id": "7ylz2503s1lg",
    "provider": "Cloudflare",
