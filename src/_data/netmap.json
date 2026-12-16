@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T01:41:42.417Z",
+ "checked": "2026-12-16T02:11:38.040Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -349,8 +349,8 @@
    "region": "Europe",
    "lat": 44.83,
    "lon": -0.72,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BOS",
@@ -691,8 +691,8 @@
    "region": "Africa",
    "lat": -26.14,
    "lon": 28.25,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KWI",
@@ -880,8 +880,8 @@
    "region": "Europe",
    "lat": 46.24,
    "lon": 6.11,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DAC",
@@ -1258,8 +1258,8 @@
    "region": "Europe",
    "lat": 51.47,
    "lon": -0.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MCI",
@@ -1582,8 +1582,8 @@
    "region": "Europe",
    "lat": 53.89,
    "lon": 28.04,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "YUL",

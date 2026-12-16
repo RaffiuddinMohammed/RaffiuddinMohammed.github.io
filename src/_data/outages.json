@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T01:41:41.226Z",
+  "checked": "2026-12-16T02:11:36.853Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Event Webhook Delays or Expires",
+      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
