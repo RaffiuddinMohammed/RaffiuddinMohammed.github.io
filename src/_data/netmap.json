@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T12:41:42.143Z",
+ "checked": "2026-12-16T13:11:38.624Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CFC",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1195,8 +1195,8 @@
    "region": "Africa",
    "lat": -20.43,
    "lon": 57.68,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "IND",
@@ -1474,8 +1474,8 @@
    "region": "Africa",
    "lat": 6.9,
    "lon": -5.37,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MRS",
@@ -2635,8 +2635,8 @@
    "region": "Middle East",
    "lat": 40.15,
    "lon": 44.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JOG",
