@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:22:39.456Z",
+  "updated": "2026-12-16T16:06:58.129Z",
   "days": [
     {
       "date": "2026-12-16",
@@ -176,7 +176,7 @@
         {
           "symbol": "CCL",
           "name": "Carnival",
-          "cap": 38213820000,
+          "cap": 38065914000,
           "when": "before",
           "eps": "$0.23",
           "big": false,
@@ -186,7 +186,7 @@
         {
           "symbol": "DRI",
           "name": "Darden Restaurants",
-          "cap": 26313719800,
+          "cap": 25697089500,
           "when": "before",
           "eps": "$2.26",
           "big": false,
@@ -201,14 +201,14 @@
           "name": "Core Retail Sales",
           "time": "07:00",
           "previous": "2.5%",
-          "consensus": null
+          "consensus": "2.6%"
         },
         {
           "country": "US",
           "what": "Consumer sentiment (Michigan)",
           "name": "Michigan Consumer Sentiment",
           "time": "15:00",
-          "previous": "55.7",
+          "previous": "51.5",
           "consensus": "55.7"
         }
       ]
@@ -228,14 +228,24 @@
       "early": null,
       "earnings": [
         {
+          "symbol": "BHP",
+          "name": "BHP Group",
+          "cap": 180945273000,
+          "when": null,
+          "eps": null,
+          "big": true,
+          "mag7": false,
+          "capText": "$181B"
+        },
+        {
           "symbol": "PAYX",
           "name": "Paychex",
-          "cap": 38901547000,
+          "cap": 37869203000,
           "when": "before",
           "eps": "$1.29",
           "big": false,
           "mag7": false,
-          "capText": "$39B"
+          "capText": "$38B"
         }
       ],
       "events": [
@@ -244,8 +254,8 @@
           "what": "GDP (economic growth)",
           "name": "GDP",
           "time": "07:00",
-          "previous": "0.5%",
-          "consensus": "0.7%"
+          "previous": "1.4%",
+          "consensus": "1.9%"
         },
         {
           "country": "US",
@@ -285,7 +295,7 @@
           "what": "GDP (economic growth)",
           "name": "GDP",
           "time": "13:30",
-          "previous": "2.2%",
+          "previous": "4.3%",
           "consensus": "4.3%"
         }
       ]

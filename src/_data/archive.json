@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:31:08.063Z",
+  "updated": "2026-12-16T16:14:55.494Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -18120,48 +18120,56 @@
     },
     {
       "date": "2026-12-16",
-      "totalStories": 240,
+      "totalStories": 245,
       "sections": [
         {
-          "name": "World",
-          "count": 24
+          "name": "UK",
+          "count": 25
         },
         {
-          "name": "UK",
-          "count": 23
+          "name": "World",
+          "count": 21
         },
         {
           "name": "Business",
-          "count": 18
+          "count": 15
         },
         {
           "name": "Politics",
-          "count": 10
-        },
-        {
-          "name": "Science",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Technology",
-          "count": 6
+          "count": 8
         },
         {
           "name": "Health",
+          "count": 6
+        },
+        {
+          "name": "Science",
           "count": 4
         }
       ],
       "topWords": [
         {
           "word": "burnham",
-          "count": 22
+          "count": 23
+        },
+        {
+          "word": "face",
+          "count": 8
         },
         {
           "word": "tech",
           "count": 8
         },
         {
-          "word": "face",
+          "word": "trump",
+          "count": 7
+        },
+        {
+          "word": "deal",
           "count": 7
         },
         {
@@ -18175,14 +18183,6 @@
         {
           "word": "health",
           "count": 6
-        },
-        {
-          "word": "trump",
-          "count": 5
-        },
-        {
-          "word": "russia",
-          "count": 5
         }
       ],
       "places": [
@@ -18192,42 +18192,128 @@
           "lon": -2,
           "count": 27,
           "bySection": {
-            "UK": 3,
+            "UK": 4,
             "Politics": 11,
+            "Health": 5,
             "Science": 4,
-            "Business": 5,
-            "Health": 4
+            "Business": 3
           },
           "stories": [
             {
-              "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-              "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+              "title": "Banksy unveils new artwork in Wales",
+              "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
               "section": "UK",
-              "date": "2026-12-15T22:17:57.000Z"
+              "date": "2026-12-16T15:33:19.000Z"
             },
             {
-              "title": "Scottish government opposes BBC licence fee council tax add-on",
-              "link": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
+              "title": "What is happening to UK prices?",
+              "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-16T12:28:25.000Z"
+            },
+            {
+              "title": "Reform UK would abolish BBC licence fee, says Jenrick",
+              "link": "https://www.bbc.co.uk/news/videos/c9zr5dx58e38o?at_medium=RSS&at_campaign=rss",
               "section": "Politics",
-              "date": "2026-12-15T18:48:41.000Z"
+              "date": "2026-12-16T11:09:46.000Z"
+            },
+            {
+              "title": "Birmingham named as UK's 'most generous' city",
+              "link": "https://www.bbc.co.uk/news/videos/cm4gn1ypvgl1o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-12-16T10:54:52.000Z"
+            },
+            {
+              "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+              "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-16T09:11:30.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 8,
+          "bySection": {
+            "Technology": 2,
+            "Business": 2,
+            "World": 3,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+              "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-16T14:46:00.000Z"
+            },
+            {
+              "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+              "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-16T14:30:12.000Z"
+            },
+            {
+              "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+              "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T14:22:58.000Z"
+            },
+            {
+              "title": "Meta launches changes for teens in US following $18bn settlement",
+              "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-16T13:31:55.000Z"
+            },
+            {
+              "title": "US immigration agent charged with murder over Alex Pretti shooting",
+              "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T00:07:01.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 7,
+          "bySection": {
+            "World": 3,
+            "Politics": 4
+          },
+          "stories": [
+            {
+              "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+              "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T14:22:58.000Z"
+            },
+            {
+              "title": "G20 exposes rifts between Trump and allies on Russia",
+              "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T01:44:27.000Z"
+            },
+            {
+              "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+              "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-15T17:42:03.000Z"
             },
             {
               "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
               "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-              "section": "UK",
+              "section": "Politics",
               "date": "2026-12-15T17:00:53.000Z"
             },
             {
-              "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-              "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-              "section": "Science",
-              "date": "2026-12-15T14:10:23.000Z"
-            },
-            {
-              "title": "UK electric vehicle sales target to be cut by government",
-              "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
-              "date": "2026-12-15T13:31:51.000Z"
+              "title": "Burnham in Miami: the PM's strategy with Russia",
+              "link": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-14T10:25:59.000Z"
             }
           ]
         },
@@ -18237,12 +18323,18 @@
           "lon": 79,
           "count": 7,
           "bySection": {
-            "World": 2,
-            "Business": 3,
+            "World": 3,
+            "Business": 2,
             "Science": 1,
             "Health": 1
           },
           "stories": [
+            {
+              "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+              "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T11:44:47.000Z"
+            },
             {
               "title": "Top court asks for Air India crash report to be submitted confidentially",
               "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
@@ -18262,12 +18354,6 @@
               "date": "2026-12-15T00:31:52.000Z"
             },
             {
-              "title": "Should India's bank customers be worried about their money?",
-              "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
-              "date": "2026-12-13T23:34:11.000Z"
-            },
-            {
               "title": "Escaped tiger recaptured alive in India after a week on loose",
               "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
               "section": "Science",
@@ -18276,21 +18362,26 @@
           ]
         },
         {
-          "name": "Russia",
-          "lat": 60,
-          "lon": 90,
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
           "count": 6,
           "bySection": {
-            "World": 2,
-            "UK": 1,
+            "World": 3,
             "Politics": 3
           },
           "stories": [
             {
-              "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-              "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+              "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+              "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
               "section": "World",
-              "date": "2026-12-15T21:32:38.000Z"
+              "date": "2026-12-16T14:22:58.000Z"
+            },
+            {
+              "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+              "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T02:42:29.000Z"
             },
             {
               "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
@@ -18301,50 +18392,7 @@
             {
               "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
               "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-              "section": "UK",
-              "date": "2026-12-15T17:00:53.000Z"
-            },
-            {
-              "title": "Burnham in Miami: the PM's strategy with Russia",
-              "link": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
               "section": "Politics",
-              "date": "2026-12-14T10:25:59.000Z"
-            },
-            {
-              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-              "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-              "section": "Politics",
-              "date": "2026-12-03T18:48:17.000Z"
-            }
-          ]
-        },
-        {
-          "name": "Ukraine",
-          "lat": 49,
-          "lon": 32,
-          "count": 5,
-          "bySection": {
-            "World": 2,
-            "UK": 1,
-            "Politics": 2
-          },
-          "stories": [
-            {
-              "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-              "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-15T21:32:38.000Z"
-            },
-            {
-              "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-              "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-15T17:42:03.000Z"
-            },
-            {
-              "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-              "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-              "section": "UK",
               "date": "2026-12-15T17:00:53.000Z"
             },
             {
@@ -18352,66 +18400,6 @@
               "link": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
               "section": "Politics",
               "date": "2026-12-15T05:50:23.000Z"
-            },
-            {
-              "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-              "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-              "section": "Politics",
-              "date": "2026-12-15T00:57:29.000Z"
-            }
-          ]
-        },
-        {
-          "name": "United States",
-          "lat": 39,
-          "lon": -98,
-          "count": 3,
-          "bySection": {
-            "World": 1,
-            "Business": 1,
-            "Health": 1
-          },
-          "stories": [
-            {
-              "title": "US star Dionne Warwick, 86, announces retirement from performing",
-              "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-15T11:08:09.000Z"
-            },
-            {
-              "title": "US signs trade deals with Vietnam and India at G20",
-              "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
-              "date": "2026-12-15T04:05:57.000Z"
-            },
-            {
-              "title": "Why a US-funded vaccine trial on babies was cancelled in Guinea-Bissau",
-              "link": "https://www.bbc.co.uk/news/articles/cm0rlxq08ejko?at_medium=RSS&at_campaign=rss",
-              "section": "Health",
-              "date": "2026-11-05T00:30:37.000Z"
-            }
-          ]
-        },
-        {
-          "name": "South Africa",
-          "lat": -29,
-          "lon": 24,
-          "count": 2,
-          "bySection": {
-            "World": 2
-          },
-          "stories": [
-            {
-              "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-              "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-15T11:32:52.000Z"
-            },
-            {
-              "title": "South Africa's poet laureate Wally Serote dies aged 82",
-              "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-15T11:19:06.000Z"
             }
           ]
         },
@@ -18450,6 +18438,23 @@
           ]
         },
         {
+          "name": "France",
+          "lat": 46,
+          "lon": 2,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+              "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T14:21:56.000Z"
+            }
+          ]
+        },
+        {
           "name": "Germany",
           "lat": 51,
           "lon": 10,
@@ -18467,23 +18472,6 @@
           ]
         },
         {
-          "name": "Belgium",
-          "lat": 50.5,
-          "lon": 4.5,
-          "count": 1,
-          "bySection": {
-            "World": 1
-          },
-          "stories": [
-            {
-              "title": "Belgium confirms raids on houses linked to DR Congo president",
-              "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-              "section": "World",
-              "date": "2026-12-15T16:49:17.000Z"
-            }
-          ]
-        },
-        {
           "name": "Israel",
           "lat": 31,
           "lon": 35,
@@ -18493,10 +18481,44 @@
           },
           "stories": [
             {
-              "title": "Israel and EU's top diplomats promise to repair strained relations",
-              "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+              "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+              "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
               "section": "World",
-              "date": "2026-12-15T14:46:47.000Z"
+              "date": "2026-12-16T16:02:12.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Lebanon",
+          "lat": 34,
+          "lon": 36,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+              "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T06:09:13.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Kenya",
+          "lat": 0,
+          "lon": 38,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+              "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T05:41:11.000Z"
             }
           ]
         },
@@ -18518,19 +18540,19 @@
           ]
         },
         {
-          "name": "DR Congo",
-          "lat": -3,
-          "lon": 23,
+          "name": "South Africa",
+          "lat": -29,
+          "lon": 24,
           "count": 1,
           "bySection": {
             "World": 1
           },
           "stories": [
             {
-              "title": "Belgium confirms raids on houses linked to DR Congo president",
-              "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+              "title": "South Africa's poet laureate Wally Serote dies aged 82",
+              "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
               "section": "World",
-              "date": "2026-12-15T16:49:17.000Z"
+              "date": "2026-12-15T11:19:06.000Z"
             }
           ]
         },
@@ -18552,23 +18574,6 @@
           ]
         },
         {
-          "name": "North Korea",
-          "lat": 40,
-          "lon": 127,
-          "count": 1,
-          "bySection": {
-            "Business": 1
-          },
-          "stories": [
-            {
-              "title": "Palace warning over Andrew bankers' North Korea links",
-              "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-              "section": "Business",
-              "date": "2026-12-13T06:01:25.000Z"
-            }
-          ]
-        },
-        {
           "name": "Vietnam",
           "lat": 16,
           "lon": 106,
@@ -18584,32 +18589,49 @@
               "date": "2026-12-15T04:05:57.000Z"
             }
           ]
+        },
+        {
+          "name": "Australia",
+          "lat": -25,
+          "lon": 134,
+          "count": 1,
+          "bySection": {
+            "Technology": 1
+          },
+          "stories": [
+            {
+              "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+              "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-16T07:42:40.000Z"
+            }
+          ]
         }
       ],
       "topHeadlines": [
         {
-          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-          "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
           "section": "World"
         },
         {
-          "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-          "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-          "section": "World"
+          "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+          "link": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
         },
         {
-          "title": "Tesco plans grocery deliveries by drone",
-          "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-          "section": "Business"
+          "title": "Man who plotted terror attacks jailed for 20 years",
+          "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
         },
         {
-          "title": "Watch: Trying out South Korea's free official AI chatbot",
-          "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-          "section": "Technology"
+          "title": "How will the BBC licence fee change?",
+          "link": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+          "section": "Politics"
         },
         {
-          "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+          "title": "Banksy unveils new artwork in Wales",
+          "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
           "section": "UK"
         }
       ],
@@ -18617,17 +18639,17 @@
         {
           "title": "Researcher releases iOS zero-day after no response from Apple",
           "url": "https://github.com/lostfnm/hotd0g",
-          "points": 1769
+          "points": 2408
+        },
+        {
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models/",
+          "points": 1054
         },
         {
           "title": "OpenPilot 1.0",
           "url": "https://blog.comma.ai/openpilot1.0/",
-          "points": 572
-        },
-        {
-          "title": "Principles of Loop Engineering",
-          "url": "https://jonathannen.com/principles-of-loop-engineering/",
-          "points": 524
+          "points": 1029
         }
       ]
     }

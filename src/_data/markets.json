@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-16T01:21:54.202Z",
-  "headlineCount": 82,
+  "updated": "2026-12-16T16:06:21.011Z",
+  "headlineCount": 76,
   "sources": [
     {
       "name": "CNBC",
-      "count": 14
+      "count": 9
     },
     {
       "name": "Yahoo Finance",
-      "count": 38
+      "count": 37
     },
     {
       "name": "MarketWatch",
@@ -26,7 +26,7 @@
     },
     {
       "name": "Interest rates",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Inflation",
@@ -38,14 +38,10 @@
     },
     {
       "name": "Oil and energy",
-      "count": 2
-    },
-    {
-      "name": "Crypto",
       "count": 1
     },
     {
-      "name": "Housing",
+      "name": "Crypto",
       "count": 1
     },
     {
@@ -55,178 +51,182 @@
     {
       "name": "Jobs",
       "count": 0
+    },
+    {
+      "name": "Housing",
+      "count": 0
     }
   ],
   "mag7": [
     {
-      "name": "Nvidia",
-      "count": 8
+      "name": "Apple",
+      "count": 4
     },
     {
-      "name": "Alphabet",
+      "name": "Nvidia",
       "count": 3
     },
     {
-      "name": "Apple",
+      "name": "Tesla",
       "count": 2
     },
     {
       "name": "Microsoft",
-      "count": 0
+      "count": 1
+    },
+    {
+      "name": "Alphabet",
+      "count": 1
     },
     {
       "name": "Amazon",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Meta",
-      "count": 0
-    },
-    {
-      "name": "Tesla",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
-      "date": "2026-12-16T01:09:27.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "date": "2026-12-16T01:02:27.000Z",
-      "source": "CNBC"
-    },
-    {
-      "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
-      "date": "2026-12-16T01:00:37.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oracle jumps but US stocks close down as energy shares weigh",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
-      "date": "2026-12-16T01:00:25.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Market Chatter: US Exports of Computer Equipment to Malaysia Surge Amid AI Boom",
-      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-us-exports-computer-005745599.html?.tsrc=rss",
-      "date": "2026-12-16T00:57:45.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
-      "link": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html?.tsrc=rss",
-      "date": "2026-12-16T00:57:41.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia CEO Huang admitted to more extramarital affairs in Congress testimony- NYT",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-admitted-to-more-extramarital-affairs-in-congress-testimony-nyt-5088667",
-      "date": "2026-12-16T00:50:10.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
-      "link": "https://finance.yahoo.com/technology/ai/articles/bsh-home-appliances-hong-kong-004800000.html?.tsrc=rss",
-      "date": "2026-12-16T00:48:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”",
-      "link": "https://247wallst.com/investing/2026/12/15/an-unusual-market-signal-recently-flashed-for-just-the-3rd-time-since-2020-per-tom-lee-the-last-two-times-you-wanted-to-be-buying-the-market-hand-over-fist/?.tsrc=rss",
-      "date": "2026-12-16T00:37:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-      "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
-      "date": "2026-12-16T00:31:54.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "LIS Technologies prices IPO at $6 per share on Nasdaq",
-      "link": "https://www.investing.com/news/stock-market-news/lis-technologies-prices-ipo-at-6-per-share-on-nasdaq-432SI-5088635",
-      "date": "2026-12-16T00:31:01.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Lynx Software hires Goldman to explore sale, sources say",
-      "link": "https://www.investing.com/news/stock-market-news/lynx-software-hires-goldman-to-explore-sale-sources-say-5088638",
-      "date": "2026-12-16T00:25:15.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "IMF clears $900 million for Argentina",
-      "link": "https://www.investing.com/news/economy-news/imf-clears-900-million-for-argentina-5088614",
-      "date": "2026-12-16T00:24:57.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan's exports rise in November, but surging imports weigh on trade balance",
-      "link": "https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
-      "date": "2026-12-16T00:24:45.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Explainer-What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-      "link": "https://www.investing.com/news/stock-market-news/explainerwhat-is-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer-5088532",
-      "date": "2026-12-16T00:18:39.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html?.tsrc=rss",
-      "date": "2026-12-16T00:16:32.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "3 AI Stocks With Revenue Growth Up To 35%",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html?.tsrc=rss",
-      "date": "2026-12-16T00:15:47.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "date": "2026-12-16T00:15:00.000Z",
+      "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "date": "2026-12-16T15:55:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Why is Westpac stock falling today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-westpac-stock-falling-today-93CH-5088615",
-      "date": "2026-12-16T00:11:22.000Z",
+      "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
+      "link": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415?.tsrc=rss",
+      "date": "2026-12-16T15:53:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Staten Island Public Adjuster Republic Claims Associates Offers Free Thanksgiving Storm Flood Claim Evaluations as Federal Flood Insurance Is Extended Through March 2027",
+      "link": "https://finance.yahoo.com/real-estate/articles/staten-island-public-adjuster-republic-154700189.html?.tsrc=rss",
+      "date": "2026-12-16T15:47:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Why software isn't going away as AI agents take over",
+      "link": "https://finance.yahoo.com/video/why-software-isnt-going-away-as-ai-agents-take-over-154613525.html?.tsrc=rss",
+      "date": "2026-12-16T15:46:13.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Will Bill Ford Come Back As Ford CEO?",
+      "link": "https://247wallst.com/investing/2026/12/16/will-bill-ford-come-back-as-ford-ceo/?.tsrc=rss",
+      "date": "2026-12-16T15:45:31.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Why is Coinbase stock sliding to a new 52-week low today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-sliding-to-a-new-52week-low-today-93CH-5090526",
+      "date": "2026-12-16T15:43:09.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Japan exports rise 11.5% year/year in November",
-      "link": "https://www.investing.com/news/economy-news/japan-exports-rise-115-yearyear-in-november-5088613",
-      "date": "2026-12-16T00:07:13.000Z",
+      "title": "Erdogan says Turkey in talks with Indonesia, Russia over defences that it aims to offload",
+      "link": "https://www.investing.com/news/stock-market-news/turkeyserdogan-says-in-talks-with-indonesia-russia-over-s400-missile-systems-5090257",
+      "date": "2026-12-16T15:42:21.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Sealsq stock plunging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-sealsq-stock-plunging-today-93CH-5090524",
+      "date": "2026-12-16T15:41:32.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+      "date": "2026-12-16T15:41:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Why is Strategy stock sliding to a new 52-week low today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-to-a-new-52week-low-today-93CH-5090521",
+      "date": "2026-12-16T15:40:16.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
+      "link": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/?.tsrc=rss",
+      "date": "2026-12-16T15:37:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Lam Research, Texas Instruments among market cap stock movers on Wednesday",
+      "link": "https://www.investing.com/news/stock-market-news/lam-research-texas-instruments-among-market-cap-stock-movers-on-wednesday-93CH-5090518",
+      "date": "2026-12-16T15:36:53.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Amazon To Discontinue An Automated Bidding Feature",
+      "link": "https://www.mediapost.com/publications/article/420149/amazon-to-discontinue-an-automated-bidding-feature.html?.tsrc=rss",
+      "date": "2026-12-16T15:36:26.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
+      "link": "https://www.investing.com/news/stock-market-news/saudi-wealth-fund-pif-combines-ea-savvy-to-create-video-game-giant-5090515",
+      "date": "2026-12-16T15:36:22.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/16/berkshire-hathaway-stock-hit-record-highs-during-the-ai-selloff-is-it-a-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-16T15:35:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Did Oracle Just Save the AI Trade?",
+      "link": "https://www.fool.com/investing/2026/12/16/did-oracle-just-save-the-ai-trade/?.tsrc=rss",
+      "date": "2026-12-16T15:35:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
+      "date": "2026-12-16T15:34:54.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
+      "link": "https://finance.yahoo.com/m/c0632a02-aefa-360b-9357-7bb8a459f716/tesla-stock-wavers-as-elon.html?.tsrc=rss",
+      "date": "2026-12-16T15:34:51.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+      "date": "2026-12-16T15:32:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "EU institutions agree on legal framework for digital euro",
+      "link": "https://www.investing.com/news/economy-news/eu-institutions-agree-on-legal-framework-for-digital-euro-5090509",
+      "date": "2026-12-16T15:31:34.000Z",
       "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
-      "date": "2026-12-16T01:09:27.000Z",
+      "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "date": "2026-12-16T15:55:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
+      "link": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415?.tsrc=rss",
+      "date": "2026-12-16T15:53:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
-      "date": "2026-12-16T01:00:37.000Z",
+      "title": "Lam Research, Texas Instruments among market cap stock movers on Wednesday",
+      "link": "https://www.investing.com/news/stock-market-news/lam-research-texas-instruments-among-market-cap-stock-movers-on-wednesday-93CH-5090518",
+      "date": "2026-12-16T15:36:53.000Z",
       "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-      "date": "2026-12-15T23:07:00.000Z",
-      "source": "MarketWatch"
     }
   ],
   "yields": {

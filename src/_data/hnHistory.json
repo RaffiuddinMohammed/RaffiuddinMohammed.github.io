@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:31:08.056Z",
+  "updated": "2026-12-16T16:14:55.487Z",
   "months": [
     {
       "month": "2026-01",
@@ -340,12 +340,12 @@
           "discuss": "https://news.ycombinator.com/item?id=50730738"
         },
         {
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "points": 2326,
-          "comments": 997,
-          "date": "2026-12-14",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-          "discuss": "https://news.ycombinator.com/item?id=50889013"
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "points": 2412,
+          "comments": 1206,
+          "date": "2026-12-15",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "discuss": "https://news.ycombinator.com/item?id=50906571"
         }
       ]
     }
