@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T11:11:41.076Z",
+  "checked": "2026-12-16T11:41:34.286Z",
   "services": [
     {
       "name": "Akamai",
@@ -130,7 +130,7 @@
     {
       "name": "Vercel",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Increased Latency and Errors In Singapore (sin1) Region",
       "url": "https://www.vercel-status.com"
     },
     {
@@ -1133,6 +1133,15 @@
       "start": "2026-12-04T12:27:49.644Z",
       "end": "2026-12-04T10:45:00.000Z",
       "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3"
+    },
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Osaka (ITM)",
+      "impact": "minor",
+      "start": "2026-12-04T11:00:00.000Z",
+      "end": "2026-12-04T11:00:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379019"
     },
     {
       "service": "Zoom",
