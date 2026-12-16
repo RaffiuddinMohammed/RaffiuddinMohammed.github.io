@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T13:11:37.748Z",
+  "checked": "2026-12-16T13:41:42.526Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "note": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
       "url": "https://status.twilio.com"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Post Dial Delay From a Subset of Twilio Phone Numbers to Mexico",
+      "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
       "impact": "minor",
       "start": "2026-12-15T13:58:13.881-08:00",
       "end": null,
