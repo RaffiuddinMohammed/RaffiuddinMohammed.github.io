@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T23:41:43.370Z",
+  "checked": "2026-12-16T00:11:37.169Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays From a Subset of Twilio Phone Numbers to Brisanet Brazil",
+      "note": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
       "url": "https://status.twilio.com"
     },
     {

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T23:41:44.022Z",
+ "checked": "2026-12-16T00:11:38.165Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -169,8 +169,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.24,
    "lon": -57.52,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AAE",
@@ -1582,8 +1582,8 @@
    "region": "Europe",
    "lat": 53.89,
    "lon": 28.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "YUL",
@@ -2041,8 +2041,8 @@
    "region": "Europe",
    "lat": 42.7,
    "lon": 23.42,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MFM",
