@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T17:41:35.586Z",
+  "checked": "2026-12-16T18:11:35.660Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Magic Transit packet loss in São Paulo",
+      "note": "Elevated write errors for R2 Object Storage",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated write errors for R2 Object Storage",
+      "impact": "minor",
+      "start": "2026-12-16T18:10:34.483Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg"
+    },
     {
       "service": "Cloudflare",
       "title": "Magic Transit packet loss in São Paulo",
@@ -1455,14 +1463,6 @@
       "start": "2026-11-30T14:50:30Z",
       "end": "2026-11-30T14:07:00Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "R2 elevated 500 errors",
-      "impact": "minor",
-      "start": "2026-11-30T14:08:37.086Z",
-      "end": "2026-11-30T12:41:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0"
     },
     {
       "service": "Twilio",
