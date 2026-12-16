@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T00:11:38.165Z",
+ "checked": "2026-12-16T00:41:35.482Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -7,8 +7,8 @@
    "region": "Europe",
    "lat": 52.31,
    "lon": 4.76,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AMM",
@@ -169,8 +169,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -25.24,
    "lon": -57.52,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AAE",
@@ -412,8 +412,8 @@
    "region": "Middle East",
    "lat": 25.27,
    "lon": 51.61,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BRU",
@@ -2176,8 +2176,8 @@
    "region": "Europe",
    "lat": 41.67,
    "lon": 44.95,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SFO",
