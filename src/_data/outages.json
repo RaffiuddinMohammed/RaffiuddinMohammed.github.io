@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T03:41:36.830Z",
+  "checked": "2026-12-17T04:11:47.175Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "note": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
       "url": "https://status.twilio.com"
     },
     {
