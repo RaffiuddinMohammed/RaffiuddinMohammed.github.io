@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T19:11:35.417Z",
+  "checked": "2026-12-17T19:41:37.804Z",
   "services": [
     {
       "name": "Akamai",
@@ -111,8 +111,8 @@
     },
     {
       "name": "Slack",
-      "level": "minor",
-      "note": "Hybrid Post-Quantum Encryption Updates",
+      "level": "ok",
+      "note": "All services operational",
       "url": "https://slack-status.com"
     },
     {
@@ -954,7 +954,7 @@
       "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
       "observed": true,
       "start": "2026-12-08T22:41:39.598Z",
-      "end": null
+      "end": "2026-12-17T19:41:37.804Z"
     },
     {
       "service": "Twilio",
@@ -1736,14 +1736,6 @@
       "start": "2026-11-18T01:13:15.170Z",
       "end": "2026-11-18T01:44:40.779Z",
       "url": "https://stspg.io/qz7tfhb7sl68"
-    },
-    {
-      "service": "Dropbox",
-      "title": "Sign in with Apple is not working as expected for some users",
-      "impact": "major",
-      "start": "2026-11-17T19:36:39.703Z",
-      "end": "2026-11-17T22:16:53.575Z",
-      "url": "https://stspg.io/m6867jzjgb18"
     }
   ],
   "tracked": [
@@ -1799,7 +1791,7 @@
       "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
       "observed": true,
       "start": "2026-12-08T22:41:39.598Z",
-      "end": null
+      "end": "2026-12-17T19:41:37.804Z"
     }
   ]
 }
