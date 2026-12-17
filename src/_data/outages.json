@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T22:41:42.339Z",
+  "checked": "2026-12-17T23:11:40.144Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Tigo Bolivia",
+      "impact": "minor",
+      "start": "2026-12-17T14:55:46.157-08:00",
+      "end": null,
+      "url": "https://stspg.io/qfhm4c6zjtyl"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
@@ -1012,14 +1020,6 @@
       "start": "2026-12-08T05:49:06.047-08:00",
       "end": "2026-12-09T19:57:12.640-08:00",
       "url": "https://stspg.io/qzrgmlrfn8fr"
-    },
-    {
-      "service": "Twilio",
-      "title": "Issues with Twilio Console Invitations and Organization Domain Listing Pages",
-      "impact": "minor",
-      "start": "2026-12-08T04:52:54.166-08:00",
-      "end": "2026-12-08T08:34:41.680-08:00",
-      "url": "https://stspg.io/h93jgm9hdr87"
     },
     {
       "service": "Cloudflare",
