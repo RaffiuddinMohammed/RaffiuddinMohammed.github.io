@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T23:41:46.124Z",
+ "checked": "2026-12-17T00:11:48.498Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1303,8 +1303,8 @@
    "region": "Asia",
    "lat": 22.31,
    "lon": 113.91,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LIM",
@@ -3796,7 +3796,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 52.31,
    "lon": 4.76
   },
@@ -3806,7 +3806,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 51.96,
    "lon": 4.44
   },
@@ -3816,7 +3816,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 52.36,
    "lon": 13.5
   },
@@ -3856,7 +3856,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 51.29,
    "lon": 6.77
   },
@@ -3866,7 +3866,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 50.03,
    "lon": 8.56
   },
@@ -3896,7 +3896,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 51.51,
    "lon": -0.13
   },
@@ -3906,7 +3906,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 51.51,
    "lon": -0.13
   },
@@ -4036,7 +4036,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 48.35,
    "lon": 11.79
   },
@@ -4046,7 +4046,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 48.86,
    "lon": 2.35
   },
@@ -4054,8 +4054,8 @@
    "code": "FCO",
    "name": "Rome",
    "region": "Europe",
-   "level": "maint",
-   "word": "Maintenance",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 41.8,
    "lon": 12.25
@@ -4714,8 +4714,8 @@
    "code": "BKK",
    "name": "Bangkok",
    "region": "Asia",
-   "level": "minor",
-   "word": "Degraded",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 13.68,
    "lon": 100.75
@@ -4746,7 +4746,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 22.31,
    "lon": 113.91
   },
@@ -4794,8 +4794,8 @@
    "code": "SIN",
    "name": "Singapore",
    "region": "Asia",
-   "level": "minor",
-   "word": "Degraded",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 1.35,
    "lon": 103.99
@@ -4806,7 +4806,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 35.68,
    "lon": 139.69
   },
@@ -4914,8 +4914,8 @@
    "code": "BOG",
    "name": "Bogota",
    "region": "South America",
-   "level": "minor",
-   "word": "Degraded",
+   "level": "ok",
+   "word": "Operational",
    "notice": false,
    "lat": 4.7,
    "lon": -74.15
@@ -5081,6 +5081,16 @@
     "MXP"
    ],
    "url": "https://www.fastlystatus.com/incident/378915"
+  },
+  {
+   "title": "Data Center Capacity Expansion for Sao Paulo (GRU)",
+   "kind": "Maintenance",
+   "when": "2026-12-22T04:00:00.000Z",
+   "upcoming": true,
+   "codes": [
+    "GRU"
+   ],
+   "url": "https://www.fastlystatus.com/incident/379054"
   },
   {
    "title": "Changes to Fastly IP Address Space",
