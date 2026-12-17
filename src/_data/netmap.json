@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T08:41:34.583Z",
+ "checked": "2026-12-17T09:11:50.261Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -1924,8 +1924,8 @@
    "region": "North America",
    "lat": 45.59,
    "lon": -122.6,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "LED",
@@ -3439,11 +3439,6 @@
   "issues": [
    {
     "name": "Edge Delivery",
-    "level": "minor",
-    "word": "Degraded"
-   },
-   {
-    "name": "TLS Provisioning (Certificates, CPS)",
     "level": "minor",
     "word": "Degraded"
    }
@@ -5053,14 +5048,6 @@
  ],
  "fastlyStale": false,
  "fastlyNotices": [
-  {
-   "title": "Rescheduled: Upcoming change to geolocation metro code values",
-   "kind": "Notice",
-   "when": "2026-12-15T09:00:00.000Z",
-   "upcoming": false,
-   "codes": [],
-   "url": "https://www.fastlystatus.com/incident/379022"
-  },
   {
    "title": "Upcoming change to post-quantum key exchange default for origin connections",
    "kind": "Notice",
