@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T11:59:45.095Z",
+  "checked": "2026-12-17T12:41:45.373Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "note": "Network Performance Issues in Asia Pacific",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+      "note": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in Asia Pacific",
+      "impact": "minor",
+      "start": "2026-12-17T12:29:27.673Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
@@ -172,7 +180,7 @@
       "title": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
       "impact": "minor",
       "start": "2026-12-17T00:13:53.387-08:00",
-      "end": null,
+      "end": "2026-12-17T04:32:11.413-08:00",
       "url": "https://stspg.io/fb2xhkyzfhsx"
     },
     {
@@ -1504,14 +1512,6 @@
       "start": "2026-11-30T05:45:49.962-08:00",
       "end": "2026-12-15T13:39:21.834-08:00",
       "url": "https://stspg.io/mk7xr8wvfwgz"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "R2 elevated 500 errors",
-      "impact": "minor",
-      "start": "2026-11-30T12:30:21.123Z",
-      "end": "2026-11-30T13:22:10.460Z",
-      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
     },
     {
       "service": "GitHub",
