@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T16:41:57.713Z",
+  "checked": "2026-12-17T17:11:42.711Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Elevated errors with ChatGPT conversations",
       "url": "https://status.openai.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations",
+      "impact": "minor",
+      "start": "2026-12-17T17:08:10Z",
+      "end": null,
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Cloudflare",
       "title": "Network Performance Issues in Asia Pacific",
@@ -1672,14 +1680,6 @@
       "start": "2026-11-19T17:06:26.807Z",
       "end": "2026-11-19T18:17:42.581Z",
       "url": "https://stspg.io/pvjz2g01trc7"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated error rates for gpt-6 Luna API requests",
-      "impact": "major",
-      "start": "2026-11-19T16:01:12Z",
-      "end": "2026-11-19T16:58:04Z",
-      "url": "https://status.openai.com"
     },
     {
       "service": "GitHub",
