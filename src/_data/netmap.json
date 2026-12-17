@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T20:11:38.315Z",
+ "checked": "2026-12-17T20:41:49.795Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -97,8 +97,8 @@
    "region": "Africa",
    "lat": 36.69,
    "lon": 3.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ALA",
@@ -1123,8 +1123,8 @@
    "region": "Africa",
    "lat": 35.62,
    "lon": -0.62,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "TLV",
