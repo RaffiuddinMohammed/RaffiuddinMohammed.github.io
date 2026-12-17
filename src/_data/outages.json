@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T18:41:42.445Z",
+  "checked": "2026-12-17T19:11:35.417Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -1745,14 +1744,6 @@
       "start": "2026-11-17T19:36:39.703Z",
       "end": "2026-11-17T22:16:53.575Z",
       "url": "https://stspg.io/m6867jzjgb18"
-    },
-    {
-      "service": "Claude",
-      "title": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
-      "impact": "major",
-      "start": "2026-11-17T18:55:53.499Z",
-      "end": "2026-11-17T21:51:09.266Z",
-      "url": "https://stspg.io/3tl6h35nnzwm"
     }
   ],
   "tracked": [
