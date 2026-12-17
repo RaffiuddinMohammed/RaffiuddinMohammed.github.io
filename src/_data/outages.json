@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T09:11:49.378Z",
+  "checked": "2026-12-17T09:41:39.553Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,24 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Sofia (SOF)",
+      "impact": "minor",
+      "start": "2026-12-17T09:12:00.000Z",
+      "end": "2026-12-17T09:12:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379060"
+    },
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Osaka (ITM)",
+      "impact": "minor",
+      "start": "2026-12-17T08:34:00.000Z",
+      "end": "2026-12-17T08:34:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379057"
+    },
     {
       "service": "Twilio",
       "title": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",

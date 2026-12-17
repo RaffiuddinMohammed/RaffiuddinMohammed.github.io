@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T09:11:50.261Z",
+ "checked": "2026-12-17T09:41:40.308Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -4061,7 +4061,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 42.7,
    "lon": 23.42
   },
@@ -4771,7 +4771,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 34.78,
    "lon": 135.44
   },
@@ -5089,6 +5089,32 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379060",
+   "provider": "Fastly",
+   "codes": [
+    "SOF"
+   ],
+   "title": "Impacted Performance in Sofia (SOF)",
+   "impact": "minor",
+   "start": "2026-12-17T09:12:00.000Z",
+   "end": "2026-12-17T09:12:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379060"
+  },
+  {
+   "id": "fastly-379057",
+   "provider": "Fastly",
+   "codes": [
+    "ITM"
+   ],
+   "title": "Impacted Performance in Osaka (ITM)",
+   "impact": "minor",
+   "start": "2026-12-17T08:34:00.000Z",
+   "end": "2026-12-17T08:34:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379057"
+  },
   {
    "id": "6owxhywx68cl",
    "provider": "Cloudflare",
