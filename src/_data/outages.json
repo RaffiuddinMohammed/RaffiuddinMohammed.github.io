@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T02:11:35.563Z",
+  "checked": "2026-12-17T02:41:41.409Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "note": "Comms API Delivery Event Issues",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Comms API Delivery Event Issues",
+      "impact": "minor",
+      "start": "2026-12-16T18:40:07.173-08:00",
+      "end": null,
+      "url": "https://stspg.io/lc32fgrtj625"
+    },
     {
       "service": "GitHub",
       "title": "Disruption with some GitHub services due to Docker outage",
