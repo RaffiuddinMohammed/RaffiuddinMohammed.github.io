@@ -1,76 +1,6 @@
 {
-  "updated": "2026-12-16T16:06:58.129Z",
+  "updated": "2026-12-17T11:49:23.667Z",
   "days": [
-    {
-      "date": "2026-12-16",
-      "label": "Wed 16 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "JBL",
-          "name": "Jabil",
-          "cap": 23963770900,
-          "when": "before",
-          "eps": "$3.54",
-          "big": false,
-          "mag7": false,
-          "capText": "$24B"
-        },
-        {
-          "symbol": "LEN",
-          "name": "Lennar",
-          "cap": 17338169300,
-          "when": "after",
-          "eps": "$1.44",
-          "big": false,
-          "mag7": false,
-          "capText": "$17B"
-        }
-      ],
-      "events": [
-        {
-          "country": "UK",
-          "what": "Inflation (CPI)",
-          "name": "Core CPI",
-          "time": "07:00",
-          "previous": "2.8%",
-          "consensus": "2.9%"
-        },
-        {
-          "country": "UK",
-          "what": "Producer prices (PPI)",
-          "name": "Core PPI Output",
-          "time": "07:00",
-          "previous": "2.9%",
-          "consensus": null
-        },
-        {
-          "country": "UK",
-          "what": "Business activity (PMI)",
-          "name": "S&P Global Composite PMI",
-          "time": "09:30",
-          "previous": "53.4",
-          "consensus": "52.8"
-        },
-        {
-          "country": "US",
-          "what": "Retail sales",
-          "name": "Core Retail Sales",
-          "time": "13:30",
-          "previous": "0.6%",
-          "consensus": "-0.1%"
-        },
-        {
-          "country": "US",
-          "what": "Business activity (PMI)",
-          "name": "S&P Global Composite PMI",
-          "time": "14:45",
-          "previous": "53.7",
-          "consensus": null
-        }
-      ]
-    },
     {
       "date": "2026-12-17",
       "label": "Thu 17 Dec",
@@ -80,92 +10,65 @@
         {
           "symbol": "MU",
           "name": "Micron Technology",
-          "cap": 837837780000,
+          "cap": 841926970000,
           "when": "after",
           "eps": "$38.22",
           "big": true,
           "mag7": false,
-          "capText": "$838B"
+          "capText": "$842B"
         },
         {
           "symbol": "ACN",
           "name": "Accenture",
-          "cap": 156948398000,
+          "cap": 152815714000,
           "when": "before",
           "eps": "$3.90",
           "big": true,
           "mag7": false,
-          "capText": "$157B"
+          "capText": "$153B"
         },
         {
           "symbol": "CTAS",
           "name": "Cintas",
-          "cap": 87578886000,
+          "cap": 85978669000,
           "when": "before",
           "eps": "$1.36",
           "big": false,
           "mag7": false,
-          "capText": "$88B"
+          "capText": "$86B"
         },
         {
           "symbol": "NKE",
           "name": "Nike",
-          "cap": 51272860000,
+          "cap": 50203439000,
           "when": "after",
           "eps": "$0.36",
           "big": false,
           "mag7": false,
-          "capText": "$51B"
+          "capText": "$50B"
         },
         {
           "symbol": "GIS",
           "name": "General Mills",
-          "cap": 16799870000,
+          "cap": 16404201500,
           "when": "before",
           "eps": "$0.95",
           "big": false,
           "mag7": false,
-          "capText": "$17B"
-        },
-        {
-          "symbol": "KEP",
-          "name": "Korea Electric Power",
-          "cap": 13571120100,
-          "when": null,
-          "eps": "$1.17",
-          "big": false,
-          "mag7": false,
-          "capText": "$14B"
+          "capText": "$16B"
         },
         {
           "symbol": "FDS",
           "name": "FactSet Research Systems",
-          "cap": 10579902500,
+          "cap": 10274818000,
           "when": "before",
           "eps": "$5.03",
           "big": false,
           "mag7": false,
-          "capText": "$11B"
+          "capText": "$10B"
         }
       ],
-      "events": [
-        {
-          "country": "UK",
-          "what": "Interest rate decision",
-          "name": "BoE Interest Rate Decision",
-          "time": "12:00",
-          "previous": "4.00%",
-          "consensus": "4.25%"
-        },
-        {
-          "country": "US",
-          "what": "Weekly jobless claims",
-          "name": "Initial Jobless Claims",
-          "time": "13:30",
-          "previous": "193K",
-          "consensus": "195K"
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-18",
@@ -273,32 +176,7 @@
       "closed": null,
       "early": null,
       "earnings": [],
-      "events": [
-        {
-          "country": "US",
-          "what": "Durable goods orders",
-          "name": "Core Durable Goods Orders",
-          "time": "13:30",
-          "previous": "0.5%",
-          "consensus": null
-        },
-        {
-          "country": "US",
-          "what": "Inflation (PCE, the Fed's favourite gauge)",
-          "name": "Core PCE Price Index",
-          "time": "13:30",
-          "previous": "3.3%",
-          "consensus": null
-        },
-        {
-          "country": "US",
-          "what": "GDP (economic growth)",
-          "name": "GDP",
-          "time": "13:30",
-          "previous": "4.3%",
-          "consensus": "4.3%"
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-24",
@@ -316,6 +194,14 @@
           "consensus": null
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "label": "Fri 25 Dec",
+      "closed": "Christmas Day",
+      "early": null,
+      "earnings": [],
+      "events": []
     }
   ]
 }

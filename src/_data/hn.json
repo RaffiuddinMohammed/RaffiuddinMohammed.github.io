@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-16T16:07:35.009Z",
+  "updated": "2026-12-17T11:51:22.749Z",
   "stories": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "discuss": "https://news.ycombinator.com/item?id=50906571",
-      "points": 2408,
-      "comments": 1202,
-      "domain": "github.com"
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "discuss": "https://news.ycombinator.com/item?id=50924202",
+      "points": 3354,
+      "comments": 804,
+      "domain": "annas-archive.gl"
     },
     {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "discuss": "https://news.ycombinator.com/item?id=50913048",
-      "points": 1054,
-      "comments": 342,
-      "domain": "openintelligence.foundation"
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "discuss": "https://news.ycombinator.com/item?id=50927980",
+      "points": 1711,
+      "comments": 659,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "discuss": "https://news.ycombinator.com/item?id=50909348",
-      "points": 1029,
-      "comments": 362,
-      "domain": "blog.comma.ai"
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "discuss": "https://news.ycombinator.com/item?id=50925154",
+      "points": 1332,
+      "comments": 354,
+      "domain": "ownyourphone.org"
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "discuss": "https://news.ycombinator.com/item?id=50912948",
-      "points": 904,
-      "comments": 277,
-      "domain": "youtube.com"
-    },
-    {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "discuss": "https://news.ycombinator.com/item?id=50911482",
-      "points": 542,
-      "comments": 158,
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "discuss": "https://news.ycombinator.com/item?id=50921547",
+      "points": 711,
+      "comments": 327,
       "domain": "blog.google"
     },
     {
-      "title": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "discuss": "https://news.ycombinator.com/item?id=50915069",
-      "points": 529,
-      "comments": 400,
-      "domain": "jaywamsted.substack.com"
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "discuss": "https://news.ycombinator.com/item?id=50920909",
+      "points": 533,
+      "comments": 139,
+      "domain": "github.com"
     },
     {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "discuss": "https://news.ycombinator.com/item?id=50910525",
-      "points": 393,
-      "comments": 111,
-      "domain": "health100.com"
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "discuss": "https://news.ycombinator.com/item?id=50921804",
+      "points": 528,
+      "comments": 217,
+      "domain": "fast.ai"
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "discuss": "https://news.ycombinator.com/item?id=50914441",
-      "points": 386,
-      "comments": 238,
-      "domain": "krebsonsecurity.com"
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "discuss": "https://news.ycombinator.com/item?id=50921788",
+      "points": 508,
+      "comments": 377,
+      "domain": "allstate.com"
     },
     {
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "discuss": "https://news.ycombinator.com/item?id=50917360",
-      "points": 321,
-      "comments": 59,
-      "domain": "cloud-lab-lovis.vercel.app"
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "discuss": "https://news.ycombinator.com/item?id=50926931",
+      "points": 495,
+      "comments": 88,
+      "domain": "windscribe.com"
     },
     {
-      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-      "discuss": "https://news.ycombinator.com/item?id=50918608",
-      "points": 282,
-      "comments": 269,
-      "domain": "ft.com"
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "discuss": "https://news.ycombinator.com/item?id=50924548",
+      "points": 492,
+      "comments": 136,
+      "domain": "dbg.re"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "discuss": "https://news.ycombinator.com/item?id=50920167",
+      "points": 485,
+      "comments": 234,
+      "domain": "apple.com"
     }
   ],
-  "totalPoints": null,
+  "totalPoints": 13428,
   "storyCount": 30
 }

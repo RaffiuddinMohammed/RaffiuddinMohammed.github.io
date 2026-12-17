@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:14:55.494Z",
+  "updated": "2026-12-17T11:59:45.038Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -18650,6 +18650,571 @@
           "title": "OpenPilot 1.0",
           "url": "https://blog.comma.ai/openpilot1.0/",
           "points": 1029
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "totalStories": 239,
+      "sections": [
+        {
+          "name": "World",
+          "count": 25
+        },
+        {
+          "name": "Business",
+          "count": 22
+        },
+        {
+          "name": "UK",
+          "count": 21
+        },
+        {
+          "name": "Politics",
+          "count": 13
+        },
+        {
+          "name": "Technology",
+          "count": 8
+        },
+        {
+          "name": "Science",
+          "count": 7
+        },
+        {
+          "name": "Health",
+          "count": 7
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 23
+        },
+        {
+          "word": "plan",
+          "count": 11
+        },
+        {
+          "word": "trump",
+          "count": 10
+        },
+        {
+          "word": "tech",
+          "count": 9
+        },
+        {
+          "word": "face",
+          "count": 8
+        },
+        {
+          "word": "record",
+          "count": 7
+        },
+        {
+          "word": "fee",
+          "count": 7
+        },
+        {
+          "word": "pay",
+          "count": 7
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 29,
+          "bySection": {
+            "UK": 3,
+            "Politics": 13,
+            "Science": 4,
+            "Business": 4,
+            "Health": 5
+          },
+          "stories": [
+            {
+              "title": "Why it matters that 2026 will become UK's warmest year on record",
+              "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-17T11:41:37.000Z"
+            },
+            {
+              "title": "Burnham unveils 'plan to turn Britain around'",
+              "link": "https://www.bbc.co.uk/news/videos/cm0jxx77jv70o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-17T09:23:26.000Z"
+            },
+            {
+              "title": "2026 will be UK's hottest year on record",
+              "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-17T07:12:25.000Z"
+            },
+            {
+              "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+              "link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-17T01:02:16.000Z"
+            },
+            {
+              "title": "2026 expected to be UK's warmest year on record, Met Office says",
+              "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-17T00:51:09.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 8,
+          "bySection": {
+            "World": 4,
+            "Business": 2,
+            "Technology": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "Former fighter pilot extradited from Australia to face charges in US",
+              "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T06:05:08.000Z"
+            },
+            {
+              "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+              "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T02:23:09.000Z"
+            },
+            {
+              "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+              "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T01:19:32.000Z"
+            },
+            {
+              "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+              "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T00:18:13.000Z"
+            },
+            {
+              "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+              "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T21:50:42.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 6,
+          "bySection": {
+            "World": 2,
+            "Politics": 4
+          },
+          "stories": [
+            {
+              "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T00:30:57.000Z"
+            },
+            {
+              "title": "G20 exposes rifts between Trump and allies on Russia",
+              "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T01:44:27.000Z"
+            },
+            {
+              "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+              "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T17:00:53.000Z"
+            },
+            {
+              "title": "Burnham in Miami: the PM's strategy with Russia",
+              "link": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-14T10:25:59.000Z"
+            },
+            {
+              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-03T18:48:17.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
+          "count": 5,
+          "bySection": {
+            "World": 2,
+            "Politics": 3
+          },
+          "stories": [
+            {
+              "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+              "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T10:58:14.000Z"
+            },
+            {
+              "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T00:30:57.000Z"
+            },
+            {
+              "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+              "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T17:00:53.000Z"
+            },
+            {
+              "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T05:50:23.000Z"
+            },
+            {
+              "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+              "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T00:57:29.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 3,
+          "bySection": {
+            "World": 1,
+            "Health": 1,
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+              "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T06:22:05.000Z"
+            },
+            {
+              "title": "Indian state races to fight spread of deadly Nipah virus",
+              "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-12-10T07:08:53.000Z"
+            },
+            {
+              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-30T00:20:52.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Australia",
+          "lat": -25,
+          "lon": 134,
+          "count": 3,
+          "bySection": {
+            "World": 2,
+            "Technology": 1
+          },
+          "stories": [
+            {
+              "title": "Former fighter pilot extradited from Australia to face charges in US",
+              "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T06:05:08.000Z"
+            },
+            {
+              "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+              "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T02:00:49.000Z"
+            },
+            {
+              "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+              "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-16T07:42:40.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 2,
+          "bySection": {
+            "Business": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+              "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T00:01:02.000Z"
+            },
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nigeria",
+          "lat": 9,
+          "lon": 8,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+              "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T10:55:00.000Z"
+            },
+            {
+              "title": "Nigeria hit by nationwide blackout after power grid collapse",
+              "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T09:33:39.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Mexico",
+          "lat": 23,
+          "lon": -102,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+              "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T21:19:43.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Cuba",
+          "lat": 22,
+          "lon": -79,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+              "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T17:45:34.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "lat": 31,
+          "lon": 35,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T04:43:02.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Syria",
+          "lat": 35,
+          "lon": 38,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T04:43:02.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Kenya",
+          "lat": 0,
+          "lon": 38,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+              "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T10:55:00.000Z"
+            }
+          ]
+        },
+        {
+          "name": "South Africa",
+          "lat": -29,
+          "lon": 24,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+              "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T10:55:00.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Young Africans hired to play video games for Chinese players",
+              "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T01:28:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "South Korea",
+          "lat": 36,
+          "lon": 128,
+          "count": 1,
+          "bySection": {
+            "Technology": 1
+          },
+          "stories": [
+            {
+              "title": "Watch: Trying out South Korea's free official AI chatbot",
+              "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-15T23:08:57.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Philippines",
+          "lat": 13,
+          "lon": 122,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+              "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T11:20:14.000Z"
+            }
+          ]
+        },
+        {
+          "name": "New Zealand",
+          "lat": -41,
+          "lon": 174,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+              "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T07:58:48.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Killer who kept woman's body in freezer jailed for life",
+          "link": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Why it matters that 2026 will become UK's warmest year on record",
+          "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "section": "World"
+        },
+        {
+          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+          "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+          "section": "Business"
+        },
+        {
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "points": 3354
+        },
+        {
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "points": 1711
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "points": 1332
         }
       ]
     }

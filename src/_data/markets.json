@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T16:06:21.011Z",
-  "headlineCount": 76,
+  "updated": "2026-12-17T11:47:07.010Z",
+  "headlineCount": 82,
   "sources": [
     {
       "name": "CNBC",
-      "count": 9
+      "count": 15
     },
     {
       "name": "Yahoo Finance",
@@ -22,31 +22,31 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Interest rates",
+      "count": 10
+    },
+    {
+      "name": "Earnings",
       "count": 5
     },
     {
       "name": "Inflation",
+      "count": 3
+    },
+    {
+      "name": "Trade and tariffs",
       "count": 2
     },
     {
-      "name": "Earnings",
+      "name": "Crypto",
       "count": 2
     },
     {
       "name": "Oil and energy",
       "count": 1
-    },
-    {
-      "name": "Crypto",
-      "count": 1
-    },
-    {
-      "name": "Trade and tariffs",
-      "count": 0
     },
     {
       "name": "Jobs",
@@ -59,183 +59,183 @@
   ],
   "mag7": [
     {
-      "name": "Apple",
-      "count": 4
+      "name": "Nvidia",
+      "count": 7
     },
     {
-      "name": "Nvidia",
+      "name": "Amazon",
       "count": 3
     },
     {
-      "name": "Tesla",
-      "count": 2
+      "name": "Apple",
+      "count": 1
     },
     {
       "name": "Microsoft",
       "count": 1
     },
     {
-      "name": "Alphabet",
-      "count": 1
-    },
-    {
-      "name": "Amazon",
-      "count": 1
-    },
-    {
       "name": "Meta",
+      "count": 1
+    },
+    {
+      "name": "Tesla",
+      "count": 1
+    },
+    {
+      "name": "Alphabet",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "date": "2026-12-16T15:55:00.000Z",
+      "title": "Michael Burry Doubles Down on Stark 2027 Market Warning",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-doubles-down-stark-113315111.html?.tsrc=rss",
+      "date": "2026-12-17T11:33:15.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "/R E P E A T -- TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
+      "link": "https://finance.yahoo.com/small-business/articles/r-e-p-e-t-113000125.html?.tsrc=rss",
+      "date": "2026-12-17T11:30:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "'A counterintelligence catastrophe': Connecticut rep. lambastes Nvidia CEO Jensen Huang as tensions rise on Capitol Hill",
+      "link": "https://finance.yahoo.com/technology/articles/counterintelligence-catastrophe-connecticut-rep-lambastes-113000747.html?.tsrc=rss",
+      "date": "2026-12-17T11:30:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "London technology stocks rally as Nasdaq and Asian chipmakers rebound",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103745/london-technology-stocks-rally-as-nasdaq-and-asian-chipmakers-rebound-1103745.html?.tsrc=rss",
+      "date": "2026-12-17T11:30:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Market Chatter: Nvidia Threat Downplayed, Ignored by US Officials, Says Incoming Judiciary Committee Chair Jamie Raskin",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-threat-downplayed-112920089.html?.tsrc=rss",
+      "date": "2026-12-17T11:29:20.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+      "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+      "date": "2026-12-17T11:26:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-      "link": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415?.tsrc=rss",
-      "date": "2026-12-16T15:53:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Staten Island Public Adjuster Republic Claims Associates Offers Free Thanksgiving Storm Flood Claim Evaluations as Federal Flood Insurance Is Extended Through March 2027",
-      "link": "https://finance.yahoo.com/real-estate/articles/staten-island-public-adjuster-republic-154700189.html?.tsrc=rss",
-      "date": "2026-12-16T15:47:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why software isn't going away as AI agents take over",
-      "link": "https://finance.yahoo.com/video/why-software-isnt-going-away-as-ai-agents-take-over-154613525.html?.tsrc=rss",
-      "date": "2026-12-16T15:46:13.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Will Bill Ford Come Back As Ford CEO?",
-      "link": "https://247wallst.com/investing/2026/12/16/will-bill-ford-come-back-as-ford-ceo/?.tsrc=rss",
-      "date": "2026-12-16T15:45:31.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why is Coinbase stock sliding to a new 52-week low today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-sliding-to-a-new-52week-low-today-93CH-5090526",
-      "date": "2026-12-16T15:43:09.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Erdogan says Turkey in talks with Indonesia, Russia over defences that it aims to offload",
-      "link": "https://www.investing.com/news/stock-market-news/turkeyserdogan-says-in-talks-with-indonesia-russia-over-s400-missile-systems-5090257",
-      "date": "2026-12-16T15:42:21.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Sealsq stock plunging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-sealsq-stock-plunging-today-93CH-5090524",
-      "date": "2026-12-16T15:41:32.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
-      "date": "2026-12-16T15:41:00.000Z",
+      "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+      "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+      "date": "2026-12-17T11:26:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Why is Strategy stock sliding to a new 52-week low today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-to-a-new-52week-low-today-93CH-5090521",
-      "date": "2026-12-16T15:40:16.000Z",
+      "title": "Meta Makes Bold AI Move Beyond Its Advertising Empire",
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-makes-bold-ai-move-112530008.html?.tsrc=rss",
+      "date": "2026-12-17T11:25:30.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Should You Buy CF Stock While It Looks Cheap?",
+      "link": "https://www.trefis.com/stock/cf/articles/635749/should-you-buy-cf-stock-while-it-looks-cheap/2026-12-17?.tsrc=rss",
+      "date": "2026-12-17T11:23:45.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
+      "link": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17?.tsrc=rss",
+      "date": "2026-12-17T11:21:40.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027?",
+      "link": "https://www.fool.com/investing/2026/12/17/bill-gates-vs-elon-musk-is-microsoft-or-tesla-the-better-stock-to-own-in-2027/?.tsrc=rss",
+      "date": "2026-12-17T11:20:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "BJ's Stock: Should You Buy The Dip?",
+      "link": "https://www.trefis.com/stock/bj/articles/635740/bj-s-stock-should-you-buy-the-dip/2026-12-17?.tsrc=rss",
+      "date": "2026-12-17T11:19:33.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Scott Wapner Says the AI Bubble May Have Already Burst With Some Chip Stocks Down 50% to 60%",
+      "link": "https://247wallst.com/investing/2026/12/17/scott-wapner-says-the-ai-bubble-may-have-already-burst-with-some-chip-stocks-down-50-to-60/?.tsrc=rss",
+      "date": "2026-12-17T11:17:50.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Anthropic in Talks to Raise $17 Billion for Nvidia AI Chip Purchases, Bloomberg Reports",
+      "link": "https://investorshub.advfn.com/market-news/article/42047/anthropic-in-talks-to-raise-17-billion-for-nvidia-ai-chip-purchases-bloomberg-reports?.tsrc=rss",
+      "date": "2026-12-17T11:17:39.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Should You Sell SNPE ETF 16% Below Its High?",
+      "link": "https://www.trefis.com/stock/snpe/articles/635363/snpe-etf-is-16-below-its-high-should-you-sell/2026-12-17?.tsrc=rss",
+      "date": "2026-12-17T11:17:04.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Susquehanna cuts semi equipment forecasts on AI demand slowdown after two years of increases",
+      "link": "https://www.investing.com/news/stock-market-news/susquehanna-cuts-semi-equipment-forecasts-on-ai-demand-slowdown-after-two-years-of-increases-93CH-5092172",
+      "date": "2026-12-17T11:15:30.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
-      "link": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/?.tsrc=rss",
-      "date": "2026-12-16T15:37:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Lam Research, Texas Instruments among market cap stock movers on Wednesday",
-      "link": "https://www.investing.com/news/stock-market-news/lam-research-texas-instruments-among-market-cap-stock-movers-on-wednesday-93CH-5090518",
-      "date": "2026-12-16T15:36:53.000Z",
+      "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+      "link": "https://www.investing.com/news/economy-news/crypto-crash-punishes-trumpbacked-firms-over-aggressive-bitcoin-bets-5092162",
+      "date": "2026-12-17T11:13:17.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Amazon To Discontinue An Automated Bidding Feature",
-      "link": "https://www.mediapost.com/publications/article/420149/amazon-to-discontinue-an-automated-bidding-feature.html?.tsrc=rss",
-      "date": "2026-12-16T15:36:26.000Z",
+      "title": "Amazon (AMZN) Stock May Be A Bargain Despite Fresh AI Chip Spending",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-stock-may-bargain-111304367.html?.tsrc=rss",
+      "date": "2026-12-17T11:13:04.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-wealth-fund-pif-combines-ea-savvy-to-create-video-game-giant-5090515",
-      "date": "2026-12-16T15:36:22.000Z",
+      "title": "Sustainable tech funding rebounds as investors make fewer, bigger bets",
+      "link": "https://www.investing.com/news/economy-news/sustainable-tech-funding-rebounds-as-investors-make-fewer-bigger-bets-5092161",
+      "date": "2026-12-17T11:13:02.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027?",
-      "link": "https://www.fool.com/investing/2026/12/16/berkshire-hathaway-stock-hit-record-highs-during-the-ai-selloff-is-it-a-buy-for-2027/?.tsrc=rss",
-      "date": "2026-12-16T15:35:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Did Oracle Just Save the AI Trade?",
-      "link": "https://www.fool.com/investing/2026/12/16/did-oracle-just-save-the-ai-trade/?.tsrc=rss",
-      "date": "2026-12-16T15:35:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
-      "date": "2026-12-16T15:34:54.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
-      "link": "https://finance.yahoo.com/m/c0632a02-aefa-360b-9357-7bb8a459f716/tesla-stock-wavers-as-elon.html?.tsrc=rss",
-      "date": "2026-12-16T15:34:51.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "date": "2026-12-16T15:32:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "EU institutions agree on legal framework for digital euro",
-      "link": "https://www.investing.com/news/economy-news/eu-institutions-agree-on-legal-framework-for-digital-euro-5090509",
-      "date": "2026-12-16T15:31:34.000Z",
+      "title": "TikTok fined €1.91 billion by EU over harmful addictive designs",
+      "link": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157",
+      "date": "2026-12-17T11:12:46.000Z",
       "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "date": "2026-12-16T15:55:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-      "link": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415?.tsrc=rss",
-      "date": "2026-12-16T15:53:00.000Z",
+      "title": "/R E P E A T -- TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
+      "link": "https://finance.yahoo.com/small-business/articles/r-e-p-e-t-113000125.html?.tsrc=rss",
+      "date": "2026-12-17T11:30:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Lam Research, Texas Instruments among market cap stock movers on Wednesday",
-      "link": "https://www.investing.com/news/stock-market-news/lam-research-texas-instruments-among-market-cap-stock-movers-on-wednesday-93CH-5090518",
-      "date": "2026-12-16T15:36:53.000Z",
+      "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+      "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+      "date": "2026-12-17T11:26:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Susquehanna cuts semi equipment forecasts on AI demand slowdown after two years of increases",
+      "link": "https://www.investing.com/news/stock-market-news/susquehanna-cuts-semi-equipment-forecasts-on-ai-demand-slowdown-after-two-years-of-increases-93CH-5092172",
+      "date": "2026-12-17T11:15:30.000Z",
       "source": "Investing.com"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "y3m": 4.39,
-      "y2": 4.67,
-      "y10": 4.84,
-      "y30": 5.24
+      "y2": 4.71,
+      "y10": 4.9,
+      "y30": 5.3
     },
     "monthAgo": {
       "date": "2026-11-16",
@@ -246,13 +246,6 @@
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-16",
-        "y3m": 4.14,
-        "y2": 4.74,
-        "y10": 5.01,
-        "y30": 5.35
-      },
       {
         "date": "2026-09-17",
         "y3m": 4.12,
@@ -679,6 +672,13 @@
         "y2": 4.67,
         "y10": 4.84,
         "y30": 5.24
+      },
+      {
+        "date": "2026-12-16",
+        "y3m": 4.39,
+        "y2": 4.71,
+        "y10": 4.9,
+        "y30": 5.3
       }
     ]
   }

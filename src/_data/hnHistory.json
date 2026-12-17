@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:14:55.487Z",
+  "updated": "2026-12-17T11:59:45.033Z",
   "months": [
     {
       "month": "2026-01",
@@ -324,6 +324,14 @@
       "month": "2026-12",
       "stories": [
         {
+          "title": "The end of Anna's Archive",
+          "points": 3368,
+          "comments": 814,
+          "date": "2026-12-16",
+          "url": "https://annas-archive.gl/",
+          "discuss": "https://news.ycombinator.com/item?id=50924202"
+        },
+        {
           "title": "GitHub Sponsors took a $1k fee on a $1k donation",
           "points": 3114,
           "comments": 897,
@@ -338,14 +346,6 @@
           "date": "2026-12-02",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
           "discuss": "https://news.ycombinator.com/item?id=50730738"
-        },
-        {
-          "title": "Researcher releases iOS zero-day after no response from Apple",
-          "points": 2412,
-          "comments": 1206,
-          "date": "2026-12-15",
-          "url": "https://github.com/lostfnm/hotd0g",
-          "discuss": "https://news.ycombinator.com/item?id=50906571"
         }
       ]
     }
