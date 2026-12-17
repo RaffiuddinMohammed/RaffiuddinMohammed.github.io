@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T18:12:01.940Z",
+  "checked": "2026-12-17T18:41:42.445Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "All services operational",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -93,8 +94,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Elevated errors with ChatGPT conversations",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -154,7 +155,7 @@
       "title": "Elevated errors with ChatGPT conversations",
       "impact": "minor",
       "start": "2026-12-17T17:08:10Z",
-      "end": null,
+      "end": "2026-12-17T18:25:41Z",
       "url": "https://status.openai.com"
     },
     {
