@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T03:11:36.916Z",
+  "checked": "2026-12-17T03:41:36.830Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Comms API Delivery Event Issues",
+      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Comms API Delivery Event Issues",
       "impact": "minor",
       "start": "2026-12-16T18:40:07.173-08:00",
-      "end": null,
+      "end": "2026-12-16T19:28:25.085-08:00",
       "url": "https://stspg.io/lc32fgrtj625"
     },
     {
