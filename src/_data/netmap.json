@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T20:52:17.382Z",
+ "checked": "2026-12-17T21:11:40.672Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -97,8 +97,8 @@
    "region": "Africa",
    "lat": 36.69,
    "lon": 3.21,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ALA",
@@ -862,8 +862,8 @@
    "region": "Africa",
    "lat": -8.86,
    "lon": 13.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DTW",
@@ -1123,8 +1123,8 @@
    "region": "Africa",
    "lat": 35.62,
    "lon": -0.62,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TLV",
@@ -2167,8 +2167,8 @@
    "region": "Asia",
    "lat": 19.09,
    "lon": 72.87,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TBS",
@@ -2617,8 +2617,8 @@
    "region": "Asia",
    "lat": 17.99,
    "lon": 102.57,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KHN",
