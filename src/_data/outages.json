@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T06:11:46.098Z",
+  "checked": "2026-12-17T07:11:35.532Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
+      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -202,7 +202,7 @@
       "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
       "impact": "minor",
       "start": "2026-12-15T13:58:13.881-08:00",
-      "end": null,
+      "end": "2026-12-16T22:44:07.544-08:00",
       "url": "https://stspg.io/jtf1q03fjf6t"
     },
     {
@@ -1750,14 +1750,6 @@
       "start": "2026-11-16T23:33:40.121-08:00",
       "end": "2026-11-17T05:03:50.266-08:00",
       "url": "https://stspg.io/3hk2mmfjxlp7"
-    },
-    {
-      "service": "Zoom",
-      "title": "Service Degradation Affecting My Files Functionality in Zoom Hub in US Region",
-      "impact": "minor",
-      "start": "2026-11-16T23:08:43.247-08:00",
-      "end": "2026-11-17T00:41:21.411-08:00",
-      "url": "https://stspg.io/75bkr1786wml"
     }
   ],
   "tracked": [
