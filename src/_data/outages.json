@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T07:41:35.643Z",
+  "checked": "2026-12-17T08:41:34.055Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "note": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+      "impact": "minor",
+      "start": "2026-12-17T00:13:53.387-08:00",
+      "end": null,
+      "url": "https://stspg.io/fb2xhkyzfhsx"
+    },
     {
       "service": "Twilio",
       "title": "Comms API Delivery Event Issues",
@@ -359,7 +367,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "impact": "minor",
       "start": "2026-12-14T07:34:11.907-08:00",
       "end": null,
@@ -1061,14 +1069,6 @@
       "start": "2026-12-07T06:41:14.657-08:00",
       "end": "2026-12-07T22:13:02.677-08:00",
       "url": "https://stspg.io/5jy8z2wghdkn"
-    },
-    {
-      "service": "Twilio",
-      "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
-      "impact": "minor",
-      "start": "2026-12-07T05:28:34.430-08:00",
-      "end": "2026-12-07T21:51:42.380-08:00",
-      "url": "https://stspg.io/b0jtf2vjtzkn"
     },
     {
       "service": "Claude",
