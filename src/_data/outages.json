@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-17T15:11:34.796Z",
+  "checked": "2026-12-17T15:41:34.708Z",
   "services": [
     {
       "name": "Akamai",
       "level": "minor",
-      "note": "CPS Issues for DV certificates",
+      "note": "Bot Manager Premier Telemetry Issues",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -204,7 +204,7 @@
       "title": "CPS Issues for DV certificates",
       "impact": "minor",
       "start": "2026-12-16T21:03:00.284Z",
-      "end": null,
+      "end": "2026-12-17T15:30:38.093Z",
       "url": "https://stspg.io/nfrntrxdb6ry"
     },
     {
@@ -281,10 +281,10 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "title": "Voice Call Audio Quality Degradation From Portugal to a Subset of Twilio Phone Numbers",
       "impact": "minor",
       "start": "2026-12-15T09:03:11.979-08:00",
-      "end": null,
+      "end": "2026-12-17T07:16:06.642-08:00",
       "url": "https://stspg.io/p4l802tp50rk"
     },
     {
