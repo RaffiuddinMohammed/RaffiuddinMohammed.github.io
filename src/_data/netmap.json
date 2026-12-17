@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T22:11:49.552Z",
+ "checked": "2026-12-17T22:41:43.254Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -529,8 +529,8 @@
    "region": "Africa",
    "lat": -29.61,
    "lon": 31.12,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CLT",
@@ -646,8 +646,8 @@
    "region": "Asia",
    "lat": 12.99,
    "lon": 80.17,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HRE",
@@ -1294,8 +1294,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -7.22,
    "lon": -39.27,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "HKG",
@@ -2284,8 +2284,8 @@
    "region": "Asia",
    "lat": 28.56,
    "lon": 77.1,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "XAP",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Upcoming change to post-quantum key exchange default for origin connections",
