@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T07:11:45.461Z",
+  "checked": "2026-12-18T07:41:40.072Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased HTTP Response Times",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Incorrect geo location for some Cloudflare WARP users",
+      "impact": "minor",
+      "start": "2026-12-18T07:25:49.797Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
+    },
     {
       "service": "Cloudflare",
       "title": "Increased latency and packet loss in Mumbai and New Delhi.",
@@ -1455,14 +1463,6 @@
       "start": "2026-12-01T14:43:33Z",
       "end": "2026-12-01T15:18:04Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Analytics API Increased Latency",
-      "impact": "minor",
-      "start": "2026-12-01T13:52:54.777Z",
-      "end": "2026-12-01T14:03:57.096Z",
-      "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk"
     },
     {
       "service": "Cloudflare",

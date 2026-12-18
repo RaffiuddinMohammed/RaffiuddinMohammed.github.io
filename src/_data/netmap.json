@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T07:11:46.470Z",
+ "checked": "2026-12-18T07:41:40.712Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2095,8 +2095,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 14.06,
    "lon": -87.22,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "NVT",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MNL",
