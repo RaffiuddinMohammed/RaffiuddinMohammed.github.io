@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T20:11:38.421Z",
+  "checked": "2026-12-18T20:41:41.851Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "minor",
-      "note": "Service Degradation Affecting Zoom Simulive Webinar",
+      "note": "Partially Degraded Service",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -178,7 +178,7 @@
       "title": "Service Degradation Affecting Zoom Simulive Webinar",
       "impact": "minor",
       "start": "2026-12-18T03:50:30.755-08:00",
-      "end": null,
+      "end": "2026-12-18T12:37:03.296-08:00",
       "url": "https://stspg.io/zbrxcnzrgn0k"
     },
     {
