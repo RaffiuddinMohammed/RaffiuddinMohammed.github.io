@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T06:11:41.785Z",
+ "checked": "2026-12-18T06:41:39.468Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MNL",
@@ -2167,8 +2167,8 @@
    "region": "Asia",
    "lat": 19.09,
    "lon": 72.87,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "TBS",
@@ -2284,8 +2284,8 @@
    "region": "Asia",
    "lat": 28.56,
    "lon": 77.1,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "XAP",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Updates to single sign-on for SAML configurations",
@@ -5097,6 +5097,19 @@
   }
  ],
  "history": [
+  {
+   "id": "2m7q8p369qhi",
+   "provider": "Cloudflare",
+   "codes": [
+    "BOM",
+    "DEL"
+   ],
+   "title": "Increased latency and packet loss in Mumbai and New Delhi.",
+   "impact": "minor",
+   "start": "2026-12-18T06:34:29.812Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi"
+  },
   {
    "id": "fastly-379060",
    "provider": "Fastly",
