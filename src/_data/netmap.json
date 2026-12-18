@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T23:41:45.511Z",
+ "checked": "2026-12-18T00:11:41.211Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -367,8 +367,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 4.7,
    "lon": -74.15,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DKR",
@@ -1375,8 +1375,8 @@
    "region": "Europe",
    "lat": 45.73,
    "lon": 5.09,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CAI",
@@ -1771,8 +1771,8 @@
    "region": "Europe",
    "lat": 49.01,
    "lon": 2.55,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "OMA",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -1843,8 +1843,8 @@
    "region": "Africa",
    "lat": -15.33,
    "lon": 28.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KUL",
@@ -4731,7 +4731,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 25.11,
    "lon": 56.33
   },
