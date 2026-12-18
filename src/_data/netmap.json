@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T10:11:43.808Z",
+ "checked": "2026-12-18T10:41:46.029Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1222,8 +1222,8 @@
    "region": "Europe",
    "lat": 38.78,
    "lon": -9.14,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JAX",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Updates to single sign-on for SAML configurations",
