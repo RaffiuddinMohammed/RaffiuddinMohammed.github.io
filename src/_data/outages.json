@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T10:41:45.601Z",
+  "checked": "2026-12-18T11:11:42.716Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -95,7 +94,7 @@
     {
       "name": "OpenAI",
       "level": "ok",
-      "note": "Issue creating new support requests",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -125,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "On Call Engineers are Investigating",
+      "note": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "url": "https://status.twilio.com"
     },
     {
