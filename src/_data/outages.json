@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T12:51:12.332Z",
+  "checked": "2026-12-18T13:11:37.883Z",
   "services": [
     {
       "name": "Akamai",
@@ -1704,14 +1704,6 @@
       "start": "2026-11-18T20:44:33.567Z",
       "end": "2026-11-18T23:53:54.342Z",
       "url": "https://stspg.io/mskmcg5p67tp"
-    },
-    {
-      "service": "Akamai",
-      "title": "Configuration Deployment delays",
-      "impact": "minor",
-      "start": "2026-11-18T13:08:00.277Z",
-      "end": "2026-11-18T22:37:19.094Z",
-      "url": "https://stspg.io/28z0jdht2mtx"
     }
   ],
   "tracked": [
