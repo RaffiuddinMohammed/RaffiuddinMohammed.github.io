@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T01:41:33.681Z",
+  "checked": "2026-12-18T02:11:44.090Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Log Archive Files in Console Unavailable",
+      "note": "SMS Delivery Delays from Twilio to Tigo Bolivia",
       "url": "https://status.twilio.com"
     },
     {
