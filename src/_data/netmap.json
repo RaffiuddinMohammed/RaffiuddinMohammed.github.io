@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T09:41:39.750Z",
+ "checked": "2026-12-18T10:11:43.808Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CFC",
@@ -1240,8 +1240,8 @@
    "region": "Asia",
    "lat": 38.28,
    "lon": 114.7,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JOI",
@@ -1735,8 +1735,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -22.81,
    "lon": -43.25,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KTM",
@@ -2203,8 +2203,8 @@
    "region": "North America",
    "lat": 37.36,
    "lon": -121.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SKG",
