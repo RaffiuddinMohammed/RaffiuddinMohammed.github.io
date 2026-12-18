@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-17T11:51:22.749Z",
+  "updated": "2026-12-18T11:39:55.523Z",
   "stories": [
     {
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "discuss": "https://news.ycombinator.com/item?id=50924202",
-      "points": 3354,
-      "comments": 804,
-      "domain": "annas-archive.gl"
-    },
-    {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "discuss": "https://news.ycombinator.com/item?id=50927980",
-      "points": 1711,
-      "comments": 659,
-      "domain": "news.ycombinator.com"
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "discuss": "https://news.ycombinator.com/item?id=50924121",
+      "points": 2959,
+      "comments": 602,
+      "domain": "xkcd.com"
     },
     {
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
       "discuss": "https://news.ycombinator.com/item?id=50925154",
-      "points": 1332,
-      "comments": 354,
+      "points": 1844,
+      "comments": 523,
       "domain": "ownyourphone.org"
     },
     {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "discuss": "https://news.ycombinator.com/item?id=50921547",
-      "points": 711,
-      "comments": 327,
-      "domain": "blog.google"
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "discuss": "https://news.ycombinator.com/item?id=50936183",
+      "points": 1522,
+      "comments": 423,
+      "domain": "openmedia.org"
     },
     {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "discuss": "https://news.ycombinator.com/item?id=50920909",
-      "points": 533,
-      "comments": 139,
-      "domain": "github.com"
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "discuss": "https://news.ycombinator.com/item?id=50940325",
+      "points": 1425,
+      "comments": 352,
+      "domain": "mistral.ai"
     },
     {
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "discuss": "https://news.ycombinator.com/item?id=50921804",
-      "points": 528,
-      "comments": 217,
-      "domain": "fast.ai"
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "discuss": "https://news.ycombinator.com/item?id=50936753",
+      "points": 949,
+      "comments": 553,
+      "domain": "opencode.ai"
     },
     {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "discuss": "https://news.ycombinator.com/item?id=50921788",
-      "points": 508,
-      "comments": 377,
-      "domain": "allstate.com"
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "discuss": "https://news.ycombinator.com/item?id=50936177",
+      "points": 719,
+      "comments": 289,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "discuss": "https://news.ycombinator.com/item?id=50926931",
-      "points": 495,
-      "comments": 88,
-      "domain": "windscribe.com"
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "discuss": "https://news.ycombinator.com/item?id=50930817",
+      "points": 710,
+      "comments": 258,
+      "domain": "thijs.net"
     },
     {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "discuss": "https://news.ycombinator.com/item?id=50924548",
-      "points": 492,
-      "comments": 136,
-      "domain": "dbg.re"
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "discuss": "https://news.ycombinator.com/item?id=50938868",
+      "points": 607,
+      "comments": 357,
+      "domain": "anthropic.com"
     },
     {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "discuss": "https://news.ycombinator.com/item?id=50920167",
-      "points": 485,
-      "comments": 234,
-      "domain": "apple.com"
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "discuss": "https://news.ycombinator.com/item?id=50928360",
+      "points": 507,
+      "comments": 290,
+      "domain": "seroundtable.com"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "discuss": "https://news.ycombinator.com/item?id=50939439",
+      "points": 489,
+      "comments": 241,
+      "domain": "terra.security"
     }
   ],
-  "totalPoints": 13428,
+  "totalPoints": 15411,
   "storyCount": 30
 }

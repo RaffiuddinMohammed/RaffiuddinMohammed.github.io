@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:59:45.038Z",
+  "updated": "2026-12-18T11:47:13.396Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -19215,6 +19215,542 @@
           "title": "Own Your Phone",
           "url": "https://www.ownyourphone.org/",
           "points": 1332
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "totalStories": 231,
+      "sections": [
+        {
+          "name": "UK",
+          "count": 26
+        },
+        {
+          "name": "Business",
+          "count": 21
+        },
+        {
+          "name": "Politics",
+          "count": 19
+        },
+        {
+          "name": "World",
+          "count": 17
+        },
+        {
+          "name": "Science",
+          "count": 11
+        },
+        {
+          "name": "Health",
+          "count": 11
+        },
+        {
+          "name": "Technology",
+          "count": 7
+        }
+      ],
+      "topWords": [
+        {
+          "word": "burnham",
+          "count": 30
+        },
+        {
+          "word": "plan",
+          "count": 16
+        },
+        {
+          "word": "-year",
+          "count": 10
+        },
+        {
+          "word": "health",
+          "count": 9
+        },
+        {
+          "word": "tech",
+          "count": 9
+        },
+        {
+          "word": "trump",
+          "count": 7
+        },
+        {
+          "word": "record",
+          "count": 7
+        },
+        {
+          "word": "police",
+          "count": 6
+        }
+      ],
+      "places": [
+        {
+          "name": "United Kingdom",
+          "lat": 54,
+          "lon": -2,
+          "count": 35,
+          "bySection": {
+            "UK": 8,
+            "Politics": 11,
+            "Business": 5,
+            "Technology": 1,
+            "Science": 6,
+            "Health": 4
+          },
+          "stories": [
+            {
+              "title": "British groom killed during wedding celebrations in Pakistan",
+              "link": "https://www.bbc.co.uk/news/articles/cmwy001w1v41o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T10:54:09.000Z"
+            },
+            {
+              "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+              "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T10:28:56.000Z"
+            },
+            {
+              "title": "Derek Brockway bids farewell after nearly 30 years presenting Wales' weather",
+              "link": "https://www.bbc.co.uk/news/articles/cqrmg0g40z9ko?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T06:25:11.000Z"
+            },
+            {
+              "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+              "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T06:03:26.000Z"
+            },
+            {
+              "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
+              "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T00:42:47.000Z"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "lat": 39,
+          "lon": -98,
+          "count": 7,
+          "bySection": {
+            "UK": 1,
+            "World": 1,
+            "Business": 3,
+            "Technology": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "US politicians call for transparency on criteria for vote on Irish unity",
+              "link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T11:25:09.000Z"
+            },
+            {
+              "title": "Watch: Why is the US population growing at its lowest rate in history?",
+              "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T22:41:04.000Z"
+            },
+            {
+              "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+              "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T16:30:26.000Z"
+            },
+            {
+              "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+              "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+              "section": "Technology",
+              "date": "2026-12-17T02:23:09.000Z"
+            },
+            {
+              "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+              "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T01:19:32.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Russia",
+          "lat": 60,
+          "lon": 90,
+          "count": 6,
+          "bySection": {
+            "World": 2,
+            "Politics": 4
+          },
+          "stories": [
+            {
+              "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+              "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T10:55:10.000Z"
+            },
+            {
+              "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T00:30:57.000Z"
+            },
+            {
+              "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+              "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T17:00:53.000Z"
+            },
+            {
+              "title": "Burnham in Miami: the PM's strategy with Russia",
+              "link": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-14T10:25:59.000Z"
+            },
+            {
+              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-03T18:48:17.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "lat": 49,
+          "lon": 32,
+          "count": 5,
+          "bySection": {
+            "World": 2,
+            "Politics": 3
+          },
+          "stories": [
+            {
+              "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+              "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T10:55:10.000Z"
+            },
+            {
+              "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T00:30:57.000Z"
+            },
+            {
+              "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+              "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T17:00:53.000Z"
+            },
+            {
+              "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+              "link": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T05:50:23.000Z"
+            },
+            {
+              "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+              "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+              "section": "Politics",
+              "date": "2026-12-15T00:57:29.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Ireland",
+          "lat": 53,
+          "lon": -8,
+          "count": 3,
+          "bySection": {
+            "UK": 1,
+            "Business": 1,
+            "Health": 1
+          },
+          "stories": [
+            {
+              "title": "US politicians call for transparency on criteria for vote on Irish unity",
+              "link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T11:25:09.000Z"
+            },
+            {
+              "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+              "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T00:01:02.000Z"
+            },
+            {
+              "title": "Some doctors in Northern Ireland go on strike over pay",
+              "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+              "section": "Health",
+              "date": "2026-11-20T11:11:36.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "lat": 40,
+          "lon": -4,
+          "count": 2,
+          "bySection": {
+            "World": 2
+          },
+          "stories": [
+            {
+              "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+              "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T00:34:48.000Z"
+            },
+            {
+              "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-17T22:13:02.000Z"
+            }
+          ]
+        },
+        {
+          "name": "India",
+          "lat": 22,
+          "lon": 79,
+          "count": 2,
+          "bySection": {
+            "Business": 2
+          },
+          "stories": [
+            {
+              "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+              "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T06:22:05.000Z"
+            },
+            {
+              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-11-30T00:20:52.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Mexico",
+          "lat": 23,
+          "lon": -102,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+              "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-16T21:19:43.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Peru",
+          "lat": -10,
+          "lon": -76,
+          "count": 1,
+          "bySection": {
+            "Science": 1
+          },
+          "stories": [
+            {
+              "title": "At least 13 killed by mudslide in Peruvian Andes",
+              "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+              "section": "Science",
+              "date": "2026-12-17T20:51:07.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Gaza",
+          "lat": 31.4,
+          "lon": 34.4,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+              "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T02:02:10.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Iran",
+          "lat": 32,
+          "lon": 53,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "How MI5 stopped an Iran 'assassination' plot in London",
+              "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-17T18:28:09.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Egypt",
+          "lat": 27,
+          "lon": 30,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+              "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T02:02:10.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Nigeria",
+          "lat": 9,
+          "lon": 8,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+              "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T00:17:57.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Pakistan",
+          "lat": 30,
+          "lon": 70,
+          "count": 1,
+          "bySection": {
+            "UK": 1
+          },
+          "stories": [
+            {
+              "title": "British groom killed during wedding celebrations in Pakistan",
+              "link": "https://www.bbc.co.uk/news/articles/cmwy001w1v41o?at_medium=RSS&at_campaign=rss",
+              "section": "UK",
+              "date": "2026-12-18T10:54:09.000Z"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "lat": 35,
+          "lon": 104,
+          "count": 1,
+          "bySection": {
+            "Business": 1
+          },
+          "stories": [
+            {
+              "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+              "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+              "section": "Business",
+              "date": "2026-12-17T16:30:26.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Japan",
+          "lat": 36,
+          "lon": 138,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+              "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T08:12:12.000Z"
+            }
+          ]
+        },
+        {
+          "name": "Philippines",
+          "lat": 13,
+          "lon": 122,
+          "count": 1,
+          "bySection": {
+            "World": 1
+          },
+          "stories": [
+            {
+              "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+              "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+              "section": "World",
+              "date": "2026-12-18T07:05:36.000Z"
+            }
+          ]
+        }
+      ],
+      "topHeadlines": [
+        {
+          "title": "Volunteer 'goat checkers' wanted in city park",
+          "link": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+          "section": "Science"
+        },
+        {
+          "title": "US politicians call for transparency on criteria for vote on Irish unity",
+          "link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Ursid meteor shower to light up the night sky this week",
+          "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+          "section": "Science"
+        },
+        {
+          "title": "Jade's Law to strip killers' parental rights from behind bars",
+          "link": "https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        },
+        {
+          "title": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
+          "link": "https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss",
+          "section": "UK"
+        }
+      ],
+      "hnTop": [
+        {
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338/",
+          "points": 2959
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "points": 1844
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "points": 1522
         }
       ]
     }

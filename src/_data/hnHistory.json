@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:59:45.033Z",
+  "updated": "2026-12-18T11:47:13.390Z",
   "months": [
     {
       "month": "2026-01",
@@ -226,7 +226,7 @@
         {
           "title": "Firefox is now the last major browser that still supports uBlock Origin",
           "points": 1765,
-          "comments": 718,
+          "comments": 715,
           "date": "2026-08-14",
           "url": "https://www.pcworld.com/article/3212428/firefox-is-now-the-last-major-browser-that-still-supports-ublock-origin.html",
           "discuss": "https://news.ycombinator.com/item?id=49303202"
@@ -313,7 +313,7 @@
         {
           "title": "Astra can read and write weights to improve Qwen",
           "points": 2971,
-          "comments": 900,
+          "comments": 898,
           "date": "2026-11-02",
           "url": "https://rikiyat.github.io/blog/weight-space-programming/",
           "discuss": "https://news.ycombinator.com/item?id=50341174"
@@ -325,8 +325,8 @@
       "stories": [
         {
           "title": "The end of Anna's Archive",
-          "points": 3368,
-          "comments": 814,
+          "points": 3917,
+          "comments": 1091,
           "date": "2026-12-16",
           "url": "https://annas-archive.gl/",
           "discuss": "https://news.ycombinator.com/item?id=50924202"
@@ -334,18 +334,18 @@
         {
           "title": "GitHub Sponsors took a $1k fee on a $1k donation",
           "points": 3114,
-          "comments": 897,
+          "comments": 895,
           "date": "2026-12-10",
           "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
           "discuss": "https://news.ycombinator.com/item?id=50837118"
         },
         {
-          "title": "NSA advises immediate transition to post-quantum cryptography",
-          "points": 2785,
-          "comments": 1302,
-          "date": "2026-12-02",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "discuss": "https://news.ycombinator.com/item?id=50730738"
+          "title": "Internet Friends",
+          "points": 2967,
+          "comments": 602,
+          "date": "2026-12-16",
+          "url": "https://xkcd.com/3338/",
+          "discuss": "https://news.ycombinator.com/item?id=50924121"
         }
       ]
     }
