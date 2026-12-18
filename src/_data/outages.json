@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T20:41:41.851Z",
+  "checked": "2026-12-18T21:11:40.007Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
       "impact": "minor",
       "start": "2026-12-18T19:57:15Z",
-      "end": null,
+      "end": "2026-12-18T20:47:26Z",
       "url": "https://status.openai.com"
     },
     {
@@ -816,15 +816,6 @@
       "start": "2026-12-10T14:57:27.599Z",
       "end": "2026-12-11T01:06:19.875Z",
       "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
-    },
-    {
-      "service": "Fastly",
-      "title": "Bangkok (BKK), Singapore (SIN) with Possible Impact",
-      "impact": "minor",
-      "start": "2026-12-10T13:43:00.000Z",
-      "end": "2026-12-10T13:43:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/379034"
     },
     {
       "service": "Cloudflare",
@@ -1703,14 +1694,6 @@
       "start": "2026-11-19T04:37:54.324Z",
       "end": "2026-11-19T18:04:36.598Z",
       "url": "https://stspg.io/bnb8ltd5ct7l"
-    },
-    {
-      "service": "Vercel",
-      "title": "Delays in observability data",
-      "impact": "major",
-      "start": "2026-11-18T20:44:33.567Z",
-      "end": "2026-11-18T23:53:54.342Z",
-      "url": "https://stspg.io/mskmcg5p67tp"
     }
   ],
   "tracked": [
