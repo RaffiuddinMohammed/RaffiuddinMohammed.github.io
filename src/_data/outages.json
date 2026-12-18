@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T15:41:38.779Z",
+  "checked": "2026-12-18T16:11:41.633Z",
   "services": [
     {
       "name": "Akamai",
@@ -22,7 +22,7 @@
     {
       "name": "Claude",
       "level": "ok",
-      "note": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "note": "All Systems Operational",
       "url": "https://status.claude.com"
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "name": "Dropbox",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Dropbox Chat is not working as expected for some users",
       "url": "https://status.dropbox.com"
     },
     {
@@ -142,11 +142,19 @@
   ],
   "incidents": [
     {
+      "service": "Dropbox",
+      "title": "Dropbox Chat is not working as expected for some users",
+      "impact": "minor",
+      "start": "2026-12-18T15:52:58.777Z",
+      "end": null,
+      "url": "https://stspg.io/cwqhlcdx6zyx"
+    },
+    {
       "service": "Claude",
       "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
       "impact": "major",
       "start": "2026-12-18T15:27:46.148Z",
-      "end": null,
+      "end": "2026-12-18T15:59:24.811Z",
       "url": "https://stspg.io/k6r9sjm5jcsg"
     },
     {

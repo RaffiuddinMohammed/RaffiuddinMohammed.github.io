@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T15:41:40.151Z",
+ "checked": "2026-12-18T16:11:42.388Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -772,8 +772,8 @@
    "region": "Africa",
    "lat": -1.97,
    "lon": 30.14,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CGP",
@@ -1843,8 +1843,8 @@
    "region": "Africa",
    "lat": -15.33,
    "lon": 28.45,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KUL",
@@ -2986,8 +2986,8 @@
    "region": "Asia",
    "lat": 20.25,
    "lon": 85.81,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LYA",
