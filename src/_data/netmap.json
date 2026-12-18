@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T06:41:39.468Z",
+ "checked": "2026-12-18T07:11:46.470Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -358,8 +358,8 @@
    "region": "North America",
    "lat": 42.36,
    "lon": -71.01,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BOG",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CFC",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -2167,8 +2167,8 @@
    "region": "Asia",
    "lat": 19.09,
    "lon": 72.87,
-   "level": "minor",
-   "word": "Degraded"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TBS",
@@ -2284,8 +2284,8 @@
    "region": "Asia",
    "lat": 28.56,
    "lon": 77.1,
-   "level": "minor",
-   "word": "Degraded"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "XAP",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Updates to single sign-on for SAML configurations",
@@ -5107,7 +5107,7 @@
    "title": "Increased latency and packet loss in Mumbai and New Delhi.",
    "impact": "minor",
    "start": "2026-12-18T06:34:29.812Z",
-   "end": null,
+   "end": "2026-12-18T06:54:39.336Z",
    "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi"
   },
   {
