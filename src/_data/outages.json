@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T17:12:06.821Z",
+  "checked": "2026-12-18T17:41:56.709Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -243,7 +242,7 @@
       "title": "Increased HTTP Response Times",
       "impact": "minor",
       "start": "2026-12-17T17:15:05.364Z",
-      "end": null,
+      "end": "2026-12-18T17:12:41.781Z",
       "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5"
     },
     {
@@ -882,15 +881,6 @@
       "start": "2026-12-09T22:24:09.253-08:00",
       "end": "2026-12-10T05:26:02.728-08:00",
       "url": "https://stspg.io/2z6mq6d5s8g5"
-    },
-    {
-      "service": "Fastly",
-      "title": "Elevated Errors & Latency for Bogota (BOG)",
-      "impact": "minor",
-      "start": "2026-12-10T01:20:00.000Z",
-      "end": "2026-12-10T01:20:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/379030"
     },
     {
       "service": "Cloudflare",
