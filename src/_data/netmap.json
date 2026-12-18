@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T04:11:42.055Z",
+ "checked": "2026-12-18T04:41:44.462Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -304,8 +304,8 @@
    "region": "North America",
    "lat": 30.2,
    "lon": -97.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BEY",
@@ -439,8 +439,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -15.87,
    "lon": -47.92,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "EZE",
@@ -547,8 +547,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -26.79,
    "lon": -50.94,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "EBL",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
