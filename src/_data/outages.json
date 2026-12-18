@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T14:41:41.263Z",
+  "checked": "2026-12-18T15:41:38.779Z",
   "services": [
     {
       "name": "Akamai",
@@ -22,7 +22,7 @@
     {
       "name": "Claude",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
       "url": "https://status.claude.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Claude",
+      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "impact": "major",
+      "start": "2026-12-18T15:27:46.148Z",
+      "end": null,
+      "url": "https://stspg.io/k6r9sjm5jcsg"
+    },
     {
       "service": "Zoom",
       "title": "Service Degradation Affecting Zoom Simulive Webinar",
