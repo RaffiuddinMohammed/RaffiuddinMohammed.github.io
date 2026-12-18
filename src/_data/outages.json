@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T05:11:37.318Z",
+  "checked": "2026-12-18T05:41:42.168Z",
   "services": [
     {
       "name": "Akamai",
@@ -202,7 +202,7 @@
       "title": "Network Performance Issues in Asia Pacific",
       "impact": "minor",
       "start": "2026-12-17T12:29:27.673Z",
-      "end": null,
+      "end": "2026-12-18T05:26:09.582Z",
       "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
     },
     {
