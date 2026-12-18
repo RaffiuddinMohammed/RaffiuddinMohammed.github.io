@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T16:41:41.016Z",
+ "checked": "2026-12-18T17:12:14.261Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -772,8 +772,8 @@
    "region": "Africa",
    "lat": -1.97,
    "lon": 30.14,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CGP",
@@ -5046,7 +5046,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Updates to single sign-on for SAML configurations",

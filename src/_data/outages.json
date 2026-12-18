@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T16:41:40.378Z",
+  "checked": "2026-12-18T17:12:06.821Z",
   "services": [
     {
       "name": "Akamai",
@@ -51,15 +51,16 @@
     },
     {
       "name": "Dropbox",
-      "level": "minor",
-      "note": "Dropbox Chat is not working as expected for some users",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.dropbox.com"
     },
     {
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "All services operational",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -154,7 +155,7 @@
       "title": "Dropbox Chat is not working as expected for some users",
       "impact": "minor",
       "start": "2026-12-18T15:52:58.777Z",
-      "end": null,
+      "end": "2026-12-18T16:48:24.912Z",
       "url": "https://stspg.io/cwqhlcdx6zyx"
     },
     {
