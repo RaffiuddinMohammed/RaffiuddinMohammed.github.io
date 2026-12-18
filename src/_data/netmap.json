@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T00:42:05.413Z",
+ "checked": "2026-12-18T01:12:06.011Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BLR",
@@ -457,8 +457,8 @@
    "region": "Europe",
    "lat": 44.57,
    "lon": 26.1,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DXB",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -2068,8 +2068,8 @@
    "region": "Europe",
    "lat": 59.65,
    "lon": 17.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SLC",
@@ -5048,6 +5048,14 @@
  ],
  "fastlyStale": false,
  "fastlyNotices": [
+  {
+   "title": "Updates to single sign-on for SAML configurations",
+   "kind": "Notice",
+   "when": "2026-12-18T01:10:00.000Z",
+   "upcoming": false,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/379065"
+  },
   {
    "title": "Upcoming change to post-quantum key exchange default for origin connections",
    "kind": "Notice",

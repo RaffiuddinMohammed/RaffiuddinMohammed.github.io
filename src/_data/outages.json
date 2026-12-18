@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T00:42:04.535Z",
+  "checked": "2026-12-18T01:12:04.815Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,11 +136,19 @@
     {
       "name": "Zoom",
       "level": "minor",
-      "note": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+      "note": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
+      "impact": "minor",
+      "start": "2026-12-17T16:48:25.617-08:00",
+      "end": null,
+      "url": "https://stspg.io/vj2qm6rfhj96"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Tigo Bolivia",
