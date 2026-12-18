@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T02:11:44.090Z",
+  "checked": "2026-12-18T02:41:55.072Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tigo Bolivia",
+      "note": "Voice Log Archive Errors in Console",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "Voice Log Archive Files in Console Unavailable",
+      "title": "Voice Log Archive Errors in Console",
       "impact": "minor",
       "start": "2026-12-17T17:36:33.707-08:00",
       "end": null,
@@ -170,7 +170,7 @@
       "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
       "impact": "minor",
       "start": "2026-12-17T13:49:55.710-08:00",
-      "end": null,
+      "end": "2026-12-17T18:24:14.097-08:00",
       "url": "https://stspg.io/9xfjnrc1y70d"
     },
     {
