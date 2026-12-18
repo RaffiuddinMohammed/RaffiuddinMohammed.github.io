@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T01:12:04.815Z",
+  "checked": "2026-12-18T01:41:33.681Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "note": "Voice Log Archive Files in Console Unavailable",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Voice Log Archive Files in Console Unavailable",
+      "impact": "minor",
+      "start": "2026-12-17T17:36:33.707-08:00",
+      "end": null,
+      "url": "https://stspg.io/7q3s6tbytb3j"
+    },
     {
       "service": "Zoom",
       "title": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
@@ -981,14 +989,6 @@
       "end": "2026-12-17T19:41:37.804Z"
     },
     {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia",
-      "impact": "minor",
-      "start": "2026-12-08T11:43:04.998-08:00",
-      "end": "2026-12-08T14:34:27.822-08:00",
-      "url": "https://stspg.io/mbqytgtd9w2p"
-    },
-    {
       "service": "Microsoft 365",
       "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
       "impact": "minor",
@@ -1728,14 +1728,6 @@
       "start": "2026-11-18T09:00:12.808Z",
       "end": "2026-11-18T09:34:15.883Z",
       "url": "https://stspg.io/3sbmvyy2ctyx"
-    },
-    {
-      "service": "Claude",
-      "title": "Elevated errors affecting the Google Docs connector",
-      "impact": "minor",
-      "start": "2026-11-18T01:13:15.170Z",
-      "end": "2026-11-18T01:44:40.779Z",
-      "url": "https://stspg.io/qz7tfhb7sl68"
     }
   ],
   "tracked": [
