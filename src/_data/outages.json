@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T18:11:41.762Z",
+  "checked": "2026-12-18T18:41:41.886Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "minor",
-      "note": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -143,10 +143,10 @@
   "incidents": [
     {
       "service": "OpenAI",
-      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
       "impact": "minor",
       "start": "2026-12-18T16:21:52Z",
-      "end": null,
+      "end": "2026-12-18T18:29:14Z",
       "url": "https://status.openai.com"
     },
     {
