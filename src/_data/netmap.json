@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T04:41:44.462Z",
+ "checked": "2026-12-18T05:11:39.705Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -304,8 +304,8 @@
    "region": "North America",
    "lat": 30.2,
    "lon": -97.66,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BEY",
@@ -529,8 +529,8 @@
    "region": "Africa",
    "lat": -29.61,
    "lon": 31.12,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CLT",
@@ -538,8 +538,8 @@
    "region": "North America",
    "lat": 35.21,
    "lon": -80.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CFC",
@@ -547,8 +547,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -26.79,
    "lon": -50.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "EBL",
@@ -1294,8 +1294,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -7.22,
    "lon": -39.27,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HKG",
@@ -1852,8 +1852,8 @@
    "region": "Asia",
    "lat": 2.75,
    "lon": 101.71,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PHX",
@@ -1969,8 +1969,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.43,
    "lon": -46.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "QRO",
@@ -2068,8 +2068,8 @@
    "region": "Europe",
    "lat": 59.65,
    "lon": 17.93,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SLC",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T04:41:43.919Z",
+  "checked": "2026-12-18T05:11:37.318Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "minor",
-      "note": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+      "note": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
       "url": "https://www.zoomstatus.com"
     }
   ],
