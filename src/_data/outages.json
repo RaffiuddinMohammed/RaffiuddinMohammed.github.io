@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T08:11:42.941Z",
+  "checked": "2026-12-18T09:11:42.451Z",
   "services": [
     {
       "name": "Akamai",
@@ -1712,14 +1712,6 @@
       "start": "2026-11-18T13:08:00.277Z",
       "end": "2026-11-18T22:37:19.094Z",
       "url": "https://stspg.io/28z0jdht2mtx"
-    },
-    {
-      "service": "GitHub",
-      "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
-      "impact": "minor",
-      "start": "2026-11-18T09:00:12.808Z",
-      "end": "2026-11-18T09:34:15.883Z",
-      "url": "https://stspg.io/3sbmvyy2ctyx"
     }
   ],
   "tracked": [
