@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T09:41:41.278Z",
+  "checked": "2026-12-19T10:11:39.021Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
+      "note": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
       "url": "https://status.twilio.com"
     },
     {
