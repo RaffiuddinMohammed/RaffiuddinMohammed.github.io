@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-19T06:58:33.175Z",
+  "checked": "2026-12-19T07:11:40.830Z",
   "services": [
     {
       "name": "Akamai",
-      "level": "minor",
+      "level": "ok",
       "note": "Issues with Application Load Balancer (ALB) configuration activations",
       "url": "https://www.akamaistatus.com"
     },
