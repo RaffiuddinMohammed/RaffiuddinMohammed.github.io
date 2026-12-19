@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-19T05:41:48.417Z",
+  "checked": "2026-12-19T06:11:41.645Z",
   "services": [
     {
       "name": "Akamai",
-      "level": "ok",
-      "note": "Edge Delivery Issues",
+      "level": "minor",
+      "note": "Issues with Application Load Balancer (ALB) configuration activations",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -136,11 +136,19 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Service Under Maintenance",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Akamai",
+      "title": "Issues with Application Load Balancer (ALB) configuration activations",
+      "impact": "minor",
+      "start": "2026-12-19T05:57:36.690Z",
+      "end": null,
+      "url": "https://stspg.io/zd7jrvxscrwq"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
@@ -154,7 +162,7 @@
       "title": "SMS Delivery Delays from Twilio to Freedom Canada",
       "impact": "minor",
       "start": "2026-12-18T20:53:57.787-08:00",
-      "end": null,
+      "end": "2026-12-18T21:46:42.627-08:00",
       "url": "https://stspg.io/85xf77pxm995"
     },
     {

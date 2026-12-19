@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T05:41:49.101Z",
+ "checked": "2026-12-19T06:11:44.325Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -3432,11 +3432,17 @@
  ],
  "awsStale": false,
  "akamai": {
-  "level": "ok",
-  "note": "All Systems Operational",
+  "level": "minor",
+  "note": "Partially Degraded Service",
   "url": "https://www.akamaistatus.com",
   "total": 46,
-  "issues": []
+  "issues": [
+   {
+    "name": "Cloudlets",
+    "level": "minor",
+    "word": "Degraded"
+   }
+  ]
  },
  "fastly": [
   {
