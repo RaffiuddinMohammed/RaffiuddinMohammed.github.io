@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T18:11:39.721Z",
+ "checked": "2026-12-19T19:11:40.653Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1087,8 +1087,8 @@
    "region": "Europe",
    "lat": 41.27,
    "lon": 28.73,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GUA",
@@ -1978,8 +1978,8 @@
    "region": "North America",
    "lat": 20.62,
    "lon": -100.19,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MLA",
