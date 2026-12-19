@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T05:11:37.861Z",
+  "checked": "2026-12-19T05:41:48.417Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Freedom Canada",
+      "note": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
+      "impact": "minor",
+      "start": "2026-12-18T21:39:49.059-08:00",
+      "end": null,
+      "url": "https://stspg.io/5lmhy3mscgr3"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Freedom Canada",
@@ -992,14 +1000,6 @@
       "start": "2026-12-09T14:03:26.250Z",
       "end": "2026-12-09T13:51:00.000Z",
       "url": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5"
-    },
-    {
-      "service": "Twilio",
-      "title": "Legacy Marketing Campaigns Contact Visibility Issues",
-      "impact": "minor",
-      "start": "2026-12-09T00:27:42.540-08:00",
-      "end": "2026-12-09T18:48:26.516-08:00",
-      "url": "https://stspg.io/q6qh9b976x3y"
     },
     {
       "service": "Claude",
