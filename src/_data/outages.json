@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T17:11:59.923Z",
+  "checked": "2026-12-19T18:11:38.798Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Some users unable to sign in with Apple on the Claude iOS app",
       "url": "https://status.claude.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Claude",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "impact": "minor",
+      "start": "2026-12-19T17:55:43.013Z",
+      "end": null,
+      "url": "https://stspg.io/l42xrw8rf59h"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
