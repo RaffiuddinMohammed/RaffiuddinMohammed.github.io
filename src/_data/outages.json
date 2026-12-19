@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T16:41:39.732Z",
+  "checked": "2026-12-19T17:11:59.923Z",
   "services": [
     {
       "name": "Akamai",
@@ -1678,14 +1678,6 @@
       "start": "2026-11-20T03:20:17.463Z",
       "end": "2026-11-23T10:01:37.124Z",
       "url": "https://stspg.io/h7t3df7yqy78"
-    },
-    {
-      "service": "GitHub",
-      "title": "Disruption with some GitHub services",
-      "impact": "minor",
-      "start": "2026-11-19T17:06:26.807Z",
-      "end": "2026-11-19T18:17:42.581Z",
-      "url": "https://stspg.io/pvjz2g01trc7"
     }
   ],
   "tracked": [
