@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T03:41:40.944Z",
+  "checked": "2026-12-19T04:11:52.216Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Insights Events and Metrics Issues in US East, Ireland, and Australia",
+      "note": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -135,12 +135,20 @@
     },
     {
       "name": "Zoom",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Service Degradation Affecting Zoom Contact Center Chat Messages",
       "url": "https://www.zoomstatus.com"
     }
   ],
   "incidents": [
+    {
+      "service": "Zoom",
+      "title": "Service Degradation Affecting Zoom Contact Center Chat Messages",
+      "impact": "minor",
+      "start": "2026-12-18T19:43:02.846-08:00",
+      "end": null,
+      "url": "https://stspg.io/q1tnngyfdf50"
+    },
     {
       "service": "OpenAI",
       "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
