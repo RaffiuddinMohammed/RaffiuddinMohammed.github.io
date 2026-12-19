@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T06:41:38.179Z",
+  "checked": "2026-12-19T06:58:33.175Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
+      "note": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+      "impact": "minor",
+      "start": "2026-12-18T22:42:19.554-08:00",
+      "end": null,
+      "url": "https://stspg.io/ptnjcr3jkzml"
+    },
     {
       "service": "Akamai",
       "title": "Issues with Application Load Balancer (ALB) configuration activations",
@@ -1066,14 +1074,6 @@
       "start": "2026-12-08T17:20:54.240Z",
       "end": "2026-12-08T17:57:24.055Z",
       "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
-      "impact": "minor",
-      "start": "2026-12-08T05:49:06.047-08:00",
-      "end": "2026-12-09T19:57:12.640-08:00",
-      "url": "https://stspg.io/qzrgmlrfn8fr"
     },
     {
       "service": "Cloudflare",
