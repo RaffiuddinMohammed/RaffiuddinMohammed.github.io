@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T01:41:38.635Z",
+ "checked": "2026-12-19T02:41:40.926Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1726,8 +1726,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -21.13,
    "lon": -47.77,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "GIG",
