@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T19:11:40.017Z",
+  "checked": "2026-12-19T19:41:40.184Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Incorrect geo location for some Cloudflare WARP users",
+      "note": "Network Performance Issues in São Paulo, Brazil",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Performance Issues in São Paulo, Brazil",
+      "impact": "minor",
+      "start": "2026-12-19T19:35:20.034Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
+    },
     {
       "service": "Claude",
       "title": "Some users unable to sign in with Apple on the Claude iOS app",
@@ -1485,14 +1493,6 @@
       "start": "2026-12-01T18:08:38Z",
       "end": "2026-12-01T19:03:57Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network Performance Issues in Eastern North America",
-      "impact": "minor",
-      "start": "2026-12-01T17:03:23.795Z",
-      "end": "2026-12-01T17:56:15.818Z",
-      "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv"
     },
     {
       "service": "GitHub",
