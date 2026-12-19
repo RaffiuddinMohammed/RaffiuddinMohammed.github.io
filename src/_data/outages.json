@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T08:41:41.142Z",
+  "checked": "2026-12-19T09:11:39.380Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+      "note": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
       "url": "https://status.twilio.com"
     },
     {
@@ -1686,14 +1686,6 @@
       "start": "2026-11-19T15:56:02.730Z",
       "end": "2026-11-19T16:37:00.866Z",
       "url": "https://stspg.io/vv0kzmyd9wqs"
-    },
-    {
-      "service": "Claude",
-      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-      "impact": "major",
-      "start": "2026-11-19T09:10:24.815Z",
-      "end": "2026-11-19T09:33:18.884Z",
-      "url": "https://stspg.io/nlb5fptv28h5"
     }
   ],
   "tracked": [
