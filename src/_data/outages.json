@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T15:41:37.144Z",
+  "checked": "2026-12-19T16:11:40.747Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "PagerDuty Alert Delivery Delays",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "PagerDuty Alert Delivery Delays",
       "impact": "minor",
       "start": "2026-12-19T14:46:32.464Z",
-      "end": null,
+      "end": "2026-12-19T15:48:18.459Z",
       "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij"
     },
     {
@@ -1686,14 +1686,6 @@
       "start": "2026-11-19T17:06:26.807Z",
       "end": "2026-11-19T18:17:42.581Z",
       "url": "https://stspg.io/pvjz2g01trc7"
-    },
-    {
-      "service": "GitHub",
-      "title": "Degraded availability for GPT-6 Luna in Copilot",
-      "impact": "minor",
-      "start": "2026-11-19T15:56:02.730Z",
-      "end": "2026-11-19T16:37:00.866Z",
-      "url": "https://stspg.io/vv0kzmyd9wqs"
     }
   ],
   "tracked": [
