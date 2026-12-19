@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T11:13:15.224Z",
+  "checked": "2026-12-19T11:41:49.969Z",
   "services": [
     {
       "name": "Akamai",
@@ -45,8 +45,8 @@
     },
     {
       "name": "Docker",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "major",
+      "note": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "url": "https://www.dockerstatus.com"
     },
     {
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -142,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Docker",
+      "title": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
+      "impact": "major",
+      "start": "2026-12-19T11:31:24Z",
+      "end": null,
+      "url": "https://www.dockerstatus.com"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
