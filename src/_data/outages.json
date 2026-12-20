@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T15:41:47.527Z",
+  "checked": "2026-12-20T16:08:12.229Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Network Performance Issues in São Paulo, Brazil",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -162,7 +162,7 @@
       "title": "Network Performance Issues in São Paulo, Brazil",
       "impact": "minor",
       "start": "2026-12-19T19:35:20.034Z",
-      "end": null,
+      "end": "2026-12-20T15:53:47.100Z",
       "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
     },
     {
