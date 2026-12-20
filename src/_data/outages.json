@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T07:11:40.012Z",
+  "checked": "2026-12-20T07:41:39.396Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "note": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "url": "https://status.twilio.com"
     },
     {
