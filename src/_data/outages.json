@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T19:41:43.259Z",
+  "checked": "2026-12-20T21:11:38.172Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,13 +124,13 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
+      "note": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "url": "https://status.twilio.com"
     },
     {
       "name": "Vercel",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Elevated CDN request and function errors",
       "url": "https://www.vercel-status.com"
     },
     {
@@ -142,11 +142,19 @@
   ],
   "incidents": [
     {
+      "service": "Vercel",
+      "title": "Elevated CDN request and function errors",
+      "impact": "major",
+      "start": "2026-12-20T20:19:12.102Z",
+      "end": null,
+      "url": "https://stspg.io/hpyv3rdptmv5"
+    },
+    {
       "service": "Twilio",
       "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
       "impact": "minor",
       "start": "2026-12-20T04:56:40.169-08:00",
-      "end": null,
+      "end": "2026-12-20T13:06:44.733-08:00",
       "url": "https://stspg.io/dtjq2t9z2y02"
     },
     {
