@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T06:41:44.230Z",
+ "checked": "2026-12-20T07:11:40.786Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1330,8 +1330,8 @@
    "region": "North America",
    "lat": 17.94,
    "lon": -76.79,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "FIH",
@@ -1879,8 +1879,8 @@
    "region": "North America",
    "lat": 18.43,
    "lon": -69.67,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ADD",
