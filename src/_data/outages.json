@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T03:11:58.159Z",
+  "checked": "2026-12-20T03:41:37.682Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -1679,14 +1678,6 @@
       "start": "2026-11-20T19:28:42.886Z",
       "end": "2026-11-20T20:13:28.038Z",
       "url": "https://stspg.io/njzlzrzr1yyh"
-    },
-    {
-      "service": "Akamai",
-      "title": "Reporting Issues",
-      "impact": "minor",
-      "start": "2026-11-20T03:20:17.463Z",
-      "end": "2026-11-23T10:01:37.124Z",
-      "url": "https://stspg.io/h7t3df7yqy78"
     }
   ],
   "tracked": [
