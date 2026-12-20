@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T03:41:37.682Z",
+  "checked": "2026-12-20T04:11:40.291Z",
   "services": [
     {
       "name": "Akamai",
@@ -93,8 +93,8 @@
     },
     {
       "name": "OpenAI",
-      "level": "major",
-      "note": "Elevated errors and latency across several APIs",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.openai.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Elevated errors and latency across several APIs",
       "impact": "major",
       "start": "2026-12-20T01:03:17Z",
-      "end": null,
+      "end": "2026-12-20T03:45:50Z",
       "url": "https://status.openai.com"
     },
     {
