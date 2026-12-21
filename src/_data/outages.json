@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T14:11:39.630Z",
+  "checked": "2026-12-21T14:41:38.308Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Incorrect geo location for some Cloudflare WARP users",
+      "note": "Increased HTTP Errors in Amsterdam",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Increased HTTP Errors in Amsterdam",
+      "impact": "minor",
+      "start": "2026-12-21T14:27:17.124Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve"
+    },
     {
       "service": "Vercel",
       "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
@@ -1493,14 +1501,6 @@
       "start": "2026-12-01T21:27:08.743Z",
       "end": "2026-12-01T23:12:41.163Z",
       "url": "https://stspg.io/y5qt5d0rtsxh"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Workers API Availabiity",
-      "impact": "minor",
-      "start": "2026-12-01T20:20:01.712Z",
-      "end": "2026-12-01T20:29:18.389Z",
-      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy"
     },
     {
       "service": "Zoom",

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T14:11:47.220Z",
+ "checked": "2026-12-21T14:41:39.099Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1816,8 +1816,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -33.39,
    "lon": -70.79,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KEF",
@@ -5109,6 +5109,18 @@
   }
  ],
  "history": [
+  {
+   "id": "afbqfnpw4xve",
+   "provider": "Cloudflare",
+   "codes": [
+    "AMS"
+   ],
+   "title": "Increased HTTP Errors in Amsterdam",
+   "impact": "minor",
+   "start": "2026-12-21T14:27:17.125Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve"
+  },
   {
    "id": "1se6byabmz0c",
    "provider": "Cloudflare",
