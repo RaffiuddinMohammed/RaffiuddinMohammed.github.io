@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T20:41:43.235Z",
+ "checked": "2026-12-21T21:11:45.083Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "FLN",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MNL",
@@ -5078,6 +5078,16 @@
     "MXP"
    ],
    "url": "https://www.fastlystatus.com/incident/378915"
+  },
+  {
+   "title": "Data Center Capacity Expansion for Milan (BGY)",
+   "kind": "Maintenance",
+   "when": "2026-12-23T02:00:00.000Z",
+   "upcoming": true,
+   "codes": [
+    "BGY"
+   ],
+   "url": "https://www.fastlystatus.com/incident/379074"
   },
   {
    "title": "Data Center Capacity Expansion for Munich (MUC)",

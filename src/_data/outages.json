@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T20:41:42.619Z",
+  "checked": "2026-12-21T21:11:42.375Z",
   "services": [
     {
       "name": "Akamai",
@@ -935,15 +935,6 @@
       "start": "2026-12-10T11:28:35.034-08:00",
       "end": "2026-12-10T14:49:06.471-08:00",
       "url": "https://stspg.io/4md3jz0ydz48"
-    },
-    {
-      "service": "Fastly",
-      "title": "Impacted Performance in Amsterdam (AMS), Frankfurt (FRA), London (LCY), London (LHR), Munich (MUC), Rome (FCO), Hong Kong (HKG), Tokyo (NRT), Paris (PAR), Amsterdam (RTM), Berlin (BER), Dusseldorf (DUS)",
-      "impact": "minor",
-      "start": "2026-12-10T19:12:00.000Z",
-      "end": "2026-12-10T19:12:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/379037"
     },
     {
       "service": "GitHub",
