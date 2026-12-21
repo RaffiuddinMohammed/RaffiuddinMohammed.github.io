@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T15:11:41.970Z",
+  "checked": "2026-12-21T15:41:39.187Z",
   "services": [
     {
       "name": "Akamai",
@@ -178,7 +178,7 @@
       "title": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
       "impact": "minor",
       "start": "2026-12-21T03:52:29.811-08:00",
-      "end": null,
+      "end": "2026-12-21T07:22:55.434-08:00",
       "url": "https://stspg.io/d35vcrpqdpgf"
     },
     {
@@ -186,7 +186,7 @@
       "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
       "impact": "minor",
       "start": "2026-12-21T03:18:51.876-08:00",
-      "end": null,
+      "end": "2026-12-21T07:17:18.671-08:00",
       "url": "https://stspg.io/d0yqhhtl965q"
     },
     {
