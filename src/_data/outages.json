@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T11:41:39.407Z",
+  "checked": "2026-12-21T12:11:41.586Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
+      "note": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,6 +143,14 @@
   "incidents": [
     {
       "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
+      "impact": "minor",
+      "start": "2026-12-21T03:52:29.811-08:00",
+      "end": null,
+      "url": "https://stspg.io/d35vcrpqdpgf"
+    },
+    {
+      "service": "Twilio",
       "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
       "impact": "minor",
       "start": "2026-12-21T03:18:51.876-08:00",
@@ -154,7 +162,7 @@
       "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
       "impact": "minor",
       "start": "2026-12-20T18:09:38.530-08:00",
-      "end": null,
+      "end": "2026-12-21T04:03:26.104-08:00",
       "url": "https://stspg.io/jhtxcb45g1zs"
     },
     {
@@ -968,14 +976,6 @@
       "start": "2026-12-10T09:21:41.546Z",
       "end": "2026-12-10T15:57:16.283Z",
       "url": "https://stspg.io/yzqznjf8kv5b"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
-      "impact": "minor",
-      "start": "2026-12-09T23:24:47.792-08:00",
-      "end": "2026-12-10T05:31:33.014-08:00",
-      "url": "https://stspg.io/lt3cqspz53w4"
     },
     {
       "service": "Twilio",
