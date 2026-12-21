@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T16:11:38.453Z",
+  "checked": "2026-12-21T16:41:41.642Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Claude",
-      "level": "minor",
+      "level": "ok",
       "note": "Some users unable to sign in with Apple on the Claude iOS app",
       "url": "https://status.claude.com"
     },
@@ -234,7 +234,7 @@
       "title": "Some users unable to sign in with Apple on the Claude iOS app",
       "impact": "minor",
       "start": "2026-12-19T17:55:43.013Z",
-      "end": null,
+      "end": "2026-12-21T16:37:47.783Z",
       "url": "https://stspg.io/l42xrw8rf59h"
     },
     {

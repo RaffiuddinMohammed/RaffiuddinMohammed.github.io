@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T16:11:39.073Z",
+ "checked": "2026-12-21T16:41:42.602Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -430,8 +430,8 @@
    "region": "Africa",
    "lat": -6.87,
    "lon": 39.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BSB",
@@ -1177,8 +1177,8 @@
    "region": "Europe",
    "lat": 38.29,
    "lon": 27.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KBP",
@@ -2635,8 +2635,8 @@
    "region": "Middle East",
    "lat": 40.15,
    "lon": 44.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "JOG",
@@ -2896,8 +2896,8 @@
    "region": "Europe",
    "lat": 50.25,
    "lon": 57.2,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "TEN",
@@ -3031,8 +3031,8 @@
    "region": "Asia",
    "lat": 51.03,
    "lon": 71.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "BDQ",
@@ -3094,8 +3094,8 @@
    "region": "Asia",
    "lat": 26.82,
    "lon": 75.81,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "WUH",
