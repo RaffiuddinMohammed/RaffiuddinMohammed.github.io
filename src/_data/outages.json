@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T13:39:29.862Z",
+  "checked": "2026-12-21T14:11:39.630Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,13 +124,13 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
+      "note": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
       "url": "https://status.twilio.com"
     },
     {
       "name": "Vercel",
       "level": "ok",
-      "note": "Elevated latency and errors in the Blob API in Washington (iad1)",
+      "note": "All Systems Operational",
       "url": "https://www.vercel-status.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
       "impact": "minor",
       "start": "2026-12-21T13:38:05.466Z",
-      "end": null,
+      "end": "2026-12-21T13:52:16.683Z",
       "url": "https://stspg.io/dgfx36qnw3x5"
     },
     {
