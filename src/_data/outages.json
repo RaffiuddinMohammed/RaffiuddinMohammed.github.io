@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T03:39:51.100Z",
+  "checked": "2026-12-21T04:41:39.421Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Service Degradation Affecting Zoom Canvas in US Region",
       "url": "https://www.zoomstatus.com"
     }
   ],
