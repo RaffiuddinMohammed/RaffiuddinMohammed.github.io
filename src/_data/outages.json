@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T16:41:41.642Z",
+  "checked": "2026-12-21T17:11:41.802Z",
   "services": [
     {
       "name": "Akamai",
@@ -22,7 +22,7 @@
     {
       "name": "Claude",
       "level": "ok",
-      "note": "Some users unable to sign in with Apple on the Claude iOS app",
+      "note": "All Systems Operational",
       "url": "https://status.claude.com"
     },
     {

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T16:41:42.602Z",
+ "checked": "2026-12-21T17:11:42.742Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1177,8 +1177,8 @@
    "region": "Europe",
    "lat": 38.29,
    "lon": 27.16,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KBP",
@@ -2896,8 +2896,8 @@
    "region": "Europe",
    "lat": 50.25,
    "lon": 57.2,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TEN",
