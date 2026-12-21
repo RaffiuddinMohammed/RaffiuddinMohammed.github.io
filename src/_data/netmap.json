@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T17:41:38.890Z",
+ "checked": "2026-12-21T18:41:38.699Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -430,8 +430,8 @@
    "region": "Africa",
    "lat": -6.87,
    "lon": 39.21,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BSB",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MSP",
@@ -5118,7 +5118,7 @@
    "title": "Increased HTTP Errors in Amsterdam",
    "impact": "minor",
    "start": "2026-12-21T14:27:17.125Z",
-   "end": null,
+   "end": "2026-12-21T18:22:07.795Z",
    "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T17:41:38.396Z",
+  "checked": "2026-12-21T18:41:37.948Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased HTTP Errors in Amsterdam",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -142,6 +142,14 @@
   ],
   "incidents": [
     {
+      "service": "Cloudflare",
+      "title": "Elevated R2 error rates in Europe",
+      "impact": "minor",
+      "start": "2026-12-21T18:12:24.758Z",
+      "end": "2026-12-19T19:01:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m"
+    },
+    {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
       "impact": "minor",
@@ -154,7 +162,7 @@
       "title": "Increased HTTP Errors in Amsterdam",
       "impact": "minor",
       "start": "2026-12-21T14:27:17.124Z",
-      "end": null,
+      "end": "2026-12-21T18:22:07.795Z",
       "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve"
     },
     {
@@ -201,7 +209,7 @@
       "service": "Vercel",
       "title": "Elevated CDN request and function errors",
       "impact": "major",
-      "start": "2026-12-20T20:19:12.102Z",
+      "start": "2026-12-20T20:19:12.000Z",
       "end": "2026-12-20T23:29:23.724Z",
       "url": "https://stspg.io/hpyv3rdptmv5"
     },
@@ -1485,14 +1493,6 @@
       "start": "2026-12-02T00:23:04Z",
       "end": "2026-12-02T01:38:43Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated errors for R2 uploads in Eastern North America",
-      "impact": "major",
-      "start": "2026-12-01T23:54:28.540Z",
-      "end": "2026-12-02T02:14:22.861Z",
-      "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8"
     },
     {
       "service": "GitHub",
