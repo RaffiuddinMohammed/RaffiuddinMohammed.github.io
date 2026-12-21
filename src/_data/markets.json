@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18T11:27:35.015Z",
-  "headlineCount": 83,
+  "updated": "2026-12-21T13:22:22.550Z",
+  "headlineCount": 70,
   "sources": [
     {
       "name": "CNBC",
-      "count": 13
+      "count": 2
     },
     {
       "name": "Yahoo Finance",
-      "count": 40
+      "count": 38
     },
     {
       "name": "MarketWatch",
@@ -21,35 +21,35 @@
   ],
   "themes": [
     {
-      "name": "Interest rates",
-      "count": 13
-    },
-    {
       "name": "AI and chips",
-      "count": 11
-    },
-    {
-      "name": "Earnings",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Inflation",
-      "count": 5
+      "count": 6
+    },
+    {
+      "name": "Interest rates",
+      "count": 3
     },
     {
       "name": "Trade and tariffs",
-      "count": 2
-    },
-    {
-      "name": "Oil and energy",
       "count": 1
     },
     {
-      "name": "Crypto",
-      "count": 1
+      "name": "Earnings",
+      "count": 0
     },
     {
       "name": "Jobs",
+      "count": 0
+    },
+    {
+      "name": "Oil and energy",
+      "count": 0
+    },
+    {
+      "name": "Crypto",
       "count": 0
     },
     {
@@ -60,199 +60,192 @@
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 3
-    },
-    {
-      "name": "Apple",
-      "count": 2
-    },
-    {
-      "name": "Microsoft",
-      "count": 1
-    },
-    {
-      "name": "Meta",
-      "count": 1
-    },
-    {
-      "name": "Tesla",
-      "count": 1
+      "count": 5
     },
     {
       "name": "Alphabet",
-      "count": 0
+      "count": 2
+    },
+    {
+      "name": "Apple",
+      "count": 1
     },
     {
       "name": "Amazon",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 0
+    },
+    {
+      "name": "Meta",
+      "count": 0
+    },
+    {
+      "name": "Tesla",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "AI Hesitation Caps Wall Street Pre-Bell; Asia, Europe Up",
-      "link": "https://finance.yahoo.com/markets/articles/ai-hesitation-caps-wall-street-111900420.html?.tsrc=rss",
-      "date": "2026-12-18T11:19:00.000Z",
+      "title": "Stock Futures Rise as Traders Await Key Inflation Report",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-traders-await-131359501.html?.tsrc=rss",
+      "date": "2026-12-21T13:13:59.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
-      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
-      "date": "2026-12-18T11:17:22.000Z",
+      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+      "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+      "date": "2026-12-21T13:04:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130138817.html?.tsrc=rss",
+      "date": "2026-12-21T13:01:38.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
-      "link": "https://247wallst.com/investing/2026/12/18/jim-cramer-says-wall-street-got-too-negative-on-oracle-as-the-stock-surged-10/?.tsrc=rss",
-      "date": "2026-12-18T11:17:16.000Z",
+      "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/21/prediction-a-usd15-000-investment-split-evenly-between-nvidia-spacex-and-anthropic-right-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "date": "2026-12-21T13:01:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "link": "https://www.investing.com/news/economy-news/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-5094743",
-      "date": "2026-12-18T11:14:33.000Z",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "date": "2026-12-21T13:00:25.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "US funding markets face modest year-end stress, but debt ceiling risks loom",
-      "link": "https://www.investing.com/news/economy-news/us-funding-markets-face-modest-yearend-stress-but-debt-ceiling-risks-loom-5094742",
-      "date": "2026-12-18T11:14:23.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
-      "link": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
-      "date": "2026-12-18T11:14:04.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Micron shares slide as export curbs, weak China demand cloud outlook",
-      "link": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
-      "date": "2026-12-18T11:12:59.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mangione due for sentencing in health insurance CEO killing case",
-      "link": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
-      "date": "2026-12-18T11:12:46.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Facebook-owner Meta's legal challenge against UK media regulator fails",
-      "link": "https://www.investing.com/news/stock-market-news/meta-legal-challenge-against-uk-media-regulator-fails-5094663",
-      "date": "2026-12-18T11:12:31.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains",
-      "link": "https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
-      "date": "2026-12-18T11:08:17.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Tech stocks dip as Micron outlook underwhelms, denting AI trade enthusiasm",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
-      "date": "2026-12-18T11:07:25.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares rise on financials, industrials strength",
-      "link": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445",
-      "date": "2026-12-18T11:06:34.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "How Much More Could You Lose In Boeing Stock?",
-      "link": "https://www.trefis.com/stock/ba/articles/636247/how-much-more-could-you-lose-in-boeing-stock/2026-12-18?.tsrc=rss",
-      "date": "2026-12-18T11:05:07.000Z",
+      "title": "Should You Trim Or Add To Your Royal Caribbean Position?",
+      "link": "https://www.trefis.com/stock/rcl/articles/637042/should-you-trim-or-add-to-your-royal-caribbean-position/2026-12-21?.tsrc=rss",
+      "date": "2026-12-21T13:00:24.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "“Not That I Know Of”: Trump's Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington's Discount Gone?",
-      "link": "https://www.tikr.com/blog/not-that-i-know-of-trumps-commerce-chief-clears-jensen-huang-and-nvidia-adds-300-billion-is-washingtons-discount-gone?ref=yahoofinance&tlnk=yf-261218-368g7m8x&.tsrc=rss",
-      "date": "2026-12-18T11:04:35.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Equinor picks FPSO concept for Arctic Wisting oilfield",
-      "link": "https://www.investing.com/news/stock-market-news/equinor-picks-fpso-concept-for-arctic-wisting-oilfield-93CH-5094733",
-      "date": "2026-12-18T11:03:42.000Z",
+      "title": "Dollar General upgraded at Stifel as higher-income shoppers trade in",
+      "link": "https://www.investing.com/news/stock-market-news/dollar-general-upgraded-at-stifel-as-higherincome-shoppers-trade-in-5098151",
+      "date": "2026-12-21T13:00:09.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Billionaire Bill Ackman Says He's Still Not Interested in Nvidia After Its Massive Sell-Off. Here's Why.",
-      "link": "https://www.fool.com/investing/2026/12/18/billionaire-bill-ackman-says-hes-still-not-interested-in-nvidia-after-its-massive-sell-off-heres-why/?.tsrc=rss",
-      "date": "2026-12-18T11:03:01.000Z",
+      "title": "FCL-X Fire & Safety Now Selling Its Proprietary Lithium-ion Battery Fire Extinguisher Line on Walmart Marketplace",
+      "link": "https://finance.yahoo.com/small-business/articles/fcl-x-fire-safety-now-130000567.html?.tsrc=rss",
+      "date": "2026-12-21T13:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Prediction: This Will Be SoFi's Stock Price at the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/18/prediction-this-will-be-sofi-s-stock-price-at-the-end-of-2027/?.tsrc=rss",
-      "date": "2026-12-18T11:03:01.000Z",
+      "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
+      "link": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html?.tsrc=rss",
+      "date": "2026-12-21T12:55:23.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
-      "link": "https://www.trefis.com/stock/msft/articles/636217/msft-stock-in-2027-is-a-rebound-to-625-realistic/2026-12-18?.tsrc=rss",
-      "date": "2026-12-18T11:02:59.000Z",
+      "title": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
+      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
+      "date": "2026-12-21T12:54:36.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dollar falls as market awaits inflation data, minutes later this week",
+      "link": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
+      "date": "2026-12-21T12:54:23.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "What is the 'January Barometer' and can it predict the stock market in 2027?",
+      "link": "https://www.euronews.com/2026/12/21/what-is-the-january-barometer-and-can-it-predict-the-stock-market-in-2027?.tsrc=rss",
+      "date": "2026-12-21T12:50:23.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Can Block Stock Fall 50% Again?",
-      "link": "https://www.trefis.com/stock/xyz/articles/636248/can-block-stock-fall-50-again/2026-12-18?.tsrc=rss",
-      "date": "2026-12-18T11:00:52.000Z",
+      "title": "Visa vs. Mastercard dividends: which stock is the better compounder",
+      "link": "https://www.investing.com/news/stock-market-news/visa-vs-mastercard-dividends-which-stock-is-the-better-compounder-93CH-5098141",
+      "date": "2026-12-21T12:50:03.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stocks post gains as investors weigh AI, inflation risks",
+      "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+      "date": "2026-12-21T12:49:28.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AI poses harder-to-predict risks for insurers in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/ai-poses-hardertopredict-risks-for-insurers-in-2027-5097814",
+      "date": "2026-12-21T12:49:02.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Amazon's Retail Business Could Be Hiding a Much More Valuable Stock Story",
+      "link": "https://247wallst.com/investing/2026/12/21/amazons-retail-business-could-be-hiding-a-much-more-valuable-stock-story/?.tsrc=rss",
+      "date": "2026-12-21T12:47:21.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "The Real Reason Micron (MU) Stock Is Falling",
-      "link": "https://www.trefis.com/stock/mu/articles/636214/the-real-reason-micron-mu-stock-is-falling/2026-12-18?.tsrc=rss",
-      "date": "2026-12-18T11:00:52.000Z",
+      "title": "8 Losing Months and Still a Winning Year? It Would Be an S&P 500 First Since at Least 1928",
+      "link": "https://247wallst.com/investing/2026/12/21/8-losing-months-and-still-a-winning-year-it-would-be-an-sp-500-first-since-at-least-1928/?.tsrc=rss",
+      "date": "2026-12-21T12:47:06.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.68%",
+      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-068-5098115",
+      "date": "2026-12-21T12:45:04.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia Shareholders Reportedly Push For Easier Director Removal, Greater Lobbying Disclosure Amid Board Scrutiny",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-shareholders-reportedly-push-for-easier-director-removal-greater-lobbying-disclosure-amid-board-scrutiny/cNdQei6Ra3w?.tsrc=rss",
+      "date": "2026-12-21T12:44:03.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss",
+      "date": "2026-12-21T12:43:06.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "AI Hesitation Caps Wall Street Pre-Bell; Asia, Europe Up",
-      "link": "https://finance.yahoo.com/markets/articles/ai-hesitation-caps-wall-street-111900420.html?.tsrc=rss",
-      "date": "2026-12-18T11:19:00.000Z",
+      "title": "Stock Futures Rise as Traders Await Key Inflation Report",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-traders-await-131359501.html?.tsrc=rss",
+      "date": "2026-12-21T13:13:59.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "link": "https://www.investing.com/news/economy-news/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-5094743",
-      "date": "2026-12-18T11:14:33.000Z",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "date": "2026-12-21T13:00:25.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "date": "2026-12-18T10:16:00.000Z",
+      "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+      "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+      "date": "2026-12-21T12:24:00.000Z",
       "source": "MarketWatch"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-17",
-      "y3m": 4.4,
+      "date": "2026-12-18",
+      "y3m": 4.42,
       "y2": 4.81,
-      "y10": 4.99,
-      "y30": 5.38
+      "y10": 4.98,
+      "y30": 5.37
     },
     "monthAgo": {
-      "date": "2026-11-17",
-      "y3m": 4.33,
+      "date": "2026-11-18",
+      "y3m": 4.34,
       "y2": 4.8,
-      "y10": 5.1,
-      "y30": 5.46
+      "y10": 5.07,
+      "y30": 5.41
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-18",
-        "y3m": 4.14,
-        "y2": 4.76,
-        "y10": 5.01,
-        "y30": 5.34
-      },
       {
         "date": "2026-09-21",
         "y3m": 4.17,
@@ -679,6 +672,13 @@
         "y2": 4.81,
         "y10": 4.99,
         "y30": 5.38
+      },
+      {
+        "date": "2026-12-18",
+        "y3m": 4.42,
+        "y2": 4.81,
+        "y10": 4.98,
+        "y30": 5.37
       }
     ]
   }

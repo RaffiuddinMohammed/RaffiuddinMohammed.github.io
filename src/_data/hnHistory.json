@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:47:13.390Z",
+  "updated": "2026-12-21T13:39:29.800Z",
   "months": [
     {
       "month": "2026-01",
@@ -325,27 +325,27 @@
       "stories": [
         {
           "title": "The end of Anna's Archive",
-          "points": 3917,
-          "comments": 1091,
+          "points": 4032,
+          "comments": 1109,
           "date": "2026-12-16",
           "url": "https://annas-archive.gl/",
           "discuss": "https://news.ycombinator.com/item?id=50924202"
         },
         {
-          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "points": 3114,
-          "comments": 895,
-          "date": "2026-12-10",
-          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-          "discuss": "https://news.ycombinator.com/item?id=50837118"
-        },
-        {
           "title": "Internet Friends",
-          "points": 2967,
-          "comments": 602,
+          "points": 3384,
+          "comments": 700,
           "date": "2026-12-16",
           "url": "https://xkcd.com/3338/",
           "discuss": "https://news.ycombinator.com/item?id=50924121"
+        },
+        {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "points": 3114,
+          "comments": 896,
+          "date": "2026-12-10",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "discuss": "https://news.ycombinator.com/item?id=50837118"
         }
       ]
     }
