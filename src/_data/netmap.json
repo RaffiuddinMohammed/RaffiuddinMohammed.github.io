@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T01:11:43.692Z",
+ "checked": "2026-12-21T02:11:38.737Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -3436,7 +3436,8 @@
   "note": "All Systems Operational",
   "url": "https://www.akamaistatus.com",
   "total": 46,
-  "issues": []
+  "issues": [],
+  "stale": true
  },
  "fastly": [
   {

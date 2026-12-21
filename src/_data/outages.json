@@ -1,17 +1,19 @@
 {
-  "checked": "2026-12-21T01:11:43.156Z",
+  "checked": "2026-12-21T02:11:38.155Z",
   "services": [
     {
       "name": "Akamai",
       "level": "ok",
       "note": "Guardicore Service Update",
-      "url": "https://www.akamaistatus.com"
+      "url": "https://www.akamaistatus.com",
+      "stale": true
     },
     {
       "name": "Atlassian",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://status.atlassian.com"
+      "url": "https://status.atlassian.com",
+      "stale": true
     },
     {
       "name": "AWS",
@@ -23,7 +25,8 @@
       "name": "Claude",
       "level": "minor",
       "note": "Some users unable to sign in with Apple on the Claude iOS app",
-      "url": "https://status.claude.com"
+      "url": "https://status.claude.com",
+      "stale": true
     },
     {
       "name": "Cloudflare",
@@ -41,7 +44,8 @@
       "name": "Discord",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://discordstatus.com"
+      "url": "https://discordstatus.com",
+      "stale": true
     },
     {
       "name": "Docker",
@@ -65,13 +69,15 @@
       "name": "Figma",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://status.figma.com"
+      "url": "https://status.figma.com",
+      "stale": true
     },
     {
       "name": "GitHub",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.githubstatus.com"
+      "url": "https://www.githubstatus.com",
+      "stale": true
     },
     {
       "name": "Google Cloud",
@@ -89,7 +95,8 @@
       "name": "npm",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://status.npmjs.org"
+      "url": "https://status.npmjs.org",
+      "stale": true
     },
     {
       "name": "OpenAI",
@@ -101,13 +108,15 @@
       "name": "Reddit",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.redditstatus.com"
+      "url": "https://www.redditstatus.com",
+      "stale": true
     },
     {
       "name": "Shopify",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.shopifystatus.com"
+      "url": "https://www.shopifystatus.com",
+      "stale": true
     },
     {
       "name": "Slack",
@@ -119,25 +128,29 @@
       "name": "Stripe",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.stripestatus.com"
+      "url": "https://www.stripestatus.com",
+      "stale": true
     },
     {
       "name": "Twilio",
       "level": "minor",
       "note": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
-      "url": "https://status.twilio.com"
+      "url": "https://status.twilio.com",
+      "stale": true
     },
     {
       "name": "Vercel",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.vercel-status.com"
+      "url": "https://www.vercel-status.com",
+      "stale": true
     },
     {
       "name": "Zoom",
       "level": "ok",
       "note": "All Systems Operational",
-      "url": "https://www.zoomstatus.com"
+      "url": "https://www.zoomstatus.com",
+      "stale": true
     }
   ],
   "incidents": [
