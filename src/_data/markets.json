@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21T13:22:22.550Z",
-  "headlineCount": 70,
+  "updated": "2026-12-22T12:52:06.780Z",
+  "headlineCount": 77,
   "sources": [
     {
       "name": "CNBC",
-      "count": 2
+      "count": 7
     },
     {
       "name": "Yahoo Finance",
-      "count": 38
+      "count": 40
     },
     {
       "name": "MarketWatch",
@@ -22,19 +22,23 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 8
-    },
-    {
-      "name": "Inflation",
-      "count": 6
+      "count": 17
     },
     {
       "name": "Interest rates",
+      "count": 5
+    },
+    {
+      "name": "Inflation",
       "count": 3
     },
     {
       "name": "Trade and tariffs",
-      "count": 1
+      "count": 2
+    },
+    {
+      "name": "Housing",
+      "count": 2
     },
     {
       "name": "Earnings",
@@ -51,35 +55,31 @@
     {
       "name": "Crypto",
       "count": 0
-    },
-    {
-      "name": "Housing",
-      "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 5
-    },
-    {
-      "name": "Alphabet",
-      "count": 2
-    },
-    {
-      "name": "Apple",
-      "count": 1
-    },
-    {
-      "name": "Amazon",
-      "count": 1
+      "count": 3
     },
     {
       "name": "Microsoft",
-      "count": 0
+      "count": 1
+    },
+    {
+      "name": "Alphabet",
+      "count": 1
     },
     {
       "name": "Meta",
+      "count": 1
+    },
+    {
+      "name": "Apple",
+      "count": 0
+    },
+    {
+      "name": "Amazon",
       "count": 0
     },
     {
@@ -89,170 +89,163 @@
   ],
   "latest": [
     {
-      "title": "Stock Futures Rise as Traders Await Key Inflation Report",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-traders-await-131359501.html?.tsrc=rss",
-      "date": "2026-12-21T13:13:59.000Z",
-      "source": "Yahoo Finance"
+      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.00%",
+      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-000-5100132",
+      "date": "2026-12-22T12:45:03.000Z",
+      "source": "Investing.com"
     },
     {
-      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-      "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-      "date": "2026-12-21T13:04:00.000Z",
+      "title": "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
+      "link": "https://www.investing.com/news/stock-market-news/raymond-james-lifts-hartford-and-kemper-cuts-chubb-in-2027-insurance-outlook-5100130",
+      "date": "2026-12-22T12:43:17.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wells Fargo Best Pick Is the Lone Gaming Stock to Bet On With 54% Upside",
+      "link": "https://www.investing.com/news/stock-market-news/wells-fargo-best-pick-is-the-lone-gaming-stock-to-bet-on-with-54-upside-5100126",
+      "date": "2026-12-22T12:38:54.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+      "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+      "date": "2026-12-22T12:37:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130138817.html?.tsrc=rss",
-      "date": "2026-12-21T13:01:38.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/21/prediction-a-usd15-000-investment-split-evenly-between-nvidia-spacex-and-anthropic-right-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-      "date": "2026-12-21T13:01:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "date": "2026-12-21T13:00:25.000Z",
+      "title": "Why is Gilead Sciences stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-gilead-sciences-stock-surging-today-93CH-5100118",
+      "date": "2026-12-22T12:33:32.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Should You Trim Or Add To Your Royal Caribbean Position?",
-      "link": "https://www.trefis.com/stock/rcl/articles/637042/should-you-trim-or-add-to-your-royal-caribbean-position/2026-12-21?.tsrc=rss",
-      "date": "2026-12-21T13:00:24.000Z",
-      "source": "Yahoo Finance"
+      "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "date": "2026-12-22T12:31:00.000Z",
+      "source": "MarketWatch"
     },
     {
-      "title": "Dollar General upgraded at Stifel as higher-income shoppers trade in",
-      "link": "https://www.investing.com/news/stock-market-news/dollar-general-upgraded-at-stifel-as-higherincome-shoppers-trade-in-5098151",
-      "date": "2026-12-21T13:00:09.000Z",
+      "title": "Why is BioAge Labs stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-bioage-labs-stock-gaining-today-93CH-5100109",
+      "date": "2026-12-22T12:30:27.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "FCL-X Fire & Safety Now Selling Its Proprietary Lithium-ion Battery Fire Extinguisher Line on Walmart Marketplace",
-      "link": "https://finance.yahoo.com/small-business/articles/fcl-x-fire-safety-now-130000567.html?.tsrc=rss",
-      "date": "2026-12-21T13:00:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
-      "link": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html?.tsrc=rss",
-      "date": "2026-12-21T12:55:23.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
-      "date": "2026-12-21T12:54:36.000Z",
+      "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
+      "link": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
+      "date": "2026-12-22T12:24:59.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Dollar falls as market awaits inflation data, minutes later this week",
-      "link": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
-      "date": "2026-12-21T12:54:23.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "What is the 'January Barometer' and can it predict the stock market in 2027?",
-      "link": "https://www.euronews.com/2026/12/21/what-is-the-january-barometer-and-can-it-predict-the-stock-market-in-2027?.tsrc=rss",
-      "date": "2026-12-21T12:50:23.000Z",
+      "title": "Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know",
+      "link": "https://www.fool.com/investing/2026/12/22/stocks-just-flashed-a-signal-seen-before-the-dot-com-crash-and-the-2022-bear-market-here-s-what-investors-should-know/?.tsrc=rss",
+      "date": "2026-12-22T12:24:13.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Visa vs. Mastercard dividends: which stock is the better compounder",
-      "link": "https://www.investing.com/news/stock-market-news/visa-vs-mastercard-dividends-which-stock-is-the-better-compounder-93CH-5098141",
-      "date": "2026-12-21T12:50:03.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stocks post gains as investors weigh AI, inflation risks",
-      "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
-      "date": "2026-12-21T12:49:28.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "AI poses harder-to-predict risks for insurers in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/ai-poses-hardertopredict-risks-for-insurers-in-2027-5097814",
-      "date": "2026-12-21T12:49:02.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Amazon's Retail Business Could Be Hiding a Much More Valuable Stock Story",
-      "link": "https://247wallst.com/investing/2026/12/21/amazons-retail-business-could-be-hiding-a-much-more-valuable-stock-story/?.tsrc=rss",
-      "date": "2026-12-21T12:47:21.000Z",
+      "title": "Do new U.S. chip export controls create a buy setup or more risk?",
+      "link": "https://finance.yahoo.com/technology/articles/u-chip-export-controls-create-122109386.html?.tsrc=rss",
+      "date": "2026-12-22T12:21:09.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "8 Losing Months and Still a Winning Year? It Would Be an S&P 500 First Since at Least 1928",
-      "link": "https://247wallst.com/investing/2026/12/21/8-losing-months-and-still-a-winning-year-it-would-be-an-sp-500-first-since-at-least-1928/?.tsrc=rss",
-      "date": "2026-12-21T12:47:06.000Z",
+      "title": "Intel Stock Dips Even as China AI Chip Pledges Top 2 Million",
+      "link": "https://finance.yahoo.com/technology/ai/articles/intel-stock-dips-even-china-122105163.html?.tsrc=rss",
+      "date": "2026-12-22T12:21:05.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.68%",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-068-5098115",
-      "date": "2026-12-21T12:45:04.000Z",
+      "title": "What the Partial Collapse of a $45 Billion Anthropic Data Center Signals for the AI Buildout",
+      "link": "https://247wallst.com/investing/2026/12/22/what-the-partial-collapse-of-a-45-billion-anthropic-data-center-signals-for-the-ai-buildout/?.tsrc=rss",
+      "date": "2026-12-22T12:20:14.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Bank of England says Iran-owned Persia International Bank seeks administration",
+      "link": "https://www.investing.com/news/economy-news/bank-of-england-says-iranowned-persia-international-bank-seeks-administration-5100099",
+      "date": "2026-12-22T12:20:13.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Nvidia Shareholders Reportedly Push For Easier Director Removal, Greater Lobbying Disclosure Amid Board Scrutiny",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-shareholders-reportedly-push-for-easier-director-removal-greater-lobbying-disclosure-amid-board-scrutiny/cNdQei6Ra3w?.tsrc=rss",
-      "date": "2026-12-21T12:44:03.000Z",
+      "title": "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
+      "link": "https://www.fool.com/investing/2026/12/22/2-financial-stocks-to-buy-that-beat-the-sp-500-in-every-bear-market-since-1980/?.tsrc=rss",
+      "date": "2026-12-22T12:20:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss",
-      "date": "2026-12-21T12:43:06.000Z",
+      "title": "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now",
+      "link": "https://www.fool.com/investing/2026/12/22/the-stock-market-is-flashing-a-warning-signal-for-only-the-2nd-time-in-156-years-and-history-says-2-things-are-certain-right-now/?.tsrc=rss",
+      "date": "2026-12-22T12:20:02.000Z",
       "source": "Yahoo Finance"
+    },
+    {
+      "title": "Santa Rally on hold? U.S. equity bears refuse to back down",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-rally-hold-u-equity-121931774.html?.tsrc=rss",
+      "date": "2026-12-22T12:19:31.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Broadcom Soars 15% in a Week as Chips Rebound. It's Levered to Anthropic, and “Anthropic Eats the World,” per CNBC",
+      "link": "https://www.tikr.com/blog/broadcom-soars-15-in-a-week-as-chips-rebound-its-levered-to-anthropic-and-anthropic-eats-the-world-per-cnbc?ref=yahoofinance&tlnk=yf-261222-w9r998vw&.tsrc=rss",
+      "date": "2026-12-22T12:19:20.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming",
+      "link": "https://247wallst.com/investing/2026/12/22/coatue-and-tiger-global-own-3-billion-of-broadcom-after-a-6-month-downturn-baird-says-76-returns-are-coming/?.tsrc=rss",
+      "date": "2026-12-22T12:19:19.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Oracle Is Up 28% in About a Week. Can It Get Back to $170?",
+      "link": "https://247wallst.com/investing/2026/12/22/oracle-is-up-28-in-about-a-week-can-it-get-back-to-170/?.tsrc=rss",
+      "date": "2026-12-22T12:17:35.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "5 tech stocks flash momentum warnings despite strong 1-year gains",
+      "link": "https://www.investing.com/news/stock-market-news/5-tech-stocks-flash-momentum-warnings-despite-strong-1year-gains-93CH-5100086",
+      "date": "2026-12-22T12:12:53.000Z",
+      "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Stock Futures Rise as Traders Await Key Inflation Report",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-traders-await-131359501.html?.tsrc=rss",
-      "date": "2026-12-21T13:13:59.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "date": "2026-12-21T13:00:25.000Z",
+      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.00%",
+      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-000-5100132",
+      "date": "2026-12-22T12:45:03.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-      "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-      "date": "2026-12-21T12:24:00.000Z",
+      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+      "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+      "date": "2026-12-22T12:37:00.000Z",
       "source": "MarketWatch"
+    },
+    {
+      "title": "Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know",
+      "link": "https://www.fool.com/investing/2026/12/22/stocks-just-flashed-a-signal-seen-before-the-dot-com-crash-and-the-2022-bear-market-here-s-what-investors-should-know/?.tsrc=rss",
+      "date": "2026-12-22T12:24:13.000Z",
+      "source": "Yahoo Finance"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-18",
-      "y3m": 4.42,
-      "y2": 4.81,
-      "y10": 4.98,
-      "y30": 5.37
+      "date": "2026-12-21",
+      "y3m": 4.45,
+      "y2": 4.86,
+      "y10": 5.02,
+      "y30": 5.41
     },
     "monthAgo": {
-      "date": "2026-11-18",
-      "y3m": 4.34,
-      "y2": 4.8,
-      "y10": 5.07,
-      "y30": 5.41
+      "date": "2026-11-23",
+      "y3m": 4.37,
+      "y2": 4.63,
+      "y10": 4.92,
+      "y30": 5.29
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-21",
-        "y3m": 4.17,
-        "y2": 4.76,
-        "y10": 4.96,
-        "y30": 5.29
-      },
       {
         "date": "2026-09-22",
         "y3m": 4.16,
@@ -679,6 +672,13 @@
         "y2": 4.81,
         "y10": 4.98,
         "y30": 5.37
+      },
+      {
+        "date": "2026-12-21",
+        "y3m": 4.45,
+        "y2": 4.86,
+        "y10": 5.02,
+        "y30": 5.41
       }
     ]
   }
