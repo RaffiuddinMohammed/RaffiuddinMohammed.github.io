@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T16:52:11.844Z",
+  "checked": "2026-12-22T17:11:39.272Z",
   "services": [
     {
       "name": "Akamai",
@@ -136,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "Service Degradation Affecting ZoomMate in US Region",
+      "note": "All Systems Operational",
       "url": "https://www.zoomstatus.com"
     }
   ],
