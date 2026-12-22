@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T00:11:44.530Z",
+ "checked": "2026-12-22T00:41:59.376Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1600,8 +1600,8 @@
    "region": "Europe",
    "lat": 55.41,
    "lon": 37.91,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "JHB",
@@ -2275,8 +2275,8 @@
    "region": "Europe",
    "lat": 48.11,
    "lon": 16.57,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DEL",
@@ -3031,8 +3031,8 @@
    "region": "Asia",
    "lat": 51.03,
    "lon": 71.47,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BDQ",
@@ -5040,7 +5040,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Controlled Support Access (CSA) will now default to on",
