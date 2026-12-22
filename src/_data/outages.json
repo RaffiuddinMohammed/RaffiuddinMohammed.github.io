@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T20:11:43.398Z",
+  "checked": "2026-12-22T20:41:42.917Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,7 @@
       "name": "Fastly",
       "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "Elevated Errors for Health Checks"
+      "note": "Elevated Volume for Health Checks"
     },
     {
       "name": "Figma",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "note": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Fastly",
-      "title": "Elevated Errors for Health Checks",
+      "title": "Elevated Volume for Health Checks",
       "impact": "minor",
       "start": "2026-12-22T19:40:00.000Z",
       "end": null,
@@ -267,7 +267,7 @@
       "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "impact": "minor",
       "start": "2026-12-19T07:39:06.683-08:00",
-      "end": null,
+      "end": "2026-12-22T12:34:47.326-08:00",
       "url": "https://stspg.io/frbzwytst7vp"
     },
     {

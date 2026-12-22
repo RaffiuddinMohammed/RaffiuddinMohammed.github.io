@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T20:11:44.554Z",
+ "checked": "2026-12-22T20:41:44.112Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1240,8 +1240,8 @@
    "region": "Asia",
    "lat": 38.28,
    "lon": 114.7,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "JOI",
@@ -1735,8 +1735,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -22.81,
    "lon": -43.25,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KTM",
@@ -5133,7 +5133,7 @@
    "id": "fastly-379078",
    "provider": "Fastly",
    "codes": [],
-   "title": "Elevated Errors for Health Checks",
+   "title": "Elevated Volume for Health Checks",
    "impact": "minor",
    "start": "2026-12-22T19:40:00.000Z",
    "end": null,
