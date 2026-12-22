@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T19:11:39.808Z",
+ "checked": "2026-12-22T20:11:44.554Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1537,8 +1537,8 @@
    "region": "Asia",
    "lat": 36.86,
    "lon": 117.22,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "PBM",
@@ -1717,8 +1717,8 @@
    "region": "Asia",
    "lat": 24.91,
    "lon": 67.16,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "RAO",
@@ -2014,8 +2014,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -23.48,
    "lon": -47.49,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SKP",
@@ -2833,8 +2833,8 @@
    "region": "Asia",
    "lat": 32.15,
    "lon": 112.29,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DAD",
@@ -2851,8 +2851,8 @@
    "region": "Asia",
    "lat": 30.75,
    "lon": 120.76,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CRK",
@@ -2950,8 +2950,8 @@
    "region": "Asia",
    "lat": 30.56,
    "lon": 103.95,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AGR",
@@ -3067,8 +3067,8 @@
    "region": "Asia",
    "lat": 36.52,
    "lon": 103.62,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DYU",
@@ -5129,6 +5129,17 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379078",
+   "provider": "Fastly",
+   "codes": [],
+   "title": "Elevated Errors for Health Checks",
+   "impact": "minor",
+   "start": "2026-12-22T19:40:00.000Z",
+   "end": null,
+   "endUnknown": false,
+   "url": "https://www.fastlystatus.com/incident/379078"
+  },
   {
    "id": "afbqfnpw4xve",
    "provider": "Cloudflare",
