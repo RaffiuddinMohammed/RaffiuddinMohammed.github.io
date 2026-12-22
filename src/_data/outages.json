@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T16:41:42.140Z",
+  "checked": "2026-12-22T16:52:11.844Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -71,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "Missing Code Scanning/Quality runs on some PRs",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -125,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "note": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "url": "https://status.twilio.com"
     },
     {
@@ -137,7 +136,7 @@
     {
       "name": "Zoom",
       "level": "ok",
-      "note": "All Systems Operational",
+      "note": "Service Degradation Affecting ZoomMate in US Region",
       "url": "https://www.zoomstatus.com"
     }
   ],
@@ -147,7 +146,7 @@
       "title": "Missing Code Scanning/Quality runs on some PRs",
       "impact": "major",
       "start": "2026-12-22T16:30:56.522Z",
-      "end": null,
+      "end": "2026-12-22T16:43:37.452Z",
       "url": "https://stspg.io/zcn5640kpqlf"
     },
     {
