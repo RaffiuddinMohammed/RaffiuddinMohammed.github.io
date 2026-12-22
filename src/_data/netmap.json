@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T23:42:00.664Z",
+ "checked": "2026-12-22T00:11:44.530Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1339,8 +1339,8 @@
    "region": "Africa",
    "lat": -4.39,
    "lon": 15.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LAS",
@@ -4023,8 +4023,8 @@
    "code": "MUC",
    "name": "Munich",
    "region": "Europe",
-   "level": "ok",
-   "word": "Operational",
+   "level": "maint",
+   "word": "Maintenance",
    "notice": false,
    "lat": 48.35,
    "lon": 11.79
@@ -4983,8 +4983,8 @@
    "code": "GRU",
    "name": "Sao Paulo",
    "region": "South America",
-   "level": "ok",
-   "word": "Operational",
+   "level": "maint",
+   "word": "Maintenance",
    "notice": false,
    "lat": -23.43,
    "lon": -46.47
