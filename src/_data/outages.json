@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T22:41:43.662Z",
+  "checked": "2026-12-22T23:11:40.871Z",
   "services": [
     {
       "name": "Akamai",
@@ -52,7 +52,7 @@
     {
       "name": "Dropbox",
       "level": "minor",
-      "note": "We are currently experiencing issues with OneDrive connections",
+      "note": "Partially Degraded Service",
       "url": "https://status.dropbox.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "We are currently experiencing issues with OneDrive connections",
       "impact": "minor",
       "start": "2026-12-22T22:25:47.774Z",
-      "end": null,
+      "end": "2026-12-22T23:11:27.091Z",
       "url": "https://stspg.io/dvpc61stlzpd"
     },
     {
