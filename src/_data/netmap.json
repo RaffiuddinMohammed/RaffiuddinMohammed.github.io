@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T18:41:57.525Z",
+ "checked": "2026-12-22T19:11:39.808Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1537,8 +1537,8 @@
    "region": "Asia",
    "lat": 36.86,
    "lon": 117.22,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "PBM",
@@ -1942,8 +1942,8 @@
    "region": "Asia",
    "lat": 39.5,
    "lon": 116.41,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SJK",
@@ -2599,8 +2599,8 @@
    "region": "Asia",
    "lat": 35.77,
    "lon": 140.39,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ULN",
@@ -2770,8 +2770,8 @@
    "region": "Asia",
    "lat": 25.11,
    "lon": 102.94,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CNX",
@@ -2815,8 +2815,8 @@
    "region": "Asia",
    "lat": 38.97,
    "lon": 121.54,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CKG",
@@ -2833,8 +2833,8 @@
    "region": "Asia",
    "lat": 32.15,
    "lon": 112.29,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DAD",
@@ -2950,8 +2950,8 @@
    "region": "Asia",
    "lat": 30.56,
    "lon": 103.95,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "AGR",
