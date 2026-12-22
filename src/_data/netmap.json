@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T20:41:44.112Z",
+ "checked": "2026-12-22T21:11:40.198Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -385,8 +385,8 @@
    "region": "Middle East",
    "lat": 26.47,
    "lon": 49.8,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BTS",
@@ -1735,8 +1735,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -22.81,
    "lon": -43.25,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KTM",
@@ -2680,8 +2680,8 @@
    "region": "Asia",
    "lat": 10.15,
    "lon": 76.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CGB",
@@ -2797,8 +2797,8 @@
    "region": "Asia",
    "lat": 37.75,
    "lon": 112.63,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "CSX",
@@ -2851,8 +2851,8 @@
    "region": "Asia",
    "lat": 30.75,
    "lon": 120.76,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CRK",
@@ -2914,8 +2914,8 @@
    "region": "Asia",
    "lat": 28.56,
    "lon": 121.43,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "FRU",
@@ -3067,8 +3067,8 @@
    "region": "Asia",
    "lat": 36.52,
    "lon": 103.62,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DYU",

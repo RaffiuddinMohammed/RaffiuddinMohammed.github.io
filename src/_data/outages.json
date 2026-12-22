@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T20:41:42.917Z",
+  "checked": "2026-12-22T21:11:39.602Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Incorrect geo location for some Cloudflare WARP users",
+      "note": "Cloudflare Email Sending Setup Issues",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Cloudflare Email Sending Setup Issues",
+      "impact": "minor",
+      "start": "2026-12-22T21:01:56.301Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b"
+    },
     {
       "service": "Fastly",
       "title": "Elevated Volume for Health Checks",
@@ -1428,14 +1436,6 @@
       "start": "2026-12-03T11:08:56.223Z",
       "end": "2026-12-03T12:02:50.782Z",
       "url": "https://stspg.io/k424fs40znsz"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Pages and Workers Builds Outage",
-      "impact": "minor",
-      "start": "2026-12-02T22:46:05.811Z",
-      "end": "2026-12-02T02:30:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej"
     },
     {
       "service": "GitHub",
