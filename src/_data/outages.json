@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T22:11:41.610Z",
+  "checked": "2026-12-22T22:41:43.662Z",
   "services": [
     {
       "name": "Akamai",
@@ -51,8 +51,8 @@
     },
     {
       "name": "Dropbox",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "We are currently experiencing issues with OneDrive connections",
       "url": "https://status.dropbox.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Dropbox",
+      "title": "We are currently experiencing issues with OneDrive connections",
+      "impact": "minor",
+      "start": "2026-12-22T22:25:47.774Z",
+      "end": null,
+      "url": "https://stspg.io/dvpc61stlzpd"
+    },
     {
       "service": "Cloudflare",
       "title": "Cloudflare Email Sending Setup Issues",
