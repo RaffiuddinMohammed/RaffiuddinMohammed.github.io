@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T21:56:22.969Z",
+  "checked": "2026-12-22T22:11:41.610Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Cloudflare Email Sending Setup Issues",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Cloudflare Email Sending Setup Issues",
       "impact": "minor",
       "start": "2026-12-22T21:01:56.301Z",
-      "end": null,
+      "end": "2026-12-22T22:06:56.586Z",
       "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b"
     },
     {
