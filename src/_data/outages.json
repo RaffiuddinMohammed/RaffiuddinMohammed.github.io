@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T16:37:28.431Z",
+  "checked": "2026-12-23T17:11:45.244Z",
   "services": [
     {
       "name": "Akamai",
@@ -146,7 +146,7 @@
       "title": "SMS Delivery Failures from Twilio to SoftBank Japan",
       "impact": "minor",
       "start": "2026-12-23T06:49:36.091-08:00",
-      "end": null,
+      "end": "2026-12-23T09:08:33.073-08:00",
       "url": "https://stspg.io/72482bys4gf1"
     },
     {
