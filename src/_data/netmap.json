@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T08:41:41.383Z",
+ "checked": "2026-12-23T09:07:06.451Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "FLN",
@@ -1123,8 +1123,8 @@
    "region": "Africa",
    "lat": 35.62,
    "lon": -0.62,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TLV",
@@ -2203,8 +2203,8 @@
    "region": "North America",
    "lat": 37.36,
    "lon": -121.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "SKG",
@@ -5088,16 +5088,6 @@
     "MNL"
    ],
    "url": "https://www.fastlystatus.com/incident/379075"
-  },
-  {
-   "title": "Data Center Capacity Expansion for Sao Paulo (GRU)",
-   "kind": "Maintenance",
-   "when": "2026-12-22T04:00:00.000Z",
-   "upcoming": false,
-   "codes": [
-    "GRU"
-   ],
-   "url": "https://www.fastlystatus.com/incident/379054"
   },
   {
    "title": "Changes to Fastly IP Address Space",
