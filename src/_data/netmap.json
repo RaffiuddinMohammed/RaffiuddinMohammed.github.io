@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T23:41:45.609Z",
+ "checked": "2026-12-23T00:11:44.030Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -385,8 +385,8 @@
    "region": "Middle East",
    "lat": 26.47,
    "lon": 49.8,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BTS",
@@ -1456,8 +1456,8 @@
    "region": "Asia",
    "lat": -6.13,
    "lon": 106.66,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NQN",
@@ -2275,8 +2275,8 @@
    "region": "Europe",
    "lat": 48.11,
    "lon": 16.57,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DEL",
@@ -3983,9 +3983,9 @@
    "code": "BGY",
    "name": "Milan",
    "region": "Europe",
-   "level": "ok",
-   "word": "Operational",
-   "notice": true,
+   "level": "maint",
+   "word": "Maintenance",
+   "notice": false,
    "lat": 45.67,
    "lon": 9.71
   },
@@ -4105,7 +4105,7 @@
    "region": "Saudi Arabia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 24.96,
    "lon": 46.7
   },
@@ -4753,8 +4753,8 @@
    "code": "MNL",
    "name": "Manila",
    "region": "Asia",
-   "level": "ok",
-   "word": "Operational",
+   "level": "maint",
+   "word": "Maintenance",
    "notice": false,
    "lat": 14.51,
    "lon": 121.02
@@ -5139,6 +5139,17 @@
    "end": null,
    "endUnknown": false,
    "url": "https://www.fastlystatus.com/incident/379078"
+  },
+  {
+   "id": "fastly-379081",
+   "provider": "Fastly",
+   "codes": [],
+   "title": "Impacted Performance in Alerts",
+   "impact": "minor",
+   "start": "2026-12-21T15:21:00.000Z",
+   "end": "2026-12-21T15:21:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379081"
   },
   {
    "id": "afbqfnpw4xve",

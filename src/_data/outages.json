@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T23:41:44.929Z",
+  "checked": "2026-12-23T00:11:42.996Z",
   "services": [
     {
       "name": "Akamai",
@@ -181,6 +181,15 @@
       "start": "2026-12-21T18:12:24.758Z",
       "end": "2026-12-19T19:01:00.000Z",
       "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m"
+    },
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Alerts",
+      "impact": "minor",
+      "start": "2026-12-21T15:21:00.000Z",
+      "end": "2026-12-21T15:21:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379081"
     },
     {
       "service": "Twilio",
