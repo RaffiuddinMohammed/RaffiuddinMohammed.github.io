@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T10:41:39.513Z",
+  "checked": "2026-12-23T11:11:37.931Z",
   "services": [
     {
       "name": "Akamai",
@@ -45,8 +45,8 @@
     },
     {
       "name": "Docker",
-      "level": "major",
-      "note": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://www.dockerstatus.com"
     },
     {
@@ -307,7 +307,7 @@
       "title": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
       "impact": "major",
       "start": "2026-12-19T11:31:24Z",
-      "end": null,
+      "end": "2026-12-22T01:00:08Z",
       "url": "https://www.dockerstatus.com"
     },
     {
