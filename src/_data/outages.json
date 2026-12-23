@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T01:41:37.960Z",
+  "checked": "2026-12-23T02:11:39.096Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Incorrect geo location for some Cloudflare WARP users",
+      "note": "Durable Objects and Downstream Service Errors in Western North America",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "impact": "minor",
+      "start": "2026-12-23T02:02:42.333Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g"
+    },
     {
       "service": "Cloudflare",
       "title": "Cloudflare Email Sending Setup Issues",
@@ -1477,14 +1485,6 @@
       "start": "2026-12-02T12:37:44.462Z",
       "end": "2026-12-02T12:53:24.000Z",
       "url": "https://stspg.io/pf9wn8kj0jh1"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network Performance Issues in Istanbul, Turkey ",
-      "impact": "minor",
-      "start": "2026-12-02T06:52:47.164Z",
-      "end": "2026-12-02T09:01:12.096Z",
-      "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv"
     },
     {
       "service": "Claude",

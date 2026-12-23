@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T01:41:38.691Z",
+ "checked": "2026-12-23T02:11:39.721Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -5093,7 +5093,7 @@
    "title": "Data Center Capacity Expansion for Milan (BGY)",
    "kind": "Maintenance",
    "when": "2026-12-23T02:00:00.000Z",
-   "upcoming": true,
+   "upcoming": false,
    "codes": [
     "BGY"
    ],
