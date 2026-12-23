@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T17:41:37.347Z",
+  "checked": "2026-12-23T18:11:40.208Z",
   "services": [
     {
       "name": "Akamai",
@@ -943,14 +943,6 @@
       "start": "2026-12-11T09:04:59.929Z",
       "end": "2026-12-11T15:47:44.884Z",
       "url": "https://stspg.io/f171ft06yffh"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
-      "impact": "minor",
-      "start": "2026-12-10T18:20:58.563-08:00",
-      "end": "2026-12-10T22:34:59.213-08:00",
-      "url": "https://stspg.io/wk5fxtbx7503"
     },
     {
       "service": "Claude",
