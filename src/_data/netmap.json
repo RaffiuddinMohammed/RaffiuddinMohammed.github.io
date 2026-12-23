@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T02:11:39.721Z",
+ "checked": "2026-12-23T03:11:44.010Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -151,8 +151,8 @@
    "region": "Europe",
    "lat": 41.3,
    "lon": 2.08,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BGW",
@@ -1258,8 +1258,8 @@
    "region": "Europe",
    "lat": 51.47,
    "lon": -0.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MCI",
@@ -5098,16 +5098,6 @@
     "BGY"
    ],
    "url": "https://www.fastlystatus.com/incident/379074"
-  },
-  {
-   "title": "Data Center Capacity Expansion for Munich (MUC)",
-   "kind": "Maintenance",
-   "when": "2026-12-22T23:00:00.000Z",
-   "upcoming": false,
-   "codes": [
-    "MUC"
-   ],
-   "url": "https://www.fastlystatus.com/incident/379071"
   },
   {
    "title": "Data Center Capacity Expansion for Sao Paulo (GRU)",
