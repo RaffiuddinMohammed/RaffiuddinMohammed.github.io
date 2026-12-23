@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T23:11:38.483Z",
+ "checked": "2026-12-23T23:41:42.658Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -43,8 +43,8 @@
    "region": "Africa",
    "lat": 5.61,
    "lon": -0.17,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "AMD",
@@ -124,8 +124,8 @@
    "region": "North America",
    "lat": 61.18,
    "lon": -149.99,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "IAD",
@@ -1456,8 +1456,8 @@
    "region": "Asia",
    "lat": -6.13,
    "lon": 106.66,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "NQN",
