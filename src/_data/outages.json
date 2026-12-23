@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T15:12:00.340Z",
+  "checked": "2026-12-23T15:41:42.381Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -125,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from Twilio to SoftBank Japan",
+      "note": "SMS Delivery Delays from Twilio to CTBC Brazil",
       "url": "https://status.twilio.com"
     },
     {
