@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T14:11:39.842Z",
+  "checked": "2026-12-23T14:41:44.440Z",
   "services": [
     {
       "name": "Akamai",
@@ -543,15 +543,6 @@
       "start": "2026-12-16T21:03:00.284Z",
       "end": "2026-12-17T15:30:38.093Z",
       "url": "https://stspg.io/nfrntrxdb6ry"
-    },
-    {
-      "service": "Fastly",
-      "title": "Elevated Volume for Health Checks",
-      "impact": "minor",
-      "start": "2026-12-16T20:24:00.000Z",
-      "end": "2026-12-16T20:24:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/379078"
     },
     {
       "service": "Cloudflare",

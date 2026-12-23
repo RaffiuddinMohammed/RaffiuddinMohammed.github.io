@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T14:11:40.516Z",
+ "checked": "2026-12-23T14:41:45.140Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1150,8 +1150,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -2.16,
    "lon": -79.88,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HAK",
@@ -1888,8 +1888,8 @@
    "region": "Africa",
    "lat": 8.98,
    "lon": 38.8,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FCO",
@@ -5078,6 +5078,14 @@
     "MXP"
    ],
    "url": "https://www.fastlystatus.com/incident/378915"
+  },
+  {
+   "title": "Object Storage Maintenance",
+   "kind": "Maintenance",
+   "when": "2027-01-11T14:00:00.000Z",
+   "upcoming": true,
+   "codes": [],
+   "url": "https://www.fastlystatus.com/incident/379084"
   },
   {
    "title": "Data Center Capacity Expansion for Manila (MNL)",
