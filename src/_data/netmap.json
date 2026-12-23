@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T00:11:44.030Z",
+ "checked": "2026-12-23T00:41:43.253Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -5130,17 +5130,6 @@
  ],
  "history": [
   {
-   "id": "fastly-379078",
-   "provider": "Fastly",
-   "codes": [],
-   "title": "Elevated Volume for Health Checks",
-   "impact": "minor",
-   "start": "2026-12-22T19:40:00.000Z",
-   "end": null,
-   "endUnknown": false,
-   "url": "https://www.fastlystatus.com/incident/379078"
-  },
-  {
    "id": "fastly-379081",
    "provider": "Fastly",
    "codes": [],
@@ -5213,6 +5202,17 @@
    "end": "2026-12-17T08:34:00.000Z",
    "endUnknown": true,
    "url": "https://www.fastlystatus.com/incident/379057"
+  },
+  {
+   "id": "fastly-379078",
+   "provider": "Fastly",
+   "codes": [],
+   "title": "Elevated Volume for Health Checks",
+   "impact": "minor",
+   "start": "2026-12-16T20:24:00.000Z",
+   "end": "2026-12-16T20:24:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379078"
   },
   {
    "id": "6owxhywx68cl",

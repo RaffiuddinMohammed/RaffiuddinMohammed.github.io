@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T00:11:42.996Z",
+  "checked": "2026-12-23T00:41:42.668Z",
   "services": [
     {
       "name": "Akamai",
@@ -51,15 +51,15 @@
     },
     {
       "name": "Dropbox",
-      "level": "minor",
-      "note": "Partially Degraded Service",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.dropbox.com"
     },
     {
       "name": "Fastly",
-      "level": "minor",
+      "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "Elevated Volume for Health Checks"
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "note": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -142,29 +142,12 @@
   ],
   "incidents": [
     {
-      "service": "Dropbox",
-      "title": "We are currently experiencing issues with OneDrive connections",
-      "impact": "minor",
-      "start": "2026-12-22T22:25:47.774Z",
-      "end": "2026-12-22T23:11:27.091Z",
-      "url": "https://stspg.io/dvpc61stlzpd"
-    },
-    {
       "service": "Cloudflare",
       "title": "Cloudflare Email Sending Setup Issues",
       "impact": "minor",
       "start": "2026-12-22T21:01:56.301Z",
       "end": "2026-12-22T22:06:56.586Z",
       "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b"
-    },
-    {
-      "service": "Fastly",
-      "title": "Elevated Volume for Health Checks",
-      "impact": "minor",
-      "start": "2026-12-22T19:40:00.000Z",
-      "end": null,
-      "endUnknown": false,
-      "url": "https://www.fastlystatus.com/incident/379078"
     },
     {
       "service": "GitHub",
@@ -538,6 +521,15 @@
       "url": "https://stspg.io/nfrntrxdb6ry"
     },
     {
+      "service": "Fastly",
+      "title": "Elevated Volume for Health Checks",
+      "impact": "minor",
+      "start": "2026-12-16T20:24:00.000Z",
+      "end": "2026-12-16T20:24:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379078"
+    },
+    {
       "service": "Cloudflare",
       "title": "Elevated write errors for R2 Object Storage",
       "impact": "minor",
@@ -731,7 +723,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
       "impact": "minor",
       "start": "2026-12-14T07:34:11.907-08:00",
       "end": null,
@@ -1702,14 +1694,6 @@
       "start": "2026-11-23T09:49:22.304Z",
       "end": "2026-11-23T11:07:41.048Z",
       "url": "https://stspg.io/q2ptbwdjx31m"
-    },
-    {
-      "service": "Zoom",
-      "title": "Service Degradation Affecting Zoom Phone tab on desktop clients",
-      "impact": "minor",
-      "start": "2026-11-22T16:22:55.727-08:00",
-      "end": "2026-11-22T18:56:24.566-08:00",
-      "url": "https://stspg.io/dqmw1j2fr2wy"
     }
   ],
   "tracked": [
