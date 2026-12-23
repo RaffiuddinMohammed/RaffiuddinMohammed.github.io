@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T21:11:39.216Z",
+  "checked": "2026-12-23T21:46:33.664Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "All services operational",
+      "stale": true
     },
     {
       "name": "Figma",
