@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T14:41:44.440Z",
+  "checked": "2026-12-23T15:12:00.340Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "All services operational",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -124,7 +125,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to CTBC Brazil",
+      "note": "SMS Delivery Failures from Twilio to SoftBank Japan",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +142,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Failures from Twilio to SoftBank Japan",
+      "impact": "minor",
+      "start": "2026-12-23T06:49:36.091-08:00",
+      "end": null,
+      "url": "https://stspg.io/72482bys4gf1"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to CTBC Brazil",
@@ -1071,14 +1080,6 @@
       "start": "2026-12-09T19:24:26.729Z",
       "end": "2026-12-09T20:43:01.787Z",
       "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
-      "impact": "minor",
-      "start": "2026-12-09T11:05:13.331-08:00",
-      "end": "2026-12-10T14:50:18.542-08:00",
-      "url": "https://stspg.io/8dgjml24j9zj"
     },
     {
       "service": "Zoom",

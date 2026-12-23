@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T14:41:45.140Z",
+ "checked": "2026-12-23T15:12:00.869Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -286,8 +286,8 @@
    "region": "Middle East",
    "lat": 30.55,
    "lon": 47.66,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CHC",
@@ -5040,7 +5040,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": false,
+ "fastlyStale": true,
  "fastlyNotices": [
   {
    "title": "Controlled Support Access (CSA) will now default to on",
