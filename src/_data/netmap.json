@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T18:41:42.834Z",
+ "checked": "2026-12-23T19:11:43.730Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -259,8 +259,8 @@
    "region": "Asia",
    "lat": 13.68,
    "lon": 100.75,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "CPT",
@@ -2824,8 +2824,8 @@
    "region": "Asia",
    "lat": 29.71,
    "lon": 106.65,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "XFN",
@@ -2878,8 +2878,8 @@
    "region": "Asia",
    "lat": 34.44,
    "lon": 108.76,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KCH",
@@ -2905,8 +2905,8 @@
    "region": "Asia",
    "lat": 27.88,
    "lon": 109.31,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "HYN",
