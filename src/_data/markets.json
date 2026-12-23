@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T12:52:06.780Z",
-  "headlineCount": 77,
+  "updated": "2026-12-23T12:28:21.750Z",
+  "headlineCount": 78,
   "sources": [
     {
       "name": "CNBC",
-      "count": 7
+      "count": 9
     },
     {
       "name": "Yahoo Finance",
@@ -16,20 +16,24 @@
     },
     {
       "name": "Investing.com",
-      "count": 20
+      "count": 19
     }
   ],
   "themes": [
     {
       "name": "AI and chips",
-      "count": 17
-    },
-    {
-      "name": "Interest rates",
-      "count": 5
+      "count": 15
     },
     {
       "name": "Inflation",
+      "count": 7
+    },
+    {
+      "name": "Earnings",
+      "count": 5
+    },
+    {
+      "name": "Interest rates",
       "count": 3
     },
     {
@@ -37,30 +41,26 @@
       "count": 2
     },
     {
-      "name": "Housing",
+      "name": "Oil and energy",
       "count": 2
     },
     {
-      "name": "Earnings",
-      "count": 0
+      "name": "Crypto",
+      "count": 1
+    },
+    {
+      "name": "Housing",
+      "count": 1
     },
     {
       "name": "Jobs",
-      "count": 0
-    },
-    {
-      "name": "Oil and energy",
-      "count": 0
-    },
-    {
-      "name": "Crypto",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 3
+      "count": 5
     },
     {
       "name": "Microsoft",
@@ -71,7 +71,7 @@
       "count": 1
     },
     {
-      "name": "Meta",
+      "name": "Tesla",
       "count": 1
     },
     {
@@ -83,157 +83,157 @@
       "count": 0
     },
     {
-      "name": "Tesla",
+      "name": "Meta",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.00%",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-000-5100132",
-      "date": "2026-12-22T12:45:03.000Z",
+      "title": "BofA's Top Picks for 2027 have Growth, Deal Firepower and a Dash of Takeover Buzz",
+      "link": "https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
+      "date": "2026-12-23T12:24:00.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
-      "link": "https://www.investing.com/news/stock-market-news/raymond-james-lifts-hartford-and-kemper-cuts-chubb-in-2027-insurance-outlook-5100130",
-      "date": "2026-12-22T12:43:17.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wells Fargo Best Pick Is the Lone Gaming Stock to Bet On With 54% Upside",
-      "link": "https://www.investing.com/news/stock-market-news/wells-fargo-best-pick-is-the-lone-gaming-stock-to-bet-on-with-54-upside-5100126",
-      "date": "2026-12-22T12:38:54.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
-      "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
-      "date": "2026-12-22T12:37:00.000Z",
+      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+      "date": "2026-12-23T12:20:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Why is Gilead Sciences stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-gilead-sciences-stock-surging-today-93CH-5100118",
-      "date": "2026-12-22T12:33:32.000Z",
+      "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+      "link": "https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250",
+      "date": "2026-12-23T12:18:21.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
-      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-      "date": "2026-12-22T12:31:00.000Z",
+      "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math",
+      "link": "https://247wallst.com/investing/2026/12/23/intel-is-down-22-from-highs-why-2027-changes-the-math/?.tsrc=rss",
+      "date": "2026-12-23T12:17:17.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Hub Group down 10% in after hours as Raymond James flags accounting uncertainty",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hub-group-down-10-hours-121514644.html?.tsrc=rss",
+      "date": "2026-12-23T12:15:14.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "date": "2026-12-23T12:15:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Why is BioAge Labs stock gaining today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-bioage-labs-stock-gaining-today-93CH-5100109",
-      "date": "2026-12-22T12:30:27.000Z",
+      "title": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in",
+      "link": "https://www.investing.com/news/economy-news/how-much-is-ai-adding-to-us-inflation-goldman-sachs-weighs-in-5102240",
+      "date": "2026-12-23T12:11:32.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
-      "link": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
-      "date": "2026-12-22T12:24:59.000Z",
+      "title": "Why is Xerox stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-xerox-stock-surging-today-93CH-5102238",
+      "date": "2026-12-23T12:10:39.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know",
-      "link": "https://www.fool.com/investing/2026/12/22/stocks-just-flashed-a-signal-seen-before-the-dot-com-crash-and-the-2022-bear-market-here-s-what-investors-should-know/?.tsrc=rss",
-      "date": "2026-12-22T12:24:13.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Do new U.S. chip export controls create a buy setup or more risk?",
-      "link": "https://finance.yahoo.com/technology/articles/u-chip-export-controls-create-122109386.html?.tsrc=rss",
-      "date": "2026-12-22T12:21:09.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Intel Stock Dips Even as China AI Chip Pledges Top 2 Million",
-      "link": "https://finance.yahoo.com/technology/ai/articles/intel-stock-dips-even-china-122105163.html?.tsrc=rss",
-      "date": "2026-12-22T12:21:05.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "What the Partial Collapse of a $45 Billion Anthropic Data Center Signals for the AI Buildout",
-      "link": "https://247wallst.com/investing/2026/12/22/what-the-partial-collapse-of-a-45-billion-anthropic-data-center-signals-for-the-ai-buildout/?.tsrc=rss",
-      "date": "2026-12-22T12:20:14.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Bank of England says Iran-owned Persia International Bank seeks administration",
-      "link": "https://www.investing.com/news/economy-news/bank-of-england-says-iranowned-persia-international-bank-seeks-administration-5100099",
-      "date": "2026-12-22T12:20:13.000Z",
+      "title": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
+      "link": "https://www.investing.com/news/stock-market-news/citi-sees-anthropic-revenue-topping-1-trillion-by-2031-backs-185-target-5102235",
+      "date": "2026-12-23T12:09:22.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
-      "link": "https://www.fool.com/investing/2026/12/22/2-financial-stocks-to-buy-that-beat-the-sp-500-in-every-bear-market-since-1980/?.tsrc=rss",
-      "date": "2026-12-22T12:20:02.000Z",
+      "title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
+      "link": "https://247wallst.com/investing/2026/12/23/own-an-sp-500-index-fund-nvidia-stock-alone-was-more-than-half-of-your-loss-on-dec-22/?.tsrc=rss",
+      "date": "2026-12-23T12:07:20.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now",
-      "link": "https://www.fool.com/investing/2026/12/22/the-stock-market-is-flashing-a-warning-signal-for-only-the-2nd-time-in-156-years-and-history-says-2-things-are-certain-right-now/?.tsrc=rss",
-      "date": "2026-12-22T12:20:02.000Z",
+      "title": "AI chip stocks shed up to half their value since October, study shows",
+      "link": "https://www.investing.com/news/stock-market-news/ai-chip-stocks-shed-up-to-half-their-value-since-october-study-shows-5102229",
+      "date": "2026-12-23T12:05:26.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/23/could-spacex-stock-fall-to-usd100-that-s-1-possibility-and-here-s-what-else-analysts-are-forecasting-for-2027/?.tsrc=rss",
+      "date": "2026-12-23T12:05:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Santa Rally on hold? U.S. equity bears refuse to back down",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-rally-hold-u-equity-121931774.html?.tsrc=rss",
-      "date": "2026-12-22T12:19:31.000Z",
+      "title": "Down 96% Over the Last 5 Years, Is Plug Power Stock a Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/23/down-96-over-the-last-5-years-is-plug-power-stock-a-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-23T12:05:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Broadcom Soars 15% in a Week as Chips Rebound. It's Levered to Anthropic, and “Anthropic Eats the World,” per CNBC",
-      "link": "https://www.tikr.com/blog/broadcom-soars-15-in-a-week-as-chips-rebound-its-levered-to-anthropic-and-anthropic-eats-the-world-per-cnbc?ref=yahoofinance&tlnk=yf-261222-w9r998vw&.tsrc=rss",
-      "date": "2026-12-22T12:19:20.000Z",
+      "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+      "date": "2026-12-23T12:05:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Why Tesla Wants a German Robotics Supplier, and What Investors Still Don't Know",
+      "link": "https://247wallst.com/investing/2026/12/23/why-tesla-wants-a-german-robotics-supplier-and-what-investors-still-dont-know/?.tsrc=rss",
+      "date": "2026-12-23T12:04:56.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming",
-      "link": "https://247wallst.com/investing/2026/12/22/coatue-and-tiger-global-own-3-billion-of-broadcom-after-a-6-month-downturn-baird-says-76-returns-are-coming/?.tsrc=rss",
-      "date": "2026-12-22T12:19:19.000Z",
+      "title": "U.S. stock futures stabilize with key inflation report ahead",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+      "date": "2026-12-23T12:03:40.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "General Motors Just Gained 10% in a Week on Goldman Sachs and Its Nasdaq-100 Debut. Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/general-motors-just-gained-10-in-a-week-on-goldman-sachs-and-its-nasdaq-100-debut-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-jr33jxvv&.tsrc=rss",
+      "date": "2026-12-23T12:02:56.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Oracle Is Up 28% in About a Week. Can It Get Back to $170?",
-      "link": "https://247wallst.com/investing/2026/12/22/oracle-is-up-28-in-about-a-week-can-it-get-back-to-170/?.tsrc=rss",
-      "date": "2026-12-22T12:17:35.000Z",
+      "title": "Wild new AI tricks, and why labs lock the best models away",
+      "link": "https://finance.yahoo.com/video/wild-ai-tricks-why-labs-120000373.html?.tsrc=rss",
+      "date": "2026-12-23T12:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "5 tech stocks flash momentum warnings despite strong 1-year gains",
-      "link": "https://www.investing.com/news/stock-market-news/5-tech-stocks-flash-momentum-warnings-despite-strong-1year-gains-93CH-5100086",
-      "date": "2026-12-22T12:12:53.000Z",
+      "title": "Wall Street banks' bumper year is ending on a sober note",
+      "link": "https://finance.yahoo.com/markets/stocks/article/wall-street-banks-bumper-year-is-ending-on-a-sober-note-120000836.html?.tsrc=rss",
+      "date": "2026-12-23T12:00:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Morgan Stanley downgrades Reckitt after profit warning",
+      "link": "https://www.investing.com/news/stock-market-news/morgan-stanley-downgrades-reckitt-after-profit-warning-5102193",
+      "date": "2026-12-23T11:56:08.000Z",
       "source": "Investing.com"
     }
   ],
   "featured": [
     {
-      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.00%",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-000-5100132",
-      "date": "2026-12-22T12:45:03.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
-      "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
-      "date": "2026-12-22T12:37:00.000Z",
+      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+      "date": "2026-12-23T12:20:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know",
-      "link": "https://www.fool.com/investing/2026/12/22/stocks-just-flashed-a-signal-seen-before-the-dot-com-crash-and-the-2022-bear-market-here-s-what-investors-should-know/?.tsrc=rss",
-      "date": "2026-12-22T12:24:13.000Z",
+      "title": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in",
+      "link": "https://www.investing.com/news/economy-news/how-much-is-ai-adding-to-us-inflation-goldman-sachs-weighs-in-5102240",
+      "date": "2026-12-23T12:11:32.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/23/could-spacex-stock-fall-to-usd100-that-s-1-possibility-and-here-s-what-else-analysts-are-forecasting-for-2027/?.tsrc=rss",
+      "date": "2026-12-23T12:05:02.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "y3m": 4.45,
-      "y2": 4.86,
+      "y2": 4.85,
       "y10": 5.02,
       "y30": 5.41
     },
@@ -246,13 +246,6 @@
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-22",
-        "y3m": 4.16,
-        "y2": 4.71,
-        "y10": 4.96,
-        "y30": 5.29
-      },
       {
         "date": "2026-09-23",
         "y3m": 4.19,
@@ -677,6 +670,13 @@
         "date": "2026-12-21",
         "y3m": 4.45,
         "y2": 4.86,
+        "y10": 5.02,
+        "y30": 5.41
+      },
+      {
+        "date": "2026-12-22",
+        "y3m": 4.45,
+        "y2": 4.85,
         "y10": 5.02,
         "y30": 5.41
       }

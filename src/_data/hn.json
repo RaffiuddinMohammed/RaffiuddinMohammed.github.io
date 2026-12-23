@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-22T13:05:28.363Z",
+  "updated": "2026-12-23T12:41:45.761Z",
   "stories": [
     {
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "discuss": "https://news.ycombinator.com/item?id=50999227",
-      "points": 2343,
-      "comments": 662,
-      "domain": "claude.ai"
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "discuss": "https://news.ycombinator.com/item?id=51012156",
+      "points": 1556,
+      "comments": 822,
+      "domain": "space.com"
     },
     {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "discuss": "https://news.ycombinator.com/item?id=50995718",
-      "points": 1214,
-      "comments": 1306,
-      "domain": "anthropic.com"
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "discuss": "https://news.ycombinator.com/item?id=51008586",
+      "points": 1519,
+      "comments": 311,
+      "domain": "mistral.ai"
     },
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "discuss": "https://news.ycombinator.com/item?id=51002442",
-      "points": 911,
-      "comments": 245,
-      "domain": "comentr.com"
-    },
-    {
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "discuss": "https://news.ycombinator.com/item?id=50993391",
-      "points": 859,
-      "comments": 242,
-      "domain": "pi.dev"
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "discuss": "https://news.ycombinator.com/item?id=51000839",
-      "points": 822,
-      "comments": 386,
-      "domain": "mutable.cc"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "discuss": "https://news.ycombinator.com/item?id=50996047",
-      "points": 822,
-      "comments": 254,
-      "domain": "commontraces.org"
-    },
-    {
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "discuss": "https://news.ycombinator.com/item?id=51000756",
-      "points": 711,
-      "comments": 133,
-      "domain": "kimi.ai"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "discuss": "https://news.ycombinator.com/item?id=51002983",
-      "points": 597,
-      "comments": 158,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "discuss": "https://news.ycombinator.com/item?id=51008888",
+      "points": 918,
+      "comments": 104,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "discuss": "https://news.ycombinator.com/item?id=51000903",
-      "points": 574,
-      "comments": 89,
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "discuss": "https://news.ycombinator.com/item?id=51017091",
+      "points": 783,
+      "comments": 174,
+      "domain": "nytimes.com"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "discuss": "https://news.ycombinator.com/item?id=51016411",
+      "points": 608,
+      "comments": 64,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "discuss": "https://news.ycombinator.com/item?id=51002896",
-      "points": 543,
-      "comments": 271,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "discuss": "https://news.ycombinator.com/item?id=51019938",
+      "points": 538,
+      "comments": 193,
       "domain": "news.ycombinator.com"
+    },
+    {
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "discuss": "https://news.ycombinator.com/item?id=51013015",
+      "points": 527,
+      "comments": 265,
+      "domain": "github.com"
+    },
+    {
+      "title": "Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "discuss": "https://news.ycombinator.com/item?id=51012951",
+      "points": 494,
+      "comments": 216,
+      "domain": "openrouter.ai"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "discuss": "https://news.ycombinator.com/item?id=51014479",
+      "points": 362,
+      "comments": 100,
+      "domain": "mistral.ai"
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "discuss": "https://news.ycombinator.com/item?id=51018472",
+      "points": 240,
+      "comments": 20,
+      "domain": "github.com"
     }
   ],
-  "totalPoints": 12484,
+  "totalPoints": 9181,
   "storyCount": 30
 }
