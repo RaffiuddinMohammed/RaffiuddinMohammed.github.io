@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T06:11:39.733Z",
+ "checked": "2026-12-23T06:41:41.498Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1258,8 +1258,8 @@
    "region": "Europe",
    "lat": 51.47,
    "lon": -0.46,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MCI",
@@ -5040,7 +5040,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Controlled Support Access (CSA) will now default to on",
@@ -5088,16 +5088,6 @@
     "MNL"
    ],
    "url": "https://www.fastlystatus.com/incident/379075"
-  },
-  {
-   "title": "Data Center Capacity Expansion for Milan (BGY)",
-   "kind": "Maintenance",
-   "when": "2026-12-23T02:00:00.000Z",
-   "upcoming": false,
-   "codes": [
-    "BGY"
-   ],
-   "url": "https://www.fastlystatus.com/incident/379074"
   },
   {
    "title": "Data Center Capacity Expansion for Sao Paulo (GRU)",
