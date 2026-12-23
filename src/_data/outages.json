@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T03:11:43.170Z",
+  "checked": "2026-12-23T03:41:41.089Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Incorrect geo location for some Cloudflare WARP users",
+      "note": "Increased latency and cache purge delays in London, UK",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Increased latency and cache purge delays in London, UK",
+      "impact": "minor",
+      "start": "2026-12-23T03:12:47.401Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw"
+    },
     {
       "service": "Cloudflare",
       "title": "Durable Objects and Downstream Service Errors in Western North America",
@@ -1437,14 +1445,6 @@
       "start": "2026-12-03T11:29:40.634Z",
       "end": "2026-12-03T11:57:58.987Z",
       "url": "https://stspg.io/44r0zc0cdyxh"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
-      "impact": "minor",
-      "start": "2026-12-03T11:12:01.506Z",
-      "end": "2026-12-03T12:28:26.334Z",
-      "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
     },
     {
       "service": "Dropbox",
