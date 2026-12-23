@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T06:41:41.498Z",
+ "checked": "2026-12-23T07:41:37.197Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BLR",
@@ -5118,7 +5118,7 @@
    "title": "Increased latency and cache purge delays in London, UK",
    "impact": "minor",
    "start": "2026-12-23T03:12:47.401Z",
-   "end": null,
+   "end": "2026-12-23T07:30:10.589Z",
    "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw"
   },
   {
