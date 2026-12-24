@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T12:57:20.083Z",
+  "checked": "2026-12-24T13:11:39.153Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "All services operational",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -1645,14 +1646,6 @@
       "start": "2026-11-24T13:44:07.213Z",
       "end": "2026-11-24T14:14:05.736Z",
       "url": "https://stspg.io/d5wbprv122kh"
-    },
-    {
-      "service": "Vercel",
-      "title": "Errors when starting Sandboxes from private Container Registry images",
-      "impact": "major",
-      "start": "2026-11-24T13:00:00.000Z",
-      "end": "2026-11-24T13:00:00.000Z",
-      "url": "https://stspg.io/txm5qwd8t2p0"
     }
   ],
   "tracked": [
