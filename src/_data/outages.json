@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T15:11:42.398Z",
+  "checked": "2026-12-24T15:41:40.360Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures From Network Subscribers to Twilio Sweden Phone Numbers",
+      "note": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures From Network Subscribers to Twilio Sweden Phone Numbers",
+      "title": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
       "impact": "minor",
       "start": "2026-12-24T07:03:43.264-08:00",
       "end": null,

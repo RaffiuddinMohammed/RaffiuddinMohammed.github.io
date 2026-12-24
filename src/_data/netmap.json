@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T15:11:53.403Z",
+ "checked": "2026-12-24T15:41:40.996Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1843,8 +1843,8 @@
    "region": "Africa",
    "lat": -15.33,
    "lon": 28.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KUL",
