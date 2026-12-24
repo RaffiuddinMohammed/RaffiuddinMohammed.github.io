@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T17:11:48.382Z",
+  "checked": "2026-12-24T17:41:58.344Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,8 +59,7 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational",
-      "stale": true
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -1630,14 +1629,6 @@
       "start": "2026-11-25T00:08:17.974Z",
       "end": "2026-11-25T01:15:18.733Z",
       "url": "https://stspg.io/bk5200jsb13k"
-    },
-    {
-      "service": "Claude",
-      "title": "Elevated errors for Claude Haiku 5.5",
-      "impact": "major",
-      "start": "2026-11-24T17:19:31.951Z",
-      "end": "2026-11-24T17:50:42.776Z",
-      "url": "https://stspg.io/n7769lzz1dvy"
     }
   ],
   "tracked": [
