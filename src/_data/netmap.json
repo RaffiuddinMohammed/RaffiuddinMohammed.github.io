@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T23:41:42.658Z",
+ "checked": "2026-12-24T00:11:40.160Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1510,8 +1510,8 @@
    "region": "Africa",
    "lat": 5.26,
    "lon": -3.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MIA",
@@ -3983,9 +3983,9 @@
    "code": "BGY",
    "name": "Milan",
    "region": "Europe",
-   "level": "maint",
-   "word": "Maintenance",
-   "notice": false,
+   "level": "ok",
+   "word": "Operational",
+   "notice": true,
    "lat": 45.67,
    "lon": 9.71
   },
@@ -4055,7 +4055,7 @@
    "region": "Europe",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 42.7,
    "lon": 23.42
   },
@@ -4765,7 +4765,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": true,
+   "notice": false,
    "lat": 34.78,
    "lon": 135.44
   },
