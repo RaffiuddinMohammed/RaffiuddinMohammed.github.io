@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T03:11:43.833Z",
+  "checked": "2026-12-24T03:41:41.174Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "note": "SMS Delivery Delays from Twilio to Zain Saudi Arabia",
       "url": "https://status.twilio.com"
     },
     {
