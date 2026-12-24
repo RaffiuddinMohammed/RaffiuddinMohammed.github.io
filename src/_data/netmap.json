@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T01:41:42.556Z",
+ "checked": "2026-12-24T02:11:40.620Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2023,8 +2023,8 @@
    "region": "Europe",
    "lat": 41.96,
    "lon": 21.62,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "LLW",
@@ -2086,8 +2086,8 @@
    "region": "Asia",
    "lat": 4.19,
    "lon": 73.53,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TGU",
