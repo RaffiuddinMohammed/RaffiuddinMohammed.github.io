@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T06:41:39.667Z",
+  "checked": "2026-12-24T07:11:38.038Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "All services operational",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -1396,14 +1397,6 @@
       "start": "2026-12-04T00:18:16.479Z",
       "end": "2026-12-04T22:59:00.000Z",
       "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Issues with Sending Email on recent workers paid accounts",
-      "impact": "minor",
-      "start": "2026-12-03T20:51:38.221Z",
-      "end": "2026-12-03T20:58:33.406Z",
-      "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6"
     },
     {
       "service": "Cloudflare",
