@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T12:11:43.441Z",
+  "checked": "2026-12-24T12:56:24.291Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "impact": "minor",
+      "start": "2026-12-24T04:48:16.105-08:00",
+      "end": null,
+      "url": "https://stspg.io/qjfn95slsc02"
+    },
     {
       "service": "Cloudflare",
       "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
@@ -895,14 +903,6 @@
       "start": "2026-12-11T21:40:44.331-08:00",
       "end": "2026-12-12T13:13:03.006-08:00",
       "url": "https://stspg.io/2wycn328r2dw"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Avea Turkey",
-      "impact": "minor",
-      "start": "2026-12-11T18:05:09.029-08:00",
-      "end": "2026-12-12T03:00:53.594-08:00",
-      "url": "https://stspg.io/94kcsk4ylxpj"
     },
     {
       "service": "Zoom",

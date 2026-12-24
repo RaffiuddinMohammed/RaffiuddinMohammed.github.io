@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-23T12:41:45.761Z",
+  "updated": "2026-12-24T12:50:32.563Z",
   "stories": [
     {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "discuss": "https://news.ycombinator.com/item?id=51012156",
-      "points": 1556,
-      "comments": 822,
-      "domain": "space.com"
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "discuss": "https://news.ycombinator.com/item?id=51025885",
+      "points": 1181,
+      "comments": 156,
+      "domain": "eieio.games"
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "discuss": "https://news.ycombinator.com/item?id=51008586",
-      "points": 1519,
-      "comments": 311,
-      "domain": "mistral.ai"
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "discuss": "https://news.ycombinator.com/item?id=50999769",
+      "points": 766,
+      "comments": 1107,
+      "domain": "borischerny.com"
     },
     {
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "discuss": "https://news.ycombinator.com/item?id=51008888",
-      "points": 918,
-      "comments": 104,
-      "domain": "news.ycombinator.com"
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "discuss": "https://news.ycombinator.com/item?id=51030873",
+      "points": 531,
+      "comments": 254,
+      "domain": "micjm.com"
     },
     {
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "discuss": "https://news.ycombinator.com/item?id=51017091",
-      "points": 783,
-      "comments": 174,
-      "domain": "nytimes.com"
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "discuss": "https://news.ycombinator.com/item?id=51026332",
+      "points": 454,
+      "comments": 212,
+      "domain": "adriankrebs.ch"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "discuss": "https://news.ycombinator.com/item?id=51016411",
-      "points": 608,
-      "comments": 64,
-      "domain": "news.ycombinator.com"
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "discuss": "https://news.ycombinator.com/item?id=51033885",
+      "points": 450,
+      "comments": 207,
+      "domain": "fermionresearch.com"
     },
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "discuss": "https://news.ycombinator.com/item?id=51019938",
-      "points": 538,
-      "comments": 193,
-      "domain": "news.ycombinator.com"
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "discuss": "https://news.ycombinator.com/item?id=51032133",
+      "points": 403,
+      "comments": 398,
+      "domain": "openai.com"
     },
     {
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "discuss": "https://news.ycombinator.com/item?id=51013015",
-      "points": 527,
-      "comments": 265,
-      "domain": "github.com"
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "discuss": "https://news.ycombinator.com/item?id=51030851",
+      "points": 396,
+      "comments": 140,
+      "domain": "devin.ai"
     },
     {
-      "title": "Verified ZDR",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "discuss": "https://news.ycombinator.com/item?id=51012951",
-      "points": 494,
-      "comments": 216,
-      "domain": "openrouter.ai"
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "discuss": "https://news.ycombinator.com/item?id=51025260",
+      "points": 381,
+      "comments": 144,
+      "domain": "vectorware.com"
     },
     {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "discuss": "https://news.ycombinator.com/item?id=51014479",
-      "points": 362,
-      "comments": 100,
-      "domain": "mistral.ai"
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "discuss": "https://news.ycombinator.com/item?id=51028780",
+      "points": 265,
+      "comments": 27,
+      "domain": "pagedout.institute"
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "discuss": "https://news.ycombinator.com/item?id=51018472",
-      "points": 240,
-      "comments": 20,
-      "domain": "github.com"
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "discuss": "https://news.ycombinator.com/item?id=51029028",
+      "points": 231,
+      "comments": 125,
+      "domain": "jamanetwork.com"
     }
   ],
-  "totalPoints": 9181,
+  "totalPoints": null,
   "storyCount": 30
 }
