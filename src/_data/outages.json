@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T02:11:40.077Z",
+  "checked": "2026-12-24T02:41:37.671Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Elevated errors when creating Workers with static assets",
+      "impact": "minor",
+      "start": "2026-12-24T02:15:52.838Z",
+      "end": "2026-12-24T02:36:33.449Z",
+      "url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Failures from Twilio to SoftBank Japan",
@@ -1444,14 +1452,6 @@
       "start": "2026-12-02T22:24:24.874Z",
       "end": "2026-12-02T23:06:36.421Z",
       "url": "https://stspg.io/y9p49lzj0f3f"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network Performance Issues in Dallas–Fort Worth",
-      "impact": "minor",
-      "start": "2026-12-02T18:57:36.914Z",
-      "end": "2026-12-03T19:11:51.611Z",
-      "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
     },
     {
       "service": "GitHub",
