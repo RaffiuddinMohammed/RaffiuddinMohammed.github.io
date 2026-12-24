@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T09:41:47.937Z",
+  "checked": "2026-12-24T10:11:41.934Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
       "impact": "minor",
       "start": "2026-12-24T09:28:05.979Z",
-      "end": null,
+      "end": "2026-12-24T10:04:55.274Z",
       "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3"
     },
     {
