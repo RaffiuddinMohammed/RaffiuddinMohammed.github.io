@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T11:11:39.514Z",
+  "checked": "2026-12-25T11:41:39.246Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,15 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Fastly",
+      "title": "Impacted Performance in Osaka (ITM)",
+      "impact": "minor",
+      "start": "2026-12-25T11:04:00.000Z",
+      "end": "2026-12-25T11:04:00.000Z",
+      "endUnknown": true,
+      "url": "https://www.fastlystatus.com/incident/379085"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Mobile Oman",
@@ -558,15 +567,6 @@
       "end": "2026-12-17T09:12:00.000Z",
       "endUnknown": true,
       "url": "https://www.fastlystatus.com/incident/379060"
-    },
-    {
-      "service": "Fastly",
-      "title": "Impacted Performance in Osaka (ITM)",
-      "impact": "minor",
-      "start": "2026-12-17T08:34:00.000Z",
-      "end": "2026-12-17T08:34:00.000Z",
-      "endUnknown": true,
-      "url": "https://www.fastlystatus.com/incident/379057"
     },
     {
       "service": "Twilio",
