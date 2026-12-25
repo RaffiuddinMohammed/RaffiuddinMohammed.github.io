@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T03:41:39.136Z",
+  "checked": "2026-12-25T04:11:39.317Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
