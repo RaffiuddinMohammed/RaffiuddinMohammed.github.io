@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T19:41:36.876Z",
+  "checked": "2026-12-25T20:41:40.447Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
       "url": "https://status.twilio.com"
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
       "impact": "minor",
       "start": "2026-12-25T00:59:53.382-08:00",
       "end": null,
