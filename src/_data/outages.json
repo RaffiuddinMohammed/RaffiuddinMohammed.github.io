@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T08:41:58.482Z",
+  "checked": "2026-12-25T09:11:47.129Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
+      "note": "SMS Delivery Delays from Twilio to Mobile Oman",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+      "impact": "minor",
+      "start": "2026-12-25T00:59:53.382-08:00",
+      "end": null,
+      "url": "https://stspg.io/6bmcrlq5kzbk"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
@@ -919,14 +927,6 @@
       "start": "2026-12-11T15:43:44.328-08:00",
       "end": "2026-12-14T07:54:42.235-08:00",
       "url": "https://stspg.io/trstbj1ln1d7"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange Israel",
-      "impact": "minor",
-      "start": "2026-12-11T15:01:08.957-08:00",
-      "end": "2026-12-12T14:46:42.252-08:00",
-      "url": "https://stspg.io/w4rjn5dkzy70"
     },
     {
       "service": "Docker",
