@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T23:41:37.795Z",
+  "checked": "2026-12-25T00:11:40.556Z",
   "services": [
     {
       "name": "Akamai",
@@ -1621,14 +1621,6 @@
       "start": "2026-11-24T23:31:08.855-08:00",
       "end": "2026-11-25T00:32:10.385-08:00",
       "url": "https://stspg.io/0ksyj3jq48yb"
-    },
-    {
-      "service": "GitHub",
-      "title": "Disruption with Code Completions and Next Edit Suggestions",
-      "impact": "major",
-      "start": "2026-11-25T00:08:17.974Z",
-      "end": "2026-11-25T01:15:18.733Z",
-      "url": "https://stspg.io/bk5200jsb13k"
     }
   ],
   "tracked": [
