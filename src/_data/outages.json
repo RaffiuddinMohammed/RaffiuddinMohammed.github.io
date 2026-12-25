@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T04:41:39.587Z",
+  "checked": "2026-12-25T07:41:36.885Z",
   "services": [
     {
       "name": "Akamai",
@@ -1613,14 +1613,6 @@
       "start": "2026-11-25T11:58:36.151Z",
       "end": "2026-11-25T12:03:55.253Z",
       "url": "https://stspg.io/djn1brd9cmzj"
-    },
-    {
-      "service": "Zoom",
-      "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",
-      "impact": "minor",
-      "start": "2026-11-24T23:31:08.855-08:00",
-      "end": "2026-11-25T00:32:10.385-08:00",
-      "url": "https://stspg.io/0ksyj3jq48yb"
     }
   ],
   "tracked": [
