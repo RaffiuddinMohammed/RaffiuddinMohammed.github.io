@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T00:11:40.556Z",
+  "checked": "2026-12-25T00:41:39.019Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
+      "note": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
+      "title": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
       "impact": "minor",
       "start": "2026-12-24T07:03:43.264-08:00",
       "end": null,
