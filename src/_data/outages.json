@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T21:36:41.820Z",
+  "checked": "2026-12-25T21:46:59.625Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
+      "note": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
       "url": "https://status.twilio.com"
     },
     {
