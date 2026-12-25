@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T14:41:38.786Z",
+  "checked": "2026-12-25T15:12:03.662Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+      "note": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+      "impact": "minor",
+      "start": "2026-12-25T06:56:50.639-08:00",
+      "end": null,
+      "url": "https://stspg.io/gnqxmdhmt2xb"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
@@ -855,14 +863,6 @@
       "start": "2026-12-13T20:33:22.663-08:00",
       "end": "2026-12-13T23:17:01.973-08:00",
       "url": "https://stspg.io/2kr4md2yn1vs"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to CleverENABLE Netherlands",
-      "impact": "minor",
-      "start": "2026-12-13T16:26:10.132-08:00",
-      "end": "2026-12-13T16:42:19.389-08:00",
-      "url": "https://stspg.io/8tclvh3ky5rg"
     },
     {
       "service": "Twilio",
