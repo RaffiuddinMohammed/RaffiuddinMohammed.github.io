@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T15:41:51.497Z",
+  "checked": "2026-12-25T16:11:36.190Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+      "note": "SMS Delivery Delays from Twilio to Mobile Oman",
       "url": "https://status.twilio.com"
     },
     {
@@ -1597,14 +1597,6 @@
       "start": "2026-11-25T23:06:54.830Z",
       "end": "2026-11-26T00:43:01.069Z",
       "url": "https://stspg.io/ywpzwl4yl621"
-    },
-    {
-      "service": "GitHub",
-      "title": "Investigating degraded experiences across GitHub products",
-      "impact": "major",
-      "start": "2026-11-25T15:55:19.609Z",
-      "end": "2026-11-25T16:52:16.287Z",
-      "url": "https://stspg.io/5qj9j0p5g4cr"
     }
   ],
   "tracked": [
