@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T15:12:03.662Z",
+  "checked": "2026-12-25T15:41:51.497Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+      "note": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
       "url": "https://status.twilio.com"
     },
     {
