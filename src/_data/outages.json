@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T17:41:40.562Z",
+  "checked": "2026-12-26T18:11:43.668Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+      "note": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,15 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
+      "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+      "impact": "minor",
+      "start": "2026-12-26T09:46:20.982-08:00",
+      "end": null,
+      "url": "https://stspg.io/6xkf3m9r5y4z"
+    },
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico",
       "impact": "minor",
       "start": "2026-12-26T06:43:03.801-08:00",
       "end": null,
@@ -879,14 +887,6 @@
       "start": "2026-12-13T22:10:18.642-08:00",
       "end": "2026-12-13T23:49:51.431-08:00",
       "url": "https://stspg.io/pwb8y3v54gsk"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
-      "impact": "minor",
-      "start": "2026-12-13T15:57:20.930-08:00",
-      "end": "2026-12-14T05:27:12.098-08:00",
-      "url": "https://stspg.io/yjzvvpy9fjfb"
     },
     {
       "service": "OpenAI",
