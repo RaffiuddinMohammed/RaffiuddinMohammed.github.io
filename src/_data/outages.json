@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T08:37:48.792Z",
+  "checked": "2026-12-26T09:11:42.832Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
+      "note": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
