@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T00:41:40.059Z",
+  "checked": "2026-12-26T01:11:47.005Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "note": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
+      "title": "SMS Delivery Delays and Failures from Twilio to Cellcom Israel",
       "impact": "minor",
       "start": "2026-12-25T13:33:18.978-08:00",
       "end": null,
@@ -192,7 +192,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
       "impact": "minor",
       "start": "2026-12-24T04:48:16.105-08:00",
       "end": null,
