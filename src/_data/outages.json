@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T20:41:55.593Z",
+  "checked": "2026-12-26T21:11:36.464Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
       "impact": "minor",
       "start": "2026-12-26T09:46:20.982-08:00",
-      "end": null,
+      "end": "2026-12-26T12:57:12.725-08:00",
       "url": "https://stspg.io/6xkf3m9r5y4z"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+      "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
       "impact": "minor",
       "start": "2026-12-26T05:25:20.233-08:00",
       "end": null,
