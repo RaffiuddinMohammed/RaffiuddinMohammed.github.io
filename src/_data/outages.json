@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T18:11:43.668Z",
+  "checked": "2026-12-26T18:41:39.644Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico",
+      "note": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
       "url": "https://status.twilio.com"
     },
     {
