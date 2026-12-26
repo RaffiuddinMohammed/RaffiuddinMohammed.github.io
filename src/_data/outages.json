@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T14:41:39.276Z",
+  "checked": "2026-12-26T15:11:41.177Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Failures from Twilio to Wind Tre Italy",
+      "note": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,6 +143,14 @@
   "incidents": [
     {
       "service": "Twilio",
+      "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
+      "impact": "minor",
+      "start": "2026-12-26T06:43:03.801-08:00",
+      "end": null,
+      "url": "https://stspg.io/zzbcqqdrt4xz"
+    },
+    {
+      "service": "Twilio",
       "title": "SMS Delivery Failures from Twilio to Wind Tre Italy",
       "impact": "minor",
       "start": "2026-12-26T05:25:20.233-08:00",
@@ -154,7 +162,7 @@
       "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
       "impact": "minor",
       "start": "2026-12-25T13:33:18.978-08:00",
-      "end": null,
+      "end": "2026-12-26T07:03:55.152-08:00",
       "url": "https://stspg.io/mlnf6z8b19l3"
     },
     {
@@ -871,14 +879,6 @@
       "start": "2026-12-13T22:10:18.642-08:00",
       "end": "2026-12-13T23:49:51.431-08:00",
       "url": "https://stspg.io/pwb8y3v54gsk"
-    },
-    {
-      "service": "Twilio",
-      "title": "WhatsApp Business API Message Delays",
-      "impact": "minor",
-      "start": "2026-12-13T20:33:22.663-08:00",
-      "end": "2026-12-13T23:17:01.973-08:00",
-      "url": "https://stspg.io/2kr4md2yn1vs"
     },
     {
       "service": "Twilio",
