@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T22:11:53.826Z",
+  "checked": "2026-12-26T22:41:39.327Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Dashboard unavailable for some users",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Dashboard unavailable for some users",
       "impact": "minor",
       "start": "2026-12-26T21:54:56.310Z",
-      "end": null,
+      "end": "2026-12-26T22:28:34.359Z",
       "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx"
     },
     {
