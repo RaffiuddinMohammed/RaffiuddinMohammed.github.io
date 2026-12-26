@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-25T12:23:01.102Z",
-  "headlineCount": 71,
+  "updated": "2026-12-26T11:52:03.057Z",
+  "headlineCount": 60,
   "sources": [
     {
       "name": "CNBC",
-      "count": 7
+      "count": 2
     },
     {
       "name": "Yahoo Finance",
-      "count": 34
+      "count": 28
     },
     {
       "name": "MarketWatch",
@@ -22,22 +22,14 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 17
-    },
-    {
-      "name": "Inflation",
-      "count": 3
+      "count": 12
     },
     {
       "name": "Interest rates",
-      "count": 2
+      "count": 1
     },
     {
-      "name": "Trade and tariffs",
-      "count": 2
-    },
-    {
-      "name": "Oil and energy",
+      "name": "Earnings",
       "count": 1
     },
     {
@@ -45,181 +37,189 @@
       "count": 1
     },
     {
-      "name": "Housing",
-      "count": 1
+      "name": "Inflation",
+      "count": 0
     },
     {
-      "name": "Earnings",
+      "name": "Trade and tariffs",
       "count": 0
     },
     {
       "name": "Jobs",
+      "count": 0
+    },
+    {
+      "name": "Oil and energy",
+      "count": 0
+    },
+    {
+      "name": "Housing",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 6
-    },
-    {
-      "name": "Apple",
-      "count": 2
-    },
-    {
-      "name": "Alphabet",
-      "count": 1
+      "count": 4
     },
     {
       "name": "Amazon",
       "count": 1
     },
     {
-      "name": "Tesla",
+      "name": "Meta",
       "count": 1
+    },
+    {
+      "name": "Apple",
+      "count": 0
     },
     {
       "name": "Microsoft",
       "count": 0
     },
     {
-      "name": "Meta",
+      "name": "Alphabet",
+      "count": 0
+    },
+    {
+      "name": "Tesla",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
-      "link": "https://www.ibtimes.com/musk-bezos-billionaire-wealth-gains-2026-3811222?.tsrc=rss",
-      "date": "2026-12-25T12:13:01.000Z",
+      "title": "£5,000 invested in Aviva shares 12 months ago is today worth…",
+      "link": "https://www.twelfthmagpie.com/2026/12/26/5000-invested-in-aviva-shares-12-months-ago-is-today-worth/?.tsrc=rss",
+      "date": "2026-12-26T11:39:03.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Tech Tops 40% of the Market, Craig Johnson Says. That's “Only Happened One Other Time.” Nvidia and Apple Should Worry",
-      "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
-      "date": "2026-12-25T12:07:05.000Z",
+      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+      "link": "https://www.fool.com/investing/2026/12/26/bought-anthropic-at-its-usd83-ipo-price-here-s-what-wall-street-thinks-the-ai-stock-will-be-worth-by-the-end-of-2027/?.tsrc=rss",
+      "date": "2026-12-26T10:48:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "SoundHound Went From $24 to $2.65 in Two Years. Is There Anything Left to Buy?",
-      "link": "https://247wallst.com/investing/2026/12/25/soundhound-went-from-24-to-2-65-in-two-years-is-there-anything-left-to-buy/?.tsrc=rss",
-      "date": "2026-12-25T12:02:14.000Z",
+      "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
+      "link": "https://www.tikr.com/blog/opinion-top-five-hyperscalers-spend-over-1-trillion-next-year-per-jim-lebenthal-that-floor-should-steady-nvidia-holders?ref=yahoofinance&tlnk=yf-261226-j39ghf6q&.tsrc=rss",
+      "date": "2026-12-26T10:40:22.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html?.tsrc=rss",
-      "date": "2026-12-25T11:52:02.000Z",
+      "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+      "link": "https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/?.tsrc=rss",
+      "date": "2026-12-26T10:32:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years",
-      "link": "https://www.fool.com/investing/2026/12/25/does-the-big-short-s-michael-burry-know-something-wall-street-doesn-t-the-esteemed-investor-sees-only-a-fairly-small-place-for-frontier-artificial-intelligence-ai-models-in-5-years/?.tsrc=rss",
-      "date": "2026-12-25T11:42:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "X-Energy (XE) Catches the Santa Claus Rally Wave",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-catches-santa-113902574.html?.tsrc=rss",
-      "date": "2026-12-25T11:39:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html?.tsrc=rss",
-      "date": "2026-12-25T11:37:15.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "date": "2026-12-25T11:30:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-joins-santa-claus-112826461.html?.tsrc=rss",
-      "date": "2026-12-25T11:28:26.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Is Nvidia Stock a Buy Right Now?",
-      "link": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/?.tsrc=rss",
-      "date": "2026-12-25T11:20:03.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "China's central bank vows to maintain financial market stability",
-      "link": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
-      "date": "2026-12-25T11:13:11.000Z",
+      "title": "Iran says third tanker on fire after mine strike east of Hormuz",
+      "link": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
+      "date": "2026-12-26T10:27:25.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
-      "date": "2026-12-25T11:12:39.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-      "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
-      "date": "2026-12-25T11:11:01.000Z",
+      "title": "Walmart Is a Top-10 Holding in Vanguard's Value ETF. Is the Stock Still a Value?",
+      "link": "https://www.fool.com/investing/2026/12/26/walmart-is-a-top-10-holding-in-vanguards-value-etf-is-the-stock-still-a-value/?.tsrc=rss",
+      "date": "2026-12-26T10:25:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "South Korea customs says suspected AI hack leaked personal data",
-      "link": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
-      "date": "2026-12-25T10:49:52.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
-      "link": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/?.tsrc=rss",
-      "date": "2026-12-25T10:32:01.000Z",
+      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
+      "link": "https://www.fool.com/investing/2026/12/26/should-you-forget-nvidia-and-buy-this-other-ai-semiconductor-stocks-instead/?.tsrc=rss",
+      "date": "2026-12-26T10:22:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/?.tsrc=rss",
-      "date": "2026-12-25T10:29:02.000Z",
+      "title": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
+      "link": "https://www.fool.com/investing/2026/12/26/wall-street-s-2027-wish-list-3-healthcare-stocks-worth-unwrapping-now/?.tsrc=rss",
+      "date": "2026-12-26T10:22:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
-      "link": "https://www.fool.com/investing/2026/12/25/artificial-intelligence-ai-stocks-with-upside-wall-street-nvidia-marvell/?.tsrc=rss",
-      "date": "2026-12-25T10:29:02.000Z",
+      "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
+      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/?.tsrc=rss",
+      "date": "2026-12-26T10:22:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Here's How Much McDonald's Stock You Would Need to Collect $1,200 in Dividends in 2027",
-      "link": "https://www.fool.com/investing/2026/12/25/here-s-how-much-mcdonald-s-stock-you-would-need-to-collect-usd1-200-in-dividends-in-2027/?.tsrc=rss",
-      "date": "2026-12-25T10:29:02.000Z",
+      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump's Economy",
+      "link": "https://www.fool.com/investing/2026/12/26/stock-market-alarm-bad-news-president-trumps-economy-2027/?.tsrc=rss",
+      "date": "2026-12-26T10:08:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We've Seen Yet,” per Beth Kindig. Micron's Pricing Power Gets Stronger",
-      "link": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv&.tsrc=rss",
-      "date": "2026-12-25T10:20:25.000Z",
+      "title": "Jeff Bezos' biological father ran a small Arizona bike shop — and had no idea his son founded Amazon until 2012",
+      "link": "https://finance.yahoo.com/small-business/articles/jeff-bezos-biological-father-ran-100000711.html?.tsrc=rss",
+      "date": "2026-12-26T10:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global   Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
-      "date": "2026-12-25T10:18:56.000Z",
-      "source": "Investing.com"
+      "title": "Where Will Anthropic Stock Be in 5 Years?",
+      "link": "https://www.fool.com/investing/2026/12/26/where-will-anthropic-stock-be-in-5-years/?.tsrc=rss",
+      "date": "2026-12-26T09:39:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now",
+      "link": "https://www.fool.com/investing/2026/12/26/prediction-this-is-where-spacex-shares-will-trade-2-years-from-now/?.tsrc=rss",
+      "date": "2026-12-26T09:39:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/26/stock-market-warning-from-federal-reserve-this-next-2027/?.tsrc=rss",
+      "date": "2026-12-26T09:32:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+      "link": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/?.tsrc=rss",
+      "date": "2026-12-26T09:26:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
+      "link": "https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "date": "2026-12-26T09:23:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
+      "link": "https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/?.tsrc=rss",
+      "date": "2026-12-26T09:22:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
+      "link": "https://www.tikr.com/blog/anthropic-has-never-made-a-profit-with-some-asterisks-around-q2-and-is-worth-more-than-meta-buy-meta?ref=yahoofinance&tlnk=yf-261226-5hpqph9p&.tsrc=rss",
+      "date": "2026-12-26T09:16:50.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
+      "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
+      "date": "2026-12-26T08:50:01.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Prediction: after plunging 33% this FTSE 100 growth stock will rise 52% in 2027!",
+      "link": "https://www.twelfthmagpie.com/2026/12/26/prediction-after-plunging-33-this-ftse-100-growth-stock-will-rise-52-in-2027/?.tsrc=rss",
+      "date": "2026-12-26T08:46:00.000Z",
+      "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Tech Tops 40% of the Market, Craig Johnson Says. That's “Only Happened One Other Time.” Nvidia and Apple Should Worry",
-      "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
-      "date": "2026-12-25T12:07:05.000Z",
+      "title": "£5,000 invested in Aviva shares 12 months ago is today worth…",
+      "link": "https://www.twelfthmagpie.com/2026/12/26/5000-invested-in-aviva-shares-12-months-ago-is-today-worth/?.tsrc=rss",
+      "date": "2026-12-26T11:39:03.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "South Korea customs says suspected AI hack leaked personal data",
-      "link": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
-      "date": "2026-12-25T10:49:52.000Z",
+      "title": "China to speed up AI data rules and build national data market",
+      "link": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+      "date": "2026-12-26T04:09:58.000Z",
       "source": "Investing.com"
     },
     {
@@ -246,13 +246,6 @@
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-25",
-        "y3m": 4.24,
-        "y2": 4.81,
-        "y10": 5.17,
-        "y30": 5.49
-      },
       {
         "date": "2026-09-28",
         "y3m": 4.28,

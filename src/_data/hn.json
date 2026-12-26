@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-25T12:35:22.036Z",
+  "updated": "2026-12-26T12:03:28.775Z",
   "stories": [
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "discuss": "https://news.ycombinator.com/item?id=51027595",
-      "points": 1669,
-      "comments": 597,
+      "points": 1949,
+      "comments": 702,
       "domain": "semafor.com"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "discuss": "https://news.ycombinator.com/item?id=51039205",
-      "points": 1427,
-      "comments": 420,
-      "domain": "news.ycombinator.com"
     },
     {
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
       "discuss": "https://news.ycombinator.com/item?id=51025885",
-      "points": 1402,
-      "comments": 166,
+      "points": 1460,
+      "comments": 168,
       "domain": "eieio.games"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "discuss": "https://news.ycombinator.com/item?id=51036170",
-      "points": 1230,
-      "comments": 735,
-      "domain": "vectorwire.ai"
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "discuss": "https://news.ycombinator.com/item?id=51052051",
+      "points": 1202,
+      "comments": 419,
+      "domain": "freenet.org"
     },
     {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "discuss": "https://news.ycombinator.com/item?id=50991550",
-      "points": 1184,
-      "comments": 159,
-      "domain": "gist.github.com"
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "discuss": "https://news.ycombinator.com/item?id=51049398",
+      "points": 676,
+      "comments": 209,
+      "domain": "grugbrain.dev"
     },
     {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "discuss": "https://news.ycombinator.com/item?id=51036098",
-      "points": 887,
-      "comments": 1095,
-      "domain": "reuters.com"
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "discuss": "https://news.ycombinator.com/item?id=51054158",
+      "points": 498,
+      "comments": 448,
+      "domain": "highcaffeinecontent.com"
     },
     {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "discuss": "https://news.ycombinator.com/item?id=51046440",
-      "points": 837,
-      "comments": 279,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "discuss": "https://news.ycombinator.com/item?id=51053147",
+      "points": 451,
+      "comments": 699,
+      "domain": "news.ycombinator.com"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "discuss": "https://news.ycombinator.com/item?id=51053188",
+      "points": 406,
+      "comments": 260,
       "domain": "twitter.com"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "discuss": "https://news.ycombinator.com/item?id=51041924",
-      "points": 594,
-      "comments": 214,
-      "domain": "openwall.com"
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "discuss": "https://news.ycombinator.com/item?id=51050669",
+      "points": 382,
+      "comments": 129,
+      "domain": "docs.inference.coop"
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "discuss": "https://news.ycombinator.com/item?id=51039008",
-      "points": 509,
-      "comments": 233,
-      "domain": "jeffgeerling.com"
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "discuss": "https://news.ycombinator.com/item?id=51050528",
+      "points": 321,
+      "comments": 217,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "discuss": "https://news.ycombinator.com/item?id=51043148",
-      "points": 350,
-      "comments": 105,
-      "domain": "calif.io"
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "discuss": "https://news.ycombinator.com/item?id=51046184",
+      "points": 245,
+      "comments": 122,
+      "domain": "thelibre.news"
     }
   ],
-  "totalPoints": null,
+  "totalPoints": 9897,
   "storyCount": 30
 }
