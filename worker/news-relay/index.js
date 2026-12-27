@@ -28,6 +28,14 @@ export default {
     const origin = req.headers.get('origin') || '';
     if (req.method === 'OPTIONS') return new Response(null, { headers: { ...cors(origin), 'access-control-allow-methods': 'GET' } });
     if (req.method !== 'GET') return new Response('Method not allowed', { status: 405 });
+    // /geo: the visitor's rough location (city level) from Cloudflare's own IP lookup, for the weather chip.
+    // Rounded to 1 decimal place (about 10 km), never stored or logged, never cached across visitors.
+    if (new URL(req.url).pathname === '/geo') {
+      const cf = req.cf || {};
+      const r1 = (n) => (n == null || n === '' ? null : Math.round(Number(n) * 10) / 10);
+      const body = { city: cf.city || null, country: cf.country || null, lat: r1(cf.latitude), lon: r1(cf.longitude) };
+      return new Response(JSON.stringify(body), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'private, no-store', ...cors(origin) } });
+    }
     const key = new Request(new URL('/flash', req.url).toString());
     let res = await caches.default.match(key);
     if (!res) {
