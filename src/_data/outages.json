@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T04:11:40.480Z",
+  "checked": "2026-12-27T04:41:41.877Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
+      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
       "url": "https://status.twilio.com"
     },
     {
@@ -1581,14 +1581,6 @@
       "start": "2026-11-27T10:34:01.804Z",
       "end": "2026-11-27T10:49:33.790Z",
       "url": "https://stspg.io/n4l14k7m49zw"
-    },
-    {
-      "service": "Akamai",
-      "title": "Edge Delivery Issues",
-      "impact": "minor",
-      "start": "2026-11-27T04:26:01.568Z",
-      "end": "2026-12-21T01:42:40.418Z",
-      "url": "https://stspg.io/38hb8kv3kqcy"
     }
   ],
   "tracked": [
