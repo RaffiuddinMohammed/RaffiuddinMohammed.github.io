@@ -19,7 +19,7 @@ const SECURITY = {
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' data: https://fonts.gstatic.com",
     "img-src 'self' data: blob: https:",
-    "connect-src 'self' https://news-relay.emailrafi.workers.dev https://outage-live.emailrafi.workers.dev https://cdn.jsdelivr.net https://cloudflareinsights.com",
+    "connect-src 'self' https://news-relay.emailrafi.workers.dev https://outage-live.emailrafi.workers.dev https://cdn.jsdelivr.net https://cloudflareinsights.com https://api.open-meteo.com",
     "frame-src https://*.tradingview.com https://*.tradingview-widget.com",
     "worker-src 'self' blob:",
     "object-src 'none'",

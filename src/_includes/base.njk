@@ -72,6 +72,7 @@
         <a class="pill n6{% if onDash %} active{% endif %}" href="/dashboards/"{% if onDash %} aria-current="page"{% endif %}><span class="ico" aria-hidden="true">📊</span>Live data</a>
         <a class="pill n2{% if here == '/about/' %} active{% endif %}" href="/about/"{% if here == '/about/' %} aria-current="page"{% endif %}><span class="ico" aria-hidden="true">👋</span>About</a>
         {% if site.linkedin %}<a class="pill icon-btn n4 hide-sm" href="{{ site.linkedin }}" rel="noopener" target="_blank" aria-label="LinkedIn profile (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>{% endif %}
+        {% if site.newsRelay %}<span class="wx wx-nav" data-relay="{{ site.newsRelay }}" role="img" hidden><span class="wx-ico" aria-hidden="true"><i></i><i></i><i></i></span><span class="wx-t"></span></span>{% endif %}
         <a class="pill cta" href="/#talk"{% if site.email %} data-email-open aria-haspopup="dialog"{% endif %}>Talk to me</a>
       </div>
     </nav>
@@ -113,6 +114,7 @@
     {% endif %}
   </header>
   <main class="wrap">
+    {% if site.newsRelay %}<p class="wx wx-line" data-relay="{{ site.newsRelay }}" role="img" hidden><span class="wx-ico" aria-hidden="true"><i></i><i></i><i></i></span><span class="wx-t"></span></p>{% endif %}
     {{ content | safe }}
   </main>
   <footer class="wrap footer">
@@ -125,6 +127,29 @@
       <a href="/terms/" title="Data is for information only and may be delayed or inaccurate">📄 Terms</a>
     </div>
   </footer>
+
+  {# Phones only: the main pages one thumb away, everything else behind the menu button (src/assets/menu.js) #}
+  <nav class="tabbar" aria-label="Main">
+    <a href="/"{% if here == '/' %} class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11l9-7 9 7M5.5 9.5V20h13V9.5M10 20v-5.5h4V20"/></svg>Home</a>
+    <a href="/delivery/"{% if here == '/delivery/' %} class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Delivery</a>
+    <a href="/projects/"{% if here == '/projects/' %} class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Projects</a>
+    <a href="/dashboards/"{% if onDash %} class="active" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 20v-7M12 20V4M19 20v-10"/></svg>Live data</a>
+    <button type="button" data-menu-open aria-haspopup="dialog" aria-controls="menu-sheet"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+  </nav>
+  <dialog class="sheet" id="menu-sheet" aria-label="Menu">
+    <div class="sheet-head"><b>Menu</b><button type="button" class="mail-x" data-menu-close aria-label="Close menu">×</button></div>
+    <nav aria-label="More pages">
+      <a href="/about/"{% if here == '/about/' %} aria-current="page"{% endif %}>About me</a>
+      <a href="/automation/"{% if here == '/automation/' %} aria-current="page"{% endif %}>Test automation demo</a>
+      <a href="/dashboards/markets/"{% if here == '/dashboards/markets/' %} aria-current="page"{% endif %}>Markets today</a>
+      <a href="/dashboards/outages/"{% if here == '/dashboards/outages/' %} aria-current="page"{% endif %}>Outage watch</a>
+      <a href="/dashboards/headlines/"{% if here == '/dashboards/headlines/' %} aria-current="page"{% endif %}>Today's headlines</a>
+      {% if site.linkedin %}<a href="{{ site.linkedin }}" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a>{% endif %}
+      <a href="{{ site.github }}" rel="noopener" target="_blank">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="/terms/"{% if here == '/terms/' %} aria-current="page"{% endif %}>Terms</a>
+    </nav>
+    {% if site.email %}<button type="button" class="btn primary" data-email-open aria-haspopup="dialog">Email me</button>{% endif %}
+  </dialog>
   {% if site.email %}
   <dialog class="mail" id="mail-dialog" aria-labelledby="mail-title">
     <form method="dialog" class="mail-form">
@@ -149,7 +174,9 @@
   {% endif %}
   <script src="/assets/charts.js"></script>
   <script src="/assets/site.js"></script>
-  {% if site.newsRelay %}<script src="/assets/flash-live.js" defer></script>{% endif %}
+  <script src="/assets/menu.js" defer></script>
+  {% if site.newsRelay %}<script src="/assets/flash-live.js" defer></script>
+  <script src="/assets/weather.js" defer></script>{% endif %}
   {% if site.outageRelay and outages.services %}<script src="/assets/outage-live.js" data-outage-live="{{ site.outageRelay }}" defer></script>{% endif %}
   {#- Cloudflare Web Analytics: cookie-free visit counts (no consent banner needed). Token is public. -#}
   {% if site.cfAnalyticsToken %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cfAnalyticsToken }}"}'></script>{% endif %}
