@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T09:41:40.320Z",
+  "checked": "2026-12-27T10:11:38.298Z",
   "services": [
     {
       "name": "Akamai",
@@ -59,7 +59,8 @@
       "name": "Fastly",
       "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "All services operational",
+      "stale": true
     },
     {
       "name": "Figma",
@@ -124,7 +125,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
+      "note": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
       "url": "https://status.twilio.com"
     },
     {
@@ -162,7 +163,7 @@
       "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
       "impact": "minor",
       "start": "2026-12-26T06:43:03.801-08:00",
-      "end": null,
+      "end": "2026-12-27T01:50:44.912-08:00",
       "url": "https://stspg.io/zzbcqqdrt4xz"
     },
     {
