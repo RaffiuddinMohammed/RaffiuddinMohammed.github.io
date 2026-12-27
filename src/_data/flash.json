@@ -1,76 +1,83 @@
 {
-  "updated": "2026-12-27T12:09:42.153Z",
+  "updated": "2026-12-27T20:26:11.402Z",
   "breaking": [
     {
-      "source": "Independent",
-      "title": "Full list of Lloyds, Barclays and Santander bank branch closures as 19 set to shut",
-      "link": "https://www.independent.co.uk/news/uk/home-news/january-uk-bank-closures-list-barclays-lloyds-b3108807.html",
-      "date": "2026-12-27T12:05:27.000Z"
-    },
-    {
-      "source": "Independent",
-      "title": "Labour in reach of winning majority at general election, new poll suggests",
-      "link": "https://www.independent.co.uk/news/uk/politics/labour-general-election-poll-burnham-latest-b3108800.html",
-      "date": "2026-12-27T12:05:20.000Z"
-    },
-    {
-      "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-      "date": "2026-12-27T11:17:00.000Z",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "date": "2026-12-27T20:01:39.000Z",
       "source": "BBC"
     },
     {
-      "title": "Commanders keep play-off hopes alive as Bengals win",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
-      "date": "2026-12-27T10:44:03.000Z",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo",
+      "date": "2026-12-27T19:55:12.000Z",
+      "source": "BBC"
+    },
+    {
+      "source": "Independent",
+      "title": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
+      "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-immigrants-cuba-conflict-b3108893.html",
+      "date": "2026-12-27T19:43:39.000Z"
+    },
+    {
+      "title": "Tributes to men killed in Christmas Day house fire",
+      "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o",
+      "date": "2026-12-27T19:27:49.000Z",
       "source": "BBC"
     }
   ],
   "latest": [
     {
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo",
-      "date": "2026-12-27T05:08:33.000Z"
-    },
-    {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-      "date": "2026-12-27T06:48:17.000Z"
+      "date": "2026-12-27T17:51:10.000Z"
     },
     {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
-      "date": "2026-12-27T07:58:57.000Z"
+      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+      "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo",
+      "date": "2026-12-27T15:45:04.000Z"
     },
     {
-      "title": "Man charged with murdering woman on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/ckj00r3050rro",
-      "date": "2026-12-27T09:20:18.000Z"
+      "title": "Atkinson keeps England alive in gripping Test",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo",
+      "date": "2026-12-27T15:54:26.000Z"
     },
     {
-      "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o",
-      "date": "2026-12-27T06:23:46.000Z"
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+      "date": "2026-12-27T18:18:37.000Z"
     },
     {
-      "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
-      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo",
-      "date": "2026-12-26T23:51:05.000Z"
+      "title": "US northeast braces for another powerful winter storm",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+      "date": "2026-12-27T17:48:06.000Z"
+    },
+    {
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o",
+      "date": "2026-12-27T15:14:10.000Z"
     }
   ],
   "business": [
     {
+      "source": "MarketWatch",
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "date": "2026-12-27T18:29:00.000Z",
+      "breaking": false
+    },
+    {
       "source": "Cointelegraph",
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-27T12:00:00.000Z",
-      "breaking": true
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-27T18:00:00.000Z",
+      "breaking": false
     },
     {
       "source": "Investing.com",
-      "title": "UBS names top small- and mid-cap biotech picks for 2027",
-      "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
-      "date": "2026-12-27T08:04:11.000Z",
+      "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+      "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+      "date": "2026-12-27T17:34:52.000Z",
       "breaking": false
     },
     {
@@ -81,13 +88,6 @@
       "breaking": false
     },
     {
-      "source": "MarketWatch",
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "date": "2026-12-27T06:27:00.000Z",
-      "breaking": false
-    },
-    {
       "source": "CNBC",
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
@@ -95,17 +95,24 @@
       "breaking": false
     },
     {
-      "source": "Investing.com",
-      "title": "China securities group urges coordinated support to stabilize stock market: report",
-      "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
-      "date": "2026-12-27T06:41:51.000Z",
+      "source": "MarketWatch",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "date": "2026-12-27T17:00:00.000Z",
       "breaking": false
     },
     {
-      "source": "MarketWatch",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "date": "2026-12-26T19:58:00.000Z",
+      "source": "Investing.com",
+      "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+      "date": "2026-12-27T16:35:15.000Z",
+      "breaking": false
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-27T14:00:00.000Z",
       "breaking": false
     },
     {
@@ -116,13 +123,6 @@
       "breaking": false
     },
     {
-      "source": "Cointelegraph",
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-26T18:00:00.000Z",
-      "breaking": false
-    },
-    {
       "source": "CNBC",
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
@@ -130,55 +130,55 @@
       "breaking": false
     },
     {
-      "source": "Investing.com",
-      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-      "date": "2026-12-27T05:36:19.000Z",
+      "source": "MarketWatch",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "date": "2026-12-27T16:45:00.000Z",
       "breaking": false
     },
     {
-      "source": "MarketWatch",
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "date": "2026-12-26T19:30:00.000Z",
+      "source": "Investing.com",
+      "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+      "date": "2026-12-27T16:26:26.000Z",
       "breaking": false
     }
   ],
   "trending": [
     {
-      "term": "Hearts Vs Hibernian",
-      "traffic": "5000+",
-      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o",
-      "source": "BBC"
-    },
-    {
-      "term": "Areas Facing Snow Tuesday",
+      "term": "Sisters In Arms",
       "traffic": "1000+",
-      "title": "Met Office names 4 areas facing snow on Tuesday - full list",
-      "link": "https://www.express.co.uk/news/weather/2277192/met-office-names-4-areas-snow",
-      "source": "Daily Express"
+      "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+      "link": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+      "source": "The Guardian"
     },
     {
-      "term": "Football Transfer News Man Utd",
+      "term": "Osorio Crystal Palace",
       "traffic": "500+",
-      "title": "Football gossip: Nunez, Keane, Camara, Schade, Balogun, Sakamoto",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
+      "title": "Mingueza reflects on Sunderland",
+      "link": "https://www.cpfc.co.uk/palace-tv/video/mingueza-reflects-on-sunderland-/2026-12-20/?id=6409960327112",
+      "source": "Crystal Palace F.C."
+    },
+    {
+      "term": "Munster Vs Leinster",
+      "traffic": "500+",
+      "title": "URC: Munster host Leinster after Ulster beat Connacht in festive derby double bill",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/live/cwg7lkrd0x4nt",
       "source": "BBC"
     },
     {
-      "term": "Jordan Cox",
-      "traffic": "500+",
-      "title": "Wicketkeeping position is Jordan Cox’s to lose whatever England may say",
-      "link": "https://www.thetimes.com/sport/cricket/article/jordan-cox-jamie-smith-england-south-africa-gdg6bdjvk",
-      "source": "The Times"
+      "term": "Rockets Vs Thunder",
+      "traffic": "200+",
+      "title": "Oklahoma City Thunder vs Houston Rockets Prediction, Picks & Odds | NBA Sunday",
+      "link": "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-houston-rockets-prediction-odds-6020030/",
+      "source": "Sportsgambler"
     },
     {
-      "term": "Lucas Tindall Christmas Debut",
-      "traffic": "500+",
-      "title": "Princess Anne’s Only Grandson Makes His Royal Christmas Debut",
-      "link": "https://www.townandcountrymag.com/society/tradition/a74793931/princess-anne-grandson-lucas-royal-christmas-debut/",
-      "source": "Town & Country Magazine"
+      "term": "Saliba",
+      "traffic": "200+",
+      "title": "William Gallas predicts Arsenal star will leave next summer: 'It's the perfect time'",
+      "link": "https://metro.co.uk/2026/12/26/william-gallas-predicts-arsenal-star-will-leave-next-summer-its-perfect-time-29854855/",
+      "source": "Metro.co.uk"
     }
   ]
 }
