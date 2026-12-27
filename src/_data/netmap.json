@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T10:22:00.831Z",
+ "checked": "2026-12-27T10:41:41.653Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -385,8 +385,8 @@
    "region": "Middle East",
    "lat": 26.47,
    "lon": 49.8,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "BTS",
@@ -2617,8 +2617,8 @@
    "region": "Asia",
    "lat": 17.99,
    "lon": 102.57,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KHN",

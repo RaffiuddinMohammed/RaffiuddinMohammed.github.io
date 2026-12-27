@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T10:22:00.079Z",
+  "checked": "2026-12-27T10:41:40.636Z",
   "services": [
     {
       "name": "Akamai",
@@ -1573,14 +1573,6 @@
       "start": "2026-11-29T03:22:08.213Z",
       "end": "2026-11-29T03:48:17.022Z",
       "url": "https://stspg.io/16fzv2z31r0q"
-    },
-    {
-      "service": "Claude",
-      "title": "Degraded performance for Claude Fable 5.2",
-      "impact": "major",
-      "start": "2026-11-27T10:34:01.804Z",
-      "end": "2026-11-27T10:49:33.790Z",
-      "url": "https://stspg.io/n4l14k7m49zw"
     }
   ],
   "tracked": [
