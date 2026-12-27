@@ -1381,3 +1381,86 @@ b, strong, th { font-weight: 600; }
 .mv-name { display: flex; align-items: center; }
 .mv-uk { margin-left: .35em; }
 .mv-lvl { background: var(--bg); padding: 0 3px; border-radius: 4px; }
+
+/* ---------- Local weather (src/assets/weather.js) ----------
+   Neutral, so blue stays the only accent; the colour is in the icon, where it means something.
+   Wide screens: top right under the nav, in the 40px every page leaves clear there (absolute, so
+   nothing moves when it arrives). Phones: in the top bar, where the page links used to be. */
+.wx { --wx-cloud: color-mix(in oklch, var(--text) 38%, var(--surface)); --wx-drop: #3b9ae0; --wx-moon: #d9a514;
+  align-items: center; gap: 7px; color: var(--text-2); font-weight: 600; font-size: var(--fs-sm); white-space: nowrap; }
+.wx[hidden] { display: none; }
+.wx-t { font-variant-numeric: tabular-nums; }
+.wx-nav { display: none; min-width: 0; margin-right: 6px; }
+.wx .wx-t { overflow: hidden; text-overflow: ellipsis; }
+main { position: relative; }
+.wx-line { display: flex; position: absolute; z-index: 1; top: 9px; right: 16px; margin: 0; max-width: calc(100% - 32px); }
+@media (min-width: 900px) { .wx-line { right: 32px; } }
+@media (max-width: 640px) { .wx-line { display: none; } .wx-nav:not([hidden]) { display: inline-flex; } }
+.wx-ico { position: relative; width: 26px; height: 22px; flex: none; }
+.wx-ico i { position: absolute; display: block; }
+/* sun */
+.wx-sun i:nth-child(1), .wx-partly i:nth-child(1) { left: 4px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle at 40% 40%, #fff7ae, #facc15 60%, #f59e0b);
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, .25), 0 0 12px rgba(250, 204, 21, .7); animation: wx-pulse 2.4s ease-in-out infinite; }
+.wx-sun i:nth-child(2) { left: 0; top: -2px; width: 26px; height: 26px; border-radius: 50%; background: repeating-conic-gradient(from 0deg, rgba(250, 204, 21, .9) 0 8deg, transparent 8deg 45deg);
+  -webkit-mask: radial-gradient(circle, transparent 10px, #000 11px); mask: radial-gradient(circle, transparent 10px, #000 11px); animation: wx-spin 8s linear infinite; }
+/* moon */
+.wx-moon i:nth-child(1), .wx-partly-night i:nth-child(1) { left: 5px; top: 2px; width: 17px; height: 17px; border-radius: 50%; box-shadow: inset -5px -2px 0 0 var(--wx-moon); transform: rotate(-20deg); filter: drop-shadow(0 0 5px rgba(253, 230, 138, .7)); animation: wx-pulse 3s ease-in-out infinite; }
+/* clouds (cloud, partly, fog, rain, snow, storm all use a cloud in i:2) */
+.wx-cloud i:nth-child(1), .wx-partly i:nth-child(2), .wx-partly-night i:nth-child(2), .wx-fog i:nth-child(1), .wx-rain i:nth-child(1), .wx-snow i:nth-child(1), .wx-storm i:nth-child(1) {
+  left: 1px; top: 6px; width: 24px; height: 11px; border-radius: 10px; background: var(--wx-cloud); animation: wx-drift 4s ease-in-out infinite; }
+.wx-cloud i:nth-child(1)::before, .wx-partly i:nth-child(2)::before, .wx-partly-night i:nth-child(2)::before, .wx-fog i:nth-child(1)::before, .wx-rain i:nth-child(1)::before, .wx-snow i:nth-child(1)::before, .wx-storm i:nth-child(1)::before {
+  content: ''; position: absolute; left: 4px; top: -6px; width: 11px; height: 11px; border-radius: 50%; background: inherit; box-shadow: 7px -2px 0 2px var(--wx-cloud); }
+.wx-partly i:nth-child(2), .wx-partly-night i:nth-child(2) { left: 3px; top: 10px; width: 21px; height: 9px; }
+.wx-partly i:nth-child(1) { left: 0; top: 0; width: 15px; height: 15px; }
+.wx-partly-night i:nth-child(1) { left: 0; top: 0; width: 14px; height: 14px; }
+.wx-rain i:nth-child(1), .wx-snow i:nth-child(1), .wx-storm i:nth-child(1) { top: 2px; background: var(--wx-cloud); }
+.wx-storm i:nth-child(1) { background: var(--wx-cloud); }
+.wx-cloud i:nth-child(1) { top: 9px; }
+/* rain drops / snow flakes / lightning in i:2 and i:3 */
+.wx-rain i:nth-child(2), .wx-rain i:nth-child(3) { top: 15px; width: 2px; height: 6px; border-radius: 2px; background: var(--wx-drop); animation: wx-fall .9s linear infinite; }
+.wx-rain i:nth-child(2) { left: 8px; } .wx-rain i:nth-child(3) { left: 16px; animation-delay: .45s; }
+.wx-snow i:nth-child(2), .wx-snow i:nth-child(3) { top: 14px; width: 5px; height: 5px; border-radius: 50%; background: var(--wx-drop); animation: wx-flake 1.8s linear infinite; }
+.wx-snow i:nth-child(2) { left: 7px; } .wx-snow i:nth-child(3) { left: 16px; animation-delay: .9s; }
+.wx-storm i:nth-child(2) { left: 10px; top: 13px; width: 8px; height: 11px; background: #facc15; clip-path: polygon(40% 0, 100% 0, 60% 45%, 100% 45%, 10% 100%, 35% 55%, 0 55%); animation: wx-flash 2.2s steps(1) infinite; }
+.wx-fog i:nth-child(2), .wx-fog i:nth-child(3) { left: 2px; width: 22px; height: 2px; border-radius: 2px; background: var(--wx-cloud); animation: wx-drift 3s ease-in-out infinite reverse; }
+.wx-fog i:nth-child(2) { top: 18px; } .wx-fog i:nth-child(3) { top: 21px; left: 5px; width: 17px; }
+@keyframes wx-spin { to { transform: rotate(360deg); } }
+@keyframes wx-pulse { 50% { transform: scale(1.08); } }
+@keyframes wx-drift { 50% { transform: translateX(2px); } }
+@keyframes wx-fall { from { transform: translateY(-3px); opacity: 1; } to { transform: translateY(6px); opacity: 0; } }
+@keyframes wx-flake { from { transform: translate(0, -3px); opacity: 1; } 50% { transform: translate(2px, 2px); } to { transform: translate(-1px, 7px); opacity: 0; } }
+@keyframes wx-flash { 0%, 70% { opacity: 1; } 72%, 78% { opacity: .15; } 80%, 84% { opacity: 1; } 86%, 92% { opacity: .15; } 94%, 100% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .wx-ico i, .wx-ico i::before { animation: none !important; } }
+
+/* ---------- Phones: bottom bar + menu sheet (src/assets/menu.js) ---------- */
+.tabbar { display: none; }
+@media (max-width: 640px) {
+  .links a.pill:not(.cta) { display: none; }
+  .links { min-width: 0; }
+  .links a.pill.cta { flex: none; padding: 8px 14px; }
+  .brand { flex: none; }
+  .brand .short { display: inline; }
+  body { padding-bottom: calc(62px + env(safe-area-inset-bottom)); }
+  .tabbar { position: fixed; z-index: 10; inset: auto 0 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr;
+    padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border);
+    background: color-mix(in oklch, var(--surface) 94%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .tabbar :is(a, button) { display: grid; justify-items: center; align-content: center; gap: 3px; min-height: 53px; padding: 0; border: 0; border-radius: 12px;
+    background: none; color: var(--text-2); font-family: inherit; font-size: .72rem; font-weight: 600; line-height: 1.1; text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .tabbar .active { color: var(--ink1); background: color-mix(in oklch, var(--c1) 12%, transparent); }
+  .tabbar :is(a, button):active { background: var(--pill-hover); }
+  .tabbar [hidden], .no-js .tabbar button { display: none; }
+}
+.tabbar svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+dialog.sheet { inset: auto 0 0; width: 100%; max-width: none; max-height: 85vh; margin: 0; padding: 14px 16px calc(18px + env(safe-area-inset-bottom)); overflow-y: auto;
+  border: 0; border-top: 1px solid var(--border); border-radius: 20px 20px 0 0; background: var(--surface); color: var(--text); }
+dialog.sheet[open] { animation: sheet-up .25s cubic-bezier(.2, .8, .2, 1); }
+dialog.sheet::backdrop { background: rgba(10, 10, 12, .5); }
+@keyframes sheet-up { from { transform: translateY(100%); } }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; font-size: var(--fs-1); }
+.sheet-head .mail-x { min-width: 44px; min-height: 44px; margin-right: -8px; }
+.sheet nav a { display: flex; align-items: center; justify-content: space-between; min-height: 48px; border-bottom: 1px solid var(--border); color: var(--text); font-weight: 600; }
+.sheet nav a:hover { text-decoration: none; }
+.sheet nav a[aria-current] { color: var(--ink1); }
+.sheet nav a span { color: var(--muted); }
+.sheet .btn { width: 100%; margin-top: 16px; justify-content: center; }
+@media (prefers-reduced-motion: reduce) { dialog.sheet[open] { animation: none; } }
