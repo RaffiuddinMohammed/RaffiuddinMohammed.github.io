@@ -19,6 +19,9 @@ export default function (cfg) {
   // the globe's time slider only needs the date and the countries of each archived day
   cfg.addFilter('globeDays', (days) => (days ?? []).map(({ date, places }) => ({ date, places })));
   cfg.addFilter('monthName', (ym) => new Date(ym + '-01T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }));
+  // Old market data is hidden, not shown as if it were current. 5 days covers a long weekend (Easter, Christmas)
+  cfg.addFilter('isRecent', (day, days = 5) => Boolean(day) && Date.now() - Date.parse(day + 'T21:00:00Z') < days * 864e5);
+  cfg.addFilter('fromToday', (list) => (list ?? []).filter((d) => d.date >= new Date().toISOString().slice(0, 10)));
   cfg.addFilter('num', (v) => Number(v ?? 0).toLocaleString('en-GB'));
   cfg.addFilter('when', (iso) => iso
     ? new Date(iso).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' }) + ' UK'

@@ -12,10 +12,11 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
 
 <div class="tv-widget tv-tape" data-widget="ticker-tape" data-config-src="tv-tape"><p class="muted">Loading market prices…</p></div>
 
+{% set calDays = calendar.days | fromToday %}
 {# ---------- The week ahead: written from calendar.json (dates and names only: no forecasts) ---------- #}
-{% if calendar.days and calendar.days.length %}
+{% if calDays and calDays.length %}
 {% set bigE = [] %}{% set keyEv = [] %}{% set shut = [] %}
-{% for d in calendar.days %}
+{% for d in calDays %}
   {% for e in d.earnings %}{% if e.big %}{% set bigE = (bigE.push({ d: d, e: e }), bigE) %}{% endif %}{% endfor %}
   {% for v in d.events %}{% if not ('jobless' in v.what or 'speaks' in v.what) %}{% set keyEv = (keyEv.push({ d: d, v: v }), keyEv) %}{% endif %}{% endfor %}
   {% if d.closed %}{% set shut = (shut.push(d.label + ': US markets closed (' + d.closed + ')'), shut) %}{% endif %}
@@ -52,7 +53,7 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
 </section>
 
 {# ---------- Big-move alerts: moves.json, rebuilt by the 30-minute run. Moves only: no prices, no buy/sell labels ---------- #}
-{% if moves.stocks and moves.stocks.length %}
+{% if moves.stocks and moves.stocks.length and (moves.day | isRecent) %}
 {% macro logo(sym, name, cls='') %}<span class="logo-tile {{ cls }}" aria-hidden="true"><span class="logo-letter">{{ name[0] }}</span><img src="https://financialmodelingprep.com/image-stock/{{ sym | urlencode }}.png" alt="" loading="lazy" decoding="async" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.remove()"></span>{% endmacro %}
 {% set tops = [] %}{% for st in moves.stocks %}{% if st.symbol == moves.top %}{% set _ = tops.push(st) %}{% endif %}{% endfor %}{% set top = tops[0] %}
 <section id="big-moves">
@@ -245,9 +246,9 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
 {% endif %}
 
 
-{% if calendar.days and calendar.days.length %}
+{% if calDays and calDays.length %}
 <section class="card week-ahead tint-5">
-  <div class="eyebrow">The week ahead · {{ calendar.days[0].label }} to {{ calendar.days[calendar.days.length - 1].label }}</div>
+  <div class="eyebrow">The week ahead · {{ calDays[0].label }} to {{ calDays[calDays.length - 1].label }}</div>
   <h2>What to watch this week</h2>
   <div class="wa-grid">
     <div>
@@ -281,7 +282,7 @@ description: "A US-led market dashboard: the Magnificent 7 and top US and UK sto
     <h2>Earnings calendar</h2>
     <p class="muted">US-listed companies worth over $10 billion reporting results in the next week, biggest first. <span class="badge big">Big</span> = worth over $100 billion. EPS forecast is the analysts' average estimate of earnings per share.</p>
     <div class="earn-days">
-    {% for d in calendar.days %}
+    {% for d in calDays %}
       <div class="earn-day{% if d.closed %} closed{% endif %}">
         <h3>{{ d.label }}{% if loop.first %} <span class="muted">· today</span>{% endif %}</h3>
         {% if d.closed %}<p class="muted">US markets closed: {{ d.closed }}</p>
