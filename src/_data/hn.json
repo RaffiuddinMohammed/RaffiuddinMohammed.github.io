@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-26T12:03:28.775Z",
+  "updated": "2026-12-27T12:06:30.309Z",
   "stories": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "discuss": "https://news.ycombinator.com/item?id=51027595",
-      "points": 1949,
-      "comments": 702,
-      "domain": "semafor.com"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "discuss": "https://news.ycombinator.com/item?id=51062875",
+      "points": 1067,
+      "comments": 414,
+      "domain": "epoch.ai"
     },
     {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "discuss": "https://news.ycombinator.com/item?id=51025885",
-      "points": 1460,
-      "comments": 168,
-      "domain": "eieio.games"
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "discuss": "https://news.ycombinator.com/item?id=51061657",
+      "points": 408,
+      "comments": 413,
+      "domain": "aaronfeller.substack.com"
     },
     {
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "discuss": "https://news.ycombinator.com/item?id=51052051",
-      "points": 1202,
-      "comments": 419,
-      "domain": "freenet.org"
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "discuss": "https://news.ycombinator.com/item?id=51065904",
+      "points": 366,
+      "comments": 30,
+      "domain": "media.mit.edu"
     },
     {
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "discuss": "https://news.ycombinator.com/item?id=51049398",
-      "points": 676,
-      "comments": 209,
-      "domain": "grugbrain.dev"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "discuss": "https://news.ycombinator.com/item?id=51055663",
+      "points": 329,
+      "comments": 77,
+      "domain": "michiganmedicine.org"
     },
     {
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "discuss": "https://news.ycombinator.com/item?id=51054158",
-      "points": 498,
-      "comments": 448,
-      "domain": "highcaffeinecontent.com"
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "discuss": "https://news.ycombinator.com/item?id=51053815",
+      "points": 319,
+      "comments": 135,
+      "domain": "roughlyhere.com"
     },
     {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "discuss": "https://news.ycombinator.com/item?id=51053147",
-      "points": 451,
-      "comments": 699,
-      "domain": "news.ycombinator.com"
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "discuss": "https://news.ycombinator.com/item?id=51057952",
+      "points": 234,
+      "comments": 70,
+      "domain": "archaeologymag.com"
     },
     {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "discuss": "https://news.ycombinator.com/item?id=51053188",
-      "points": 406,
-      "comments": 260,
-      "domain": "twitter.com"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "discuss": "https://news.ycombinator.com/item?id=51063954",
+      "points": 203,
+      "comments": 85,
+      "domain": "stepsecurity.io"
     },
     {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "discuss": "https://news.ycombinator.com/item?id=51050669",
-      "points": 382,
-      "comments": 129,
-      "domain": "docs.inference.coop"
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "discuss": "https://news.ycombinator.com/item?id=51066416",
+      "points": 198,
+      "comments": 60,
+      "domain": "ukpirateradio.co.uk"
     },
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "discuss": "https://news.ycombinator.com/item?id=51050528",
-      "points": 321,
-      "comments": 217,
-      "domain": "news.ycombinator.com"
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "discuss": "https://news.ycombinator.com/item?id=51066178",
+      "points": 179,
+      "comments": 157,
+      "domain": "rysana.com"
     },
     {
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "discuss": "https://news.ycombinator.com/item?id=51046184",
-      "points": 245,
-      "comments": 122,
-      "domain": "thelibre.news"
+      "title": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "discuss": "https://news.ycombinator.com/item?id=51032454",
+      "points": 178,
+      "comments": 60,
+      "domain": "smithsonianmag.com"
     }
   ],
-  "totalPoints": 9897,
+  "totalPoints": 5171,
   "storyCount": 30
 }

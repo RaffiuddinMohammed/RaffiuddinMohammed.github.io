@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-26T11:52:03.057Z",
+  "updated": "2026-12-27T11:54:08.395Z",
   "headlineCount": 60,
   "sources": [
     {
       "name": "CNBC",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Yahoo Finance",
-      "count": 28
+      "count": 29
     },
     {
       "name": "MarketWatch",
@@ -22,19 +22,19 @@
   "themes": [
     {
       "name": "AI and chips",
-      "count": 12
-    },
-    {
-      "name": "Interest rates",
-      "count": 1
+      "count": 11
     },
     {
       "name": "Earnings",
       "count": 1
     },
     {
-      "name": "Crypto",
+      "name": "Housing",
       "count": 1
+    },
+    {
+      "name": "Interest rates",
+      "count": 0
     },
     {
       "name": "Inflation",
@@ -53,22 +53,18 @@
       "count": 0
     },
     {
-      "name": "Housing",
+      "name": "Crypto",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 4
+      "count": 7
     },
     {
-      "name": "Amazon",
-      "count": 1
-    },
-    {
-      "name": "Meta",
-      "count": 1
+      "name": "Tesla",
+      "count": 2
     },
     {
       "name": "Apple",
@@ -83,150 +79,154 @@
       "count": 0
     },
     {
-      "name": "Tesla",
+      "name": "Amazon",
+      "count": 0
+    },
+    {
+      "name": "Meta",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "£5,000 invested in Aviva shares 12 months ago is today worth…",
-      "link": "https://www.twelfthmagpie.com/2026/12/26/5000-invested-in-aviva-shares-12-months-ago-is-today-worth/?.tsrc=rss",
-      "date": "2026-12-26T11:39:03.000Z",
+      "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027/?.tsrc=rss",
+      "date": "2026-12-27T11:01:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
-      "link": "https://www.fool.com/investing/2026/12/26/bought-anthropic-at-its-usd83-ipo-price-here-s-what-wall-street-thinks-the-ai-stock-will-be-worth-by-the-end-of-2027/?.tsrc=rss",
-      "date": "2026-12-26T10:48:01.000Z",
+      "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/?.tsrc=rss",
+      "date": "2026-12-27T10:45:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
-      "link": "https://www.tikr.com/blog/opinion-top-five-hyperscalers-spend-over-1-trillion-next-year-per-jim-lebenthal-that-floor-should-steady-nvidia-holders?ref=yahoofinance&tlnk=yf-261226-j39ghf6q&.tsrc=rss",
-      "date": "2026-12-26T10:40:22.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-      "link": "https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/?.tsrc=rss",
-      "date": "2026-12-26T10:32:01.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Iran says third tanker on fire after mine strike east of Hormuz",
-      "link": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
-      "date": "2026-12-26T10:27:25.000Z",
+      "title": "China completes US trade barrier probes, holds back findings",
+      "link": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
+      "date": "2026-12-27T10:18:21.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Walmart Is a Top-10 Holding in Vanguard's Value ETF. Is the Stock Still a Value?",
-      "link": "https://www.fool.com/investing/2026/12/26/walmart-is-a-top-10-holding-in-vanguards-value-etf-is-the-stock-still-a-value/?.tsrc=rss",
-      "date": "2026-12-26T10:25:02.000Z",
+      "title": "CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cts-eventim-xtra-evd-stock-100505015.html?.tsrc=rss",
+      "date": "2026-12-27T10:05:05.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
-      "link": "https://www.fool.com/investing/2026/12/26/should-you-forget-nvidia-and-buy-this-other-ai-semiconductor-stocks-instead/?.tsrc=rss",
-      "date": "2026-12-26T10:22:01.000Z",
+      "title": "AI bots want to get into your bank account – will you let them?",
+      "link": "https://uk.finance.yahoo.com/news/ai-bots-want-bank-account-100000964.html?.tsrc=rss",
+      "date": "2026-12-27T10:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
-      "link": "https://www.fool.com/investing/2026/12/26/wall-street-s-2027-wish-list-3-healthcare-stocks-worth-unwrapping-now/?.tsrc=rss",
-      "date": "2026-12-26T10:22:01.000Z",
+      "title": "Why Nebius Stock Is Likely to Struggle in 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/why-nebius-stock-is-likely-to-struggle-in-2027/?.tsrc=rss",
+      "date": "2026-12-27T09:35:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
-      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/?.tsrc=rss",
-      "date": "2026-12-26T10:22:01.000Z",
+      "title": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/?.tsrc=rss",
+      "date": "2026-12-27T09:30:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump's Economy",
-      "link": "https://www.fool.com/investing/2026/12/26/stock-market-alarm-bad-news-president-trumps-economy-2027/?.tsrc=rss",
-      "date": "2026-12-26T10:08:02.000Z",
+      "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
+      "link": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/?.tsrc=rss",
+      "date": "2026-12-27T09:30:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Jeff Bezos' biological father ran a small Arizona bike shop — and had no idea his son founded Amazon until 2012",
-      "link": "https://finance.yahoo.com/small-business/articles/jeff-bezos-biological-father-ran-100000711.html?.tsrc=rss",
-      "date": "2026-12-26T10:00:00.000Z",
+      "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/27/nvidia-stock-has-a-history-of-big-january-price-swings-here-s-what-to-expect-for-2027/?.tsrc=rss",
+      "date": "2026-12-27T09:26:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Where Will Anthropic Stock Be in 5 Years?",
-      "link": "https://www.fool.com/investing/2026/12/26/where-will-anthropic-stock-be-in-5-years/?.tsrc=rss",
-      "date": "2026-12-26T09:39:01.000Z",
+      "title": "Tesla, Uber And Lyft's Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Musk's Tunnels Winning",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn?.tsrc=rss",
+      "date": "2026-12-27T09:17:08.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now",
-      "link": "https://www.fool.com/investing/2026/12/26/prediction-this-is-where-spacex-shares-will-trade-2-years-from-now/?.tsrc=rss",
-      "date": "2026-12-26T09:39:01.000Z",
+      "title": "“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
+      "link": "https://www.tikr.com/blog/another-100x-in-ai-compute-over-4-to-5-years-says-amd-ceo-lisa-su-time-to-buy-amd?ref=yahoofinance&tlnk=yf-261227-r5v3xm2v&.tsrc=rss",
+      "date": "2026-12-27T09:10:25.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/26/stock-market-warning-from-federal-reserve-this-next-2027/?.tsrc=rss",
-      "date": "2026-12-26T09:32:02.000Z",
+      "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
+      "link": "https://www.fool.com/investing/2026/12/27/nvidia-stock-is-closing-out-a-losing-year-here-s-where-i-think-it-will-be-in-3-years/?.tsrc=rss",
+      "date": "2026-12-27T08:57:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
-      "link": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/?.tsrc=rss",
-      "date": "2026-12-26T09:26:01.000Z",
+      "title": "The Ultimate Dividend Growth Stock for Investors in Their 30s",
+      "link": "https://www.fool.com/investing/2026/12/27/the-ultimate-dividend-growth-stock-for-investors-in-their-30s/?.tsrc=rss",
+      "date": "2026-12-27T08:57:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
-      "link": "https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "date": "2026-12-26T09:23:01.000Z",
+      "title": "Barclays share price forecast: could 565p be in sight in 2027?",
+      "link": "https://www.twelfthmagpie.com/2026/12/27/barclays-share-price-forecast-could-565p-be-in-sight-in-2027/?.tsrc=rss",
+      "date": "2026-12-27T08:39:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
-      "link": "https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/?.tsrc=rss",
-      "date": "2026-12-26T09:22:02.000Z",
+      "title": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
+      "link": "https://www.fool.com/coverage/charts/2026/12/27/uipath-vs-sentinelone-here-s-what-revenue-trends-over-the-last-eight-quarters-reveal-for-investors/?.tsrc=rss",
+      "date": "2026-12-27T08:30:36.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
-      "link": "https://www.tikr.com/blog/anthropic-has-never-made-a-profit-with-some-asterisks-around-q2-and-is-worth-more-than-meta-buy-meta?ref=yahoofinance&tlnk=yf-261226-5hpqph9p&.tsrc=rss",
-      "date": "2026-12-26T09:16:50.000Z",
+      "title": "42% total return! Check out the frankly stunning Lloyds share price and dividend forecast for 2027",
+      "link": "https://www.twelfthmagpie.com/2026/12/27/42-total-return-check-out-the-frankly-stunning-lloyds-share-price-and-dividend-forecast-for-2027/?.tsrc=rss",
+      "date": "2026-12-27T08:17:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
-      "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
-      "date": "2026-12-26T08:50:01.000Z",
+      "title": "Rolls-Royce shares: could a huge AI deal transform the company's growth prospects in 2027?",
+      "link": "https://www.twelfthmagpie.com/2026/12/27/rolls-royce-shares-could-a-huge-ai-deal-transform-the-companys-growth-prospects-in-2027/?.tsrc=rss",
+      "date": "2026-12-27T08:09:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Prediction: after plunging 33% this FTSE 100 growth stock will rise 52% in 2027!",
-      "link": "https://www.twelfthmagpie.com/2026/12/26/prediction-after-plunging-33-this-ftse-100-growth-stock-will-rise-52-in-2027/?.tsrc=rss",
-      "date": "2026-12-26T08:46:00.000Z",
+      "title": "UBS names top small- and mid-cap biotech picks for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
+      "date": "2026-12-27T08:04:11.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "2 cheap dividend stocks with 5%+ yields to consider buying for 2027",
+      "link": "https://www.twelfthmagpie.com/2026/12/27/2-cheap-dividend-stocks-with-5-yields-to-consider-buying-for-2027/?.tsrc=rss",
+      "date": "2026-12-27T07:45:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/27/the-last-time-nvidia-was-this-far-below-its-high-it-took-6-months-to-recover-here-s-what-that-could-mean-for-2027/?.tsrc=rss",
+      "date": "2026-12-27T07:29:01.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "£5,000 invested in Aviva shares 12 months ago is today worth…",
-      "link": "https://www.twelfthmagpie.com/2026/12/26/5000-invested-in-aviva-shares-12-months-ago-is-today-worth/?.tsrc=rss",
-      "date": "2026-12-26T11:39:03.000Z",
+      "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027/?.tsrc=rss",
+      "date": "2026-12-27T11:01:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "China to speed up AI data rules and build national data market",
-      "link": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
-      "date": "2026-12-26T04:09:58.000Z",
+      "title": "China securities group urges coordinated support to stabilize stock market: report",
+      "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+      "date": "2026-12-27T06:41:51.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-      "date": "2026-12-24T21:03:00.000Z",
-      "source": "MarketWatch"
+      "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/?.tsrc=rss",
+      "date": "2026-12-27T10:45:02.000Z",
+      "source": "Yahoo Finance"
     }
   ],
   "yields": {
