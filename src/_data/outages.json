@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T13:11:52.650Z",
+  "checked": "2026-12-27T13:41:58.738Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "minor",
-      "note": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.claude.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
       "impact": "minor",
       "start": "2026-12-27T11:21:30.516Z",
-      "end": null,
+      "end": "2026-12-27T13:14:16.690Z",
       "url": "https://stspg.io/228ghwd6fym2"
     },
     {
