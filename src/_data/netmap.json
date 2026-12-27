@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T12:11:37.292Z",
+ "checked": "2026-12-27T12:41:40.027Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -736,8 +736,8 @@
    "region": "Oceania",
    "lat": -18.04,
    "lon": 178.56,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DFW",
@@ -2617,8 +2617,8 @@
    "region": "Asia",
    "lat": 17.99,
    "lon": 102.57,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "KHN",
@@ -3085,8 +3085,8 @@
    "region": "Asia",
    "lat": 30.85,
    "lon": 75.95,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "JAI",
