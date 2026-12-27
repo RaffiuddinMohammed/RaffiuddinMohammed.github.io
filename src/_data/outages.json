@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T22:11:37.242Z",
+  "checked": "2026-12-27T22:41:42.184Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Dashboard unavailable for some users",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
