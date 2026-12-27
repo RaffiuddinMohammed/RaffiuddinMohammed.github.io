@@ -20,8 +20,13 @@ export default function (cfg) {
   cfg.addFilter('globeDays', (days) => (days ?? []).map(({ date, places }) => ({ date, places })));
   cfg.addFilter('monthName', (ym) => new Date(ym + '-01T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }));
   // Old market data is hidden, not shown as if it were current. 5 days covers a long weekend (Easter, Christmas)
-  cfg.addFilter('isRecent', (day, days = 5) => Boolean(day) && Date.now() - Date.parse(day + 'T21:00:00Z') < days * 864e5);
-  cfg.addFilter('fromToday', (list) => (list ?? []).filter((d) => d.date >= new Date().toISOString().slice(0, 10)));
+  cfg.addFilter('isRecent', (day, days = 5) => Boolean(day) && Date.now() - Date.parse(day.slice(0, 10) + 'T21:00:00Z') < days * 864e5);
+  // Entries dated from `from` to `to` days from now, in UK time
+  const ukDay = (n = 0) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(Date.now() + n * 864e5);
+  const dayLabel = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+  cfg.addFilter('fromToday', (list, from = 0, to = 366) => (list ?? []).filter((d) => d.date >= ukDay(from) && d.date <= ukDay(to)));
+  cfg.addFilter('dayLabel', dayLabel);
+  cfg.addFilter('dayFromNow', (n) => dayLabel(ukDay(n)));
   cfg.addFilter('num', (v) => Number(v ?? 0).toLocaleString('en-GB'));
   cfg.addFilter('when', (iso) => iso
     ? new Date(iso).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' }) + ' UK'

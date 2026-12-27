@@ -1,207 +1,123 @@
 {
-  "updated": "2026-12-17T11:49:23.667Z",
-  "days": [
+  "updated": "2026-12-27T20:41:25.756Z",
+  "fetched": "2026-12-27T20:41:25.756Z",
+  "missing": [],
+  "events": [
     {
-      "date": "2026-12-17",
-      "label": "Thu 17 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "MU",
-          "name": "Micron Technology",
-          "cap": 841926970000,
-          "when": "after",
-          "eps": "$38.22",
-          "big": true,
-          "mag7": false,
-          "capText": "$842B"
-        },
-        {
-          "symbol": "ACN",
-          "name": "Accenture",
-          "cap": 152815714000,
-          "when": "before",
-          "eps": "$3.90",
-          "big": true,
-          "mag7": false,
-          "capText": "$153B"
-        },
-        {
-          "symbol": "CTAS",
-          "name": "Cintas",
-          "cap": 85978669000,
-          "when": "before",
-          "eps": "$1.36",
-          "big": false,
-          "mag7": false,
-          "capText": "$86B"
-        },
-        {
-          "symbol": "NKE",
-          "name": "Nike",
-          "cap": 50203439000,
-          "when": "after",
-          "eps": "$0.36",
-          "big": false,
-          "mag7": false,
-          "capText": "$50B"
-        },
-        {
-          "symbol": "GIS",
-          "name": "General Mills",
-          "cap": 16404201500,
-          "when": "before",
-          "eps": "$0.95",
-          "big": false,
-          "mag7": false,
-          "capText": "$16B"
-        },
-        {
-          "symbol": "FDS",
-          "name": "FactSet Research Systems",
-          "cap": 10274818000,
-          "when": "before",
-          "eps": "$5.03",
-          "big": false,
-          "mag7": false,
-          "capText": "$10B"
-        }
-      ],
-      "events": []
+      "date": "2027-01-08",
+      "time": "13:30",
+      "country": "US",
+      "what": "Jobs report",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "src": "hand"
     },
     {
-      "date": "2026-12-18",
-      "label": "Fri 18 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "CCL",
-          "name": "Carnival",
-          "cap": 38065914000,
-          "when": "before",
-          "eps": "$0.23",
-          "big": false,
-          "mag7": false,
-          "capText": "$38B"
-        },
-        {
-          "symbol": "DRI",
-          "name": "Darden Restaurants",
-          "cap": 25697089500,
-          "when": "before",
-          "eps": "$2.26",
-          "big": false,
-          "mag7": false,
-          "capText": "$26B"
-        }
-      ],
-      "events": [
-        {
-          "country": "UK",
-          "what": "Retail sales",
-          "name": "Core Retail Sales",
-          "time": "07:00",
-          "previous": "2.5%",
-          "consensus": "2.6%"
-        },
-        {
-          "country": "US",
-          "what": "Consumer sentiment (Michigan)",
-          "name": "Michigan Consumer Sentiment",
-          "time": "15:00",
-          "previous": "51.5",
-          "consensus": "55.7"
-        }
-      ]
+      "date": "2027-01-13",
+      "time": "13:30",
+      "country": "US",
+      "what": "Inflation (CPI)",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "src": "hand"
     },
     {
-      "date": "2026-12-21",
-      "label": "Mon 21 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [],
-      "events": []
+      "date": "2027-01-15",
+      "time": "07:00",
+      "country": "UK",
+      "what": "GDP (economic growth)",
+      "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateuknovember2026",
+      "src": "ons"
     },
     {
-      "date": "2026-12-22",
-      "label": "Tue 22 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [
-        {
-          "symbol": "BHP",
-          "name": "BHP Group",
-          "cap": 180945273000,
-          "when": null,
-          "eps": null,
-          "big": true,
-          "mag7": false,
-          "capText": "$181B"
-        },
-        {
-          "symbol": "PAYX",
-          "name": "Paychex",
-          "cap": 37869203000,
-          "when": "before",
-          "eps": "$1.29",
-          "big": false,
-          "mag7": false,
-          "capText": "$38B"
-        }
-      ],
-      "events": [
-        {
-          "country": "UK",
-          "what": "GDP (economic growth)",
-          "name": "GDP",
-          "time": "07:00",
-          "previous": "1.4%",
-          "consensus": "1.9%"
-        },
-        {
-          "country": "US",
-          "what": "Consumer confidence (Conference Board)",
-          "name": "CB Consumer Confidence",
-          "time": "15:00",
-          "previous": "103.3",
-          "consensus": null
-        }
-      ]
+      "date": "2027-01-15",
+      "time": "13:30",
+      "country": "US",
+      "what": "Retail sales",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
+      "src": "census"
     },
     {
-      "date": "2026-12-23",
-      "label": "Wed 23 Dec",
-      "closed": null,
-      "early": null,
-      "earnings": [],
-      "events": []
+      "date": "2027-01-19",
+      "time": "07:00",
+      "country": "UK",
+      "what": "Jobs and wages",
+      "url": "https://www.ons.gov.uk/releases/uklabourmarketjanuary2027",
+      "src": "ons"
     },
     {
-      "date": "2026-12-24",
-      "label": "Thu 24 Dec",
-      "closed": null,
-      "early": "Christmas Eve",
-      "earnings": [],
-      "events": [
-        {
-          "country": "US",
-          "what": "Weekly jobless claims",
-          "name": "Initial Jobless Claims",
-          "time": "13:30",
-          "previous": null,
-          "consensus": null
-        }
-      ]
+      "date": "2027-01-20",
+      "time": "07:00",
+      "country": "UK",
+      "what": "Inflation (CPI)",
+      "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukdecember2026",
+      "src": "ons"
     },
     {
-      "date": "2026-12-25",
-      "label": "Fri 25 Dec",
-      "closed": "Christmas Day",
-      "early": null,
-      "earnings": [],
-      "events": []
+      "date": "2027-01-22",
+      "time": "07:00",
+      "country": "UK",
+      "what": "Retail sales",
+      "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritaindecember2026",
+      "src": "ons"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "13:30",
+      "country": "US",
+      "what": "Durable goods orders",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
+      "src": "census"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "19:00",
+      "country": "US",
+      "what": "Interest rate decision",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "src": "fed"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "13:30",
+      "country": "US",
+      "what": "GDP (economic growth)",
+      "url": "https://www.bea.gov/news/schedule",
+      "src": "bea"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "13:30",
+      "country": "US",
+      "what": "Inflation (PCE, the Fed's favourite gauge)",
+      "url": "https://www.bea.gov/news/schedule",
+      "src": "bea"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "12:00",
+      "country": "UK",
+      "what": "Interest rate decision",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "src": "hand"
+    },
+    {
+      "date": "2027-02-05",
+      "time": "13:30",
+      "country": "US",
+      "what": "Jobs report",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "src": "hand"
+    }
+  ],
+  "shut": [
+    {
+      "date": "2027-01-01",
+      "why": "New Year's Day",
+      "early": false
+    },
+    {
+      "date": "2027-01-18",
+      "why": "Martin Luther King Jr. Day",
+      "early": false
     }
   ]
 }

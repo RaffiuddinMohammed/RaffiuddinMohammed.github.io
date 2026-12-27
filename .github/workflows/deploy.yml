@@ -44,7 +44,7 @@ jobs:
         continue-on-error: true
         env:
           BUDGET_MIN: 2
-          ONLY: markets,calendar,moves
+          ONLY: markets,calendar
         run: npm run data
       - name: Check status pages (so this deploy doesn't roll the outage watch back)
         run: node scripts/fetch-outages.mjs || true

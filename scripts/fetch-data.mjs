@@ -344,158 +344,126 @@ async function markets() {
 
 await save('markets', markets);
 
-// ---------- 7. The week ahead: earnings + key US/UK economic events (Nasdaq public calendars) ----------
-// Dates, times and company names only: a schedule, not prices. Cached for 3 hours because the
-// 30-minute outage run refreshes markets too, and the calendar barely changes within a day.
+// ---------- 7. The week ahead: key US/UK economic dates, from the bodies that publish them ----------
+// Dates, times and names only. Each source is read on its own, so one failing keeps its last saved dates and
+// the others still update. Company earnings dates and forecasts are left out: no free source allows showing them.
 const NYSE_CLOSED = { // full-day US market holidays (NYSE published schedule)
-  '2026-11-26': 'Thanksgiving', '2026-12-25': 'Christmas Day',
+  '2026-12-25': 'Christmas Day',
   '2027-01-01': "New Year's Day", '2027-01-18': 'Martin Luther King Jr. Day', '2027-02-15': "Presidents' Day",
   '2027-03-26': 'Good Friday', '2027-05-31': 'Memorial Day', '2027-06-18': 'Juneteenth', '2027-07-05': 'Independence Day',
   '2027-09-06': 'Labor Day', '2027-11-25': 'Thanksgiving', '2027-12-24': 'Christmas Day',
 };
-const NYSE_EARLY = { '2026-11-27': 'day after Thanksgiving', '2026-12-24': 'Christmas Eve', '2027-11-26': 'day after Thanksgiving' };
-// Releases that reliably move markets; everything else in the raw calendar (auctions, CFTC positions...) is noise here
-const KEY_EVENTS = [
-  [/\bCPI\b|Consumer Price/i, 'Inflation (CPI)'], [/\bPCE\b/i, 'Inflation (PCE, the Fed\'s favourite gauge)'], [/\bPPI\b|Producer Price/i, 'Producer prices (PPI)'],
-  [/Nonfarm Payrolls/i, 'US jobs report'], [/Unemployment Rate/i, 'Unemployment rate'], [/Initial Jobless Claims/i, 'Weekly jobless claims'],
-  [/Interest Rate Decision|Fed Interest Rate|BoE Interest Rate|Rate Statement/i, 'Interest rate decision'], [/FOMC (?:Meeting )?Minutes/i, 'Fed meeting minutes'],
-  [/Fed Chair|Powell|Warsh Speaks|BoE Gov|Bailey Speaks/i, 'Central bank chief speaks'],
-  [/\bGDP\b/i, 'GDP (economic growth)'], [/Retail Sales/i, 'Retail sales'], [/Composite PMI/i, 'Business activity (PMI)'],
-  [/Michigan Consumer Sentiment/i, 'Consumer sentiment (Michigan)'], [/CB Consumer Confidence/i, 'Consumer confidence (Conference Board)'], [/Durable Goods/i, 'Durable goods orders'],
+const NYSE_EARLY = { '2027-11-26': 'day after Thanksgiving' };
+// Typed in by hand once a year: the US Bureau of Labor Statistics refuses scripts, and the Bank of England's
+// terms are stricter than an open licence. Checked against the linked pages on 27 Dec 2026.
+const BY_HAND = [
+  { country: 'US', what: 'Jobs report', at: '08:30', url: 'https://www.bls.gov/schedule/news_release/empsit.htm',
+    dates: ['2027-01-08', '2027-02-05', '2027-03-05', '2027-04-02', '2027-05-07', '2027-06-04', '2027-07-02', '2027-08-06', '2027-09-03', '2027-10-08', '2027-11-05', '2027-12-03'] },
+  { country: 'US', what: 'Inflation (CPI)', at: '08:30', url: 'https://www.bls.gov/schedule/news_release/cpi.htm',
+    dates: ['2027-01-13', '2027-02-11', '2027-03-10', '2027-04-13', '2027-05-12', '2027-06-10', '2027-07-14', '2027-08-11', '2027-09-14', '2027-10-14', '2027-11-10', '2027-12-10'] },
+  { country: 'UK', what: 'Interest rate decision', at: '12:00', url: 'https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates',
+    dates: ['2027-02-04', '2027-03-18', '2027-04-29', '2027-06-17', '2027-07-29', '2027-09-16', '2027-11-04', '2027-12-16'] },
 ];
 const isoDay = (d) => d.toISOString().slice(0, 10);
-const money = (s) => parseFloat(String(s || '').replace(/[$,]/g, '')) || 0;
-// Nasdaq's event times are US Eastern; show them in UK time
+const ukDay = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(d); // 2027-01-08
+const ukTime = (d) => new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit' }).format(d);
+// US releases are announced in US Eastern time; show them in UK time
 function etToUk(day, hhmm) {
-  if (!/^\d\d:\d\d$/.test(hhmm || '')) return null;
   const guess = new Date(`${day}T${hhmm}:00Z`);
-  const etOffset = (d) => { const p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'shortOffset' }).formatToParts(d).find((x) => x.type === 'timeZoneName').value; return parseInt(p.replace('GMT', '') || '0', 10); };
-  const utc = new Date(guess.getTime() - etOffset(guess) * 3600e3);
-  return new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit' }).format(utc);
+  const zone = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'shortOffset' }).formatToParts(guess).find((x) => x.type === 'timeZoneName').value;
+  return ukTime(new Date(guess.getTime() - parseInt(zone.replace('GMT', '') || '0', 10) * 3600e3));
 }
-// "TJX Companies, Inc. (The)" -> "The TJX Companies"; "Alibaba Group Holding Limited" -> "Alibaba Group"
-const cleanName = (n) => { let s = n.trim(), the = /\s*\(The\)$/.test(s); s = s.replace(/\s*\(The\)$/, '');
-  for (let i = 0; i < 2; i++) s = s.replace(/,?\s+(?:Inc|Incorporated|Corp|Corporation|Ltd|Limited|plc|PLC|N\.V|S\.A|AG|SE|Holding|Holdings|Co)\.?$/i, '');
-  return (the ? 'The ' : '') + s; };
-const blank = (s) => { const t = decode(s || '').replace(/&nbsp;|\u00a0/g, '').trim(); return t || null; };
-const MAG7_TICKERS = ['AAPL', 'MSFT', 'NVDA', 'GOOGL', 'GOOG', 'AMZN', 'META', 'TSLA'];
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const ymd = (y, month, d) => `${y}-${String(MONTHS.indexOf(month) + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
 
-async function calendar() {
-  try {
-    const prev = JSON.parse(await readFile(new URL('calendar.json', DATA)));
-    if (Date.now() - Date.parse(prev.updated) < 3 * 3600e3 && prev.days?.[0]?.date >= isoDay(new Date())) { const { updated, ...rest } = prev; return rest; }
-  } catch {}
-  const days = [];
-  for (let i = 0; i < 9; i++) { // today + the next 8 days, so a full trading week is always in view
-    const date = isoDay(new Date(Date.now() + i * 864e5));
-    const dow = new Date(`${date}T12:00:00Z`).getUTCDay();
-    if (dow === 0 || dow === 6) continue;
-    let earnings = [], events = [];
-    try {
-      const e = await get(`https://api.nasdaq.com/api/calendar/earnings?date=${date}`, 'json', 2, 30);
-      earnings = (e.data?.rows ?? []).map((r) => ({
-        symbol: r.symbol, name: cleanName(r.name),
-        cap: money(r.marketCap), when: r.time === 'time-pre-market' ? 'before' : r.time === 'time-after-hours' ? 'after' : null,
-        eps: (r.epsForecast?.trim() || '').replace(/^\((.*)\)$/, '−$1') || null, // "($0.08)" is a forecast loss
-      })).filter((r, i, all) => r.cap >= 10e9 && all.findIndex((x) => x.name === r.name) === i) // one row per company (Moog has two share classes).sort((a, b) => b.cap - a.cap)
-        .map((r) => ({ ...r, big: r.cap >= 100e9 || MAG7_TICKERS.includes(r.symbol), mag7: MAG7_TICKERS.includes(r.symbol) }));
-    } catch (err) { console.warn(`  earnings ${date}: ${err.message}`); }
-    await wait(800);
-    try {
-      // Nasdaq files economic events one day late (checked 18 Nov 2026 against ForexFactory and the news:
-      // the Fed minutes, UK CPI, US retail sales and jobless claims all appeared under the next day), so ask for tomorrow
-      const next = isoDay(new Date(Date.parse(`${date}T12:00:00Z`) + 864e5));
-      const v = await get(`https://api.nasdaq.com/api/calendar/economicevents?date=${next}`, 'json', 2, 30);
-      const seen = new Set();
-      for (const r of v.data?.rows ?? []) {
-        const country = r.country === 'United States' ? 'US' : r.country === 'United Kingdom' ? 'UK' : null;
-        const hit = country && KEY_EVENTS.find(([re]) => re.test(r.eventName));
-        if (!hit || seen.has(country + hit[1])) continue;
-        seen.add(country + hit[1]);
-        events.push({ country, what: hit[1], name: decode(r.eventName), time: etToUk(date, r.gmt), previous: blank(r.previous), consensus: blank(r.consensus) });
-      }
-    } catch (err) { console.warn(`  events ${date}: ${err.message}`); }
-    await wait(800);
-    const label = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(`${date}T12:00:00Z`));
-    earnings = earnings.map((r) => ({ ...r, capText: r.cap >= 1e12 ? `$${(r.cap / 1e12).toFixed(2)}T` : `$${Math.round(r.cap / 1e9)}B` }));
-    events.sort((a, b) => (a.time || '').localeCompare(b.time || ''));
-    days.push({ date, label, closed: NYSE_CLOSED[date] ?? null, early: NYSE_EARLY[date] ?? null, earnings, events });
+async function fedDates() { // the decision comes at 2pm Eastern on the last day of each meeting
+  const url = 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm';
+  const html = await get(url, 'text', 2, 30), out = [];
+  for (const part of html.split(/(?=\d{4} FOMC Meetings)/).slice(1)) {
+    const year = +part.slice(0, 4);
+    for (const [, month, days] of part.matchAll(/fomc-meeting__month[^>]*>\s*<strong>([^<]+)<[\s\S]*?fomc-meeting__date[^>]*>\s*([^<]+?)\s*</g)) {
+      if (!/^\d+-\d+\*?$/.test(days)) continue; // skips "22 (notation vote)" and the like
+      const name = MONTHS.find((m) => m.startsWith(month.split('/').at(-1).trim().slice(0, 3))); // "Apr/May" ends in May
+      if (name) { const date = ymd(year, name, parseInt(days.split('-')[1], 10)); out.push({ date, time: etToUk(date, '14:00'), country: 'US', what: 'Interest rate decision', url }); }
+    }
   }
-  const total = days.reduce((n, d) => n + d.earnings.length + d.events.length, 0);
-  if (total < 5) throw new Error(`calendar looks empty (${total} items)`);
-  return { days };
+  return out;
 }
-
-await save('calendar', calendar);
-
-// ---------- 8. Big-move alerts: a public demo of a scheduled price check ----------
-// A fixed list of public large caps (the Magnificent 7 and the UK leaders' US listings). Flags any that has
-// moved 3% from the previous close, then again at 5%, with the first minute it crossed. Moves only, no prices
-// and no buy/sell labels. Nasdaq's intraday chart has one point a minute; `x` is US Eastern clock time
-// written as if it were UTC, so 9:30-15:59 on the latest date is the regular session.
-const MOVE_WATCH = [
-  ['AAPL', 'Apple', 'Mag 7'], ['MSFT', 'Microsoft', 'Mag 7'], ['NVDA', 'Nvidia', 'Mag 7'], ['GOOGL', 'Alphabet', 'Mag 7'],
-  ['AMZN', 'Amazon', 'Mag 7'], ['META', 'Meta', 'Mag 7'], ['TSLA', 'Tesla', 'Mag 7'],
-  ['AZN', 'AstraZeneca', 'UK'], ['SHEL', 'Shell', 'UK'], ['HSBC', 'HSBC', 'UK'], ['UL', 'Unilever', 'UK'], ['BP', 'BP', 'UK'],
-];
-const MOVE_LEVELS = [3, 5];
-
-async function moves() {
-  let prev = {};
-  try { prev = JSON.parse(await readFile(new URL('moves.json', DATA))); } catch {}
-  const stocks = [];
-  let failed = 0;
-  for (const [symbol, name, group] of MOVE_WATCH) {
-    try {
-      const c = (await get(`https://api.nasdaq.com/api/quote/${symbol}/chart?assetclass=stocks`, 'json', 2, 30)).data;
-      const base = money(c?.previousClose);
-      const pts = c?.chart ?? [];
-      const day = pts.length ? new Date(pts.at(-1).x).toISOString().slice(0, 10) : null;
-      const session = pts.filter((p) => { const d = new Date(p.x); const m = d.getUTCHours() * 60 + d.getUTCMinutes();
-        return d.toISOString().slice(0, 10) === day && m >= 570 && m < 960; });
-      if (!base || !session.length) throw new Error('no regular-session prices yet');
-      const pct = (y) => (y / base - 1) * 100;
-      const flags = [];
-      for (const level of MOVE_LEVELS) {
-        const hit = session.find((p) => Math.abs(pct(p.y)) >= level);
-        if (hit) flags.push({ level, dir: pct(hit.y) > 0 ? 'up' : 'down', et: new Date(hit.x).toISOString().slice(11, 16),
-          min: (new Date(hit.x).getUTCHours() * 60 + new Date(hit.x).getUTCMinutes()) - 570 });
-      }
-      const lastMin = new Date(session.at(-1).x).toISOString().slice(11, 16);
-      // The day's path for the "biggest mover" card: one point every 5 minutes, as % from the previous close,
-      // each with its minutes since the open so a half-finished day draws as half a line
-      const spark = session.filter((p, i) => i % 5 === 0 || i === session.length - 1).map((p) => {
-        const d = new Date(p.x); return [d.getUTCHours() * 60 + d.getUTCMinutes() - 570, Math.round(pct(p.y) * 100) / 100]; });
-      stocks.push({ symbol, name, group, day, move: Math.round(pct(session.at(-1).y) * 100) / 100, closed: lastMin === '15:59', spark,
-        flags: flags.map((f) => ({ ...f, at: etToUk(day, f.et) })) });
-    } catch (e) {
-      failed++;
-      console.warn(`  moves ${symbol}: ${e.message} — keeping previous`);
-      const old = prev.stocks?.find((s) => s.symbol === symbol);
-      if (old) stocks.push(old);
+async function beaDates() {
+  const ics = (await get('https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics', 'text', 2, 30)).replace(/\r?\n[ \t]/g, '');
+  return ics.split('BEGIN:VEVENT').slice(1).flatMap((e) => {
+    const name = e.match(/SUMMARY:(.*)/)?.[1] ?? '', t = e.match(/DTSTART[^:]*:(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)/);
+    const what = /^(GDP|Gross Domestic Product) ?(\\,|\()/.test(name) ? 'GDP (economic growth)' : /^Personal Income and Outlays/.test(name) ? "Inflation (PCE, the Fed's favourite gauge)" : null;
+    if (!what || !t) return [];
+    const at = new Date(`${t[1]}-${t[2]}-${t[3]}T${t[4]}:${t[5]}:00Z`);
+    return [{ date: ukDay(at), time: ukTime(at), country: 'US', what, url: 'https://www.bea.gov/news/schedule' }];
+  });
+}
+async function censusDates() {
+  const url = 'https://www.census.gov/economic-indicators/calendar-listview.html';
+  const html = await get(url, 'text', 2, 30);
+  return html.split(/<tr\b/).flatMap((row) => {
+    const what = /Advance Monthly Sales for Retail/.test(row) ? 'Retail sales' : /Advance Report on Durable Goods/.test(row) ? 'Durable goods orders' : null;
+    const m = what && row.match(/>([A-Z][a-z]+) (\d{1,2}), (\d{4})<[\s\S]*?>(\d{1,2}):(\d\d) ([AP])M</);
+    if (!m) return [];
+    const date = ymd(m[3], m[1], m[2]), hour = (+m[4] % 12) + (m[6] === 'P' ? 12 : 0);
+    return [{ date, time: etToUk(date, `${String(hour).padStart(2, '0')}:${m[5]}`), country: 'US', what, url }];
+  });
+}
+async function onsDates() {
+  const wanted = [
+    ['consumer price inflation', /^Consumer price inflation, UK: \w+ \d{4}$/, 'Inflation (CPI)'],
+    ['UK labour market', /^UK Labour Market:? \w+ \d{4}$/i, 'Jobs and wages'],
+    ['GDP estimate', /^GDP (monthly|first quarterly) estimate, UK: [\w ]+$/, 'GDP (economic growth)'],
+    ['retail sales', /^Retail Sales[;,] Great Britain: \w+ \d{4}$/i, 'Retail sales'],
+  ];
+  const out = [];
+  for (const [query, title, what] of wanted) {
+    const r = await get(`https://api.beta.ons.gov.uk/v1/search/releases?query=${encodeURIComponent(query)}&release-type=type-upcoming&limit=50&sort=release_date_asc`, 'json', 2, 30);
+    for (const { uri, description: d } of r.releases ?? []) {
+      if (!title.test(d.title.trim()) || d.title.includes('time series') || d.cancelled || !d.finalised) continue; // finalised = date confirmed
+      const at = new Date(d.release_date);
+      out.push({ date: ukDay(at), time: ukTime(at), country: 'UK', what, url: `https://www.ons.gov.uk${uri}` });
     }
     await wait(500);
   }
-  if (failed === MOVE_WATCH.length) throw new Error('no prices for any stock'); // keeps the old file and its old date
-  const day = stocks.map((s) => s.day).sort().at(-1);
-  const today = stocks.filter((s) => s.day === day);
-  const alerts = today.flatMap((s) => s.flags.map((f) => ({ symbol: s.symbol, name: s.name, group: s.group, ...f })))
-    .sort((a, b) => b.et.localeCompare(a.et) || b.level - a.level);
-  const label = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(`${day}T12:00:00Z`));
-  const top = [...today].sort((a, b) => Math.abs(b.move) - Math.abs(a.move))[0] ?? null;
-  return { day, label, open: today.some((s) => !s.closed), levels: MOVE_LEVELS, top: top?.symbol ?? null,
-    stocks: today.map(({ spark, ...s }) => (s.symbol === top?.symbol ? { ...s, spark, range: sparkRange(spark, s.move) } : s)), alerts };
-}
-// Chart range for the day's path: always includes 0 (the previous close) and the first alert level on the
-// side the stock moved, with a little headroom, so the line fills the box instead of half of it
-function sparkRange(spark, move) {
-  const ys = spark.map(([, y]) => y);
-  const side = move >= 0 ? MOVE_LEVELS[0] : -MOVE_LEVELS[0];
-  const lo = Math.min(0, side, ...ys), hi = Math.max(0, side, ...ys), pad = (hi - lo) * 0.12 || 1;
-  return [Math.round((lo - pad) * 100) / 100, Math.round((hi + pad) * 100) / 100];
+  return out;
 }
 
-await save('moves', moves);
+const CALENDAR_DAYS = 45;
+async function calendar() {
+  let prev = {};
+  try { prev = JSON.parse(await readFile(new URL('calendar.json', DATA))); } catch {}
+  // The dates barely change, so the 30-minute run only asks again after 6 hours (`fetched`, not `updated`, which every run renews)
+  if (prev.events && !prev.missing?.length && Date.now() - Date.parse(prev.fetched) < 6 * 3600e3) { const { updated, ...rest } = prev; return rest; }
+  const today = ukDay(new Date()), end = isoDay(new Date(Date.now() + CALENDAR_DAYS * 864e5));
+  const inView = (e) => e.date >= today && e.date <= end;
+  const events = [], missing = [];
+  for (const [src, read] of [['fed', fedDates], ['bea', beaDates], ['census', censusDates], ['ons', onsDates]]) {
+    try {
+      const all = await read();
+      // A page that changed shape gives nothing at all: treat that as a failure, not as "no releases"
+      if (!all.length) throw new Error('no dates found, has the page changed?');
+      events.push(...all.filter(inView).map((e) => ({ ...e, src })));
+    } catch (err) {
+      console.warn(`  calendar ${src}: ${err.message} — keeping its last dates`);
+      missing.push(src);
+      events.push(...(prev.events ?? []).filter((e) => e.src === src && inView(e)));
+    }
+  }
+  for (const { dates, at, ...e } of BY_HAND) {
+    if (dates.at(-1) < end) console.warn(`::warning::calendar: add next year's dates for ${e.country} ${e.what} (BY_HAND in fetch-data.mjs)`);
+    for (const date of dates) if (inView({ date })) events.push({ date, time: e.country === 'US' ? etToUk(date, at) : at, ...e, src: 'hand' });
+  }
+  const seen = new Set();
+  const unique = events.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time))
+    .filter((e) => { const k = e.date + e.country + e.what; return !seen.has(k) && seen.add(k); });
+  const shut = [...Object.entries(NYSE_CLOSED).map(([date, why]) => ({ date, why, early: false })), ...Object.entries(NYSE_EARLY).map(([date, why]) => ({ date, why, early: true }))]
+    .filter(inView).sort((a, b) => a.date.localeCompare(b.date));
+  return { fetched: new Date().toISOString(), missing, events: unique, shut };
+}
+
+await save('calendar', calendar);
 await save('bbc', bbc);
 await save('hn', hn);
 await save('hnHistory', hnHistory);
