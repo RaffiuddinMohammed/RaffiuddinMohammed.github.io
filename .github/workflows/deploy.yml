@@ -29,7 +29,22 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # A code push only needs a quick market refresh; the full news fetch is the morning run's job.
+      # Both have a time limit, and the site is always built and deployed with whatever data there is.
       - name: Fetch news data
+        if: github.event_name != 'push'
+        timeout-minutes: 10
+        continue-on-error: true
+        env:
+          BUDGET_MIN: 8
+        run: npm run data
+      - name: Quick market refresh (code pushes)
+        if: github.event_name == 'push'
+        timeout-minutes: 3
+        continue-on-error: true
+        env:
+          BUDGET_MIN: 2
+          ONLY: markets,calendar,moves
         run: npm run data
       - name: Check status pages (so this deploy doesn't roll the outage watch back)
         run: node scripts/fetch-outages.mjs || true
