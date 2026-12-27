@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T12:09:41.436Z",
+ "checked": "2026-12-27T12:11:37.292Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -736,8 +736,8 @@
    "region": "Oceania",
    "lat": -18.04,
    "lon": 178.56,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "DFW",
