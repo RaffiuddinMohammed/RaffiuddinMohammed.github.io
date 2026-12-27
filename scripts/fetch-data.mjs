@@ -7,19 +7,32 @@ import { promisify } from 'node:util';
 const run = promisify(execFile);
 
 const DATA = new URL('../src/_data/', import.meta.url);
-const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const wait = (ms) => new Promise((r) => setTimeout(r, Math.min(ms, Math.max(0, DEADLINE - Date.now())))); // no pausing once time is up
+
+// Two limits so slow or blocked sources can never hold up a release (Nasdaq began refusing every request on
+// 17 Dec 2026; retrying each one cancelled every 30-minute run for ten days):
+//  - the whole script stops fetching after BUDGET_MIN minutes, and whatever is left keeps its last saved data;
+//  - a site that fails 3 requests in a row is skipped for the rest of the run.
+const DEADLINE = Date.now() + (Number(process.env.BUDGET_MIN) || 8) * 60e3;
+const strikes = new Map();
 
 async function get(url, type = 'json', tries = 3, maxTime = 60) {
+  const host = new URL(url).host;
   for (let i = 1; i <= tries; i++) {
+    const left = Math.floor((DEADLINE - Date.now()) / 1000);
+    if (left < 5) throw new Error('out of time');
+    if ((strikes.get(host) ?? 0) >= 3) throw new Error(`${host} keeps failing, skipped`);
     try {
       // curl, not fetch: GDELT's TLS handshake regularly exceeds Node's fixed 10s connect timeout
-      const { stdout: body } = await run('curl', ['-sSfL', '--max-time', String(maxTime), '-A', 'news-dashboards/1.0', url],
+      const { stdout: body } = await run('curl', ['-sSfL', '--max-time', String(Math.min(maxTime, left)), '-A', 'news-dashboards/1.0', url],
         { maxBuffer: 20 * 1024 * 1024 });
-      if (type === 'json') return JSON.parse(body); // GDELT answers rate limits with 200 + plain text
-      return body;
+      const out = type === 'json' ? JSON.parse(body) : body; // GDELT answers rate limits with 200 + plain text
+      strikes.set(host, 0);
+      return out;
     } catch (e) {
+      strikes.set(host, (strikes.get(host) ?? 0) + 1);
       if (i === tries) throw e;
-      await wait(30000 * i);
+      await wait(10000 * i);
     }
   }
 }
@@ -51,7 +64,7 @@ async function gdelt() {
   let prev = [];
   try { prev = JSON.parse(await readFile(new URL('gdelt.json', DATA))).topics ?? []; } catch {}
   const out = [];
-  const started = Date.now(), BUDGET = 7 * 60 * 1000; // GDELT can be very slow: never let it sink the deploy
+  const started = Date.now(), BUDGET = 7 * 60 * 1000;
   for (const t of TOPICS) {
     if (Date.now() - started > BUDGET) {
       const old = prev.find((p) => p.key === t.key);
@@ -463,7 +476,7 @@ async function moves() {
     }
     await wait(500);
   }
-  if (failed === MOVE_WATCH.length && !stocks.length) throw new Error('no prices for any stock');
+  if (failed === MOVE_WATCH.length) throw new Error('no prices for any stock'); // keeps the old file and its old date
   const day = stocks.map((s) => s.day).sort().at(-1);
   const today = stocks.filter((s) => s.day === day);
   const alerts = today.flatMap((s) => s.flags.map((f) => ({ symbol: s.symbol, name: s.name, group: s.group, ...f })))
@@ -485,6 +498,6 @@ function sparkRange(spark, move) {
 await save('moves', moves);
 await save('bbc', bbc);
 await save('hn', hn);
-await save('gdelt', gdelt);
 await save('hnHistory', hnHistory);
 await save('archive', archive);
+await save('gdelt', gdelt); // last: the slowest, so it can only use up time nothing else needs
