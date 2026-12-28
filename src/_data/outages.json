@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T03:41:54.296Z",
+  "checked": "2026-12-28T04:11:36.535Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers",
+      "note": "SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
       "url": "https://status.twilio.com"
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
+      "title": "SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
       "impact": "minor",
       "start": "2026-12-25T00:59:53.382-08:00",
       "end": null,
