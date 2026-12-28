@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T02:41:40.035Z",
+  "checked": "2026-12-28T03:11:39.289Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
