@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T16:11:52.111Z",
+  "checked": "2026-12-28T17:11:40.586Z",
   "services": [
     {
       "name": "Akamai",
@@ -17,7 +17,7 @@
       "name": "AWS",
       "url": "https://health.aws.amazon.com/health/status",
       "level": "minor",
-      "note": "Amazon Connect (Frankfurt): Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
+      "note": "Amazon Connect (Frankfurt): [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
     },
     {
       "name": "Claude",
@@ -142,6 +142,15 @@
   ],
   "incidents": [
     {
+      "service": "AWS",
+      "title": "Amazon Connect (Frankfurt): [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "impact": "minor",
+      "url": "https://health.aws.amazon.com/health/status",
+      "observed": true,
+      "start": "2026-12-28T17:11:40.586Z",
+      "end": null
+    },
+    {
       "service": "Cloudflare",
       "title": "AI Search Billing",
       "impact": "minor",
@@ -156,7 +165,7 @@
       "url": "https://health.aws.amazon.com/health/status",
       "observed": true,
       "start": "2026-12-28T14:36:07.257Z",
-      "end": null
+      "end": "2026-12-28T17:11:40.586Z"
     },
     {
       "service": "Twilio",
@@ -1646,6 +1655,15 @@
       "url": "https://health.aws.amazon.com/health/status",
       "observed": true,
       "start": "2026-12-28T14:36:07.257Z",
+      "end": "2026-12-28T17:11:40.586Z"
+    },
+    {
+      "service": "AWS",
+      "title": "Amazon Connect (Frankfurt): [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "impact": "minor",
+      "url": "https://health.aws.amazon.com/health/status",
+      "observed": true,
+      "start": "2026-12-28T17:11:40.586Z",
       "end": null
     }
   ]
