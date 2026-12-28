@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T18:11:52.099Z",
+  "checked": "2026-12-28T18:41:42.577Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
+      "note": "Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Route Leak",
+      "impact": "minor",
+      "start": "2026-12-28T18:25:50.192Z",
+      "end": "2026-12-28T18:10:00.000Z",
+      "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6"
+    },
     {
       "service": "AWS",
       "title": "Amazon Connect (Frankfurt): [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
@@ -1414,14 +1422,6 @@
       "start": "2026-12-04T01:00:28.085Z",
       "end": "2026-12-04T02:30:11.506Z",
       "url": "https://stspg.io/ty2lj8g7ps5q"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Network Performance Issues in Helsinki",
-      "impact": "minor",
-      "start": "2026-12-04T00:18:16.479Z",
-      "end": "2026-12-04T22:59:00.000Z",
-      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8"
     },
     {
       "service": "Zoom",
