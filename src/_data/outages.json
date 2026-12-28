@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T07:11:41.746Z",
+  "checked": "2026-12-28T08:11:43.096Z",
   "services": [
     {
       "name": "Akamai",
@@ -146,7 +146,7 @@
       "title": "SMS Delivery Delays from Twilio to Maxis Malaysia",
       "impact": "minor",
       "start": "2026-12-27T20:17:07.813-08:00",
-      "end": null,
+      "end": "2026-12-27T23:46:41.213-08:00",
       "url": "https://stspg.io/kc40bbtjpfgh"
     },
     {
