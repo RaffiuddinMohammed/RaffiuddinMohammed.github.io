@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-27T12:06:29.114Z",
-  "totalStories": 261,
+  "updated": "2026-12-28T14:32:59.118Z",
+  "totalStories": 244,
   "sections": [
     {
       "name": "UK",
-      "count": 23
+      "count": 19
     },
     {
       "name": "World",
-      "count": 18
-    },
-    {
-      "name": "Science",
-      "count": 6
+      "count": 15
     },
     {
       "name": "Business",
-      "count": 4
+      "count": 7
     },
     {
       "name": "Health",
-      "count": 2
+      "count": 6
     },
     {
       "name": "Politics",
-      "count": 1
+      "count": 4
+    },
+    {
+      "name": "Science",
+      "count": 4
     },
     {
       "name": "Technology",
-      "count": 0
+      "count": 2
     }
   ],
   "topWords": [
     {
       "word": "christmas",
-      "count": 29
+      "count": 21
     },
     {
       "word": "burnham",
@@ -53,6 +53,10 @@
       "count": 8
     },
     {
+      "word": "strike",
+      "count": 7
+    },
+    {
       "word": "hospital",
       "count": 7
     },
@@ -65,20 +69,16 @@
       "count": 7
     },
     {
-      "word": "killed",
+      "word": "court",
       "count": 6
     },
     {
-      "word": "china",
+      "word": "chip",
       "count": 6
     },
     {
-      "word": "science",
+      "word": "pay",
       "count": 6
-    },
-    {
-      "word": "children",
-      "count": 5
     }
   ],
   "places": [
@@ -86,19 +86,49 @@
       "name": "United Kingdom",
       "lat": 54,
       "lon": -2,
-      "count": 26,
+      "count": 28,
       "bySection": {
-        "UK": 2,
+        "UK": 5,
         "Politics": 14,
         "Business": 4,
-        "Science": 3,
-        "Health": 3
+        "Health": 3,
+        "Science": 2
       },
       "stories": [
         {
+          "title": "UK 'concerned' after US military strike on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-28T13:51:14.000Z"
+        },
+        {
+          "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+          "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-28T09:09:15.000Z"
+        },
+        {
+          "title": "Colder air to return to UK this week with chances for snow",
+          "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-28T03:12:53.000Z"
+        },
+        {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-27T19:16:26.000Z"
+        },
+        {
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-27T18:22:24.000Z"
+        },
+        {
           "title": "England faces more water restrictions this summer unless heavy rain falls",
           "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-          "section": "UK",
+          "section": "Politics",
           "date": "2026-12-27T05:08:33.000Z"
         },
         {
@@ -108,40 +138,10 @@
           "date": "2026-12-26T18:02:47.000Z"
         },
         {
-          "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
-          "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-          "section": "UK",
-          "date": "2026-12-26T16:34:51.000Z"
-        },
-        {
           "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
           "link": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
           "section": "Politics",
           "date": "2026-12-26T11:12:48.000Z"
-        },
-        {
-          "title": "New national walking routes to be created alongside rivers in England",
-          "link": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-26T10:59:20.000Z"
-        },
-        {
-          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-24T15:28:06.000Z"
-        },
-        {
-          "title": "Final supermoon of 2026 lights up sky across Scotland",
-          "link": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-          "section": "Science",
-          "date": "2026-12-24T11:02:29.000Z"
-        },
-        {
-          "title": "Drone restrictions introduced at over 150 UK defence sites",
-          "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-24T09:11:03.000Z"
         }
       ]
     },
@@ -151,13 +151,38 @@
       "lon": -98,
       "count": 14,
       "bySection": {
-        "World": 5,
-        "Science": 2,
-        "Business": 5,
+        "World": 3,
+        "UK": 1,
+        "Science": 4,
+        "Business": 4,
         "Technology": 1,
         "Health": 1
       },
       "stories": [
+        {
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-28T14:23:43.000Z"
+        },
+        {
+          "title": "Why has the US launched an attack on Cuba?",
+          "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-28T14:19:07.000Z"
+        },
+        {
+          "title": "UK 'concerned' after US military strike on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-28T13:51:14.000Z"
+        },
+        {
+          "title": "US northeast braces for another powerful winter storm",
+          "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "section": "Science",
+          "date": "2026-12-27T22:04:40.000Z"
+        },
         {
           "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
           "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
@@ -165,27 +190,15 @@
           "date": "2026-12-27T08:33:11.000Z"
         },
         {
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T17:10:46.000Z"
-        },
-        {
           "title": "US storm continues to disrupt holiday travel",
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "section": "World",
+          "section": "Science",
           "date": "2026-12-26T15:12:08.000Z"
-        },
-        {
-          "title": "Bruce Willis' wife calls for US dementia registry",
-          "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-25T21:01:04.000Z"
         },
         {
           "title": "China warns of global economic chaos over US chip law",
           "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "section": "World",
+          "section": "Business",
           "date": "2026-12-25T14:01:20.000Z"
         },
         {
@@ -193,18 +206,48 @@
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "section": "Science",
           "date": "2026-12-25T01:21:15.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Cuba",
+      "lat": 22,
+      "lon": -79,
+      "count": 5,
+      "bySection": {
+        "World": 4,
+        "UK": 1
+      },
+      "stories": [
+        {
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-28T14:23:43.000Z"
         },
         {
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "section": "Science",
-          "date": "2026-12-24T14:53:43.000Z"
+          "title": "Why has the US launched an attack on Cuba?",
+          "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-28T14:19:07.000Z"
         },
         {
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-24T14:25:11.000Z"
+          "title": "UK 'concerned' after US military strike on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-28T13:51:14.000Z"
+        },
+        {
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-28T09:35:35.000Z"
+        },
+        {
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-27T08:33:11.000Z"
         }
       ]
     },
@@ -212,18 +255,16 @@
       "name": "China",
       "lat": 35,
       "lon": 104,
-      "count": 6,
+      "count": 5,
       "bySection": {
-        "World": 1,
-        "Business": 2,
-        "Health": 2,
-        "Technology": 1
+        "Business": 3,
+        "Health": 2
       },
       "stories": [
         {
           "title": "China warns of global economic chaos over US chip law",
           "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "section": "World",
+          "section": "Business",
           "date": "2026-12-25T14:01:20.000Z"
         },
         {
@@ -245,12 +286,6 @@
           "date": "2026-12-22T14:38:28.000Z"
         },
         {
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "section": "Technology",
-          "date": "2026-12-21T15:54:41.000Z"
-        },
-        {
           "title": "China detains 60 people in diseased pork scandal",
           "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
           "section": "Health",
@@ -259,44 +294,39 @@
       ]
     },
     {
-      "name": "Russia",
-      "lat": 60,
-      "lon": 90,
-      "count": 5,
+      "name": "India",
+      "lat": 22,
+      "lon": 79,
+      "count": 4,
       "bySection": {
-        "World": 2,
-        "Politics": 3
+        "Health": 2,
+        "Technology": 1,
+        "World": 1
       },
       "stories": [
         {
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "title": "Why I have travelled to India for endometriosis treatment",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo?at_medium=RSS&at_campaign=rss",
+          "section": "Health",
+          "date": "2026-12-28T06:20:32.000Z"
+        },
+        {
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "section": "Technology",
+          "date": "2026-12-28T00:20:31.000Z"
+        },
+        {
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-26T16:48:08.000Z"
+          "date": "2026-12-26T02:46:24.000Z"
         },
         {
-          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T13:05:14.000Z"
-        },
-        {
-          "title": "Burnham in Miami: the PM's strategy with Russia",
-          "link": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-14T10:25:59.000Z"
-        },
-        {
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-03T18:48:17.000Z"
-        },
-        {
-          "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
-          "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
-          "section": "Politics",
-          "date": "2026-12-01T16:25:14.000Z"
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+          "section": "Health",
+          "date": "2026-12-23T22:54:43.000Z"
         }
       ]
     },
@@ -312,10 +342,10 @@
       },
       "stories": [
         {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-25T16:09:00.000Z"
+          "date": "2026-12-27T23:05:52.000Z"
         },
         {
           "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -332,155 +362,79 @@
       ]
     },
     {
+      "name": "Russia",
+      "lat": 60,
+      "lon": 90,
+      "count": 3,
+      "bySection": {
+        "World": 1,
+        "Politics": 2
+      },
+      "stories": [
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-27T23:05:52.000Z"
+        },
+        {
+          "title": "Burnham in Miami: the PM's strategy with Russia",
+          "link": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
+          "section": "Politics",
+          "date": "2026-12-14T10:25:59.000Z"
+        },
+        {
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "section": "Politics",
+          "date": "2026-12-03T18:48:17.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Ireland",
+      "lat": 53,
+      "lon": -8,
+      "count": 2,
+      "bySection": {
+        "UK": 1,
+        "Health": 1
+      },
+      "stories": [
+        {
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2026-12-27T18:22:24.000Z"
+        },
+        {
+          "title": "Some doctors in Northern Ireland go on strike over pay",
+          "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
+          "section": "Health",
+          "date": "2026-11-20T11:11:36.000Z"
+        }
+      ]
+    },
+    {
       "name": "Israel",
       "lat": 31,
       "lon": 35,
-      "count": 3,
+      "count": 2,
       "bySection": {
-        "World": 3
+        "World": 2
       },
       "stories": [
+        {
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-27T17:51:10.000Z"
+        },
         {
           "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
           "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
           "section": "World",
           "date": "2026-12-27T09:13:58.000Z"
-        },
-        {
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-27T06:48:17.000Z"
-        },
-        {
-          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-          "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T19:03:59.000Z"
-        }
-      ]
-    },
-    {
-      "name": "India",
-      "lat": 22,
-      "lon": 79,
-      "count": 3,
-      "bySection": {
-        "World": 1,
-        "Health": 1,
-        "Business": 1
-      },
-      "stories": [
-        {
-          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-          "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T02:46:24.000Z"
-        },
-        {
-          "title": "The doctor taking on India's healthcare giants to save children",
-          "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-          "section": "Health",
-          "date": "2026-12-23T22:54:43.000Z"
-        },
-        {
-          "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-          "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-11-30T00:20:52.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Cuba",
-      "lat": 22,
-      "lon": -79,
-      "count": 2,
-      "bySection": {
-        "World": 2
-      },
-      "stories": [
-        {
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-27T08:33:11.000Z"
-        },
-        {
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T17:10:46.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Turkey",
-      "lat": 39,
-      "lon": 35,
-      "count": 2,
-      "bySection": {
-        "World": 1,
-        "Business": 1
-      },
-      "stories": [
-        {
-          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-          "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T19:03:59.000Z"
-        },
-        {
-          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-          "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-25T08:19:46.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.4,
-      "lon": 34.4,
-      "count": 2,
-      "bySection": {
-        "World": 2
-      },
-      "stories": [
-        {
-          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-          "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T19:03:59.000Z"
-        },
-        {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-25T16:09:00.000Z"
-        }
-      ]
-    },
-    {
-      "name": "South Africa",
-      "lat": -29,
-      "lon": 24,
-      "count": 2,
-      "bySection": {
-        "World": 2
-      },
-      "stories": [
-        {
-          "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-          "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T00:02:20.000Z"
-        },
-        {
-          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-25T19:26:38.000Z"
         }
       ]
     },
@@ -509,29 +463,6 @@
       ]
     },
     {
-      "name": "Bangladesh",
-      "lat": 24,
-      "lon": 90,
-      "count": 2,
-      "bySection": {
-        "World": 2
-      },
-      "stories": [
-        {
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T16:14:23.000Z"
-        },
-        {
-          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-25T00:22:28.000Z"
-        }
-      ]
-    },
-    {
       "name": "Canada",
       "lat": 56,
       "lon": -106,
@@ -554,13 +485,13 @@
       "lon": -52,
       "count": 1,
       "bySection": {
-        "World": 1
+        "Health": 1
       },
       "stories": [
         {
           "title": "At least 14 elderly people killed in retirement home fire in Brazil",
           "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
+          "section": "Health",
           "date": "2026-12-26T12:10:29.000Z"
         }
       ]
@@ -583,19 +514,19 @@
       ]
     },
     {
-      "name": "Ireland",
-      "lat": 53,
-      "lon": -8,
+      "name": "France",
+      "lat": 46,
+      "lon": 2,
       "count": 1,
       "bySection": {
-        "Health": 1
+        "World": 1
       },
       "stories": [
         {
-          "title": "Some doctors in Northern Ireland go on strike over pay",
-          "link": "https://www.bbc.co.uk/news/videos/cjr4g2kyn040o?at_medium=RSS&at_campaign=rss",
-          "section": "Health",
-          "date": "2026-11-20T11:11:36.000Z"
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2026-12-27T16:09:39.000Z"
         }
       ]
     },
@@ -651,19 +582,19 @@
       ]
     },
     {
-      "name": "Finland",
-      "lat": 64,
-      "lon": 26,
+      "name": "Turkey",
+      "lat": 39,
+      "lon": 35,
       "count": 1,
       "bySection": {
-        "World": 1
+        "Business": 1
       },
       "stories": [
         {
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T16:48:08.000Z"
+          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-25T08:19:46.000Z"
         }
       ]
     },
@@ -685,23 +616,6 @@
       ]
     },
     {
-      "name": "Sudan",
-      "lat": 15,
-      "lon": 30,
-      "count": 1,
-      "bySection": {
-        "World": 1
-      },
-      "stories": [
-        {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-25T16:09:00.000Z"
-        }
-      ]
-    },
-    {
       "name": "Kenya",
       "lat": 0,
       "lon": 38,
@@ -719,36 +633,19 @@
       ]
     },
     {
-      "name": "Nigeria",
-      "lat": 9,
-      "lon": 8,
+      "name": "Bangladesh",
+      "lat": 24,
+      "lon": 90,
       "count": 1,
       "bySection": {
         "World": 1
       },
       "stories": [
         {
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-26T20:45:16.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Pakistan",
-      "lat": 30,
-      "lon": 70,
-      "count": 1,
-      "bySection": {
-        "World": 1
-      },
-      "stories": [
-        {
-          "title": "Al Jazeera network banned from operating in Pakistan",
-          "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T07:05:51.000Z"
+          "date": "2026-12-28T10:58:53.000Z"
         }
       ]
     },
@@ -762,10 +659,10 @@
       },
       "stories": [
         {
-          "title": "Japan's defence minister admits failures over soldier's death",
-          "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-26T05:10:00.000Z"
+          "date": "2026-12-28T07:15:27.000Z"
         }
       ]
     },
@@ -785,97 +682,80 @@
           "date": "2026-12-24T03:20:17.000Z"
         }
       ]
-    },
-    {
-      "name": "Indonesia",
-      "lat": -2,
-      "lon": 118,
-      "count": 1,
-      "bySection": {
-        "World": 1
-      },
-      "stories": [
-        {
-          "title": "Watch: Landslide captured on CCTV in Indonesia",
-          "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-26T20:33:37.000Z"
-        }
-      ]
     }
   ],
   "latest": [
     {
-      "title": "Tribute to man killed when car hit pedestrians",
-      "link": "https://www.bbc.co.uk/news/articles/c693387q2124o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T11:19:02.000Z",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T14:23:43.000Z",
+      "section": "World"
+    },
+    {
+      "title": "Why has the US launched an attack on Cuba?",
+      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T14:19:07.000Z",
+      "section": "World"
+    },
+    {
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T14:16:14.000Z",
       "section": "UK"
     },
     {
-      "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T11:17:00.000Z",
+      "title": "Man in court accused of Christmas Day murder",
+      "link": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T13:59:20.000Z",
       "section": "UK"
     },
     {
-      "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T10:29:17.000Z",
+      "title": "UK 'concerned' after US military strike on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T13:51:14.000Z",
       "section": "UK"
     },
     {
-      "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T09:59:54.000Z",
-      "section": "UK"
-    },
-    {
-      "title": "Why 2027 could be a bumpy year for NI's health service",
-      "link": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T09:28:35.000Z",
+      "title": "Grant for charity's pen pal befriending service",
+      "link": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T12:45:17.000Z",
       "section": "Health"
     },
     {
-      "title": "The sky's the limit - what can you do with a school that cost £1?",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T09:22:35.000Z",
-      "section": "Science"
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T12:07:00.000Z",
+      "section": "World"
     },
     {
-      "title": "Man charged with murdering woman on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T09:20:18.000Z",
+      "title": "Man accused of teen's murder appears in court",
+      "link": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T12:02:11.000Z",
       "section": "UK"
     },
     {
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T09:18:03.000Z",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T10:58:53.000Z",
       "section": "World"
     },
     {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T09:13:58.000Z",
-      "section": "World"
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T08:33:11.000Z",
-      "section": "World"
-    },
-    {
-      "title": "How the 'Hanging Judge' helped a pub become an Instagram hit",
-      "link": "https://www.bbc.co.uk/news/articles/cjn5vnnpre0do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T07:28:27.000Z",
+      "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T10:02:37.000Z",
       "section": "UK"
     },
     {
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T07:26:19.000Z",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T09:35:35.000Z",
       "section": "World"
+    },
+    {
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T09:25:52.000Z",
+      "section": "Business"
     }
   ]
 }

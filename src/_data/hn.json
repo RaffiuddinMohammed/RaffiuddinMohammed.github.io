@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-27T12:06:30.309Z",
+  "updated": "2026-12-28T14:33:02.534Z",
   "stories": [
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "discuss": "https://news.ycombinator.com/item?id=51062875",
-      "points": 1067,
-      "comments": 414,
-      "domain": "epoch.ai"
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "discuss": "https://news.ycombinator.com/item?id=51080837",
+      "points": 1891,
+      "comments": 537,
+      "domain": "twitter.com"
     },
     {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "discuss": "https://news.ycombinator.com/item?id=51061657",
-      "points": 408,
-      "comments": 413,
-      "domain": "aaronfeller.substack.com"
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "discuss": "https://news.ycombinator.com/item?id=51074546",
+      "points": 1557,
+      "comments": 645,
+      "domain": "joshstrange.com"
     },
     {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "discuss": "https://news.ycombinator.com/item?id=51065904",
-      "points": 366,
-      "comments": 30,
-      "domain": "media.mit.edu"
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "discuss": "https://news.ycombinator.com/item?id=51083345",
+      "points": 1335,
+      "comments": 506,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "discuss": "https://news.ycombinator.com/item?id=51055663",
-      "points": 329,
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "discuss": "https://news.ycombinator.com/item?id=51072633",
+      "points": 636,
+      "comments": 193,
+      "domain": "eprint.iacr.org"
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "discuss": "https://news.ycombinator.com/item?id=51080048",
+      "points": 619,
+      "comments": 311,
+      "domain": "axxzywastaken.github.io"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "discuss": "https://news.ycombinator.com/item?id=51075712",
+      "points": 610,
+      "comments": 105,
+      "domain": "chunkofcoal.com"
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "discuss": "https://news.ycombinator.com/item?id=51081074",
+      "points": 560,
+      "comments": 129,
+      "domain": "historians.org"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "discuss": "https://news.ycombinator.com/item?id=51073734",
+      "points": 406,
+      "comments": 83,
+      "domain": "tinyapps.org"
+    },
+    {
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "discuss": "https://news.ycombinator.com/item?id=51085372",
+      "points": 268,
+      "comments": 213,
+      "domain": "ivysly.com"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "discuss": "https://news.ycombinator.com/item?id=51079983",
+      "points": 187,
       "comments": 77,
-      "domain": "michiganmedicine.org"
-    },
-    {
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "url": "https://roughlyhere.com/",
-      "discuss": "https://news.ycombinator.com/item?id=51053815",
-      "points": 319,
-      "comments": 135,
-      "domain": "roughlyhere.com"
-    },
-    {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "discuss": "https://news.ycombinator.com/item?id=51057952",
-      "points": 234,
-      "comments": 70,
-      "domain": "archaeologymag.com"
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "discuss": "https://news.ycombinator.com/item?id=51063954",
-      "points": 203,
-      "comments": 85,
-      "domain": "stepsecurity.io"
-    },
-    {
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "discuss": "https://news.ycombinator.com/item?id=51066416",
-      "points": 198,
-      "comments": 60,
-      "domain": "ukpirateradio.co.uk"
-    },
-    {
-      "title": "C/C++: Faster Than Light Compiler",
-      "url": "https://rysana.com/ftlc",
-      "discuss": "https://news.ycombinator.com/item?id=51066178",
-      "points": 179,
-      "comments": 157,
-      "domain": "rysana.com"
-    },
-    {
-      "title": "We Built the Saturn V",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "discuss": "https://news.ycombinator.com/item?id=51032454",
-      "points": 178,
-      "comments": 60,
-      "domain": "smithsonianmag.com"
+      "domain": "status.ansible.community"
     }
   ],
-  "totalPoints": 5171,
+  "totalPoints": 9667,
   "storyCount": 30
 }

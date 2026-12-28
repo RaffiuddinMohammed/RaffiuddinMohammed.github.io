@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T14:11:45.571Z",
+  "checked": "2026-12-28T14:36:07.257Z",
   "services": [
     {
       "name": "Akamai",
@@ -16,8 +16,8 @@
     {
       "name": "AWS",
       "url": "https://health.aws.amazon.com/health/status",
-      "level": "ok",
-      "note": "Operational, apart from long-running disruption in UAE and Bahrain"
+      "level": "minor",
+      "note": "Amazon Connect (Frankfurt): Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
     },
     {
       "name": "Claude",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,15 @@
     }
   ],
   "incidents": [
+    {
+      "service": "AWS",
+      "title": "Amazon Connect (Frankfurt): Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "impact": "minor",
+      "url": "https://health.aws.amazon.com/health/status",
+      "observed": true,
+      "start": "2026-12-28T14:36:07.257Z",
+      "end": null
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
@@ -256,7 +265,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria",
+      "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "impact": "minor",
       "start": "2026-12-24T04:48:16.105-08:00",
       "end": null,
@@ -1629,6 +1638,15 @@
       "observed": true,
       "start": "2026-12-08T22:41:39.598Z",
       "end": "2026-12-17T19:41:37.804Z"
+    },
+    {
+      "service": "AWS",
+      "title": "Amazon Connect (Frankfurt): Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "impact": "minor",
+      "url": "https://health.aws.amazon.com/health/status",
+      "observed": true,
+      "start": "2026-12-28T14:36:07.257Z",
+      "end": null
     }
   ]
 }

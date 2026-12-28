@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T14:11:46.303Z",
+ "checked": "2026-12-28T14:36:08.121Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -385,8 +385,8 @@
    "region": "Middle East",
    "lat": 26.47,
    "lon": 49.8,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BTS",
@@ -1555,8 +1555,8 @@
    "region": "Africa",
    "lat": 0.04,
    "lon": 32.44,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "MSP",
@@ -2653,8 +2653,8 @@
    "region": "Asia",
    "lat": 8.61,
    "lon": 124.46,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "LJU",
@@ -3232,9 +3232,11 @@
    "name": "Frankfurt",
    "lat": 50.1,
    "lon": 8.7,
-   "level": "ok",
-   "word": "Operational",
-   "events": []
+   "level": "minor",
+   "word": "Informational",
+   "events": [
+    "Amazon Connect: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
+   ]
   },
   {
    "code": "eu-central-2",
@@ -5106,6 +5108,18 @@
   }
  ],
  "history": [
+  {
+   "id": "arn:aws:health:eu-central-1::event/CONNECT/AWS_CONNECT_OPERATIONAL_ISSUE/AWS_CONNECT_OPERATIONAL_ISSUE_E2469_F8E48345915",
+   "provider": "AWS",
+   "codes": [
+    "eu-central-1"
+   ],
+   "title": "Frankfurt: Amazon Connect: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+   "impact": "minor",
+   "start": "2026-12-28T14:14:43.000Z",
+   "end": null,
+   "url": "https://health.aws.amazon.com/health/status"
+  },
   {
    "id": "fastly-379085",
    "provider": "Fastly",

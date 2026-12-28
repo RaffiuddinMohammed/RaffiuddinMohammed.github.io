@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T20:45:02.280Z",
-  "fetched": "2026-12-27T20:41:25.756Z",
+  "updated": "2026-12-28T14:32:57.620Z",
+  "fetched": "2026-12-28T14:32:57.620Z",
   "missing": [],
   "events": [
     {
@@ -105,6 +105,14 @@
       "country": "US",
       "what": "Jobs report",
       "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "src": "hand"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "13:30",
+      "country": "US",
+      "what": "Inflation (CPI)",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "src": "hand"
     }
   ],
