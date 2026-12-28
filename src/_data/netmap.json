@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T01:41:39.649Z",
+ "checked": "2026-12-28T02:41:40.875Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -3085,8 +3085,8 @@
    "region": "Asia",
    "lat": 30.85,
    "lon": 75.95,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "JAI",
