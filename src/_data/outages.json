@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T13:41:39.529Z",
+  "checked": "2026-12-28T14:11:45.571Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria",
+      "note": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
       "url": "https://status.twilio.com"
     },
     {
