@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T12:41:41.283Z",
+  "checked": "2026-12-28T13:11:41.200Z",
   "services": [
     {
       "name": "Akamai",
@@ -117,14 +117,14 @@
     },
     {
       "name": "Stripe",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "PromptPay payment processing disruption",
       "url": "https://www.stripestatus.com"
     },
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
+      "impact": "minor",
+      "start": "2026-12-28T04:55:32.869-08:00",
+      "end": null,
+      "url": "https://stspg.io/w7z6qx0ms0zy"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Maxis Malaysia",
@@ -232,7 +240,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
       "impact": "minor",
       "start": "2026-12-25T00:59:53.382-08:00",
       "end": null,
@@ -887,14 +895,6 @@
       "start": "2026-12-14T02:14:51.145-08:00",
       "end": "2026-12-14T04:33:34.119-08:00",
       "url": "https://stspg.io/1r2s3401c8z8"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
-      "impact": "minor",
-      "start": "2026-12-14T01:48:47.174-08:00",
-      "end": "2026-12-14T11:48:40.309-08:00",
-      "url": "https://stspg.io/v15xmlmvsq2z"
     },
     {
       "service": "Cloudflare",
