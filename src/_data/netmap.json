@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T18:11:40.908Z",
+ "checked": "2026-12-29T18:41:42.742Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -160,8 +160,8 @@
    "region": "Middle East",
    "lat": 33.26,
    "lon": 44.23,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "ASU",
@@ -5049,7 +5049,7 @@
    "lon": 36.93
   }
  ],
- "fastlyStale": true,
+ "fastlyStale": false,
  "fastlyNotices": [
   {
    "title": "Jacksonville (JAX) Rerouted Traffic",
