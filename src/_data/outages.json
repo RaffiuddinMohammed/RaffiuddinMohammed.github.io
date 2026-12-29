@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T16:41:39.910Z",
+  "checked": "2026-12-29T17:11:49.300Z",
   "services": [
     {
       "name": "Akamai",
@@ -16,8 +16,8 @@
     {
       "name": "AWS",
       "url": "https://health.aws.amazon.com/health/status",
-      "level": "minor",
-      "note": "Amazon Connect (Frankfurt): [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
+      "level": "ok",
+      "note": "Operational, apart from long-running disruption in UAE and Bahrain"
     },
     {
       "name": "Claude",
@@ -197,7 +197,7 @@
       "url": "https://health.aws.amazon.com/health/status",
       "observed": true,
       "start": "2026-12-28T17:11:40.586Z",
-      "end": null
+      "end": "2026-12-29T17:11:49.300Z"
     },
     {
       "service": "Cloudflare",
@@ -1672,7 +1672,7 @@
       "url": "https://health.aws.amazon.com/health/status",
       "observed": true,
       "start": "2026-12-28T17:11:40.586Z",
-      "end": null
+      "end": "2026-12-29T17:11:49.300Z"
     },
     {
       "service": "Slack",
