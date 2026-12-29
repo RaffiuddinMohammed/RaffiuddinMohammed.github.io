@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T02:41:43.309Z",
+ "checked": "2026-12-29T03:41:43.753Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -691,8 +691,8 @@
    "region": "Africa",
    "lat": -26.14,
    "lon": 28.25,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "KWI",
@@ -1042,8 +1042,8 @@
    "region": "Africa",
    "lat": -1.32,
    "lon": 36.93,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "GYN",
@@ -1456,8 +1456,8 @@
    "region": "Asia",
    "lat": -6.13,
    "lon": 106.66,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "NQN",
@@ -1843,8 +1843,8 @@
    "region": "Africa",
    "lat": -15.33,
    "lon": 28.45,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "KUL",
@@ -2554,8 +2554,8 @@
    "region": "Asia",
    "lat": 25.08,
    "lon": 121.23,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "ARU",
