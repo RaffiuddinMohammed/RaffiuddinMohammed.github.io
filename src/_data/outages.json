@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T10:41:41.361Z",
+  "checked": "2026-12-29T11:11:41.168Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "SMS Delivery Delays from Twilio to Avea Turkey",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+      "impact": "minor",
+      "start": "2026-12-29T03:01:00.341-08:00",
+      "end": null,
+      "url": "https://stspg.io/8bzrxrkbh5l1"
+    },
     {
       "service": "Akamai",
       "title": "Issues with security configuration activations",
@@ -921,14 +929,6 @@
       "start": "2026-12-14T09:00:58.550-08:00",
       "end": "2026-12-14T16:36:38.286-08:00",
       "url": "https://stspg.io/nl3ksxd3t7zn"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
-      "impact": "minor",
-      "start": "2026-12-14T07:55:16.016-08:00",
-      "end": "2026-12-14T14:18:25.917-08:00",
-      "url": "https://stspg.io/3s1tp7g4vbjc"
     },
     {
       "service": "Zoom",
