@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T06:41:39.285Z",
+ "checked": "2026-12-29T07:11:40.962Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -205,8 +205,8 @@
    "region": "Middle East",
    "lat": 40.47,
    "lon": 50.05,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "BLR",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -1276,8 +1276,8 @@
    "region": "Asia",
    "lat": 10.82,
    "lon": 106.65,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "TUN",
@@ -3441,11 +3441,17 @@
  ],
  "awsStale": false,
  "akamai": {
-  "level": "ok",
-  "note": "All Systems Operational",
+  "level": "minor",
+  "note": "Partially Degraded Service",
   "url": "https://www.akamaistatus.com",
   "total": 46,
-  "issues": []
+  "issues": [
+   {
+    "name": "Configuration Deployment",
+    "level": "minor",
+    "word": "Degraded"
+   }
+  ]
  },
  "fastly": [
   {

@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-29T06:41:38.721Z",
+  "checked": "2026-12-29T07:11:40.270Z",
   "services": [
     {
       "name": "Akamai",
-      "level": "ok",
-      "note": "Guardicore Service Update",
+      "level": "minor",
+      "note": "Issues with security configuration activations",
       "url": "https://www.akamaistatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Akamai",
+      "title": "Issues with security configuration activations",
+      "impact": "minor",
+      "start": "2026-12-29T06:50:05.523Z",
+      "end": null,
+      "url": "https://stspg.io/7l51tcf7qcry"
+    },
     {
       "service": "Zoom",
       "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
