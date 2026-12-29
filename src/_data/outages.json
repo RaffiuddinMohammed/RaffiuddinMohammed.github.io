@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T15:11:41.463Z",
+  "checked": "2026-12-29T15:41:40.172Z",
   "services": [
     {
       "name": "Akamai",
@@ -111,8 +111,8 @@
     },
     {
       "name": "Slack",
-      "level": "ok",
-      "note": "All services operational",
+      "level": "minor",
+      "note": "Some users seeing outdated information in Slack",
       "url": "https://slack-status.com"
     },
     {
@@ -141,6 +141,15 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Slack",
+      "title": "Some users seeing outdated information in Slack",
+      "impact": "minor",
+      "url": "https://slack-status.com/2026-12/87c8bc26cc93e861",
+      "observed": true,
+      "start": "2026-12-29T15:41:40.172Z",
+      "end": null
+    },
     {
       "service": "Twilio",
       "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
@@ -1672,6 +1681,15 @@
       "url": "https://health.aws.amazon.com/health/status",
       "observed": true,
       "start": "2026-12-28T17:11:40.586Z",
+      "end": null
+    },
+    {
+      "service": "Slack",
+      "title": "Some users seeing outdated information in Slack",
+      "impact": "minor",
+      "url": "https://slack-status.com/2026-12/87c8bc26cc93e861",
+      "observed": true,
+      "start": "2026-12-29T15:41:40.172Z",
       "end": null
     }
   ]
