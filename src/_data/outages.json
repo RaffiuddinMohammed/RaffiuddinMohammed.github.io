@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T15:41:40.172Z",
+  "checked": "2026-12-29T16:11:40.348Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -152,7 +152,7 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+      "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Brazil",
       "impact": "minor",
       "start": "2026-12-29T06:52:30.333-08:00",
       "end": null,
