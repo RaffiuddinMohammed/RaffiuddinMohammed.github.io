@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-29T09:42:02.207Z",
+  "checked": "2026-12-29T10:11:45.040Z",
   "services": [
     {
       "name": "Akamai",
-      "level": "minor",
+      "level": "ok",
       "note": "Issues with security configuration activations",
       "url": "https://www.akamaistatus.com"
     },
