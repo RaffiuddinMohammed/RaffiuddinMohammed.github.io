@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T14:32:52.417Z",
-  "headlineCount": 73,
+  "updated": "2026-12-29T13:43:04.361Z",
+  "headlineCount": 71,
   "sources": [
     {
       "name": "CNBC",
@@ -16,40 +16,40 @@
     },
     {
       "name": "Investing.com",
-      "count": 20
+      "count": 18
     }
   ],
   "themes": [
     {
       "name": "AI and chips",
-      "count": 15
+      "count": 8
     },
     {
       "name": "Interest rates",
-      "count": 2
-    },
-    {
-      "name": "Crypto",
-      "count": 2
-    },
-    {
-      "name": "Earnings",
-      "count": 1
-    },
-    {
-      "name": "Trade and tariffs",
-      "count": 1
+      "count": 6
     },
     {
       "name": "Oil and energy",
-      "count": 1
+      "count": 3
     },
     {
       "name": "Inflation",
       "count": 0
     },
     {
+      "name": "Earnings",
+      "count": 0
+    },
+    {
+      "name": "Trade and tariffs",
+      "count": 0
+    },
+    {
       "name": "Jobs",
+      "count": 0
+    },
+    {
+      "name": "Crypto",
       "count": 0
     },
     {
@@ -60,199 +60,192 @@
   "mag7": [
     {
       "name": "Apple",
-      "count": 4
+      "count": 2
     },
     {
       "name": "Nvidia",
-      "count": 3
+      "count": 2
     },
     {
-      "name": "Alphabet",
-      "count": 2
+      "name": "Meta",
+      "count": 1
+    },
+    {
+      "name": "Tesla",
+      "count": 1
     },
     {
       "name": "Microsoft",
       "count": 0
     },
     {
+      "name": "Alphabet",
+      "count": 0
+    },
+    {
       "name": "Amazon",
-      "count": 0
-    },
-    {
-      "name": "Meta",
-      "count": 0
-    },
-    {
-      "name": "Tesla",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
-      "link": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html?.tsrc=rss",
-      "date": "2026-12-28T14:27:15.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Investor risk aversion flares after US attacks on Cuba",
-      "link": "https://www.investing.com/news/economy-news/investor-risk-aversion-flares-after-us-attacks-on-cuba-5104711",
-      "date": "2026-12-28T14:24:48.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Hacks and outages push investors to price in companies' tech dependence",
-      "link": "https://www.investing.com/news/stock-market-news/hacks-and-outages-push-investors-to-price-in-companies-tech-dependence-5104704",
-      "date": "2026-12-28T14:20:39.000Z",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030",
-      "link": "https://www.fool.com/investing/2026/12/28/here-s-what-usd10-000-invested-in-anthropic-could-be-worth-by-2030/?.tsrc=rss",
-      "date": "2026-12-28T14:20:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
-      "link": "https://www.fool.com/investing/2026/12/28/not-nvidia-not-broadcom-this-is-the-ai-chip-stock-i-would-buy-and-hold-for-the-next-10-years/?.tsrc=rss",
-      "date": "2026-12-28T14:20:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Micron Just Landed Apple—Why 2027 Earnings Power Still Re-Rates It",
-      "link": "https://247wallst.com/investing/2026/12/28/micron-just-landed-apple-why-2027-earnings-power-still-re-rates-it/?.tsrc=rss",
-      "date": "2026-12-28T14:17:33.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Nvidia stock price in 2030: What a $1,000 investment could be worth",
-      "link": "https://finance.yahoo.com/personal-finance/investing/article/nvidia-stock-price-in-2030-what-a-1000-investment-could-be-worth-141703755.html?.tsrc=rss",
-      "date": "2026-12-28T14:17:03.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "date": "2026-12-28T14:15:00.000Z",
+      "title": "Here’s how to get your spark back at work in the new year",
+      "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+      "date": "2026-12-29T13:38:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He'll Let the China Chip Export Bill Become Law Without His Signature",
-      "link": "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/?.tsrc=rss",
-      "date": "2026-12-28T14:13:13.000Z",
+      "title": "Which corners of tech sector look best positioned to outperform in 2027?",
+      "link": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html?.tsrc=rss",
+      "date": "2026-12-29T13:17:37.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-      "date": "2026-12-28T14:12:24.000Z",
+      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
+      "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
+      "date": "2026-12-29T13:12:20.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography'",
-      "link": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html?.tsrc=rss",
-      "date": "2026-12-28T14:12:22.000Z",
+      "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+      "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+      "date": "2026-12-29T13:11:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
+      "link": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29?.tsrc=rss",
+      "date": "2026-12-29T13:10:16.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
-      "link": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/?.tsrc=rss",
-      "date": "2026-12-28T14:12:09.000Z",
+      "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
+      "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29?.tsrc=rss",
+      "date": "2026-12-29T13:10:16.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
-      "link": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html?.tsrc=rss",
-      "date": "2026-12-28T14:12:03.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Memory stocks slide as Pentagon removes China's CXMT from Section 1260H list",
-      "link": "https://www.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5104688",
-      "date": "2026-12-28T14:11:08.000Z",
+      "title": "UK says it cannot support U.S. military strikes on Cuba",
+      "link": "https://www.investing.com/news/economy-news/uk-says-it-cannot-support-us-military-strikes-on-cuba-93CH-5106004",
+      "date": "2026-12-29T13:10:08.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Trump won't sign chip export bill, but it will still become law",
-      "link": "https://finance.yahoo.com/video/trump-wont-sign-chip-export-bill-but-it-will-still-become-law-140915772.html?.tsrc=rss",
-      "date": "2026-12-28T14:09:15.000Z",
+      "title": "Here's What $10,000 in Tesla Could Be Worth by 2035 if Optimus Becomes Its Biggest Business",
+      "link": "https://www.fool.com/investing/2026/12/29/heres-what-10000-in-tesla-could-be-worth-by-2035-if-optimus-becomes-its-biggest-business/?.tsrc=rss",
+      "date": "2026-12-29T13:10:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here's What's Left of His $23,000 Gain",
-      "link": "https://247wallst.com/investing/2026/12/28/a-64-year-old-who-bought-1000-super-micro-shares-at-4-just-watched-a-dilution-plan-send-it-down-6-heres-whats-left-of-his-23000-gain/?.tsrc=rss",
-      "date": "2026-12-28T14:08:13.000Z",
+      "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130726886.html?.tsrc=rss",
+      "date": "2026-12-29T13:07:26.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel",
-      "link": "https://247wallst.com/investing/2026/12/28/amd-stock-is-up-125-in-2026-and-a-new-ai-agent-test-hands-it-another-win-over-intel/?.tsrc=rss",
-      "date": "2026-12-28T14:07:06.000Z",
+      "title": "FCL-X Closes a Transformational 2026 and Thanks Its Customers, Partners and Shareholders",
+      "link": "https://finance.yahoo.com/technology/articles/fcl-x-closes-transformational-2026-130700933.html?.tsrc=rss",
+      "date": "2026-12-29T13:07:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "7 Things Nvidia Stock Investors Should Look Forward To in 2027",
-      "link": "https://www.fool.com/investing/2026/12/28/7-things-nvidia-stock-investors-should-look-forward-to-in-2027/?.tsrc=rss",
-      "date": "2026-12-28T14:07:02.000Z",
+      "title": "Waiting On Nvidia Paid Off Only Half The Time",
+      "link": "https://www.trefis.com/stock/nvda/articles/639784/waiting-on-nvidia-paid-off-only-half-the-time/2026-12-29?.tsrc=rss",
+      "date": "2026-12-29T13:05:19.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "IRA Deadline: Sell Apple Stock Or Move The Shares?",
-      "link": "https://www.trefis.com/stock/aapl/articles/638579/your-ira-must-pay-78-431-sell-apple-stock-or-move-it/2026-12-28?.tsrc=rss",
-      "date": "2026-12-28T14:05:05.000Z",
+      "title": "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+      "link": "https://247wallst.com/investing/2026/12/29/4-sp-500-healthcare-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
+      "date": "2026-12-29T13:05:12.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Figma Stock Got Much Cheaper As Its Sales Grew",
-      "link": "https://www.trefis.com/stock/fig/articles/638981/figma-stock-got-much-cheaper-as-its-sales-grew/2026-12-28?.tsrc=rss",
-      "date": "2026-12-28T14:05:05.000Z",
+      "title": "TeraWulf Is Worth $5.4 Billion and Just Borrowed $5.25 Billion to Build for Anthropic",
+      "link": "https://247wallst.com/investing/2026/12/29/terawulf-is-worth-5-4-billion-and-just-borrowed-5-25-billion-to-build-for-anthropic/?.tsrc=rss",
+      "date": "2026-12-29T13:03:46.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-slip-stocks-reopen-130341046.html?.tsrc=rss",
+      "date": "2026-12-29T13:03:41.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "EXCLUSIVE: ‘It's Been All Nvidia' — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "date": "2026-12-29T13:03:23.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html?.tsrc=rss",
+      "date": "2026-12-29T13:01:50.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "How Much Should This Number Worry Ameren Stock Holders?",
+      "link": "https://www.trefis.com/stock/aee/articles/639775/how-much-should-this-number-worry-ameren-stock-holders/2026-12-29?.tsrc=rss",
+      "date": "2026-12-29T13:00:19.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Some of the wildest stuff tech CEOs said in 2026",
+      "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html?.tsrc=rss",
+      "date": "2026-12-29T13:00:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Sheryl Sandberg nearly took Facebook's first offer — until her husband stepped in. Why asking for more can pay off big",
+      "link": "https://finance.yahoo.com/small-business/articles/sheryl-sandberg-nearly-took-facebooks-130000628.html?.tsrc=rss",
+      "date": "2026-12-29T13:00:00.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "What if the market's next big pain trade is higher rates and lower stocks?",
+      "link": "https://finance.yahoo.com/markets/articles/market-next-big-pain-trade-125825373.html?.tsrc=rss",
+      "date": "2026-12-29T12:58:25.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
-      "link": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html?.tsrc=rss",
-      "date": "2026-12-28T14:27:15.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-      "date": "2026-12-28T14:12:24.000Z",
+      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
+      "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
+      "date": "2026-12-29T13:12:20.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "date": "2026-12-28T13:54:01.000Z",
-      "source": "CNBC"
+      "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
+      "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29?.tsrc=rss",
+      "date": "2026-12-29T13:10:16.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+      "date": "2026-12-29T12:36:00.000Z",
+      "source": "MarketWatch"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-24",
-      "y3m": 4.46,
+      "date": "2026-12-28",
+      "y3m": 4.5,
       "y2": 4.85,
       "y10": 5.04,
-      "y30": 5.43
+      "y30": 5.44
     },
     "monthAgo": {
-      "date": "2026-11-24",
-      "y3m": 4.36,
-      "y2": 4.63,
-      "y10": 4.91,
-      "y30": 5.3
+      "date": "2026-11-30",
+      "y3m": 4.32,
+      "y2": 4.74,
+      "y10": 4.93,
+      "y30": 5.31
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-28",
-        "y3m": 4.28,
-        "y2": 4.92,
-        "y10": 5.24,
-        "y30": 5.56
-      },
       {
         "date": "2026-09-29",
         "y3m": 4.25,
@@ -672,6 +665,13 @@
         "y2": 4.85,
         "y10": 5.04,
         "y30": 5.43
+      },
+      {
+        "date": "2026-12-28",
+        "y3m": 4.5,
+        "y2": 4.85,
+        "y10": 5.04,
+        "y30": 5.44
       }
     ]
   }

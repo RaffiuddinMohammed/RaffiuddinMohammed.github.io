@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T14:32:57.620Z",
-  "fetched": "2026-12-28T14:32:57.620Z",
+  "updated": "2026-12-29T13:43:08.741Z",
+  "fetched": "2026-12-29T13:43:08.741Z",
   "missing": [],
   "events": [
     {
@@ -114,6 +114,14 @@
       "what": "Inflation (CPI)",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "src": "hand"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "07:00",
+      "country": "UK",
+      "what": "GDP (economic growth)",
+      "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukdecember2026",
+      "src": "ons"
     }
   ],
   "shut": [
