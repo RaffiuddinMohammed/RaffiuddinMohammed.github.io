@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T20:28:33.820Z",
+  "checked": "2026-12-29T21:11:37.562Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "SMS Delivery Delays from Twilio to GTA United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to GTA United States",
+      "impact": "minor",
+      "start": "2026-12-29T12:59:43.772-08:00",
+      "end": null,
+      "url": "https://stspg.io/55thcwxnx562"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
@@ -881,14 +889,6 @@
       "start": "2026-12-14T19:07:45.042-08:00",
       "end": "2026-12-15T13:36:38.364-08:00",
       "url": "https://stspg.io/nnrj218g51zj"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Avea Turkey",
-      "impact": "minor",
-      "start": "2026-12-14T16:52:03.198-08:00",
-      "end": "2026-12-14T22:19:19.929-08:00",
-      "url": "https://stspg.io/8wvrcsj1jy09"
     },
     {
       "service": "OpenAI",
