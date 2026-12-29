@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T05:41:43.327Z",
+ "checked": "2026-12-29T06:11:48.069Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2725,8 +2725,8 @@
    "region": "Latin America & the Caribbean",
    "lat": 15.45,
    "lon": -87.92,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "SZX",
