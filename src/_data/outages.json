@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T18:41:41.800Z",
+  "checked": "2026-12-29T19:11:41.883Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+      "note": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
+      "impact": "minor",
+      "start": "2026-12-29T11:08:19.713-08:00",
+      "end": null,
+      "url": "https://stspg.io/kb3w1nb7xqgs"
+    },
     {
       "service": "Slack",
       "title": "Some users seeing outdated information in Slack",
@@ -929,14 +937,6 @@
       "start": "2026-12-14T17:04:11.023Z",
       "end": null,
       "url": "https://stspg.io/bmw9f2n87vp9"
-    },
-    {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Orange Burkina Faso",
-      "impact": "minor",
-      "start": "2026-12-14T09:00:58.550-08:00",
-      "end": "2026-12-14T16:36:38.286-08:00",
-      "url": "https://stspg.io/nl3ksxd3t7zn"
     },
     {
       "service": "Zoom",
