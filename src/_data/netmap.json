@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T20:11:36.744Z",
+ "checked": "2026-12-30T20:41:41.040Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -3441,17 +3441,11 @@
  ],
  "awsStale": false,
  "akamai": {
-  "level": "minor",
-  "note": "Partially Degraded Service",
+  "level": "ok",
+  "note": "All Systems Operational",
   "url": "https://www.akamaistatus.com",
   "total": 46,
-  "issues": [
-   {
-    "name": "Edge Delivery",
-    "level": "minor",
-    "word": "Degraded"
-   }
-  ]
+  "issues": []
  },
  "fastly": [
   {

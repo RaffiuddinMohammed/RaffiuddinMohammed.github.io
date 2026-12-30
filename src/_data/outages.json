@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-30T20:11:36.304Z",
+  "checked": "2026-12-30T20:41:39.981Z",
   "services": [
     {
       "name": "Akamai",
-      "level": "minor",
+      "level": "ok",
       "note": "Edge Delivery issues related to Edge Workers",
       "url": "https://www.akamaistatus.com"
     },
