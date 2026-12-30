@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T13:43:04.361Z",
+  "updated": "2026-12-30T12:57:02.250Z",
   "headlineCount": 71,
   "sources": [
     {
       "name": "CNBC",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Yahoo Finance",
@@ -16,25 +16,29 @@
     },
     {
       "name": "Investing.com",
-      "count": 18
+      "count": 19
     }
   ],
   "themes": [
     {
       "name": "AI and chips",
-      "count": 8
+      "count": 10
     },
     {
       "name": "Interest rates",
-      "count": 6
-    },
-    {
-      "name": "Oil and energy",
-      "count": 3
+      "count": 10
     },
     {
       "name": "Inflation",
-      "count": 0
+      "count": 2
+    },
+    {
+      "name": "Oil and energy",
+      "count": 1
+    },
+    {
+      "name": "Housing",
+      "count": 1
     },
     {
       "name": "Earnings",
@@ -51,191 +55,187 @@
     {
       "name": "Crypto",
       "count": 0
-    },
-    {
-      "name": "Housing",
-      "count": 0
     }
   ],
   "mag7": [
     {
-      "name": "Apple",
+      "name": "Amazon",
       "count": 2
-    },
-    {
-      "name": "Nvidia",
-      "count": 2
-    },
-    {
-      "name": "Meta",
-      "count": 1
     },
     {
       "name": "Tesla",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Microsoft",
-      "count": 0
+      "count": 1
+    },
+    {
+      "name": "Nvidia",
+      "count": 1
     },
     {
       "name": "Alphabet",
+      "count": 1
+    },
+    {
+      "name": "Apple",
       "count": 0
     },
     {
-      "name": "Amazon",
+      "name": "Meta",
       "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Here’s how to get your spark back at work in the new year",
-      "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-      "date": "2026-12-29T13:38:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Which corners of tech sector look best positioned to outperform in 2027?",
-      "link": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html?.tsrc=rss",
-      "date": "2026-12-29T13:17:37.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
-      "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
-      "date": "2026-12-29T13:12:20.000Z",
+      "title": "Canada futures flat ahead of Fed minutes; tests TSX's 12% annual rally",
+      "link": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
+      "date": "2026-12-30T12:54:11.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-      "date": "2026-12-29T13:11:00.000Z",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
-      "link": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29?.tsrc=rss",
-      "date": "2026-12-29T13:10:16.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
-      "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29?.tsrc=rss",
-      "date": "2026-12-29T13:10:16.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "UK says it cannot support U.S. military strikes on Cuba",
-      "link": "https://www.investing.com/news/economy-news/uk-says-it-cannot-support-us-military-strikes-on-cuba-93CH-5106004",
-      "date": "2026-12-29T13:10:08.000Z",
+      "title": "Why is Zscaler stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
+      "date": "2026-12-30T12:52:56.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Here's What $10,000 in Tesla Could Be Worth by 2035 if Optimus Becomes Its Biggest Business",
-      "link": "https://www.fool.com/investing/2026/12/29/heres-what-10000-in-tesla-could-be-worth-by-2035-if-optimus-becomes-its-biggest-business/?.tsrc=rss",
-      "date": "2026-12-29T13:10:02.000Z",
+      "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html?.tsrc=rss",
+      "date": "2026-12-30T12:52:23.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130726886.html?.tsrc=rss",
-      "date": "2026-12-29T13:07:26.000Z",
+      "title": "Why is Okta stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-okta-stock-surging-today-93CH-5107304",
+      "date": "2026-12-30T12:52:05.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oracle vs Microsoft: comparing AI valuations and investment cases",
+      "link": "https://www.investing.com/news/stock-market-news/oracle-vs-microsoft-comparing-ai-valuations-and-investment-cases-93CH-5107298",
+      "date": "2026-12-30T12:49:27.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Markets in 2026: Bombs, bonds and bots",
+      "link": "https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
+      "date": "2026-12-30T12:48:40.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
+      "link": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
+      "date": "2026-12-30T12:48:26.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
+      "link": "https://www.fool.com/investing/2026/12/30/10000-invested-in-tesla-the-day-spacex-went-public-is-worth-this-much-today/?.tsrc=rss",
+      "date": "2026-12-30T12:48:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "FCL-X Closes a Transformational 2026 and Thanks Its Customers, Partners and Shareholders",
-      "link": "https://finance.yahoo.com/technology/articles/fcl-x-closes-transformational-2026-130700933.html?.tsrc=rss",
-      "date": "2026-12-29T13:07:00.000Z",
+      "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.18%",
+      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-018-5107295",
+      "date": "2026-12-30T12:45:03.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "How big a passive income could £100 a month in the FTSE 100 from January onwards earn?",
+      "link": "https://www.twelfthmagpie.com/2026/12/30/how-big-a-passive-income-could-100-a-month-in-the-ftse-100-from-january-onwards-earn/?.tsrc=rss",
+      "date": "2026-12-30T12:43:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Waiting On Nvidia Paid Off Only Half The Time",
-      "link": "https://www.trefis.com/stock/nvda/articles/639784/waiting-on-nvidia-paid-off-only-half-the-time/2026-12-29?.tsrc=rss",
-      "date": "2026-12-29T13:05:19.000Z",
+      "title": "Kering shares hit after Gucci owner's CEO calls clients 'crazies' to 'milk like cows'",
+      "link": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+      "date": "2026-12-30T12:42:38.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cerebras Is Down 16% in Five Trading Sessions. What Will It Take to Get CBRS Stock Back to $140?",
+      "link": "https://www.tikr.com/blog/cerebras-is-down-16-in-five-trading-sessions-what-will-it-take-to-get-cbrs-stock-back-to-140?ref=yahoofinance&tlnk=yf-261230-vwh6vmh8&.tsrc=rss",
+      "date": "2026-12-30T12:42:31.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-      "link": "https://247wallst.com/investing/2026/12/29/4-sp-500-healthcare-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
-      "date": "2026-12-29T13:05:12.000Z",
+      "title": "Sharon AI stock soars on fresh funding, $920 million compute deal",
+      "link": "https://www.investing.com/news/stock-market-news/sharon-ai-stock-soars-on-fresh-funding-920-million-compute-deal-5107287",
+      "date": "2026-12-30T12:40:59.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Could You Have Seen INSW Stock's Run Coming?",
+      "link": "https://www.trefis.com/stock/insw/articles/640241/could-you-have-seen-insw-stock-s-run-coming/2026-12-30?.tsrc=rss",
+      "date": "2026-12-30T12:40:09.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "TeraWulf Is Worth $5.4 Billion and Just Borrowed $5.25 Billion to Build for Anthropic",
-      "link": "https://247wallst.com/investing/2026/12/29/terawulf-is-worth-5-4-billion-and-just-borrowed-5-25-billion-to-build-for-anthropic/?.tsrc=rss",
-      "date": "2026-12-29T13:03:46.000Z",
+      "title": "How Far Could Broadcom Stock Fall Next Year?",
+      "link": "https://www.trefis.com/stock/avgo/articles/640211/how-far-could-broadcom-stock-fall-next-year/2026-12-30?.tsrc=rss",
+      "date": "2026-12-30T12:40:09.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-slip-stocks-reopen-130341046.html?.tsrc=rss",
-      "date": "2026-12-29T13:03:41.000Z",
+      "title": "Think Amazon Is an AI Company? Not So Fast.",
+      "link": "https://www.fool.com/investing/2026/12/30/think-amazon-is-an-ai-company-not-so-fast/?.tsrc=rss",
+      "date": "2026-12-30T12:40:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "EXCLUSIVE: ‘It's Been All Nvidia' — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "date": "2026-12-29T13:03:23.000Z",
+      "title": "Alphabet Stock's Bigger Risk Is Spending, Not Stolen Code",
+      "link": "https://www.trefis.com/stock/googl/articles/640224/alphabet-stock-s-bigger-risk-is-spending-not-stolen-code/2026-12-30?.tsrc=rss",
+      "date": "2026-12-30T12:35:34.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html?.tsrc=rss",
-      "date": "2026-12-29T13:01:50.000Z",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html?.tsrc=rss",
+      "date": "2026-12-30T12:35:30.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "How Much Should This Number Worry Ameren Stock Holders?",
-      "link": "https://www.trefis.com/stock/aee/articles/639775/how-much-should-this-number-worry-ameren-stock-holders/2026-12-29?.tsrc=rss",
-      "date": "2026-12-29T13:00:19.000Z",
+      "title": "Stock Futures Rise Ahead of Fed Meeting Minutes",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-fed-123447240.html?.tsrc=rss",
+      "date": "2026-12-30T12:34:47.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Some of the wildest stuff tech CEOs said in 2026",
-      "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html?.tsrc=rss",
-      "date": "2026-12-29T13:00:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Sheryl Sandberg nearly took Facebook's first offer — until her husband stepped in. Why asking for more can pay off big",
-      "link": "https://finance.yahoo.com/small-business/articles/sheryl-sandberg-nearly-took-facebooks-130000628.html?.tsrc=rss",
-      "date": "2026-12-29T13:00:00.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "What if the market's next big pain trade is higher rates and lower stocks?",
-      "link": "https://finance.yahoo.com/markets/articles/market-next-big-pain-trade-125825373.html?.tsrc=rss",
-      "date": "2026-12-29T12:58:25.000Z",
+      "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here's the Stock to Research Before Investing More in AMZN",
+      "link": "https://247wallst.com/investing/2026/12/30/amazon-just-locked-up-20-years-of-nuclear-power-heres-the-stock-to-research-before-investing-more-in-amzn/?.tsrc=rss",
+      "date": "2026-12-30T12:33:57.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
-      "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
-      "date": "2026-12-29T13:12:20.000Z",
+      "title": "Canada futures flat ahead of Fed minutes; tests TSX's 12% annual rally",
+      "link": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
+      "date": "2026-12-30T12:54:11.000Z",
       "source": "Investing.com"
     },
     {
-      "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
-      "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29?.tsrc=rss",
-      "date": "2026-12-29T13:10:16.000Z",
+      "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html?.tsrc=rss",
+      "date": "2026-12-30T12:52:23.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-      "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-      "date": "2026-12-29T12:36:00.000Z",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "date": "2026-12-30T12:30:00.000Z",
       "source": "MarketWatch"
     }
   ],
   "yields": {
     "latest": {
-      "date": "2026-12-28",
-      "y3m": 4.5,
+      "date": "2026-12-29",
+      "y3m": 4.47,
       "y2": 4.85,
-      "y10": 5.04,
-      "y30": 5.44
+      "y10": 5.07,
+      "y30": 5.46
     },
     "monthAgo": {
       "date": "2026-11-30",
@@ -246,13 +246,6 @@
     },
     "chartFloor": 3,
     "history": [
-      {
-        "date": "2026-09-29",
-        "y3m": 4.25,
-        "y2": 4.89,
-        "y10": 5.26,
-        "y30": 5.59
-      },
       {
         "date": "2026-09-30",
         "y3m": 4.2,
@@ -672,6 +665,13 @@
         "y2": 4.85,
         "y10": 5.04,
         "y30": 5.44
+      },
+      {
+        "date": "2026-12-29",
+        "y3m": 4.47,
+        "y2": 4.85,
+        "y10": 5.07,
+        "y30": 5.46
       }
     ]
   }

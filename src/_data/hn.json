@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-29T13:43:10.795Z",
+  "updated": "2026-12-30T12:57:07.535Z",
   "stories": [
     {
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "discuss": "https://news.ycombinator.com/item?id=51093837",
-      "points": 1851,
-      "comments": 454,
-      "domain": "de-claude.net"
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "discuss": "https://news.ycombinator.com/item?id=51104011",
+      "points": 1698,
+      "comments": 852,
+      "domain": "blog.google"
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "discuss": "https://news.ycombinator.com/item?id=51093851",
-      "points": 1028,
-      "comments": 344,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "discuss": "https://news.ycombinator.com/item?id=51109070",
+      "points": 1197,
+      "comments": 524,
+      "domain": "wakefield.co"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "discuss": "https://news.ycombinator.com/item?id=51106419",
+      "points": 794,
+      "comments": 359,
+      "domain": "380kv.eu"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "discuss": "https://news.ycombinator.com/item?id=51114459",
+      "points": 709,
+      "comments": 287,
+      "domain": "twitter.com"
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "discuss": "https://news.ycombinator.com/item?id=51109767",
+      "points": 643,
+      "comments": 430,
+      "domain": "news.ycombinator.com"
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "discuss": "https://news.ycombinator.com/item?id=51110905",
+      "points": 619,
+      "comments": 420,
+      "domain": "hkattelu.com"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "discuss": "https://news.ycombinator.com/item?id=51105330",
+      "points": 548,
+      "comments": 136,
       "domain": "github.com"
     },
     {
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "discuss": "https://news.ycombinator.com/item?id=51090336",
-      "points": 896,
-      "comments": 150,
-      "domain": "github.com"
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "discuss": "https://news.ycombinator.com/item?id=51090202",
+      "points": 448,
+      "comments": 304,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "discuss": "https://news.ycombinator.com/item?id=51093501",
-      "points": 889,
-      "comments": 401,
-      "domain": "lwn.net"
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "discuss": "https://news.ycombinator.com/item?id=51106581",
+      "points": 338,
+      "comments": 52,
+      "domain": "mainichi.jp"
     },
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "discuss": "https://news.ycombinator.com/item?id=51097445",
-      "points": 845,
-      "comments": 615,
-      "domain": "support.claude.com"
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "discuss": "https://news.ycombinator.com/item?id=51093131",
-      "points": 735,
-      "comments": 340,
-      "domain": "fredgao.com"
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "discuss": "https://news.ycombinator.com/item?id=51090466",
-      "points": 616,
-      "comments": 168,
-      "domain": "lava.security"
-    },
-    {
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "discuss": "https://news.ycombinator.com/item?id=51092981",
-      "points": 517,
-      "comments": 185,
-      "domain": "publicdomainreview.org"
-    },
-    {
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "discuss": "https://news.ycombinator.com/item?id=51097527",
-      "points": 475,
-      "comments": 166,
-      "domain": "openuncensored.com"
-    },
-    {
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "discuss": "https://news.ycombinator.com/item?id=51095312",
-      "points": 285,
-      "comments": 56,
-      "domain": "stratosphereips.org"
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "discuss": "https://news.ycombinator.com/item?id=51105149",
+      "points": 319,
+      "comments": 196,
+      "domain": "serce.me"
     }
   ],
-  "totalPoints": 10193,
+  "totalPoints": 10204,
   "storyCount": 30
 }
