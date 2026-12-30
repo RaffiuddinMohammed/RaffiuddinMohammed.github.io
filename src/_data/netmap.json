@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T11:41:42.423Z",
+ "checked": "2026-12-30T12:11:54.736Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -3277,22 +3277,18 @@
    "name": "Bahrain",
    "lat": 26.1,
    "lon": 50.6,
-   "level": "major",
-   "word": "Disruption",
-   "events": [
-    "Multiple services: Region Availability (149 services)"
-   ]
+   "level": "ok",
+   "word": "Operational",
+   "events": []
   },
   {
    "code": "me-central-1",
    "name": "UAE",
    "lat": 24.5,
    "lon": 54.4,
-   "level": "major",
-   "word": "Disruption",
-   "events": [
-    "Multiple services: Region Availability (140 services)"
-   ]
+   "level": "ok",
+   "word": "Operational",
+   "events": []
   },
   {
    "code": "il-central-1",
@@ -5824,8 +5820,9 @@
    "title": "Bahrain: Multiple services: Region Availability (149 services)",
    "impact": "major",
    "start": "2026-03-02T05:56:27.000Z",
-   "end": null,
-   "url": "https://health.aws.amazon.com/health/status"
+   "end": "2026-12-30T12:11:54.736Z",
+   "url": "https://health.aws.amazon.com/health/status",
+   "endObserved": true
   },
   {
    "id": "arn:aws:health:me-central-1::event/MULTIPLE_SERVICES/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_5E6B8_EF2498889B5",
@@ -5836,8 +5833,9 @@
    "title": "UAE: Multiple services: Region Availability (140 services)",
    "impact": "major",
    "start": "2026-03-01T12:51:25.000Z",
-   "end": null,
-   "url": "https://health.aws.amazon.com/health/status"
+   "end": "2026-12-30T12:11:54.736Z",
+   "url": "https://health.aws.amazon.com/health/status",
+   "endObserved": true
   }
  ]
 }
