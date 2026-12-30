@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T10:11:40.902Z",
+  "checked": "2026-12-30T10:41:38.020Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "note": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
       "url": "https://status.twilio.com"
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
       "impact": "minor",
       "start": "2026-12-29T11:08:19.713-08:00",
       "end": null,
