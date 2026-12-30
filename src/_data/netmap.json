@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T07:11:37.914Z",
+ "checked": "2026-12-30T07:41:39.731Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1519,8 +1519,8 @@
    "region": "North America",
    "lat": 25.8,
    "lon": -80.29,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MXP",
@@ -1591,8 +1591,8 @@
    "region": "North America",
    "lat": 45.47,
    "lon": -73.74,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "DME",
@@ -2122,8 +2122,8 @@
    "region": "North America",
    "lat": 29.53,
    "lon": -98.47,
-   "level": "minor",
-   "word": "Re-routed"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MNL",
