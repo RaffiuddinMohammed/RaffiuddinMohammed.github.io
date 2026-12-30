@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T04:41:38.722Z",
+ "checked": "2026-12-30T05:11:46.245Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -5051,16 +5051,6 @@
  ],
  "fastlyStale": false,
  "fastlyNotices": [
-  {
-   "title": "Jacksonville (JAX) Rerouted Traffic",
-   "kind": "Notice",
-   "when": "2026-12-29T16:05:00.000Z",
-   "upcoming": false,
-   "codes": [
-    "JAX"
-   ],
-   "url": "https://www.fastlystatus.com/incident/379088"
-  },
   {
    "title": "Controlled Support Access (CSA) will now default to on",
    "kind": "Notice",
