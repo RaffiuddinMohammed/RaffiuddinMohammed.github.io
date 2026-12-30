@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T03:41:36.962Z",
+  "checked": "2026-12-30T04:41:37.762Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to GTA United States",
+      "note": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "url": "https://status.twilio.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "SMS Delivery Delays from Twilio to GTA United States",
       "impact": "minor",
       "start": "2026-12-29T12:59:43.772-08:00",
-      "end": null,
+      "end": "2026-12-29T20:11:54.857-08:00",
       "url": "https://stspg.io/55thcwxnx562"
     },
     {
