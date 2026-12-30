@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T13:41:37.860Z",
+  "checked": "2026-12-30T14:11:43.780Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Network Interconnect issues in Phoenix",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Network Interconnect issues in Phoenix",
       "impact": "minor",
       "start": "2026-12-30T08:49:56.447Z",
-      "end": null,
+      "end": "2026-12-30T14:07:14.988Z",
       "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5"
     },
     {
@@ -371,10 +371,10 @@
     },
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
       "impact": "minor",
       "start": "2026-12-24T04:48:16.105-08:00",
-      "end": null,
+      "end": "2026-12-30T06:09:08.468-08:00",
       "url": "https://stspg.io/qjfn95slsc02"
     },
     {
@@ -1599,14 +1599,6 @@
       "start": "2026-11-30T19:37:13.000-08:00",
       "end": "2026-11-30T20:14:52.796-08:00",
       "url": "https://stspg.io/zy0rvr9y53bw"
-    },
-    {
-      "service": "Twilio",
-      "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Egypt",
-      "impact": "minor",
-      "start": "2026-11-30T05:45:49.962-08:00",
-      "end": "2026-12-15T13:39:21.834-08:00",
-      "url": "https://stspg.io/mk7xr8wvfwgz"
     }
   ],
   "tracked": [
