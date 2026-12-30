@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T09:11:43.047Z",
+ "checked": "2026-12-30T10:11:41.997Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -745,8 +745,8 @@
    "region": "North America",
    "lat": 32.9,
    "lon": -97.04,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "DUS",
@@ -1519,8 +1519,8 @@
    "region": "North America",
    "lat": 25.8,
    "lon": -80.29,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "MXP",
