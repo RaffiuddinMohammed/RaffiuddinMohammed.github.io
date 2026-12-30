@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T14:41:40.974Z",
+ "checked": "2026-12-30T15:11:39.204Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -889,8 +889,8 @@
    "region": "Asia",
    "lat": 23.84,
    "lon": 90.4,
-   "level": "maint",
-   "word": "Maintenance"
+   "level": "ok",
+   "word": "Operational"
   },
   {
    "code": "FLN",
@@ -3441,11 +3441,17 @@
  ],
  "awsStale": false,
  "akamai": {
-  "level": "ok",
-  "note": "All Systems Operational",
+  "level": "minor",
+  "note": "Partially Degraded Service",
   "url": "https://www.akamaistatus.com",
   "total": 46,
-  "issues": []
+  "issues": [
+   {
+    "name": "Edge Delivery",
+    "level": "minor",
+    "word": "Degraded"
+   }
+  ]
  },
  "fastly": [
   {
