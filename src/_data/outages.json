@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T02:41:40.229Z",
+  "checked": "2026-12-30T03:11:40.071Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Errors on some R2 custom domains",
+      "note": "Incorrect geo location for some Cloudflare WARP users",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+      "note": "SMS Delivery Delays from Twilio to GTA United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Errors on some R2 custom domains",
       "impact": "minor",
       "start": "2026-12-30T01:35:05.905Z",
-      "end": null,
+      "end": "2026-12-30T02:56:39.050Z",
       "url": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn"
     },
     {
