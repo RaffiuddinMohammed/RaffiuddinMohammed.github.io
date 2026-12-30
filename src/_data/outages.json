@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T16:11:41.217Z",
+  "checked": "2026-12-30T16:36:45.210Z",
   "services": [
     {
       "name": "Akamai",
@@ -70,7 +70,7 @@
     {
       "name": "GitHub",
       "level": "ok",
-      "note": "Delays in Actions runner group updates",
+      "note": "All Systems Operational",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -154,7 +154,7 @@
       "title": "Delays in Actions runner group updates",
       "impact": "minor",
       "start": "2026-12-30T12:13:09.578Z",
-      "end": null,
+      "end": "2026-12-30T16:21:37.389Z",
       "url": "https://stspg.io/hzv1n1cjyqfg"
     },
     {
