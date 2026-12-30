@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T07:41:38.888Z",
+  "checked": "2026-12-30T09:11:42.379Z",
   "services": [
     {
       "name": "Akamai",
@@ -28,7 +28,7 @@
     {
       "name": "Cloudflare",
       "level": "minor",
-      "note": "Incorrect geo location for some Cloudflare WARP users",
+      "note": "Network Interconnect issues in Phoenix",
       "url": "https://www.cloudflarestatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Cloudflare",
+      "title": "Network Interconnect issues in Phoenix",
+      "impact": "minor",
+      "start": "2026-12-30T08:49:56.447Z",
+      "end": null,
+      "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5"
+    },
     {
       "service": "Cloudflare",
       "title": "Errors on some R2 custom domains",
@@ -1390,14 +1398,6 @@
       "start": "2026-12-05T21:28:34.669Z",
       "end": "2026-12-05T22:13:57.933Z",
       "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44"
-    },
-    {
-      "service": "Cloudflare",
-      "title": "Elevated R2 error rates in Dar es Salaam",
-      "impact": "minor",
-      "start": "2026-12-05T15:58:01.904Z",
-      "end": "2026-12-05T16:13:01.257Z",
-      "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
     },
     {
       "service": "Cloudflare",

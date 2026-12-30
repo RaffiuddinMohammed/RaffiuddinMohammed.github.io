@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T07:41:39.731Z",
+ "checked": "2026-12-30T09:11:43.047Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1861,8 +1861,8 @@
    "region": "North America",
    "lat": 33.44,
    "lon": -112.01,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Degraded"
   },
   {
    "code": "RIX",
@@ -5106,6 +5106,18 @@
   }
  ],
  "history": [
+  {
+   "id": "0cff0oosv7m5",
+   "provider": "Cloudflare",
+   "codes": [
+    "PHX"
+   ],
+   "title": "Network Interconnect issues in Phoenix",
+   "impact": "minor",
+   "start": "2026-12-30T08:49:56.447Z",
+   "end": null,
+   "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5"
+  },
   {
    "id": "arn:aws:health:eu-central-1::event/CONNECT/AWS_CONNECT_OPERATIONAL_ISSUE/AWS_CONNECT_OPERATIONAL_ISSUE_E2469_F8E48345915",
    "provider": "AWS",
