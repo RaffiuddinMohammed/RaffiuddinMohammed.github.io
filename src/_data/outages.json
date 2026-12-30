@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T19:42:03.244Z",
+  "checked": "2026-12-30T20:11:36.304Z",
   "services": [
     {
       "name": "Akamai",
@@ -69,8 +69,8 @@
     },
     {
       "name": "GitHub",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Run start delays for self-hosted and larger runners",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Run start delays for self-hosted and larger runners",
+      "impact": "minor",
+      "start": "2026-12-30T20:05:27.813Z",
+      "end": null,
+      "url": "https://stspg.io/8nth7qgx66br"
+    },
     {
       "service": "Akamai",
       "title": "Edge Delivery issues related to Edge Workers",
