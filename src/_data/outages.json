@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T12:11:53.773Z",
+  "checked": "2026-12-30T12:41:44.795Z",
   "services": [
     {
       "name": "Akamai",
@@ -69,8 +69,8 @@
     },
     {
       "name": "GitHub",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Delays in Actions runner group updates",
       "url": "https://www.githubstatus.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "GitHub",
+      "title": "Delays in Actions runner group updates",
+      "impact": "minor",
+      "start": "2026-12-30T12:13:09.578Z",
+      "end": null,
+      "url": "https://stspg.io/hzv1n1cjyqfg"
+    },
     {
       "service": "Cloudflare",
       "title": "Network Interconnect issues in Phoenix",
