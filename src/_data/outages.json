@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T22:11:40.495Z",
+  "checked": "2026-12-31T23:41:34.362Z",
   "services": [
     {
       "name": "Akamai",
@@ -123,7 +123,7 @@
     },
     {
       "name": "Twilio",
-      "level": "minor",
+      "level": "ok",
       "note": "SMS Delivery Delays from Twilio to Lonestar Liberia",
       "url": "https://status.twilio.com"
     },
@@ -146,7 +146,7 @@
       "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
       "impact": "minor",
       "start": "2026-12-31T10:52:26.186-08:00",
-      "end": null,
+      "end": "2026-12-31T15:26:28.452-08:00",
       "url": "https://stspg.io/hbr483nsslt7"
     },
     {
@@ -994,6 +994,14 @@
       "start": "2026-12-14T17:04:11.023Z",
       "end": null,
       "url": "https://stspg.io/bmw9f2n87vp9"
+    },
+    {
+      "service": "Twilio",
+      "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "impact": "minor",
+      "start": "2026-12-14T07:34:11.907-08:00",
+      "end": "2026-12-31T15:21:14.397-08:00",
+      "url": "https://stspg.io/ggt5n7cdcnmz"
     },
     {
       "service": "Zoom",
