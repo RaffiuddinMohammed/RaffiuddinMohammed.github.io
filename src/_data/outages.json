@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T17:11:35.309Z",
+  "checked": "2026-12-31T17:41:52.742Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "ok",
-      "note": "All Systems Operational",
+      "level": "minor",
+      "note": "Some purchases in the Claude iOS app failed or were delayed",
       "url": "https://status.claude.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Claude",
+      "title": "Some purchases in the Claude iOS app failed or were delayed",
+      "impact": "minor",
+      "start": "2026-12-31T17:31:41.659Z",
+      "end": null,
+      "url": "https://stspg.io/zl2sv0ql20c3"
+    },
     {
       "service": "Twilio",
       "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
