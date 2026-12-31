@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T20:41:37.582Z",
+  "checked": "2026-12-31T21:11:59.668Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
       "url": "https://status.twilio.com"
     },
     {
