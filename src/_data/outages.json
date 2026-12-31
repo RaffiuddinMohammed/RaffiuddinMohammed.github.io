@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T18:11:38.311Z",
+  "checked": "2026-12-31T18:41:37.384Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
+      "note": "SMS Delivery Delays from Twilio to Lonestar Liberia",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
+      "impact": "minor",
+      "start": "2026-12-31T10:30:10.174-08:00",
+      "end": null,
+      "url": "https://stspg.io/6rrjqjm4d9ty"
+    },
     {
       "service": "Claude",
       "title": "Some purchases in the Claude iOS app failed or were delayed",
@@ -978,14 +986,6 @@
       "start": "2026-12-14T14:26:27.716-08:00",
       "end": "2026-12-16T00:07:00.759-08:00",
       "url": "https://stspg.io/d000jmrv6mqf"
-    },
-    {
-      "service": "Twilio",
-      "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
-      "impact": "minor",
-      "start": "2026-12-14T11:55:48.857-08:00",
-      "end": "2026-12-15T13:08:35.779-08:00",
-      "url": "https://stspg.io/h98bx5mqnszz"
     },
     {
       "service": "Akamai",
