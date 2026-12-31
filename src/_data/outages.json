@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T15:11:37.680Z",
+  "checked": "2026-12-31T16:41:40.479Z",
   "services": [
     {
       "name": "Akamai",
@@ -1575,14 +1575,6 @@
       "start": "2026-12-01T18:08:38Z",
       "end": "2026-12-01T19:03:57Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "GitHub",
-      "title": "Temporary degradation of Copilot Connectors (Preview)",
-      "impact": "minor",
-      "start": "2026-12-01T16:18:02.293Z",
-      "end": "2026-12-01T16:59:04.772Z",
-      "url": "https://stspg.io/g5s9k33j80fq"
     },
     {
       "service": "Microsoft 365",
