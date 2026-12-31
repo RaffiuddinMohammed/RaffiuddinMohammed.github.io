@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-30T12:57:07.535Z",
+  "updated": "2026-12-31T13:16:18.585Z",
   "stories": [
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "discuss": "https://news.ycombinator.com/item?id=51104011",
-      "points": 1698,
-      "comments": 852,
-      "domain": "blog.google"
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "discuss": "https://news.ycombinator.com/item?id=51109070",
-      "points": 1197,
-      "comments": 524,
-      "domain": "wakefield.co"
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "discuss": "https://news.ycombinator.com/item?id=51106419",
-      "points": 794,
-      "comments": 359,
-      "domain": "380kv.eu"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "discuss": "https://news.ycombinator.com/item?id=51114459",
-      "points": 709,
-      "comments": 287,
-      "domain": "twitter.com"
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "discuss": "https://news.ycombinator.com/item?id=51109767",
-      "points": 643,
-      "comments": 430,
-      "domain": "news.ycombinator.com"
-    },
-    {
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "discuss": "https://news.ycombinator.com/item?id=51110905",
-      "points": 619,
-      "comments": 420,
-      "domain": "hkattelu.com"
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "discuss": "https://news.ycombinator.com/item?id=51105330",
-      "points": 548,
-      "comments": 136,
-      "domain": "github.com"
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "discuss": "https://news.ycombinator.com/item?id=51120999",
+      "points": 1202,
+      "comments": 552,
+      "domain": "ladybird.org"
     },
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "url": "https://news.ycombinator.com/item?id=51090202",
       "discuss": "https://news.ycombinator.com/item?id=51090202",
-      "points": 448,
-      "comments": 304,
+      "points": 1152,
+      "comments": 762,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "discuss": "https://news.ycombinator.com/item?id=51106581",
-      "points": 338,
-      "comments": 52,
-      "domain": "mainichi.jp"
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "discuss": "https://news.ycombinator.com/item?id=51120884",
+      "points": 1072,
+      "comments": 228,
+      "domain": "jonathanlhuang.com"
     },
     {
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "discuss": "https://news.ycombinator.com/item?id=51105149",
-      "points": 319,
-      "comments": 196,
-      "domain": "serce.me"
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "discuss": "https://news.ycombinator.com/item?id=51125724",
+      "points": 628,
+      "comments": 382,
+      "domain": "csrc.nist.gov"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "discuss": "https://news.ycombinator.com/item?id=51120843",
+      "points": 626,
+      "comments": 178,
+      "domain": "github.com"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "discuss": "https://news.ycombinator.com/item?id=51130170",
+      "points": 588,
+      "comments": 219,
+      "domain": "github.com"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "discuss": "https://news.ycombinator.com/item?id=51121362",
+      "points": 465,
+      "comments": 272,
+      "domain": "chuck.is"
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "discuss": "https://news.ycombinator.com/item?id=51123718",
+      "points": 446,
+      "comments": 186,
+      "domain": "chrs.wales"
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "discuss": "https://news.ycombinator.com/item?id=51120890",
+      "points": 421,
+      "comments": 204,
+      "domain": "independent.co.uk"
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "discuss": "https://news.ycombinator.com/item?id=51129195",
+      "points": 317,
+      "comments": 112,
+      "domain": "symbolic.software"
     }
   ],
-  "totalPoints": 10204,
+  "totalPoints": 9263,
   "storyCount": 30
 }
