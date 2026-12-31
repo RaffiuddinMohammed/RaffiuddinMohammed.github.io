@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T19:41:46.116Z",
+ "checked": "2026-12-31T20:41:38.277Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1627,8 +1627,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -0.13,
    "lon": -78.35,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MUC",
