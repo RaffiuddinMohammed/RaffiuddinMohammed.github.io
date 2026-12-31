@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T09:41:39.185Z",
+ "checked": "2026-12-31T10:41:43.697Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -2266,8 +2266,8 @@
    "region": "North America",
    "lat": 47.45,
    "lon": -122.31,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "VIE",
