@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T11:11:37.469Z",
+ "checked": "2026-12-31T12:11:42.976Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -5112,9 +5112,9 @@
    "codes": [],
    "title": "Elevated Errors for Fastly Control Panel",
    "impact": "minor",
-   "start": "2026-12-31T11:00:00.000Z",
-   "end": null,
-   "endUnknown": false,
+   "start": "2026-12-31T10:00:00.000Z",
+   "end": "2026-12-31T10:00:00.000Z",
+   "endUnknown": true,
    "url": "https://www.fastlystatus.com/incident/379089"
   },
   {

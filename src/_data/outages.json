@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T11:11:36.973Z",
+  "checked": "2026-12-31T12:11:42.086Z",
   "services": [
     {
       "name": "Akamai",
@@ -57,9 +57,9 @@
     },
     {
       "name": "Fastly",
-      "level": "minor",
+      "level": "ok",
       "url": "https://www.fastlystatus.com",
-      "note": "Elevated Errors for Fastly Control Panel"
+      "note": "All services operational"
     },
     {
       "name": "Figma",
@@ -145,9 +145,9 @@
       "service": "Fastly",
       "title": "Elevated Errors for Fastly Control Panel",
       "impact": "minor",
-      "start": "2026-12-31T11:00:00.000Z",
-      "end": null,
-      "endUnknown": false,
+      "start": "2026-12-31T10:00:00.000Z",
+      "end": "2026-12-31T10:00:00.000Z",
+      "endUnknown": true,
       "url": "https://www.fastlystatus.com/incident/379089"
     },
     {
