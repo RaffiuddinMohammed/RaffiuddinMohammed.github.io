@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T10:41:42.510Z",
+  "checked": "2026-12-31T11:11:36.973Z",
   "services": [
     {
       "name": "Akamai",
@@ -57,9 +57,9 @@
     },
     {
       "name": "Fastly",
-      "level": "ok",
+      "level": "minor",
       "url": "https://www.fastlystatus.com",
-      "note": "All services operational"
+      "note": "Elevated Errors for Fastly Control Panel"
     },
     {
       "name": "Figma",
@@ -141,6 +141,15 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Fastly",
+      "title": "Elevated Errors for Fastly Control Panel",
+      "impact": "minor",
+      "start": "2026-12-31T11:00:00.000Z",
+      "end": null,
+      "endUnknown": false,
+      "url": "https://www.fastlystatus.com/incident/379089"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
