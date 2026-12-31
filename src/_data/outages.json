@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T14:11:38.725Z",
+  "checked": "2026-12-31T15:11:37.680Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+      "note": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "service": "Twilio",
-      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
       "impact": "minor",
       "start": "2026-12-30T22:36:13.516-08:00",
       "end": null,
@@ -1583,14 +1583,6 @@
       "start": "2026-12-01T16:18:02.293Z",
       "end": "2026-12-01T16:59:04.772Z",
       "url": "https://stspg.io/g5s9k33j80fq"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
-      "impact": "minor",
-      "start": "2026-12-01T14:43:33Z",
-      "end": "2026-12-01T15:18:04Z",
-      "url": "https://status.openai.com"
     },
     {
       "service": "Microsoft 365",
