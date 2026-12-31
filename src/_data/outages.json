@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T21:11:59.668Z",
+  "checked": "2026-12-31T21:41:37.203Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
+      "note": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -1551,14 +1551,6 @@
       "start": "2026-12-02T00:23:04Z",
       "end": "2026-12-02T01:38:43Z",
       "url": "https://status.openai.com"
-    },
-    {
-      "service": "GitHub",
-      "title": "Increased latency for GitHub notifications",
-      "impact": "major",
-      "start": "2026-12-01T21:27:08.743Z",
-      "end": "2026-12-01T23:12:41.163Z",
-      "url": "https://stspg.io/y5qt5d0rtsxh"
     },
     {
       "service": "Microsoft 365",
