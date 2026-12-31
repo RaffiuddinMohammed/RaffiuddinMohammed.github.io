@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T23:41:40.719Z",
+ "checked": "2026-12-31T00:11:44.455Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -1573,8 +1573,8 @@
    "region": "Latin America & the Caribbean",
    "lat": -29.99,
    "lon": -51.17,
-   "level": "ok",
-   "word": "Operational"
+   "level": "maint",
+   "word": "Maintenance"
   },
   {
    "code": "MSQ",
@@ -2329,8 +2329,8 @@
    "region": "North America",
    "lat": 13.07,
    "lon": -59.49,
-   "level": "ok",
-   "word": "Operational"
+   "level": "minor",
+   "word": "Re-routed"
   },
   {
    "code": "WAW",
