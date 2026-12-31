@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T18:41:37.384Z",
+  "checked": "2026-12-31T19:11:33.999Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "minor",
-      "note": "SMS Delivery Delays from Twilio to Lonestar Liberia",
+      "note": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "Twilio",
+      "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+      "impact": "minor",
+      "start": "2026-12-31T10:52:26.186-08:00",
+      "end": null,
+      "url": "https://stspg.io/hbr483nsslt7"
+    },
     {
       "service": "Twilio",
       "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
@@ -948,14 +956,6 @@
       "url": "https://status.openai.com"
     },
     {
-      "service": "Twilio",
-      "title": "SMS Delivery Delays from Twilio to Telenor Pakistan",
-      "impact": "minor",
-      "start": "2026-12-14T19:07:45.042-08:00",
-      "end": "2026-12-15T13:36:38.364-08:00",
-      "url": "https://stspg.io/nnrj218g51zj"
-    },
-    {
       "service": "OpenAI",
       "title": "Elevated error rates across ChatGPT, Codex",
       "impact": "minor",
@@ -1567,14 +1567,6 @@
       "start": "2026-12-01T11:36:36.500-08:00",
       "end": "2026-12-01T12:09:41.674-08:00",
       "url": "https://stspg.io/g7qn54jqxkn2"
-    },
-    {
-      "service": "GitHub",
-      "title": "Intermittent Issues with Release Downloads",
-      "impact": "minor",
-      "start": "2026-12-01T18:47:18.003Z",
-      "end": "2026-12-01T20:27:42.696Z",
-      "url": "https://stspg.io/f3bpwqxlk6tb"
     },
     {
       "service": "Microsoft 365",
