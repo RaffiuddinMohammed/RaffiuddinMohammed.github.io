@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T04:41:36.329Z",
+  "checked": "2027-01-01T05:11:34.654Z",
   "services": [
     {
       "name": "Akamai",
@@ -123,8 +123,8 @@
     },
     {
       "name": "Twilio",
-      "level": "ok",
-      "note": "SMS Delivery Delays from Twilio to Lonestar Liberia",
+      "level": "minor",
+      "note": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
       "url": "https://status.twilio.com"
     },
     {
@@ -170,7 +170,7 @@
       "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
       "impact": "minor",
       "start": "2026-12-31T10:30:10.174-08:00",
-      "end": null,
+      "end": "2026-12-31T20:53:09.996-08:00",
       "url": "https://stspg.io/6rrjqjm4d9ty"
     },
     {
