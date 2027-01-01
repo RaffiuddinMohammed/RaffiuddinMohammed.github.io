@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T02:11:34.265Z",
+  "checked": "2027-01-01T02:42:01.506Z",
   "services": [
     {
       "name": "Akamai",
@@ -1559,27 +1559,9 @@
       "start": "2026-12-02T03:56:57.047Z",
       "end": "2026-12-02T05:10:19.307Z",
       "url": "https://stspg.io/k6j638b4nthq"
-    },
-    {
-      "service": "Microsoft 365",
-      "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
-      "impact": "minor",
-      "url": "https://status.cloud.microsoft",
-      "observed": true,
-      "start": "2026-12-01T07:17:51.241Z",
-      "end": "2026-12-02T02:11:36.271Z"
     }
   ],
   "tracked": [
-    {
-      "service": "Microsoft 365",
-      "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
-      "impact": "minor",
-      "url": "https://status.cloud.microsoft",
-      "observed": true,
-      "start": "2026-12-01T07:17:51.241Z",
-      "end": "2026-12-02T02:11:36.271Z"
-    },
     {
       "service": "Microsoft 365",
       "title": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
