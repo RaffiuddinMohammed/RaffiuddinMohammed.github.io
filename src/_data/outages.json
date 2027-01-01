@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T03:11:37.136Z",
+  "checked": "2027-01-01T03:41:40.365Z",
   "services": [
     {
       "name": "Akamai",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Claude",
-      "level": "minor",
-      "note": "Some purchases in the Claude iOS app failed or were delayed",
+      "level": "ok",
+      "note": "All Systems Operational",
       "url": "https://status.claude.com"
     },
     {
@@ -170,7 +170,7 @@
       "title": "Some purchases in the Claude iOS app failed or were delayed",
       "impact": "minor",
       "start": "2026-12-31T17:31:41.659Z",
-      "end": null,
+      "end": "2027-01-01T03:19:08.496Z",
       "url": "https://stspg.io/zl2sv0ql20c3"
     },
     {
