@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T13:51:06.364Z",
+  "checked": "2027-01-01T16:41:52.085Z",
   "services": [
     {
       "name": "Akamai",
@@ -1551,14 +1551,6 @@
       "start": "2026-12-02T22:24:24.874Z",
       "end": "2026-12-02T23:06:36.421Z",
       "url": "https://stspg.io/y9p49lzj0f3f"
-    },
-    {
-      "service": "GitHub",
-      "title": "Incident with Webhooks and Actions",
-      "impact": "major",
-      "start": "2026-12-02T16:26:01.677Z",
-      "end": "2026-12-02T20:51:24.527Z",
-      "url": "https://stspg.io/1vhl5mtky7g3"
     }
   ],
   "tracked": [
