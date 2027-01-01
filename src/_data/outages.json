@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T03:41:40.365Z",
+  "checked": "2027-01-01T04:11:33.598Z",
   "services": [
     {
       "name": "Akamai",
@@ -1551,14 +1551,6 @@
       "start": "2026-12-02T12:37:44.462Z",
       "end": "2026-12-02T12:53:24.000Z",
       "url": "https://stspg.io/pf9wn8kj0jh1"
-    },
-    {
-      "service": "Claude",
-      "title": "Delays in the arrival of purchased Claude credits",
-      "impact": "minor",
-      "start": "2026-12-02T03:56:57.047Z",
-      "end": "2026-12-02T05:10:19.307Z",
-      "url": "https://stspg.io/k6j638b4nthq"
     }
   ],
   "tracked": [
