@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T22:11:32.354Z",
+  "checked": "2027-01-01T22:15:15.434Z",
   "services": [
     {
       "name": "Akamai",
@@ -123,7 +123,7 @@
     },
     {
       "name": "Twilio",
-      "level": "minor",
+      "level": "ok",
       "note": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
       "url": "https://status.twilio.com"
     },
