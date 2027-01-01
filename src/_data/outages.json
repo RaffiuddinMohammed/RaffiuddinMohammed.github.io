@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T00:11:36.848Z",
+  "checked": "2027-01-01T00:31:08.218Z",
   "services": [
     {
       "name": "Akamai",
@@ -141,6 +141,14 @@
     }
   ],
   "incidents": [
+    {
+      "service": "OpenAI",
+      "title": "Elevated errors with ChatGPT Work and Projects",
+      "impact": "minor",
+      "start": "2027-01-01T00:27:46Z",
+      "end": "2026-12-31T20:09:00Z",
+      "url": "https://status.openai.com"
+    },
     {
       "service": "Twilio",
       "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
@@ -1551,14 +1559,6 @@
       "start": "2026-12-02T03:56:57.047Z",
       "end": "2026-12-02T05:10:19.307Z",
       "url": "https://stspg.io/k6j638b4nthq"
-    },
-    {
-      "service": "OpenAI",
-      "title": "Elevated errors with ChatGPT conversations",
-      "impact": "minor",
-      "start": "2026-12-02T00:23:04Z",
-      "end": "2026-12-02T01:38:43Z",
-      "url": "https://status.openai.com"
     },
     {
       "service": "Microsoft 365",
