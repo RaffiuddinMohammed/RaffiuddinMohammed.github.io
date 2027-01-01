@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-31T13:16:18.585Z",
+  "updated": "2027-01-01T13:47:53.931Z",
   "stories": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "discuss": "https://news.ycombinator.com/item?id=51120999",
-      "points": 1202,
-      "comments": 552,
-      "domain": "ladybird.org"
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "discuss": "https://news.ycombinator.com/item?id=51138528",
+      "points": 1080,
+      "comments": 750,
+      "domain": "spacexsi.com"
     },
     {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "discuss": "https://news.ycombinator.com/item?id=51090202",
-      "points": 1152,
-      "comments": 762,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "discuss": "https://news.ycombinator.com/item?id=51136885",
+      "points": 928,
+      "comments": 234,
+      "domain": "river.ai"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "discuss": "https://news.ycombinator.com/item?id=51139671",
+      "points": 739,
+      "comments": 549,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "discuss": "https://news.ycombinator.com/item?id=51120884",
-      "points": 1072,
-      "comments": 228,
-      "domain": "jonathanlhuang.com"
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "discuss": "https://news.ycombinator.com/item?id=51137492",
+      "points": 729,
+      "comments": 162,
+      "domain": "thelastshelf.org"
     },
     {
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "discuss": "https://news.ycombinator.com/item?id=51125724",
-      "points": 628,
-      "comments": 382,
-      "domain": "csrc.nist.gov"
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "discuss": "https://news.ycombinator.com/item?id=51120843",
-      "points": 626,
-      "comments": 178,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "discuss": "https://news.ycombinator.com/item?id=51143884",
+      "points": 641,
+      "comments": 146,
       "domain": "github.com"
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "discuss": "https://news.ycombinator.com/item?id=51130170",
-      "points": 588,
-      "comments": 219,
-      "domain": "github.com"
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "discuss": "https://news.ycombinator.com/item?id=51139409",
+      "points": 430,
+      "comments": 265,
+      "domain": "news.ycombinator.com"
     },
     {
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "discuss": "https://news.ycombinator.com/item?id=51121362",
-      "points": 465,
-      "comments": 272,
-      "domain": "chuck.is"
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "discuss": "https://news.ycombinator.com/item?id=51143406",
+      "points": 294,
+      "comments": 91,
+      "domain": "floodlightnews.org"
     },
     {
-      "title": "RSS is the modern web at a more sensible pace",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "discuss": "https://news.ycombinator.com/item?id=51123718",
-      "points": 446,
-      "comments": 186,
-      "domain": "chrs.wales"
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "discuss": "https://news.ycombinator.com/item?id=51137210",
+      "points": 197,
+      "comments": 252,
+      "domain": "youtube.com"
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "discuss": "https://news.ycombinator.com/item?id=51120890",
-      "points": 421,
-      "comments": 204,
-      "domain": "independent.co.uk"
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "discuss": "https://news.ycombinator.com/item?id=51139625",
+      "points": 190,
+      "comments": 52,
+      "domain": "historyproblems.com"
     },
     {
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "discuss": "https://news.ycombinator.com/item?id=51129195",
-      "points": 317,
-      "comments": 112,
-      "domain": "symbolic.software"
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "discuss": "https://news.ycombinator.com/item?id=51136895",
+      "points": 184,
+      "comments": 33,
+      "domain": "henrikkarlsson.xyz"
     }
   ],
-  "totalPoints": 9263,
+  "totalPoints": 6878,
   "storyCount": 30
 }

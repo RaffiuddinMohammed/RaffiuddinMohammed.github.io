@@ -1,35 +1,6 @@
 {
-  "updated": "2026-12-31T13:16:26.948Z",
+  "updated": "2027-01-01T13:48:08.394Z",
   "months": [
-    {
-      "month": "2026-01",
-      "stories": [
-        {
-          "title": "The struggle of resizing windows on macOS Tahoe",
-          "points": 2752,
-          "comments": 1207,
-          "date": "2026-01-11",
-          "url": "https://noheger.at/blog/2026/01/11/the-struggle-of-resizing-windows-on-macos-tahoe/",
-          "discuss": "https://news.ycombinator.com/item?id=46579864"
-        },
-        {
-          "title": "Bose has released API docs and opened the API for its EoL SoundTouch speakers",
-          "points": 2532,
-          "comments": 396,
-          "date": "2026-01-08",
-          "url": "https://arstechnica.com/gadgets/2026/01/bose-open-sources-its-soundtouch-home-theater-smart-speakers-ahead-of-eol/",
-          "discuss": "https://news.ycombinator.com/item?id=46541892"
-        },
-        {
-          "title": "It's hard to justify Tahoe icons",
-          "points": 2487,
-          "comments": 951,
-          "date": "2026-01-05",
-          "url": "https://tonsky.me/blog/tahoe-icons/",
-          "discuss": "https://news.ycombinator.com/item?id=46497712"
-        }
-      ]
-    },
     {
       "month": "2026-02",
       "stories": [
@@ -346,6 +317,35 @@
           "date": "2026-12-10",
           "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
           "discuss": "https://news.ycombinator.com/item?id=50837118"
+        }
+      ]
+    },
+    {
+      "month": "2027-01",
+      "stories": [
+        {
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "points": 640,
+          "comments": 146,
+          "date": "2027-01-01",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "discuss": "https://news.ycombinator.com/item?id=51143884"
+        },
+        {
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "points": 293,
+          "comments": 91,
+          "date": "2027-01-01",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+          "discuss": "https://news.ycombinator.com/item?id=51143406"
+        },
+        {
+          "title": "AI isn't out of control. Its CEOs are",
+          "points": 179,
+          "comments": 44,
+          "date": "2027-01-01",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "discuss": "https://news.ycombinator.com/item?id=51141318"
         }
       ]
     }
