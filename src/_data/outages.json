@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T12:28:15.580Z",
+  "checked": "2027-01-02T13:11:52.171Z",
   "services": [
     {
       "name": "Akamai",
@@ -1528,14 +1528,6 @@
       "start": "2026-12-03T06:06:39.416-08:00",
       "end": "2026-12-03T07:47:34.919-08:00",
       "url": "https://stspg.io/1p78yn3v4n4q"
-    },
-    {
-      "service": "DigitalOcean",
-      "title": "Managed Kubernetes Worker Node Connectivity",
-      "impact": "minor",
-      "start": "2026-12-03T13:03:34.592Z",
-      "end": "2026-12-05T23:57:37.402Z",
-      "url": "https://stspg.io/v5c1nmrzf8v3"
     }
   ],
   "tracked": [
