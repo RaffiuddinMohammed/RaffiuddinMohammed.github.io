@@ -1,87 +1,87 @@
 {
-  "updated": "2027-01-01T13:47:53.931Z",
+  "updated": "2027-01-02T12:25:08.052Z",
   "stories": [
-    {
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "discuss": "https://news.ycombinator.com/item?id=51138528",
-      "points": 1080,
-      "comments": 750,
-      "domain": "spacexsi.com"
-    },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "discuss": "https://news.ycombinator.com/item?id=51136885",
-      "points": 928,
-      "comments": 234,
+      "points": 1124,
+      "comments": 269,
       "domain": "river.ai"
     },
     {
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "discuss": "https://news.ycombinator.com/item?id=51139671",
-      "points": 739,
-      "comments": 549,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "discuss": "https://news.ycombinator.com/item?id=51148915",
+      "points": 822,
+      "comments": 254,
+      "domain": "microsoft.github.io"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "discuss": "https://news.ycombinator.com/item?id=51147917",
+      "points": 634,
+      "comments": 547,
+      "domain": "codemanship.wordpress.com"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "discuss": "https://news.ycombinator.com/item?id=51147014",
+      "points": 601,
+      "comments": 529,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "discuss": "https://news.ycombinator.com/item?id=51137492",
-      "points": 729,
-      "comments": 162,
-      "domain": "thelastshelf.org"
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "discuss": "https://news.ycombinator.com/item?id=51155532",
+      "points": 601,
+      "comments": 104,
+      "domain": "nytimes.com"
     },
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "discuss": "https://news.ycombinator.com/item?id=51143884",
-      "points": 641,
-      "comments": 146,
-      "domain": "github.com"
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "discuss": "https://news.ycombinator.com/item?id=51147905",
+      "points": 407,
+      "comments": 242,
+      "domain": "timjansen.id"
     },
     {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "discuss": "https://news.ycombinator.com/item?id=51139409",
-      "points": 430,
-      "comments": 265,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "discuss": "https://news.ycombinator.com/item?id=51150413",
+      "points": 405,
+      "comments": 108,
       "domain": "news.ycombinator.com"
     },
     {
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "discuss": "https://news.ycombinator.com/item?id=51143406",
-      "points": 294,
-      "comments": 91,
-      "domain": "floodlightnews.org"
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "discuss": "https://news.ycombinator.com/item?id=51156787",
+      "points": 365,
+      "comments": 142,
+      "domain": "gist.github.com"
     },
     {
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "discuss": "https://news.ycombinator.com/item?id=51137210",
-      "points": 197,
-      "comments": 252,
-      "domain": "youtube.com"
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "discuss": "https://news.ycombinator.com/item?id=51155182",
+      "points": 338,
+      "comments": 182,
+      "domain": "petervijeh.com"
     },
     {
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "discuss": "https://news.ycombinator.com/item?id=51139625",
-      "points": 190,
-      "comments": 52,
-      "domain": "historyproblems.com"
-    },
-    {
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "discuss": "https://news.ycombinator.com/item?id=51136895",
-      "points": 184,
-      "comments": 33,
-      "domain": "henrikkarlsson.xyz"
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "discuss": "https://news.ycombinator.com/item?id=51148557",
+      "points": 321,
+      "comments": 113,
+      "domain": "lesswrong.com"
     }
   ],
-  "totalPoints": 6878,
+  "totalPoints": 8535,
   "storyCount": 30
 }

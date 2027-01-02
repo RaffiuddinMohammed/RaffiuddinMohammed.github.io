@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:48:08.394Z",
+  "updated": "2027-01-02T12:25:18.008Z",
   "months": [
     {
       "month": "2026-02",
@@ -324,28 +324,28 @@
       "month": "2027-01",
       "stories": [
         {
+          "title": "localhost has automatic subdomains",
+          "points": 980,
+          "comments": 215,
+          "date": "2027-01-01",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "discuss": "https://news.ycombinator.com/item?id=51146184"
+        },
+        {
           "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "points": 640,
-          "comments": 146,
+          "points": 972,
+          "comments": 2,
           "date": "2027-01-01",
           "url": "https://github.com/openai/codex/issues/71902",
           "discuss": "https://news.ycombinator.com/item?id=51143884"
         },
         {
-          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-          "points": 293,
-          "comments": 91,
+          "title": "TRELLIS.3",
+          "points": 822,
+          "comments": 254,
           "date": "2027-01-01",
-          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-          "discuss": "https://news.ycombinator.com/item?id=51143406"
-        },
-        {
-          "title": "AI isn't out of control. Its CEOs are",
-          "points": 179,
-          "comments": 44,
-          "date": "2027-01-01",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "discuss": "https://news.ycombinator.com/item?id=51141318"
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "discuss": "https://news.ycombinator.com/item?id=51148915"
         }
       ]
     }

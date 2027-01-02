@@ -1,14 +1,14 @@
 {
-  "updated": "2027-01-01T13:47:48.503Z",
-  "headlineCount": 73,
+  "updated": "2027-01-02T12:25:01.862Z",
+  "headlineCount": 62,
   "sources": [
     {
       "name": "CNBC",
-      "count": 4
+      "count": 0
     },
     {
       "name": "Yahoo Finance",
-      "count": 39
+      "count": 32
     },
     {
       "name": "MarketWatch",
@@ -25,19 +25,27 @@
       "count": 9
     },
     {
-      "name": "Interest rates",
-      "count": 5
-    },
-    {
       "name": "Trade and tariffs",
-      "count": 4
+      "count": 2
     },
     {
       "name": "Crypto",
       "count": 2
     },
     {
-      "name": "Jobs",
+      "name": "Interest rates",
+      "count": 1
+    },
+    {
+      "name": "Inflation",
+      "count": 1
+    },
+    {
+      "name": "Earnings",
+      "count": 1
+    },
+    {
+      "name": "Oil and energy",
       "count": 1
     },
     {
@@ -45,188 +53,180 @@
       "count": 1
     },
     {
-      "name": "Inflation",
-      "count": 0
-    },
-    {
-      "name": "Earnings",
-      "count": 0
-    },
-    {
-      "name": "Oil and energy",
+      "name": "Jobs",
       "count": 0
     }
   ],
   "mag7": [
     {
       "name": "Nvidia",
-      "count": 5
+      "count": 4
     },
     {
-      "name": "Alphabet",
+      "name": "Tesla",
       "count": 2
-    },
-    {
-      "name": "Apple",
-      "count": 1
-    },
-    {
-      "name": "Microsoft",
-      "count": 1
     },
     {
       "name": "Amazon",
       "count": 1
     },
     {
-      "name": "Meta",
-      "count": 1
+      "name": "Apple",
+      "count": 0
     },
     {
-      "name": "Tesla",
-      "count": 1
+      "name": "Microsoft",
+      "count": 0
+    },
+    {
+      "name": "Alphabet",
+      "count": 0
+    },
+    {
+      "name": "Meta",
+      "count": 0
     }
   ],
   "latest": [
     {
-      "title": "Death Cross: Should You Sell Your Stocks?",
-      "link": "https://www.trefis.com/stock/spy/articles/640963/death-cross-should-you-sell-your-stocks/2027-01-01?.tsrc=rss",
-      "date": "2027-01-01T13:20:33.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Worried About a 2027 Crash? This Medtech Giant Has Raised Its Dividend for 49 Straight Years.",
-      "link": "https://www.fool.com/investing/2027/01/01/worried-about-a-2027-crash-this-medtech-giant-has-raised-its-dividend-for-49-straight-years/?.tsrc=rss",
-      "date": "2027-01-01T13:20:02.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Is Your Advisor Worth 1% A Year?",
-      "link": "https://www.trefis.com/stock/vti/articles/640944/is-your-advisor-worth-1-a-year/2027-01-01?.tsrc=rss",
-      "date": "2027-01-01T13:15:34.000Z",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "date": "2027-01-01T13:15:00.000Z",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "date": "2027-01-02T12:15:00.000Z",
       "source": "MarketWatch"
     },
     {
-      "title": "Should You Put 10% In Property Fund VNQ?",
-      "link": "https://www.trefis.com/stock/vnq/articles/637809/put-10-of-1-million-in-property-fund-vnq-in-2004-you-d-be-492-000-behind-the-s-p-500/2027-01-01?.tsrc=rss",
-      "date": "2027-01-01T13:10:55.000Z",
+      "title": "Hormuz shipping risks mount as U.S. suspends vessel security support",
+      "link": "https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
+      "date": "2027-01-02T12:03:34.000Z",
+      "source": "Investing.com"
+    },
+    {
+      "title": "2 Cybersecurity Stocks That Might be Better Buys Than CrowdStrike and Palo Alto Networks in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/2-cybersecurity-stocks-better-buys-crowdstrike-palo-alto-networks-2027/?.tsrc=rss",
+      "date": "2027-01-02T11:30:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Anthropic Shared Private Chat Titles. Should You Sell?",
-      "link": "https://www.trefis.com/stock/ant/articles/640941/anthropic-shared-private-chat-titles-should-you-sell/2027-01-01?.tsrc=rss",
-      "date": "2027-01-01T13:10:55.000Z",
+      "title": "65% of Berkshire Hathaway's Stock Portfolio Sits in 5 Companies, and 2 of Them Beat the S&P 500 in 2026. Which One Is the Best Buy Now?",
+      "link": "https://www.fool.com/investing/2027/01/02/65-of-berkshire-hathaways-stock-portfolio-sits-in-5-companies-and-2-of-them-beat-the-sp-500-in-2026-which-one-is-the-best-buy-now/?.tsrc=rss",
+      "date": "2027-01-02T11:30:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Why CSX Stock Is Less Steady Than It Looks",
-      "link": "https://www.trefis.com/stock/csx/articles/640625/why-csx-stock-is-less-steady-than-it-looks/2026-12-31?.tsrc=rss",
-      "date": "2027-01-01T13:05:19.000Z",
+      "title": "Japan Doubles Down on a New International Space Station",
+      "link": "https://www.fool.com/investing/2027/01/02/japan-doubles-down-on-a-new-international-space-station/?.tsrc=rss",
+      "date": "2027-01-02T11:26:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today",
-      "link": "https://www.fool.com/investing/2027/01/01/if-youd-invested-10000-in-boeing-10-years-ago-heres-how-much-youd-have-today/?.tsrc=rss",
-      "date": "2027-01-01T13:05:01.000Z",
+      "title": "SoFi Stock Trades at About 14 Times Its Own 2027 Earnings Forecast. Is It a Buy?",
+      "link": "https://www.fool.com/investing/2027/01/02/sofi-stock-trades-at-about-14-times-its-own-2027-earnings-forecast-is-it-a-buy/?.tsrc=rss",
+      "date": "2027-01-02T11:24:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Grand Theft Auto VI Sales Won't Decide Take-Two Stock",
-      "link": "https://www.trefis.com/stock/ttwo/articles/640261/grand-theft-auto-vi-sales-won-t-decide-take-two-stock/2026-12-31?.tsrc=rss",
-      "date": "2027-01-01T13:00:28.000Z",
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "date": "2027-01-02T11:15:00.000Z",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-this-is-when-amazon-stock-will-hit-usd500-a-share/?.tsrc=rss",
+      "date": "2027-01-02T11:03:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "How Long Does $2 Million Last If AI Crashes?",
-      "link": "https://www.trefis.com/stock/spy/articles/638777/2-million-in-retirement-if-ai-crashes-and-prices-keep-rising-how-long-does-it-last/2027-01-01?.tsrc=rss",
-      "date": "2027-01-01T13:00:28.000Z",
+      "title": "McDonald's Raised Prices. Why Did Its Stock Trail?",
+      "link": "https://www.trefis.com/stock/mcd/articles/632284/why-did-mcdonald-s-stock-trail-the-s-p-500-when-a-10-meal-now-costs-13-96/2027-01-01?.tsrc=rss",
+      "date": "2027-01-02T11:00:11.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html?.tsrc=rss",
-      "date": "2027-01-01T13:00:00.000Z",
+      "title": "$1 Million For Ten Years: VOO's Stocks Became $3.86 Million, Gold $3.08 Million",
+      "link": "https://www.trefis.com/stock/voo/articles/638538/1-million-for-ten-years-voo-s-stocks-became-3-86-million-gold-3-08-million/2027-01-01?.tsrc=rss",
+      "date": "2027-01-02T11:00:11.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
-      "link": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/?.tsrc=rss",
-      "date": "2027-01-01T12:58:40.000Z",
+      "title": "Musk needs new plan for Tesla after SpaceX mega-deal collapses",
+      "link": "https://uk.finance.yahoo.com/news/musk-needs-plan-tesla-spacex-110000421.html?.tsrc=rss",
+      "date": "2027-01-02T11:00:00.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
-      "link": "https://www.trefis.com/stock/nvda/articles/640688/own-nvidia-its-recovery-waits-on-trust-not-rates/2026-12-31?.tsrc=rss",
-      "date": "2027-01-01T12:55:32.000Z",
+      "title": "The Hottest Sector in the Market Isn't AI. It's Up 40% vs. 13%",
+      "link": "https://www.fool.com/investing/2027/01/02/the-hottest-sector-in-the-market-isn-t-ai-it-s-up-40-vs-13/?.tsrc=rss",
+      "date": "2027-01-02T10:31:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Salesforce's Sales Sped Up While Its Stock Sank",
-      "link": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31?.tsrc=rss",
-      "date": "2027-01-01T12:55:32.000Z",
+      "title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell",
+      "link": "https://www.fool.com/investing/2027/01/02/2-reasons-to-buy-nvidia-stock-in-the-new-year-and-1-reason-to-sell/?.tsrc=rss",
+      "date": "2027-01-02T10:25:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
-      "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
-      "date": "2027-01-01T12:51:01.000Z",
+      "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
+      "link": "https://www.fool.com/investing/2027/01/02/warren-buffett-said-buy-vanguard-index-fund-turn-500-to-961100/?.tsrc=rss",
+      "date": "2027-01-02T10:13:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Breakfast News: The 2026 Stock Market in 9 Charts",
-      "link": "https://www.fool.com/investing/breakfast-news/2027/01/01/breakfast-news/?.tsrc=rss",
-      "date": "2027-01-01T12:50:02.000Z",
+      "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+      "link": "https://www.fool.com/investing/2027/01/02/nvidia-stock-investors-got-great-news-wall-street/?.tsrc=rss",
+      "date": "2027-01-02T10:08:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "AMD's 2027 Bull Case Starts at $466—With Wall Street's Top Target Sitting Much Higher",
-      "link": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/?.tsrc=rss",
-      "date": "2027-01-01T12:49:12.000Z",
+      "title": "Gary Black Compares Tesla Bulls To Titanic Captain, Says Robotaxi Success Isn't Enough To Save TSLA Stock — 'Never Saw The Giant Iceberg'",
+      "link": "https://stocktwits.com/news-articles/markets/equity/gary-black-tesla-bulls-titanic-captain-robotaxi-not-enough-save-tsla-stock/cAuXvAyRaW0?.tsrc=rss",
+      "date": "2027-01-02T09:56:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Amazon, Meta and Google Keep Ohio's Full Tax Break Into the 2050s",
-      "link": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
-      "date": "2027-01-01T12:47:42.000Z",
+      "title": "Prediction: AMD Will Be a $1 Trillion Company in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-amd-will-be-a-usd1-trillion-company-in-2027/?.tsrc=rss",
+      "date": "2027-01-02T09:50:02.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Pay Cash For A $50,000 Car, Or Borrow?",
-      "link": "https://www.trefis.com/stock/spy/articles/638821/pay-cash-for-a-50-000-car-or-borrow/2027-01-01?.tsrc=rss",
-      "date": "2027-01-01T12:45:29.000Z",
+      "title": "How much would someone need in an ISA to make £850 in monthly passive income?",
+      "link": "https://www.twelfthmagpie.com/2027/01/02/how-much-would-someone-need-in-an-isa-to-make-850-in-monthly-passive-income/?.tsrc=rss",
+      "date": "2027-01-02T09:46:48.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Living On AOM? One Fall Took $200,000 Off $1M",
-      "link": "https://www.trefis.com/stock/aom/articles/640860/living-on-aom-one-fall-took-200-000-off-1-million/2026-12-31?.tsrc=rss",
-      "date": "2027-01-01T12:40:31.000Z",
+      "title": "The 4 Best Growth Stocks to Buy for 2027 If You're Done With Chip Stocks",
+      "link": "https://www.fool.com/investing/2027/01/02/the-4-best-growth-stocks-to-buy-for-2027-if-you-re-done-with-chip-stocks/?.tsrc=rss",
+      "date": "2027-01-02T09:29:02.000Z",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/new-inflation-report-portends-disaster-for-donald-trump-economy-and-ai-driven-bull-market-in-2027/?.tsrc=rss",
+      "date": "2027-01-02T09:26:01.000Z",
       "source": "Yahoo Finance"
     }
   ],
   "featured": [
     {
-      "title": "Why CSX Stock Is Less Steady Than It Looks",
-      "link": "https://www.trefis.com/stock/csx/articles/640625/why-csx-stock-is-less-steady-than-it-looks/2026-12-31?.tsrc=rss",
-      "date": "2027-01-01T13:05:19.000Z",
+      "title": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-this-is-when-amazon-stock-will-hit-usd500-a-share/?.tsrc=rss",
+      "date": "2027-01-02T11:03:01.000Z",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Binance Wallet suspends crypto relay services after security incident",
-      "link": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
-      "date": "2027-01-01T12:00:54.000Z",
-      "source": "Investing.com"
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "date": "2027-01-02T02:26:00.000Z",
+      "source": "MarketWatch"
     },
     {
-      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "date": "2026-12-31T20:35:00.000Z",
-      "source": "MarketWatch"
+      "title": "Manufacturing PMI and Fed's Barr among economic events due Monday",
+      "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+      "date": "2027-01-01T19:00:49.000Z",
+      "source": "Investing.com"
     }
   ],
   "yields": {

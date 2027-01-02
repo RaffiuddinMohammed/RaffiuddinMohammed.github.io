@@ -1,15 +1,11 @@
 {
-  "updated": "2027-01-01T13:51:06.299Z",
+  "updated": "2027-01-02T12:28:15.525Z",
   "topics": [
     {
       "key": "ai",
       "label": "AI",
       "query": "\"artificial intelligence\"",
       "series": [
-        {
-          "date": "2026-01-13",
-          "value": 0.7633
-        },
         {
           "date": "2026-01-14",
           "value": 0.738
@@ -1304,7 +1300,11 @@
         },
         {
           "date": "2027-01-01",
-          "value": 1.1841
+          "value": 1.1823
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.0962
         }
       ]
     },

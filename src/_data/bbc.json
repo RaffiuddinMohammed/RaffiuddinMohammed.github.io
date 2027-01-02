@@ -1,30 +1,30 @@
 {
-  "updated": "2027-01-01T13:47:53.478Z",
-  "totalStories": 257,
+  "updated": "2027-01-02T12:25:07.670Z",
+  "totalStories": 262,
   "sections": [
     {
       "name": "World",
-      "count": 18
+      "count": 19
     },
     {
       "name": "UK",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Science",
-      "count": 14
-    },
-    {
-      "name": "Business",
-      "count": 10
-    },
-    {
-      "name": "Health",
-      "count": 6
+      "count": 11
     },
     {
       "name": "Politics",
-      "count": 2
+      "count": 3
+    },
+    {
+      "name": "Health",
+      "count": 3
+    },
+    {
+      "name": "Business",
+      "count": 1
     },
     {
       "name": "Technology",
@@ -34,11 +34,15 @@
   "topWords": [
     {
       "word": "burnham",
-      "count": 19
+      "count": 20
     },
     {
       "word": "christmas",
-      "count": 14
+      "count": 13
+    },
+    {
+      "word": "strikes",
+      "count": 9
     },
     {
       "word": "plan",
@@ -49,7 +53,7 @@
       "count": 8
     },
     {
-      "word": "strikes",
+      "word": "trump",
       "count": 7
     },
     {
@@ -57,15 +61,11 @@
       "count": 7
     },
     {
-      "word": "health",
-      "count": 7
-    },
-    {
-      "word": "cuba",
+      "word": "iran",
       "count": 6
     },
     {
-      "word": "trump",
+      "word": "warns",
       "count": 6
     },
     {
@@ -77,8 +77,8 @@
       "count": 6
     },
     {
-      "word": "world",
-      "count": 5
+      "word": "health",
+      "count": 6
     }
   ],
   "places": [
@@ -86,27 +86,39 @@
       "name": "United Kingdom",
       "lat": 54,
       "lon": -2,
-      "count": 31,
+      "count": 32,
       "bySection": {
+        "UK": 2,
         "Science": 5,
-        "Health": 5,
-        "UK": 1,
-        "Politics": 14,
+        "Health": 6,
+        "Politics": 13,
         "World": 1,
         "Business": 5
       },
       "stories": [
         {
-          "title": "Storm Eric brings snow and ice warnings for parts of UK",
+          "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+          "link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2027-01-02T12:10:21.000Z"
+        },
+        {
+          "title": "Storm Eric brings snow and ice for parts of the UK",
           "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
           "section": "Science",
-          "date": "2027-01-01T12:47:33.000Z"
+          "date": "2027-01-02T11:21:44.000Z"
+        },
+        {
+          "title": "Zircon: The spy satellite story that brought police to BBC Scotland",
+          "link": "https://www.bbc.co.uk/news/articles/c60732v8z0jmo?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2027-01-02T09:28:57.000Z"
         },
         {
           "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
           "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
           "section": "Science",
-          "date": "2027-01-01T09:03:55.000Z"
+          "date": "2027-01-01T15:42:07.000Z"
         },
         {
           "title": "What do teens think about UK plan for smoke-free generation",
@@ -117,7 +129,7 @@
         {
           "title": "Lifelong smoking ban for under-18s starts in UK",
           "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-          "section": "UK",
+          "section": "Health",
           "date": "2027-01-01T00:03:29.000Z"
         },
         {
@@ -131,18 +143,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
           "section": "Politics",
           "date": "2026-12-31T16:08:55.000Z"
-        },
-        {
-          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-31T10:11:44.000Z"
-        },
-        {
-          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-          "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-          "section": "Science",
-          "date": "2026-12-31T00:10:50.000Z"
         }
       ]
     },
@@ -150,25 +150,50 @@
       "name": "United States",
       "lat": 39,
       "lon": -98,
-      "count": 11,
+      "count": 15,
       "bySection": {
-        "World": 8,
+        "World": 11,
+        "Business": 1,
         "Politics": 1,
         "Technology": 1,
         "Health": 1
       },
       "stories": [
         {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2027-01-01T04:10:27.000Z"
+          "date": "2027-01-02T11:15:04.000Z"
         },
         {
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-31T21:12:28.000Z"
+          "date": "2027-01-02T11:13:58.000Z"
+        },
+        {
+          "title": "Smokejumping and other unusual career paths to new US Congress",
+          "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T08:45:58.000Z"
+        },
+        {
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-01T18:18:02.000Z"
+        },
+        {
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-01T17:12:38.000Z"
+        },
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2027-01-01T04:10:27.000Z"
         },
         {
           "title": "'This is no way to live': Cubans call for change after US strikes",
@@ -181,30 +206,54 @@
           "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
           "section": "World",
           "date": "2026-12-31T15:16:36.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Iran",
+      "lat": 32,
+      "lon": 53,
+      "count": 6,
+      "bySection": {
+        "UK": 1,
+        "World": 5
+      },
+      "stories": [
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "section": "UK",
+          "date": "2027-01-02T11:58:49.000Z"
+        },
+        {
+          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T11:15:04.000Z"
+        },
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T11:13:58.000Z"
+        },
+        {
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T06:53:12.000Z"
+        },
+        {
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T03:28:53.000Z"
         },
         {
           "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
           "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
           "section": "World",
           "date": "2026-12-31T12:33:17.000Z"
-        },
-        {
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-31T07:20:23.000Z"
-        },
-        {
-          "title": "Watch: On the ground in Cuba after US strikes",
-          "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-30T19:59:03.000Z"
-        },
-        {
-          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-          "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-30T18:02:06.000Z"
         }
       ]
     },
@@ -212,35 +261,23 @@
       "name": "Cuba",
       "lat": 22,
       "lon": -79,
-      "count": 6,
+      "count": 4,
       "bySection": {
-        "World": 5,
+        "World": 3,
         "Politics": 1
       },
       "stories": [
         {
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2027-01-01T10:41:37.000Z"
+          "date": "2027-01-01T18:18:02.000Z"
         },
         {
           "title": "Watch: On the ground in Cuba after US strikes",
           "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
           "section": "World",
           "date": "2026-12-30T19:59:03.000Z"
-        },
-        {
-          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-30T18:49:24.000Z"
-        },
-        {
-          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-30T16:12:12.000Z"
         },
         {
           "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
@@ -368,6 +405,36 @@
       ]
     },
     {
+      "name": "Canada",
+      "lat": 56,
+      "lon": -106,
+      "count": 3,
+      "bySection": {
+        "World": 1,
+        "Business": 2
+      },
+      "stories": [
+        {
+          "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+          "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T01:47:25.000Z"
+        },
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2027-01-01T04:10:27.000Z"
+        },
+        {
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-24T19:16:27.000Z"
+        }
+      ]
+    },
+    {
       "name": "Russia",
       "lat": 60,
       "lon": 90,
@@ -398,26 +465,31 @@
       ]
     },
     {
-      "name": "Canada",
-      "lat": 56,
-      "lon": -106,
-      "count": 2,
+      "name": "Israel",
+      "lat": 31,
+      "lon": 35,
+      "count": 3,
       "bySection": {
-        "World": 1,
-        "Business": 1
+        "World": 3
       },
       "stories": [
         {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2027-01-01T04:10:27.000Z"
+          "date": "2027-01-02T11:15:04.000Z"
         },
         {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-24T19:16:27.000Z"
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T11:13:58.000Z"
+        },
+        {
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-01T22:20:53.000Z"
         }
       ]
     },
@@ -470,73 +542,25 @@
       ]
     },
     {
-      "name": "Germany",
-      "lat": 51,
-      "lon": 10,
-      "count": 2,
-      "bySection": {
-        "World": 1,
-        "Technology": 1
-      },
-      "stories": [
-        {
-          "title": "Resident investigated after eight killed in German building collapse",
-          "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-30T11:30:30.000Z"
-        },
-        {
-          "title": "German voice actors who fear being dubbed out of existence by AI",
-          "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-          "section": "Technology",
-          "date": "2026-12-26T00:15:05.000Z"
-        }
-      ]
-    },
-    {
-      "name": "Iran",
-      "lat": 32,
-      "lon": 53,
+      "name": "Switzerland",
+      "lat": 47,
+      "lon": 8,
       "count": 2,
       "bySection": {
         "World": 2
       },
       "stories": [
         {
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2027-01-01T06:13:43.000Z"
+          "date": "2027-01-01T15:21:46.000Z"
         },
         {
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2026-12-31T12:33:17.000Z"
-        }
-      ]
-    },
-    {
-      "name": "South Korea",
-      "lat": 36,
-      "lon": 128,
-      "count": 2,
-      "bySection": {
-        "World": 1,
-        "Business": 1
-      },
-      "stories": [
-        {
-          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-          "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2026-12-30T08:25:19.000Z"
-        },
-        {
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-          "section": "Business",
-          "date": "2026-12-24T03:20:17.000Z"
+          "date": "2027-01-01T12:16:53.000Z"
         }
       ]
     },
@@ -592,6 +616,23 @@
       ]
     },
     {
+      "name": "Germany",
+      "lat": 51,
+      "lon": 10,
+      "count": 1,
+      "bySection": {
+        "Technology": 1
+      },
+      "stories": [
+        {
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "section": "Technology",
+          "date": "2026-12-26T00:15:05.000Z"
+        }
+      ]
+    },
+    {
       "name": "Spain",
       "lat": 40,
       "lon": -4,
@@ -626,23 +667,6 @@
       ]
     },
     {
-      "name": "Switzerland",
-      "lat": 47,
-      "lon": 8,
-      "count": 1,
-      "bySection": {
-        "World": 1
-      },
-      "stories": [
-        {
-          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-          "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2027-01-01T12:16:53.000Z"
-        }
-      ]
-    },
-    {
       "name": "Turkey",
       "lat": 39,
       "lon": 35,
@@ -660,23 +684,6 @@
       ]
     },
     {
-      "name": "Israel",
-      "lat": 31,
-      "lon": 35,
-      "count": 1,
-      "bySection": {
-        "World": 1
-      },
-      "stories": [
-        {
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "section": "World",
-          "date": "2027-01-01T11:03:29.000Z"
-        }
-      ]
-    },
-    {
       "name": "Gaza",
       "lat": 31.4,
       "lon": 34.4,
@@ -686,10 +693,10 @@
       },
       "stories": [
         {
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "section": "World",
-          "date": "2027-01-01T11:03:29.000Z"
+          "date": "2027-01-01T22:20:53.000Z"
         }
       ]
     },
@@ -762,6 +769,40 @@
       ]
     },
     {
+      "name": "South Korea",
+      "lat": 36,
+      "lon": 128,
+      "count": 1,
+      "bySection": {
+        "Business": 1
+      },
+      "stories": [
+        {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+          "section": "Business",
+          "date": "2026-12-24T03:20:17.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Myanmar",
+      "lat": 21,
+      "lon": 96,
+      "count": 1,
+      "bySection": {
+        "World": 1
+      },
+      "stories": [
+        {
+          "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+          "section": "World",
+          "date": "2027-01-02T02:33:52.000Z"
+        }
+      ]
+    },
+    {
       "name": "Australia",
       "lat": -25,
       "lon": 134,
@@ -781,76 +822,76 @@
   ],
   "latest": [
     {
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T13:10:09.000Z",
-      "section": "World"
+      "title": "Ex-Liverpool manager Rafael Benitez appointed Ipswich boss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T12:17:37.000Z",
+      "section": "UK"
     },
     {
-      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "title": "Arrests after 52 dogs stolen from research site",
+      "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T12:16:20.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+      "link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T12:10:21.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T11:58:49.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Storm Eric brings snow and ice for parts of the UK",
       "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T12:47:33.000Z",
+      "date": "2027-01-02T11:21:44.000Z",
       "section": "Science"
     },
     {
-      "title": "Stop young people being 'left behind', archbishop says in new year speech",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T12:40:49.000Z",
-      "section": "UK"
-    },
-    {
-      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-      "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T12:16:53.000Z",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T11:15:04.000Z",
       "section": "World"
     },
     {
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T11:53:42.000Z",
-      "section": "Science"
-    },
-    {
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T11:47:07.000Z",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T11:13:58.000Z",
       "section": "World"
     },
     {
-      "title": "Second teen charged with 17-year-old's murder",
-      "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T11:16:08.000Z",
+      "title": "Dangerous drivers who kill could face lifetime driving ban",
+      "link": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T11:11:36.000Z",
       "section": "UK"
     },
     {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T11:03:29.000Z",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T10:51:56.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Man, 79, stabbed to death in Brixton",
+      "link": "https://www.bbc.co.uk/news/articles/cmn99jqdp9y0o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T09:34:45.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Zircon: The spy satellite story that brought police to BBC Scotland",
+      "link": "https://www.bbc.co.uk/news/articles/c60732v8z0jmo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T09:28:57.000Z",
+      "section": "UK"
+    },
+    {
+      "title": "Smokejumping and other unusual career paths to new US Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T08:45:58.000Z",
       "section": "World"
-    },
-    {
-      "title": "Energy bills rise for millions as price cap jumps by 26%",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T10:43:50.000Z",
-      "section": "UK"
-    },
-    {
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T10:41:37.000Z",
-      "section": "World"
-    },
-    {
-      "title": "Lee Rigby killer accused of prison officer attack",
-      "link": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T09:57:34.000Z",
-      "section": "UK"
-    },
-    {
-      "title": "The Who to return with first album in nearly eight years in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T09:40:46.000Z",
-      "section": "UK"
     }
   ]
 }

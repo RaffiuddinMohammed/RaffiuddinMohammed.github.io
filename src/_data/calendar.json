@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T13:47:52.960Z",
-  "fetched": "2027-01-01T13:47:52.960Z",
+  "updated": "2027-01-02T12:25:06.180Z",
+  "fetched": "2027-01-02T12:25:06.180Z",
   "missing": [],
   "events": [
     {
@@ -122,14 +122,17 @@
       "what": "GDP (economic growth)",
       "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukdecember2026",
       "src": "ons"
+    },
+    {
+      "date": "2027-02-16",
+      "time": "07:00",
+      "country": "UK",
+      "what": "Jobs and wages",
+      "url": "https://www.ons.gov.uk/releases/uklabourmarketfebruary2027",
+      "src": "ons"
     }
   ],
   "shut": [
-    {
-      "date": "2027-01-01",
-      "why": "New Year's Day",
-      "early": false
-    },
     {
       "date": "2027-01-18",
       "why": "Martin Luther King Jr. Day",
