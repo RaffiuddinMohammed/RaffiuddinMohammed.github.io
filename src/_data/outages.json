@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T10:41:36.852Z",
+  "checked": "2027-01-02T11:11:38.010Z",
   "services": [
     {
       "name": "Akamai",
@@ -124,7 +124,7 @@
     {
       "name": "Twilio",
       "level": "ok",
-      "note": "Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
+      "note": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
       "url": "https://status.twilio.com"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
       "impact": "minor",
       "start": "2027-01-02T01:26:53.207-08:00",
-      "end": null,
+      "end": "2027-01-02T03:03:11.090-08:00",
       "url": "https://stspg.io/lvxp7vylxflw"
     },
     {
@@ -1544,14 +1544,6 @@
       "start": "2026-12-03T11:29:40.634Z",
       "end": "2026-12-03T11:57:58.987Z",
       "url": "https://stspg.io/44r0zc0cdyxh"
-    },
-    {
-      "service": "Dropbox",
-      "title": "Replay is not working as expected for some users",
-      "impact": "major",
-      "start": "2026-12-03T11:08:56.223Z",
-      "end": "2026-12-03T12:02:50.782Z",
-      "url": "https://stspg.io/k424fs40znsz"
     }
   ],
   "tracked": [
