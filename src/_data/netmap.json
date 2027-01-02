@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T07:41:35.109Z",
+ "checked": "2027-01-02T09:11:34.200Z",
  "cloudflare": [
   {
    "code": "AMS",
@@ -4774,7 +4774,7 @@
    "region": "Asia",
    "level": "ok",
    "word": "Operational",
-   "notice": false,
+   "notice": true,
    "lat": 34.78,
    "lon": 135.44
   },
@@ -5106,6 +5106,19 @@
   }
  ],
  "history": [
+  {
+   "id": "fastly-379092",
+   "provider": "Fastly",
+   "codes": [
+    "ITM"
+   ],
+   "title": "Impacted Performance in Osaka (ITM)",
+   "impact": "minor",
+   "start": "2027-01-02T08:23:00.000Z",
+   "end": "2027-01-02T08:23:00.000Z",
+   "endUnknown": true,
+   "url": "https://www.fastlystatus.com/incident/379092"
+  },
   {
    "id": "fastly-379089",
    "provider": "Fastly",
