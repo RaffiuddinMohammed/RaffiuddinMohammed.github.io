@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T13:11:52.171Z",
+  "checked": "2027-01-02T14:11:36.971Z",
   "services": [
     {
       "name": "Akamai",
@@ -1520,14 +1520,6 @@
       "start": "2026-12-04T01:00:28.085Z",
       "end": "2026-12-04T02:30:11.506Z",
       "url": "https://stspg.io/ty2lj8g7ps5q"
-    },
-    {
-      "service": "Zoom",
-      "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
-      "impact": "minor",
-      "start": "2026-12-03T06:06:39.416-08:00",
-      "end": "2026-12-03T07:47:34.919-08:00",
-      "url": "https://stspg.io/1p78yn3v4n4q"
     }
   ],
   "tracked": [
