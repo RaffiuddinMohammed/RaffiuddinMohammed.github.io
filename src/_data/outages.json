@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T09:41:37.489Z",
+  "checked": "2027-01-02T10:18:29.606Z",
   "services": [
     {
       "name": "Akamai",
@@ -123,8 +123,8 @@
     },
     {
       "name": "Twilio",
-      "level": "minor",
-      "note": "Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+      "level": "ok",
+      "note": "Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
       "url": "https://status.twilio.com"
     },
     {
@@ -143,7 +143,7 @@
   "incidents": [
     {
       "service": "Twilio",
-      "title": "Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+      "title": "Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
       "impact": "minor",
       "start": "2027-01-02T01:26:53.207-08:00",
       "end": null,
